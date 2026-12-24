@@ -1,0 +1,84 @@
+{
+ "id": 7245076693051,
+ "title": "Roto Filament Sensor Prusa MK3S Edition",
+ "body_html": "<p>A spare Roto Filament Sensor with a programmable action button for custom gcode commands.</p>\n<h3>Please note:</h3>\n<ul>\n<li>The mainboard for the original MK3 does not support the Roto Filament Sensor, therefore it is only compatible with the MK3S and above.</li>\n<li>The action button is not compatible with the MK3S due to firmware limitations.</li>\n</ul>",
+ "vendor": "E3D",
+ "product_type": "Sensor",
+ "created_at": "2024-03-26T10:42:46+00:00",
+ "handle": "roto-sensor-prusa",
+ "updated_at": "2026-12-24T19:28:19+00:00",
+ "published_at": "2024-04-04T15:00:58+01:00",
+ "template_suffix": "dr-flag",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41679009382459,
+   "product_id": 7245076693051,
+   "title": "Default Title",
+   "price": "25.20",
+   "sku": "ROTO-FILAMENT-SENSOR-MK3",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2024-03-26T10:42:46+00:00",
+   "updated_at": "2026-12-24T19:28:19+00:00",
+   "taxable": true,
+   "barcode": "5063384000344",
+   "grams": 4,
+   "image_id": null,
+   "weight": 4.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9288752332859,
+   "product_id": 7245076693051,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 32050933530683,
+   "product_id": 7245076693051,
+   "position": 1,
+   "created_at": "2024-03-26T10:42:48+00:00",
+   "updated_at": "2024-03-26T10:42:48+00:00",
+   "alt": "Image of Roto Filament Sensor Prusa MK3S Edition",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/7_cdcf12dc-c70a-4460-97f1-65030777e5c5.png?v=1711449768",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 32050933530683,
+  "product_id": 7245076693051,
+  "position": 1,
+  "created_at": "2024-03-26T10:42:48+00:00",
+  "updated_at": "2024-03-26T10:42:48+00:00",
+  "alt": "Image of Roto Filament Sensor Prusa MK3S Edition",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/7_cdcf12dc-c70a-4460-97f1-65030777e5c5.png?v=1711449768",
+  "variant_ids": []
+ }
+}

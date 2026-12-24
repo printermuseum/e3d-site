@@ -1,0 +1,149 @@
+{
+ "id": 4343323754555,
+ "title": "V6 HeatBreak",
+ "body_html": "<p><strong>V6 stainless steel HeatBreak</strong></p>\n<p><span style=\"font-weight: 400;\">A replacement all-metal stainless steel V6 HeatBreak. These HeatBreaks are the standard for E3D HotEnds such as V6, Titan Aero and Titan Aqua. They feature a refined internal surface finish to reduce extrusion force and improved reliability with retractions. Available in both 1.75mm and 3mm variants.</span></p>\n<p><strong>V6 titanium HeatBreak</strong></p>\n<p><span>Titanium V6 HeatBreaks are the perfect upgrade for printing at higher temperatures, helping to maintain a sharply defined melt zone at higher temperatures.</span></p>\n<p><span>Genuine E3D HeatBreaks feature a refined internal surface finish to reduce extrusion force and improve retraction reliability. Made from grade 5 titanium, these HeatBreaks are exceptionally strong and have lower thermal conductivity than stainless steel HeatBreaks, allowing you to keep the cold side of your HotEnd even colder. </span></p>\n<p><span>The increased strength of these breaks means they are also much less likely to crack or snap, either while hot-tightening or on the occasional collision with printed parts or printer bed.</span></p>\n<p> </p>\n<p><strong>Please note:</strong></p>\n<p><span style=\"font-weight: 400;\">Thermal paste is not supplied with the Heatbreak, spare sachets can be purchased <a title=\"E3D thermal paste\" href=\"https://beta.e3d-online.com/products/thermal-compound-paste?_pos=1&amp;_sid=cee7deeb9&amp;_ss=r\">here</a></span></p>\n<p><span style=\"font-weight: 400;\">Available in both 1.75 mm and 2.85 mm variants</span></p>\n<p><span style=\"font-weight: 400;\"><span>E3D HeatBreaks are compatible with E3D products only, we are unable to provide support if paired with 3rd party products.</span></span></p>\n<p> </p>",
+ "vendor": "E3D",
+ "product_type": "Heatbreak",
+ "created_at": "2019-12-09T15:57:54+00:00",
+ "handle": "v6-heat-break",
+ "updated_at": "2026-12-24T18:55:46+00:00",
+ "published_at": "2026-07-27T13:35:01+01:00",
+ "template_suffix": "product",
+ "published_scope": "global",
+ "tags": "HeatBreaks",
+ "variants": [
+  {
+   "id": 40962615640123,
+   "product_id": 4343323754555,
+   "title": "1.75mm / Stainless Steel",
+   "price": "8.30",
+   "sku": "V6-175-BREAK",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "1.75mm",
+   "option2": "Stainless Steel",
+   "option3": null,
+   "created_at": "2022-11-17T10:15:49+00:00",
+   "updated_at": "2026-12-24T18:55:46+00:00",
+   "taxable": true,
+   "barcode": "4025828611",
+   "grams": 3,
+   "image_id": null,
+   "weight": 3.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41454217592891,
+   "product_id": 4343323754555,
+   "title": "1.75mm / Titanium",
+   "price": "19.05",
+   "sku": "V6-175-BREAK-TI",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "1.75mm",
+   "option2": "Titanium",
+   "option3": null,
+   "created_at": "2023-09-05T11:33:21+01:00",
+   "updated_at": "2026-12-24T18:55:46+00:00",
+   "taxable": true,
+   "barcode": "4030743698",
+   "grams": 2,
+   "image_id": null,
+   "weight": 2.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 5644560039995,
+   "product_id": 4343323754555,
+   "name": "Filament Diameter",
+   "position": 1,
+   "values": [
+    "1.75mm"
+   ]
+  },
+  {
+   "id": 9217937702971,
+   "product_id": 4343323754555,
+   "name": "Material",
+   "position": 2,
+   "values": [
+    "Stainless Steel",
+    "Titanium"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 16451846471739,
+   "product_id": 4343323754555,
+   "position": 1,
+   "created_at": "2020-06-01T10:20:45+01:00",
+   "updated_at": "2022-02-03T16:35:13+00:00",
+   "alt": "Image of V6 Heatbreak",
+   "width": 3096,
+   "height": 3037,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/heatbreak-Prusa-Hero_d4ce1eef-7566-4583-8868-182de6db0b4f.jpg?v=1643906113",
+   "variant_ids": []
+  },
+  {
+   "id": 15771144683579,
+   "product_id": 4343323754555,
+   "position": 2,
+   "created_at": "2020-04-23T14:38:43+01:00",
+   "updated_at": "2022-02-03T16:35:13+00:00",
+   "alt": "Image of V6 Heatbreak",
+   "width": 2210,
+   "height": 2377,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/Heatbreak-SS-Hero2.jpg?v=1643906113",
+   "variant_ids": []
+  },
+  {
+   "id": 15771144978491,
+   "product_id": 4343323754555,
+   "position": 3,
+   "created_at": "2020-04-23T14:38:45+01:00",
+   "updated_at": "2020-06-01T10:20:45+01:00",
+   "alt": "Image of V6 Heatbreak",
+   "width": 1164,
+   "height": 1080,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/heatbreak-SS-Detail.jpg?v=1591003245",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 16451846471739,
+  "product_id": 4343323754555,
+  "position": 1,
+  "created_at": "2020-06-01T10:20:45+01:00",
+  "updated_at": "2022-02-03T16:35:13+00:00",
+  "alt": "Image of V6 Heatbreak",
+  "width": 3096,
+  "height": 3037,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/heatbreak-Prusa-Hero_d4ce1eef-7566-4583-8868-182de6db0b4f.jpg?v=1643906113",
+  "variant_ids": []
+ }
+}

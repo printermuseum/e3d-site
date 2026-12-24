@@ -1,0 +1,168 @@
+{
+ "id": 6958555725883,
+ "title": "MK8 Nozzle Packs",
+ "body_html": "<p class=\"paragraph\"><span>E3D's brass MK8 nozzles have optimal thermal properties for everyday printing, providing smooth layers for standard non-abrasive applications. Use our small nozzle orifices to achieve fine details or larger nozzle orifice sizes for more substantial, stronger prints. E3D’s MK8 Nozzles use the same tried and tested internal geometry as our V6 and Revo range of Nozzles. Helping you to avoid high back pressure issues.</span><span> </span><br></p>\n<p class=\"paragraph\"> </p>\n<h3 class=\"paragraph\"><span data-ccp-props='{\"201341983\":0,\"335559739\":160,\"335559740\":259}'>Compatibility</span></h3>\n<p class=\"paragraph\"><span class=\"eop\"><span>A full list of compatible printers can be <a href=\"https://e3d-online.zendesk.com/hc/en-us/articles/6001996167197-MK8-Nozzle-compatibility-list\" title=\"MK8 compatibility\" target=\"_blank\">found here</a></span></span></p>\n<p class=\"paragraph\"> </p>\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reseller</a>.</p>",
+ "vendor": "E3D",
+ "product_type": "Nozzle",
+ "created_at": "2022-08-24T15:01:34+01:00",
+ "handle": "mk8-nozzle-triple-packs",
+ "updated_at": "2026-12-24T19:10:46+00:00",
+ "published_at": "2023-01-24T14:05:04+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "MK8",
+ "variants": [
+  {
+   "id": 40923103690811,
+   "product_id": 6958555725883,
+   "title": "1 x 0.25mm 1 x 0.40mm 1 x 0.60mm 1 x 0.80mm",
+   "price": "37.45",
+   "sku": "MK8-NOZZLE-VARPAK",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "1 x 0.25mm 1 x 0.40mm 1 x 0.60mm 1 x 0.80mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2022-11-02T11:05:31+00:00",
+   "updated_at": "2026-12-24T19:10:46+00:00",
+   "taxable": true,
+   "barcode": "0800000030416",
+   "grams": 9,
+   "image_id": null,
+   "weight": 9.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 8931971596347,
+   "product_id": 6958555725883,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "1 x 0.25mm 1 x 0.40mm 1 x 0.60mm 1 x 0.80mm"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 30338163441723,
+   "product_id": 6958555725883,
+   "position": 1,
+   "created_at": "2022-09-05T14:06:13+01:00",
+   "updated_at": "2023-05-24T16:33:07+01:00",
+   "alt": "Image of Triple Pack of MK8 Nozzles",
+   "width": 1689,
+   "height": 1689,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/4_-_Copy.jpg?v=1684942387",
+   "variant_ids": []
+  },
+  {
+   "id": 30338164064315,
+   "product_id": 6958555725883,
+   "position": 2,
+   "created_at": "2022-09-05T14:06:31+01:00",
+   "updated_at": "2023-05-24T16:34:04+01:00",
+   "alt": "Image of Triple Pack of MK8 Nozzles",
+   "width": 1679,
+   "height": 1679,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MK8.4_-_Copy.jpg?v=1684942444",
+   "variant_ids": []
+  },
+  {
+   "id": 30338171732027,
+   "product_id": 6958555725883,
+   "position": 3,
+   "created_at": "2022-09-05T14:09:51+01:00",
+   "updated_at": "2022-09-05T14:09:51+01:00",
+   "alt": "Image of Triple Pack of MK8 Nozzles",
+   "width": 1705,
+   "height": 1761,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MK8.4_-_Copy_2cad6e8c-1b2e-44ab-b8fb-7f4a7a66a4f3.jpg?v=1662383391",
+   "variant_ids": []
+  },
+  {
+   "id": 30338175402043,
+   "product_id": 6958555725883,
+   "position": 4,
+   "created_at": "2022-09-05T14:11:34+01:00",
+   "updated_at": "2023-05-24T16:33:25+01:00",
+   "alt": "Image of Triple Pack of MK8 Nozzles",
+   "width": 1856,
+   "height": 1856,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/4x4-Copy.jpg?v=1684942405",
+   "variant_ids": []
+  },
+  {
+   "id": 30338175336507,
+   "product_id": 6958555725883,
+   "position": 5,
+   "created_at": "2022-09-05T14:11:34+01:00",
+   "updated_at": "2022-09-05T14:11:35+01:00",
+   "alt": "Image of Triple Pack of MK8 Nozzles",
+   "width": 1600,
+   "height": 1296,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MK8.4.jpg?v=1662383495",
+   "variant_ids": []
+  },
+  {
+   "id": 30338175238203,
+   "product_id": 6958555725883,
+   "position": 6,
+   "created_at": "2022-09-05T14:11:34+01:00",
+   "updated_at": "2023-05-24T16:33:36+01:00",
+   "alt": "Image of Triple Pack of MK8 Nozzles",
+   "width": 1622,
+   "height": 1622,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MK8.6-Copy.jpg?v=1684942416",
+   "variant_ids": []
+  },
+  {
+   "id": 30338175205435,
+   "product_id": 6958555725883,
+   "position": 7,
+   "created_at": "2022-09-05T14:11:34+01:00",
+   "updated_at": "2023-05-24T16:33:45+01:00",
+   "alt": "Image of Triple Pack of MK8 Nozzles",
+   "width": 1498,
+   "height": 1498,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MK8.8.jpg?v=1684942425",
+   "variant_ids": []
+  },
+  {
+   "id": 30338175369275,
+   "product_id": 6958555725883,
+   "position": 8,
+   "created_at": "2022-09-05T14:11:34+01:00",
+   "updated_at": "2023-05-24T16:33:55+01:00",
+   "alt": "Image of Triple Pack of MK8 Nozzles",
+   "width": 1425,
+   "height": 1425,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MK8.25.jpg?v=1684942435",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 30338163441723,
+  "product_id": 6958555725883,
+  "position": 1,
+  "created_at": "2022-09-05T14:06:13+01:00",
+  "updated_at": "2023-05-24T16:33:07+01:00",
+  "alt": "Image of Triple Pack of MK8 Nozzles",
+  "width": 1689,
+  "height": 1689,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/4_-_Copy.jpg?v=1684942387",
+  "variant_ids": []
+ }
+}

@@ -1,0 +1,378 @@
+{
+ "id": 6704495493179,
+ "title": "Revo® Brass Nozzles",
+ "body_html": "<h3>\n<span data-contrast=\"auto\">Experiment freely</span><span data-contrast=\"auto\"> </span>\n</h3>\n<p><span data-contrast=\"auto\">With nozzle swapping this easy, you’re free to experiment with nozzle sizes you might not have used before. Set your 3D printer up for ultra-fine or ultra-thick extrusion widths in no time. Print large objects in less time or tiny objects with high resolution</span></p>\n<h3><span data-contrast=\"auto\">Frustration-free </span></h3>\n<p><span data-contrast=\"auto\">Each Revo Nozzle is a preassembled nozzle and HeatBreak in one unit, so there’s no hazardous hot tightening and no chance of incorrect assembly. Say goodbye to frustrating HotEnd leaks and enjoy reliable FDM 3D printing!</span><span data-ccp-props='{\"201341983\":0,\"335559739\":160,\"335559740\":259}'> </span></p>\n<h3>\n<span data-contrast=\"auto\">Rapid identification</span><span data-contrast=\"auto\"> </span>\n</h3>\n<p><span data-contrast=\"auto\">Identify nozzle sizes at a glance, thanks to a colour-coded silicone sock. Plus, each Revo Nozzle has its size engraved into it with easy-to-read numbers, so there are no confusing identification markers to learn!</span><span data-ccp-props='{\"201341983\":0,\"335559739\":160,\"335559740\":259}'> </span></p>\n<p><strong><strong>Please note:</strong></strong><br></p>\n<p>- Revo® Nozzles are not compatible with V6-style heaterblocks</p>\n<p>- You may need to adjust your Z offset when changing nozzles.</p>\n<p> </p>\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reseller</a>.</p>",
+ "vendor": "E3D",
+ "product_type": "Nozzle",
+ "created_at": "2021-11-23T17:51:46+00:00",
+ "handle": "revo-nozzles",
+ "updated_at": "2026-12-24T19:05:14+00:00",
+ "published_at": "2026-10-06T11:49:25+01:00",
+ "template_suffix": "product",
+ "published_scope": "web",
+ "tags": "",
+ "variants": [
+  {
+   "id": 40923127808059,
+   "product_id": 6704495493179,
+   "title": "Brass / Single Nozzle / 0.40mm",
+   "price": "19.45",
+   "sku": "RC-NOZZLE-0400-AS-SPK",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Brass",
+   "option2": "Single Nozzle",
+   "option3": "0.40mm",
+   "created_at": "2022-11-02T11:22:06+00:00",
+   "updated_at": "2026-12-24T19:05:14+00:00",
+   "taxable": true,
+   "barcode": "8000029385",
+   "grams": 10,
+   "image_id": 31991494213691,
+   "weight": 10.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 40923127775291,
+   "product_id": 6704495493179,
+   "title": "Brass / Single Nozzle / 0.25mm",
+   "price": "19.45",
+   "sku": "RC-NOZZLE-0250-AS-SPK",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Brass",
+   "option2": "Single Nozzle",
+   "option3": "0.25mm",
+   "created_at": "2022-11-02T11:22:06+00:00",
+   "updated_at": "2026-12-24T19:05:14+00:00",
+   "taxable": true,
+   "barcode": "8000029378",
+   "grams": 6,
+   "image_id": 31991494049851,
+   "weight": 6.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 40923127873595,
+   "product_id": 6704495493179,
+   "title": "Brass / Single Nozzle / 0.60mm",
+   "price": "19.45",
+   "sku": "RC-NOZZLE-0600-AS-SPK",
+   "position": 3,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Brass",
+   "option2": "Single Nozzle",
+   "option3": "0.60mm",
+   "created_at": "2022-11-02T11:22:06+00:00",
+   "updated_at": "2026-12-24T19:05:14+00:00",
+   "taxable": true,
+   "barcode": "8000029392",
+   "grams": 6,
+   "image_id": 31991494148155,
+   "weight": 6.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 40923127840827,
+   "product_id": 6704495493179,
+   "title": "Brass / Single Nozzle / 0.15mm",
+   "price": "19.45",
+   "sku": "RC-NOZZLE-0150-AS-SPK",
+   "position": 4,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Brass",
+   "option2": "Single Nozzle",
+   "option3": "0.15mm",
+   "created_at": "2022-11-02T11:22:06+00:00",
+   "updated_at": "2026-12-24T19:05:14+00:00",
+   "taxable": true,
+   "barcode": "8000029927",
+   "grams": 6,
+   "image_id": 31991495032891,
+   "weight": 6.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41097088008251,
+   "product_id": 6704495493179,
+   "title": "Brass / Triple Pack / 0.40mm",
+   "price": "48.55",
+   "sku": "RC-NOZZLE-3PK",
+   "position": 5,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Brass",
+   "option2": "Triple Pack",
+   "option3": "0.40mm",
+   "created_at": "2023-01-30T14:53:27+00:00",
+   "updated_at": "2026-12-24T19:05:14+00:00",
+   "taxable": true,
+   "barcode": "8000028135",
+   "grams": 21,
+   "image_id": null,
+   "weight": 21.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41097090334779,
+   "product_id": 6704495493179,
+   "title": "Brass / Triple Pack / 0.25, 0.60, 0.80",
+   "price": "58.80",
+   "sku": "RC-NOZZLE-VARPK",
+   "position": 6,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Brass",
+   "option2": "Triple Pack",
+   "option3": "0.25, 0.60, 0.80",
+   "created_at": "2023-01-30T14:54:54+00:00",
+   "updated_at": "2026-12-24T19:05:14+00:00",
+   "taxable": true,
+   "barcode": "8000028142",
+   "grams": 21,
+   "image_id": null,
+   "weight": 21.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 40923105493051,
+   "product_id": 6704495493179,
+   "title": "Brass / Single Nozzle / 0.80mm",
+   "price": "19.45",
+   "sku": "RC-NOZZLE-0800-AS-SPK",
+   "position": 7,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Brass",
+   "option2": "Single Nozzle",
+   "option3": "0.80mm",
+   "created_at": "2022-11-02T11:06:17+00:00",
+   "updated_at": "2026-12-24T19:05:14+00:00",
+   "taxable": true,
+   "barcode": "8000029408",
+   "grams": 6,
+   "image_id": 31991494115387,
+   "weight": 6.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9021493313595,
+   "product_id": 6704495493179,
+   "name": "Material",
+   "position": 1,
+   "values": [
+    "Brass"
+   ]
+  },
+  {
+   "id": 9087283101755,
+   "product_id": 6704495493179,
+   "name": "Pack Size",
+   "position": 2,
+   "values": [
+    "Single Nozzle",
+    "Triple Pack"
+   ]
+  },
+  {
+   "id": 8614456098875,
+   "product_id": 6704495493179,
+   "name": "Nozzle Diameter",
+   "position": 3,
+   "values": [
+    "0.40mm",
+    "0.25mm",
+    "0.60mm",
+    "0.15mm",
+    "0.25, 0.60, 0.80",
+    "0.80mm"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 31991495032891,
+   "product_id": 6704495493179,
+   "position": 1,
+   "created_at": "2024-03-11T15:31:58+00:00",
+   "updated_at": "2024-03-11T15:32:40+00:00",
+   "alt": "Image of Revo Brass Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0150_SF_Brass.48.png?v=1710171160",
+   "variant_ids": [
+    40923127840827
+   ]
+  },
+  {
+   "id": 31991494049851,
+   "product_id": 6704495493179,
+   "position": 2,
+   "created_at": "2024-03-11T15:31:47+00:00",
+   "updated_at": "2024-03-11T15:32:40+00:00",
+   "alt": "Image of Revo® Brass Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0250_SF_Brass.49.png?v=1710171160",
+   "variant_ids": [
+    40923127775291
+   ]
+  },
+  {
+   "id": 31991494213691,
+   "product_id": 6704495493179,
+   "position": 3,
+   "created_at": "2024-03-11T15:31:47+00:00",
+   "updated_at": "2024-03-11T15:32:40+00:00",
+   "alt": "Image of Revo® Brass Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0400_SF_Brass.50.png?v=1710171160",
+   "variant_ids": [
+    40923127808059
+   ]
+  },
+  {
+   "id": 31991494148155,
+   "product_id": 6704495493179,
+   "position": 4,
+   "created_at": "2024-03-11T15:31:47+00:00",
+   "updated_at": "2024-03-11T15:32:40+00:00",
+   "alt": "Image of Revo® Brass Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0600_SF_Brass.51.png?v=1710171160",
+   "variant_ids": [
+    40923127873595
+   ]
+  },
+  {
+   "id": 31991494115387,
+   "product_id": 6704495493179,
+   "position": 5,
+   "created_at": "2024-03-11T15:31:47+00:00",
+   "updated_at": "2024-03-11T15:32:40+00:00",
+   "alt": "Image of Revo® Brass Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0800_SF_Brass.52.png?v=1710171160",
+   "variant_ids": [
+    40923105493051
+   ]
+  },
+  {
+   "id": 29868961726523,
+   "product_id": 6704495493179,
+   "position": 6,
+   "created_at": "2022-05-30T09:43:50+01:00",
+   "updated_at": "2024-03-11T15:32:40+00:00",
+   "alt": "Image of Revo Brass Nozzles",
+   "width": 4592,
+   "height": 3448,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/5GROUP3.png?v=1710171160",
+   "variant_ids": []
+  },
+  {
+   "id": 29873118314555,
+   "product_id": 6704495493179,
+   "position": 7,
+   "created_at": "2022-05-31T09:06:42+01:00",
+   "updated_at": "2024-03-11T15:32:40+00:00",
+   "alt": "Image of Revo Brass Nozzles",
+   "width": 4592,
+   "height": 3448,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/5Group2.png?v=1710171160",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 31991495032891,
+  "product_id": 6704495493179,
+  "position": 1,
+  "created_at": "2024-03-11T15:31:58+00:00",
+  "updated_at": "2024-03-11T15:32:40+00:00",
+  "alt": "Image of Revo Brass Nozzles",
+  "width": 1000,
+  "height": 1000,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0150_SF_Brass.48.png?v=1710171160",
+  "variant_ids": [
+   40923127840827
+  ]
+ }
+}

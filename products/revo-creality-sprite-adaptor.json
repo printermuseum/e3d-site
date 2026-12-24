@@ -1,0 +1,84 @@
+{
+ "id": 7215426732091,
+ "title": "Revo Creality Sprite Adaptor",
+ "body_html": "<span data-contrast=\"auto\" lang=\"EN-GB\" class=\"TextRun SCXW134750221 BCX0\" data-mce-fragment=\"1\" xml:lang=\"EN-GB\"><span class=\"NormalTextRun SCXW134750221 BCX0\" data-mce-fragment=\"1\">A replacement Revo adaptor for </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW134750221 BCX0\" data-mce-fragment=\"1\">Creality</span><span class=\"NormalTextRun SCXW134750221 BCX0\" data-mce-fragment=\"1\"> Sprite/Sprite Pro Extruders.</span></span><span class=\"EOP SCXW134750221 BCX0\" data-ccp-props='{\"134233117\":false,\"134233118\":false,\"201341983\":0,\"335551550\":1,\"335551620\":1,\"335559685\":0,\"335559737\":0,\"335559738\":240,\"335559739\":240,\"335559740\":259}' data-mce-fragment=\"1\"> </span>",
+ "vendor": "E3D",
+ "product_type": "",
+ "created_at": "2023-11-21T09:36:11+00:00",
+ "handle": "revo-creality-sprite-adaptor",
+ "updated_at": "2026-12-24T19:20:35+00:00",
+ "published_at": "2023-11-28T12:36:39+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41549424853051,
+   "product_id": 7215426732091,
+   "title": "Default Title",
+   "price": "5.25",
+   "sku": "REVO-SPRITE-ADAPTOR",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2023-11-21T09:36:11+00:00",
+   "updated_at": "2026-12-24T19:20:35+00:00",
+   "taxable": true,
+   "barcode": "5061011018595",
+   "grams": 0,
+   "image_id": null,
+   "weight": 0.1,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9252355047483,
+   "product_id": 7215426732091,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 31682260533307,
+   "product_id": 7215426732091,
+   "position": 1,
+   "created_at": "2023-11-21T09:39:09+00:00",
+   "updated_at": "2023-11-21T09:39:10+00:00",
+   "alt": "Image of Revo Creality Sprite Adaptor",
+   "width": 1080,
+   "height": 1080,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RevoCrealitySpriteAdaptor.png?v=1700559550",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 31682260533307,
+  "product_id": 7215426732091,
+  "position": 1,
+  "created_at": "2023-11-21T09:39:09+00:00",
+  "updated_at": "2023-11-21T09:39:10+00:00",
+  "alt": "Image of Revo Creality Sprite Adaptor",
+  "width": 1080,
+  "height": 1080,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RevoCrealitySpriteAdaptor.png?v=1700559550",
+  "variant_ids": []
+ }
+}

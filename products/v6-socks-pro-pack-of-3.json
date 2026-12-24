@@ -1,0 +1,108 @@
+{
+ "id": 4343330963515,
+ "title": "V6 Socks - Pro (Pack of 3)",
+ "body_html": "<p><span style=\"font-weight: 400;\">Pro silicone socks are made to insulate the heater block and nozzle for more efficient, stable thermal performance. The pro sock goes a step further than the standard sock, covering the majority of the nozzle, leaving just the tip exposed. This makes it ideal for small nozzles sizes (0.15 and 0.25mm).</span></p>\n<p><span style=\"font-weight: 400;\">Made from an inherently non-stick high-temperature silicone, the pro sock helps keep your nozzles and block free from plastic residue.</span></p>\n<p><span style=\"font-weight: 400;\">We supply the socks in a 3 pack because while they are designed to be as durable as possible, they will eventually wear away or perish. Your mileage will vary depending on the temperatures used and the materials you print with.</span></p>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2019-12-09T16:05:18+00:00",
+ "handle": "v6-socks-pro-pack-of-3",
+ "updated_at": "2026-12-24T18:58:46+00:00",
+ "published_at": "2023-01-24T14:06:58+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "Socks",
+ "variants": [
+  {
+   "id": 31134357422139,
+   "product_id": 4343330963515,
+   "title": "V6-SOCK-PRO-3PACK",
+   "price": "4.25",
+   "sku": "V6-SOCK-PRO-3PACK",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "V6-SOCK-PRO-3PACK",
+   "option2": null,
+   "option3": null,
+   "created_at": "2019-12-09T16:05:18+00:00",
+   "updated_at": "2026-12-24T18:58:46+00:00",
+   "taxable": true,
+   "barcode": "7051196719",
+   "grams": 8,
+   "image_id": null,
+   "weight": 8.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 5644568723515,
+   "product_id": 4343330963515,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "V6-SOCK-PRO-3PACK"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 15881743958075,
+   "product_id": 4343330963515,
+   "position": 1,
+   "created_at": "2020-04-30T16:55:04+01:00",
+   "updated_at": "2020-04-30T16:55:12+01:00",
+   "alt": "Image of Pack of 3 V6 Socks Pro",
+   "width": 3922,
+   "height": 2938,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/Pro-Socks-hero.jpg?v=1588262112",
+   "variant_ids": []
+  },
+  {
+   "id": 15881743663163,
+   "product_id": 4343330963515,
+   "position": 2,
+   "created_at": "2020-04-30T16:55:04+01:00",
+   "updated_at": "2020-04-30T16:55:12+01:00",
+   "alt": "Image of Pack of 3 V6 Socks Pro",
+   "width": 3234,
+   "height": 2423,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/Pro-Socks-detail.jpg?v=1588262112",
+   "variant_ids": []
+  },
+  {
+   "id": 15881744154683,
+   "product_id": 4343330963515,
+   "position": 3,
+   "created_at": "2020-04-30T16:55:05+01:00",
+   "updated_at": "2020-04-30T16:55:12+01:00",
+   "alt": "Image of Pack of 3 V6 Socks Pro",
+   "width": 3793,
+   "height": 2842,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/Pro-Socks-context.jpg?v=1588262112",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 15881743958075,
+  "product_id": 4343330963515,
+  "position": 1,
+  "created_at": "2020-04-30T16:55:04+01:00",
+  "updated_at": "2020-04-30T16:55:12+01:00",
+  "alt": "Image of Pack of 3 V6 Socks Pro",
+  "width": 3922,
+  "height": 2938,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/Pro-Socks-hero.jpg?v=1588262112",
+  "variant_ids": []
+ }
+}

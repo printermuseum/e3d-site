@@ -1,0 +1,120 @@
+{
+ "id": 4343325884475,
+ "title": "V6 Nozzle Fun Pack 1.75mm",
+ "body_html": "<meta charset=\"utf-8\">\n<p><span style=\"font-weight: 400;\"><strong>V6 Nozzles:</strong></span></p>\n<p><span style=\"font-weight: 400;\">V6 nozzles are designed for use with the E3D V6 heater block. Modify your HotEnd to be able to print with small nozzle orifices to achieve fine details or larger nozzle orifice sizes for more substantial, stronger prints. </span></p>\n<strong>Brass</strong>\n<p><span style=\"font-weight: 400;\">Brass nozzles, featuring E3D’s signature internal geometry, have optimal thermal properties for everyday printing, providing smooth layers for standard non-abrasive applications. </span><span style=\"font-weight: 400;\">Rated to a max temperature of 300°C.</span></p>\n<p> </p>",
+ "vendor": "E3D Online",
+ "product_type": "Nozzle",
+ "created_at": "2019-12-09T15:59:59+00:00",
+ "handle": "nozzle-fun-pack",
+ "updated_at": "2026-12-24T18:56:43+00:00",
+ "published_at": "2023-01-24T14:07:25+00:00",
+ "template_suffix": "pf-51bfc578",
+ "published_scope": "global",
+ "tags": "Multipack",
+ "variants": [
+  {
+   "id": 31134340284475,
+   "product_id": 4343325884475,
+   "title": "1.75mm",
+   "price": "31.10",
+   "sku": "V6-NOZZLE-PACK-175",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "1.75mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2019-12-09T15:59:59+00:00",
+   "updated_at": "2026-12-24T18:56:43+00:00",
+   "taxable": true,
+   "barcode": "B013VBTM80",
+   "grams": 56,
+   "image_id": null,
+   "weight": 56.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 5644562956347,
+   "product_id": 4343325884475,
+   "name": "Filament Diameter",
+   "position": 1,
+   "values": [
+    "1.75mm"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 15755624185915,
+   "product_id": 4343325884475,
+   "position": 1,
+   "created_at": "2020-04-22T15:50:58+01:00",
+   "updated_at": "2020-04-22T15:50:58+01:00",
+   "alt": "Image of V6 Nozzle Fun Pack 1.75mm",
+   "width": 4177,
+   "height": 3129,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/funpack-Hero.jpg?v=1587567058",
+   "variant_ids": []
+  },
+  {
+   "id": 15755624087611,
+   "product_id": 4343325884475,
+   "position": 2,
+   "created_at": "2020-04-22T15:50:57+01:00",
+   "updated_at": "2020-04-22T15:50:58+01:00",
+   "alt": "Image of V6 Nozzle Fun Pack 1.75mm",
+   "width": 1334,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/funpack-Detail.jpg?v=1587567058",
+   "variant_ids": []
+  },
+  {
+   "id": 15755625824315,
+   "product_id": 4343325884475,
+   "position": 3,
+   "created_at": "2020-04-22T15:51:02+01:00",
+   "updated_at": "2020-04-22T15:51:02+01:00",
+   "alt": "Image of V6 Nozzle Fun Pack 1.75mm",
+   "width": 4089,
+   "height": 3064,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/funpack-Context.jpg?v=1587567062",
+   "variant_ids": []
+  },
+  {
+   "id": 73751044686204,
+   "product_id": 4343325884475,
+   "position": 4,
+   "created_at": "2025-04-10T14:09:46+01:00",
+   "updated_at": "2025-04-10T14:09:50+01:00",
+   "alt": "Image of Nozzle Fun Pack",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/DisruptiveImageLift_6.png?v=1744290590",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 15755624185915,
+  "product_id": 4343325884475,
+  "position": 1,
+  "created_at": "2020-04-22T15:50:58+01:00",
+  "updated_at": "2020-04-22T15:50:58+01:00",
+  "alt": "Image of V6 Nozzle Fun Pack 1.75mm",
+  "width": 4177,
+  "height": 3129,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/funpack-Hero.jpg?v=1587567058",
+  "variant_ids": []
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "id": 4343328342075,
+ "title": "Volcano Plated Copper HeaterBlock",
+ "body_html": "<p>A plated copper Volcano heater block allows you to reach up to 500°C (providing you use a PT100 or PT1000) unlocking the possibilities of printing high-temperature filaments such as Ultem and PEEK.</p>\n<p>The plated copper Volcano heater block features a longer melt path providing higher flow rates for faster, larger, and stronger printing. It is compatible with the E3D ecosystem and can be used to upgrade most of our HotEnds.</p>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2019-12-09T16:02:26+00:00",
+ "handle": "plated-copper-volcano-block",
+ "updated_at": "2026-12-24T18:57:56+00:00",
+ "published_at": "2025-09-15T16:04:44+01:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "HeaterBlocks",
+ "variants": [
+  {
+   "id": 41052208005179,
+   "product_id": 4343328342075,
+   "title": "Default Title",
+   "price": "23.35",
+   "sku": "VOL-BLOCK-CART-COP-INC-FIX",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2023-01-03T13:17:09+00:00",
+   "updated_at": "2026-12-24T18:57:56+00:00",
+   "taxable": true,
+   "barcode": "8000025530",
+   "grams": 42,
+   "image_id": null,
+   "weight": 42.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 5644565971003,
+   "product_id": 4343328342075,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 15881689038907,
+   "product_id": 4343328342075,
+   "position": 1,
+   "created_at": "2020-04-30T16:51:02+01:00",
+   "updated_at": "2020-04-30T16:51:02+01:00",
+   "alt": "Image of  Plated Copper Volcano Block",
+   "width": 2456,
+   "height": 2456,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/heaterblock-volcano-PC_a08ca50c-f957-4259-9216-004a8ffc9b88.jpg?v=1588261862",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 15881689038907,
+  "product_id": 4343328342075,
+  "position": 1,
+  "created_at": "2020-04-30T16:51:02+01:00",
+  "updated_at": "2020-04-30T16:51:02+01:00",
+  "alt": "Image of  Plated Copper Volcano Block",
+  "width": 2456,
+  "height": 2456,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/heaterblock-volcano-PC_a08ca50c-f957-4259-9216-004a8ffc9b88.jpg?v=1588261862",
+  "variant_ids": []
+ }
+}

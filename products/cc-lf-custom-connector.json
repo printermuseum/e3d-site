@@ -1,0 +1,60 @@
+{
+ "id": 6993843683387,
+ "title": "CC-LF custom connector",
+ "body_html": "",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2022-09-22T08:50:32+01:00",
+ "handle": "cc-lf-custom-connector",
+ "updated_at": "2026-12-24T19:11:13+00:00",
+ "published_at": "2023-01-24T14:04:56+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "b2b, Leapfrog",
+ "variants": [
+  {
+   "id": 40890390642747,
+   "product_id": 6993843683387,
+   "title": "CC-LF custom connector",
+   "price": "1.65",
+   "sku": "CC-LF-CONNECTOR",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "CC-LF custom connector",
+   "option2": null,
+   "option3": null,
+   "created_at": "2022-10-19T19:00:12+01:00",
+   "updated_at": "2026-12-24T19:11:13+00:00",
+   "taxable": true,
+   "barcode": "5061011012036",
+   "grams": 1,
+   "image_id": null,
+   "weight": 1.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 8974084407355,
+   "product_id": 6993843683387,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "CC-LF custom connector"
+   ]
+  }
+ ],
+ "images": [],
+ "image": null
+}

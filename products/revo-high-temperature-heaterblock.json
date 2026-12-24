@@ -1,0 +1,96 @@
+{
+ "id": 7181195903035,
+ "title": "Revo™ High-Temperature HeaterBlock",
+ "body_html": "<p><span class=\"TextRun SCXW51947284 BCX0\" lang=\"EN-GB\" data-contrast=\"auto\" data-mce-fragment=\"1\" xml:lang=\"EN-GB\"><span class=\"NormalTextRun SCXW51947284 BCX0\" data-mce-fragment=\"1\">This plated copper </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW51947284 BCX0\" data-mce-fragment=\"1\">HeaterBlock</span><span class=\"NormalTextRun SCXW51947284 BCX0\" data-mce-fragment=\"1\"> allows you to reach up to 500°C with your Rev</span><span class=\"NormalTextRun SCXW51947284 BCX0\" data-mce-fragment=\"1\">o system</span><span class=\"NormalTextRun SCXW51947284 BCX0\" data-mce-fragment=\"1\"> (providing you use a <a href=\"https://e3d-online.com/products/pt100-temperature-sensor\" title=\"PT100\" target=\"_blank\">PT100</a> or <a href=\"https://e3d-online.com/products/pt1000-temperature-sensor\" title=\"PT1000\" target=\"_blank\">PT1000</a>)</span><span class=\"NormalTextRun SCXW51947284 BCX0\" data-mce-fragment=\"1\">, </span><span class=\"NormalTextRun SCXW51947284 BCX0\" data-mce-fragment=\"1\">unlocking the possibilities of printing high-temperature filaments such a</span><span class=\"NormalTextRun SCXW51947284 BCX0\" data-mce-fragment=\"1\">s </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW51947284 BCX0\" data-mce-fragment=\"1\">Ult</span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW51947284 BCX0\" data-mce-fragment=\"1\">em</span><span class=\"NormalTextRun SCXW51947284 BCX0\" data-mce-fragment=\"1\"> and PEEK.</span></span><span data-ccp-props='{\"201341983\":0,\"335559739\":160,\"335559740\":259}' class=\"EOP SCXW51947284 BCX0\" data-mce-fragment=\"1\"> </span></p>",
+ "vendor": "E3D",
+ "product_type": "",
+ "created_at": "2023-08-22T10:24:25+01:00",
+ "handle": "revo-high-temperature-heaterblock",
+ "updated_at": "2026-12-24T19:15:19+00:00",
+ "published_at": "2026-10-19T13:58:06+01:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41437856890939,
+   "product_id": 7181195903035,
+   "title": "Default Title",
+   "price": "41.50",
+   "sku": "RC-BLOCK-HT-SPK",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2023-08-22T10:24:25+01:00",
+   "updated_at": "2026-12-24T19:15:19+00:00",
+   "taxable": true,
+   "barcode": "5061011010216",
+   "grams": 26,
+   "image_id": null,
+   "weight": 26.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9210323402811,
+   "product_id": 7181195903035,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 31450722664507,
+   "product_id": 7181195903035,
+   "position": 1,
+   "created_at": "2023-08-30T09:50:34+01:00",
+   "updated_at": "2023-08-30T09:50:39+01:00",
+   "alt": "Image of Revo High Temperature HeaterBlock",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/HTHeaterBlock2.png?v=1693385439",
+   "variant_ids": []
+  },
+  {
+   "id": 31450722697275,
+   "product_id": 7181195903035,
+   "position": 2,
+   "created_at": "2023-08-30T09:50:34+01:00",
+   "updated_at": "2023-08-30T09:50:39+01:00",
+   "alt": "Image of Revo High Temperature HeaterBlock",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/HTHeaterBlock1.png?v=1693385439",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 31450722664507,
+  "product_id": 7181195903035,
+  "position": 1,
+  "created_at": "2023-08-30T09:50:34+01:00",
+  "updated_at": "2023-08-30T09:50:39+01:00",
+  "alt": "Image of Revo High Temperature HeaterBlock",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/HTHeaterBlock2.png?v=1693385439",
+  "variant_ids": []
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "id": 7236957077563,
+ "title": "Hemera XS Extruder",
+ "body_html": "<h3>Shorter and lighter</h3>\n<p>Hemera XS is 92g lighter and 11mm shorter than classic Hemera. A custom stepper motor means it can move faster on your 3D printer’s motion system with less inertia than classic Hemera, reducing print artefacts such as ghosting. Its compact size also means it occupies less space inside your 3D printer’s build volume – useful for smaller 3D printers.</p>\n<h3>Capable with wide range of 3D printing filaments </h3>\n<p>Enjoy excellent performance with all 3D printing materials, particularly challenging materials like flexibles and abrasives. Enhanced extrusion and retraction control means you can 3D print soft flexibles with a shore hardness as low as 75A!</p>\n<h3>Backwards compatible </h3>\n<p>The heatsink geometry for Hemera XS accepts Revo Nozzles as well as V6 nozzles with a Hemera HeatBreak (sold separately).</p>\n<h3>All the force you need</h3>\n<p>Hemera XS has all the extrusion force you need to drive the entire E3D ecosystem, including high flow HotEnds like SuperVolcano and Revo High Flow Nozzles.</p>\n<h3>Less likely to strip filament </h3>\n<p>In the event of a jam, the filament drive mechanism for Hemera XS will stall instead of stripping filament, making it easier to recover and get 3D printing again.</p>\n<h3>Better safety</h3>\n<p>Power reduces to the Revo HeaterCore as it gets hotter, thanks to built-in PTC behaviour. This gives you greater protection against hazards caused by thermal runaways.</p>\n<h3>T-slot flat mounting</h3>\n<p>Our custom mounting system means a range of accessories can be mounted on this extrusion system, such as bed levelling probes, expansion boards, and more!</p>\n<h3>Pair with your perfect Hotside</h3>\n<p><span data-contrast=\"auto\">Pair your Hemera XS Extruder with one of our carefully curated Hotside packs to ensure your printing needs are met, straight out of the box. All Hotside packs come with your heating and sensing elements plus a variety of nozzles for you to start quick swapping with. Select from the following options:</span><span data-contrast=\"auto\"> </span><span data-ccp-props='{\"201341983\":0,\"335559739\":0,\"335559740\":240}'> </span></p>\n<p><span data-contrast=\"auto\"><a rel=\"noopener\" title=\"Starter Packs\" href=\"https://e3d-online.com/products/revo-starter-packs\" target=\"_blank\"><strong>Starter</strong></a> - Ideal for users printing at standard speeds with PLA, PETG and ASA</span><span data-contrast=\"auto\"> </span><span data-ccp-props='{\"201341983\":0,\"335559739\":0,\"335559740\":240}'> </span></p>\n<p><span data-contrast=\"auto\"><a rel=\"noopener\" title=\"High Flow Hotside Kits\" href=\"https://e3d-online.com/products/revo-high-flow-packs\" target=\"_blank\"><strong>High Flow</strong></a> - Perfect if you're looking to push your Prusa printer's print speed capabilities to the limit</span><span data-contrast=\"auto\"> </span><span data-ccp-props='{\"201341983\":0,\"335559739\":0,\"335559740\":240}'> </span></p>\n<p><span data-contrast=\"auto\"><a rel=\"noopener\" title=\"High Flow Hotside Kits\" href=\"https://e3d-online.com/products/revo-high-flow-packs\" target=\"_blank\"><strong>High Flow X</strong></a> - All the benefits of the High Flow pack with the bonus of abrasive resistance for printing with fibre filled materials</span><span data-contrast=\"auto\"> </span><span data-ccp-props='{\"201341983\":0,\"335559739\":0,\"335559740\":240}'> </span></p>\n<p> </p>\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a href=\"https://e3d-online.com/pages/reseller-map\" title=\"E3D Reseller Map\" rel=\"noopener\" target=\"_blank\">your local E3D Reseller</a>.</p>",
+ "vendor": "E3D",
+ "product_type": "HotEnd, Extruder",
+ "created_at": "2024-02-15T10:14:10+00:00",
+ "handle": "revo-hemera-xs-coldside-kits",
+ "updated_at": "2026-12-24T19:27:19+00:00",
+ "published_at": "2024-03-18T13:42:22+00:00",
+ "template_suffix": "product",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41629443031099,
+   "product_id": 7236957077563,
+   "title": "Direct / 12V",
+   "price": "102.90",
+   "sku": "HEMERA-XS-175-COLD-D-12V",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Direct",
+   "option2": "12V",
+   "option3": null,
+   "created_at": "2024-02-15T10:14:12+00:00",
+   "updated_at": "2026-12-24T19:27:19+00:00",
+   "taxable": true,
+   "barcode": "5061011018991",
+   "grams": 383,
+   "image_id": 32463150317627,
+   "weight": 383.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41629443063867,
+   "product_id": 7236957077563,
+   "title": "Direct / 24V",
+   "price": "102.90",
+   "sku": "HEMERA-XS-175-COLD-D-24V",
+   "position": 3,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Direct",
+   "option2": "24V",
+   "option3": null,
+   "created_at": "2024-02-15T10:14:12+00:00",
+   "updated_at": "2026-12-24T19:27:19+00:00",
+   "taxable": true,
+   "barcode": "5061011019004",
+   "grams": 383,
+   "image_id": 32463150317627,
+   "weight": 383.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41629443096635,
+   "product_id": 7236957077563,
+   "title": "Bowden / N/A",
+   "price": "102.90",
+   "sku": "HEMERA-XS-175-COLD-B",
+   "position": 4,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Bowden",
+   "option2": "N/A",
+   "option3": null,
+   "created_at": "2024-02-15T10:14:12+00:00",
+   "updated_at": "2026-12-24T19:27:19+00:00",
+   "taxable": true,
+   "barcode": "5061011019059",
+   "grams": 383,
+   "image_id": 31938597453883,
+   "weight": 383.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9278431789115,
+   "product_id": 7236957077563,
+   "name": "Kit Type",
+   "position": 1,
+   "values": [
+    "Direct",
+    "Bowden"
+   ]
+  },
+  {
+   "id": 9278431821883,
+   "product_id": 7236957077563,
+   "name": "Voltage",
+   "position": 2,
+   "values": [
+    "12V",
+    "24V",
+    "N/A"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 32463150317627,
+   "product_id": 7236957077563,
+   "position": 1,
+   "created_at": "2024-08-27T15:48:57+01:00",
+   "updated_at": "2024-08-27T15:48:58+01:00",
+   "alt": "Image of Hemera XS Extruder",
+   "width": 1920,
+   "height": 1279,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/HEMERA-XS-175-COLD-D-12V24V_V2.png?v=1724770138",
+   "variant_ids": [
+    41629443031099,
+    41629443063867
+   ]
+  },
+  {
+   "id": 31938597453883,
+   "product_id": 7236957077563,
+   "position": 2,
+   "created_at": "2024-02-28T13:37:59+00:00",
+   "updated_at": "2024-08-27T15:50:58+01:00",
+   "alt": "Image of Hemera XS Extruder",
+   "width": 1920,
+   "height": 1279,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/HEMERA-XS-175-COLD-B.png?v=1724770258",
+   "variant_ids": [
+    41629443096635
+   ]
+  },
+  {
+   "id": 32036448862267,
+   "product_id": 7236957077563,
+   "position": 3,
+   "created_at": "2024-03-22T13:58:57+00:00",
+   "updated_at": "2024-08-27T15:50:58+01:00",
+   "alt": "Image of Hemera XS Extruder",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/HemeraXSBowdenOldvsNew.505.png?v=1724770258",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 32463150317627,
+  "product_id": 7236957077563,
+  "position": 1,
+  "created_at": "2024-08-27T15:48:57+01:00",
+  "updated_at": "2024-08-27T15:48:58+01:00",
+  "alt": "Image of Hemera XS Extruder",
+  "width": 1920,
+  "height": 1279,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/HEMERA-XS-175-COLD-D-12V24V_V2.png?v=1724770138",
+  "variant_ids": [
+   41629443031099,
+   41629443063867
+  ]
+ }
+}

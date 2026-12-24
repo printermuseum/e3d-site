@@ -1,0 +1,132 @@
+{
+ "id": 7216636264507,
+ "title": "Duet 3 ToolBoard for Roto Extruder",
+ "body_html": "<div data-v-658ef1c4=\"\" class=\"py-8 bg-neutral text-neutral-content\" data-mce-fragment=\"1\">\n<div class=\"flex-col lg:flex-row-reverse flex content-between max-w-full px-1 sm:px-2 md:px-4 lg:px-8 xl:px-16 2xl:max-w-7xl mx-auto\" data-mce-fragment=\"1\">\n<div data-v-658ef1c4=\"\" class=\"flex flex-wrap-reverse w-full\" data-mce-fragment=\"1\">\n<div data-v-658ef1c4=\"\" class=\"w-full md:w-1/2 lg:w-3/5 pl-4\" data-mce-fragment=\"1\">\n<p>The Duet 3 Roto Toolboard is designed to integrate easily with the E3D Revo Roto extruder and the Revo hotend heaters and temperature sensors. The following connect using the E3D supplied connectors for easy wiring: extruder motor, a two or three wire heatsink fan, the Revo heater and thermistor and the secondary temperature sensor. In addition a 2,3,or 4 wire part cooling fan, 4 IO ports for endstops, filament monitor and Z probe, a neopixel header, and a Duet 3 scanning Z probe coil can be connected.</p>\n<p>This reduces the number of wires needed to two power wires and a twisted pair for the CAN-FD bus.<br><br>Please note: </p>\n<p>- This kit includes a duet3D z scanning probe.</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>\n<b>Processor</b> </td>\n<td> ATSAME51G19A</td>\n</tr>\n<tr>\n<td><b>Processor features</b></td>\n<td> 32-bit, 120MHz ARM Cortex M4F</td>\n</tr>\n<tr>\n<td>\n<b>Networking/Comms</b> </td>\n<td> CAN-FD interconnect to Duet 3 CAN-FD bus</td>\n</tr>\n<tr>\n<td><b>On-board stepper driver</b></td>\n<td> 1 x TMC2240</td>\n</tr>\n<tr>\n<td>\n<b>Stepper driver features</b> </td>\n<td> Up to 1A peak current, micro-step interpolation from any setting to x256, stall detection<span> </span><i>(Note further thermal testing may allow higher extruder current for Extruders other than the Revo Roto which should not exceed 600mA current)</i>\n</td>\n</tr>\n<tr>\n<td>\n<b>High current outputs</b> </td>\n<td> 1 x 3.4A, VIN voltage only (80W at 24V)</td>\n</tr>\n<tr>\n<td> <b>Thermistor/PT1000 inputs</b> </td>\n<td> 3 x inputs, 2 optimised for 100K thermistors and PT1000 sensors, 1 used for the coil temperature on the SZP coil</td>\n</tr>\n<tr>\n<td> <b>Medium current outputs</b> </td>\n<td> 1 x 4-pin (VIN voltage - designed for part cooling using 2,3 or 4 pin fans) and 1 x 3-pin (5V compatible with the Roto heatsink cooling fan using 2 or 3 pin fans). Both are PWM-controlled output with tacho input</td>\n</tr>\n<tr>\n<td> <b>Inputs/Outputs</b> </td>\n<td> 3 x on-board I/O connectors for endstop, switches, filament monitor, Z probe. 1 x footprint for a switch or optical proximity sensor</td>\n</tr>\n<tr>\n<td> <b>Accelerometer</b> </td>\n<td> Integrated LIS2DW accelerometer</td>\n</tr>\n<tr>\n<td>\n<b>Inductive Sensor</b> </td>\n<td> Integrated LDC1612 inductive sensor for scanning Z probe</td>\n</tr>\n<tr>\n<td> <b>Power monitoring</b>\n</td>\n<td> VIN voltage reporting</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>\n</div>\n</div>\n<div data-v-658ef1c4=\"\" class=\"py-8 bg-base-100 text-neutral-content\" data-mce-fragment=\"1\">\n<div class=\"flex-col lg:flex-row-reverse flex content-between max-w-full px-1 sm:px-2 md:px-4 lg:px-8 xl:px-16 2xl:max-w-7xl mx-auto\" data-mce-fragment=\"1\"><br></div>\n</div>",
+ "vendor": "E3D",
+ "product_type": "",
+ "created_at": "2023-11-27T12:00:44+00:00",
+ "handle": "duet-3-toolboard-roto",
+ "updated_at": "2026-12-24T19:21:28+00:00",
+ "published_at": "2023-12-11T10:50:12+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41553794334779,
+   "product_id": 7216636264507,
+   "title": "Default Title",
+   "price": "72.45",
+   "sku": "E-DUET-DUET-3-ROTO-TOOL",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2023-11-27T12:00:44+00:00",
+   "updated_at": "2026-12-24T19:21:28+00:00",
+   "taxable": true,
+   "barcode": "5060662920868",
+   "grams": 33,
+   "image_id": null,
+   "weight": 33.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9253919752251,
+   "product_id": 7216636264507,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 31726761508923,
+   "product_id": 7216636264507,
+   "position": 1,
+   "created_at": "2023-12-11T10:50:57+00:00",
+   "updated_at": "2023-12-11T10:50:58+00:00",
+   "alt": "Image of Duet 3 ToolBoard for Roto Extruder",
+   "width": 1920,
+   "height": 1341,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Duet3RotoToolboardv1.0_3.png?v=1702291858",
+   "variant_ids": []
+  },
+  {
+   "id": 31726761574459,
+   "product_id": 7216636264507,
+   "position": 2,
+   "created_at": "2023-12-11T10:50:58+00:00",
+   "updated_at": "2023-12-11T10:51:00+00:00",
+   "alt": "Image of Duet 3 ToolBoard for Roto Extruder",
+   "width": 1920,
+   "height": 1372,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Duet3RotoToolboardv1.0_2.png?v=1702291860",
+   "variant_ids": []
+  },
+  {
+   "id": 31726764261435,
+   "product_id": 7216636264507,
+   "position": 3,
+   "created_at": "2023-12-11T10:51:43+00:00",
+   "updated_at": "2023-12-11T10:51:44+00:00",
+   "alt": "Image of Duet 3 ToolBoard for Roto Extruder",
+   "width": 1920,
+   "height": 1341,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Duet3RotoToolboardv1.0_3_5dad528c-8d87-4d18-9081-12d39b337a2a.png?v=1702291904",
+   "variant_ids": []
+  },
+  {
+   "id": 31726764392507,
+   "product_id": 7216636264507,
+   "position": 4,
+   "created_at": "2023-12-11T10:51:44+00:00",
+   "updated_at": "2023-12-11T10:51:46+00:00",
+   "alt": "Image of Duet 3 ToolBoard for Roto Extruder",
+   "width": 1920,
+   "height": 1743,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Duet3RotoToolboardv1.0_4.png?v=1702291906",
+   "variant_ids": []
+  },
+  {
+   "id": 31726764523579,
+   "product_id": 7216636264507,
+   "position": 5,
+   "created_at": "2023-12-11T10:51:46+00:00",
+   "updated_at": "2023-12-11T10:51:47+00:00",
+   "alt": "Image of Duet 3 ToolBoard for Roto Extruder",
+   "width": 1920,
+   "height": 1723,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Duet3RotoToolboardv1.0_5.png?v=1702291907",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 31726761508923,
+  "product_id": 7216636264507,
+  "position": 1,
+  "created_at": "2023-12-11T10:50:57+00:00",
+  "updated_at": "2023-12-11T10:50:58+00:00",
+  "alt": "Image of Duet 3 ToolBoard for Roto Extruder",
+  "width": 1920,
+  "height": 1341,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Duet3RotoToolboardv1.0_3.png?v=1702291858",
+  "variant_ids": []
+ }
+}

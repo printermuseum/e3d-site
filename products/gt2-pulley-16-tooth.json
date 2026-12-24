@@ -1,0 +1,84 @@
+{
+ "id": 4343338008635,
+ "title": "GT2 Pulley (16 Tooth)",
+ "body_html": "<p>GT2 Pulley with 16 teeth, gives your motors the ability to impart more force into your belts than 20T pulleys.</p>\n<table style=\"width: 260px;\" border=\"0\" summary=\"Technical Specifications\" frame=\"border\" cellspacing=\"0\" cellpadding=\"0\">\n<tbody>\n<tr>\n<td>Teeth</td>\n<td>16</td>\n</tr>\n<tr>\n<td>Gear Width</td>\n<td>7.5mm</td>\n</tr>\n<tr>\n<td>Max Belt Width</td>\n<td>7mm</td>\n</tr>\n<tr>\n<td>Bore</td>\n<td>5mm</td>\n</tr>\n<tr>\n<td>Flanges</td>\n<td>Both Edges</td>\n</tr>\n</tbody>\n</table>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2019-12-09T16:09:49+00:00",
+ "handle": "gt2-pulley-16-tooth",
+ "updated_at": "2026-12-24T19:01:04+00:00",
+ "published_at": "2023-01-24T14:06:42+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "Pulleys",
+ "variants": [
+  {
+   "id": 41600433291323,
+   "product_id": 4343338008635,
+   "title": "Default Title",
+   "price": "4.55",
+   "sku": "M-PULLEY-GT2-16T-6",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2024-01-17T15:13:14+00:00",
+   "updated_at": "2026-12-24T19:01:04+00:00",
+   "taxable": true,
+   "barcode": "4025828546",
+   "grams": 4,
+   "image_id": null,
+   "weight": 4.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 5644576423995,
+   "product_id": 4343338008635,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 13436367765563,
+   "product_id": 4343338008635,
+   "position": 1,
+   "created_at": "2019-12-13T09:44:59+00:00",
+   "updated_at": "2019-12-13T09:44:59+00:00",
+   "alt": "Image of GT2 Pulley (16 Tooth)",
+   "width": 800,
+   "height": 646,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/16tooth-pulley_10_1_1_f636d25b-7e5a-4505-8d0a-f0a3128f1fa9.jpg?v=1576230299",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 13436367765563,
+  "product_id": 4343338008635,
+  "position": 1,
+  "created_at": "2019-12-13T09:44:59+00:00",
+  "updated_at": "2019-12-13T09:44:59+00:00",
+  "alt": "Image of GT2 Pulley (16 Tooth)",
+  "width": 800,
+  "height": 646,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/16tooth-pulley_10_1_1_f636d25b-7e5a-4505-8d0a-f0a3128f1fa9.jpg?v=1576230299",
+  "variant_ids": []
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "id": 4343331946555,
+ "title": "Thermistor Cartridge",
+ "body_html": "<p><span style=\"font-weight: 400;\"><strong>Thermistor cartridge</strong> </span></p>\n<p><span style=\"font-weight: 400;\">Cartridge type thermistors use a Semitec 104NT thermistor, potted in a cylindrical stainless steel cartridge with a high conductivity ceramic based adhesive. </span></p>\n<p><span style=\"font-weight: 400;\">The legs are insulated with fibreglass sleeving and terminated with a Molex Microfit 3.0 connector. </span></p>\n<p><span style=\"font-weight: 400;\">This makes it easy to disconnect your entire HotEnd without the need for rewiring, especially when paired with our high precision heater cartridges.</span></p>",
+ "vendor": "E3D Online",
+ "product_type": "Electronics",
+ "created_at": "2019-12-09T16:06:07+00:00",
+ "handle": "thermistor-cartridge",
+ "updated_at": "2026-12-24T18:59:45+00:00",
+ "published_at": "2023-01-24T14:06:54+00:00",
+ "template_suffix": "pf-dff8add4",
+ "published_scope": "global",
+ "tags": "Temperature sensors",
+ "variants": [
+  {
+   "id": 31134359257147,
+   "product_id": 4343331946555,
+   "title": "E-SEMITEC-50-MOLEX-INC-CABLE",
+   "price": "5.70",
+   "sku": "E-SEMITEC-50-MOLEX-INC-CABLE",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "E-SEMITEC-50-MOLEX-INC-CABLE",
+   "option2": null,
+   "option3": null,
+   "created_at": "2019-12-09T16:06:07+00:00",
+   "updated_at": "2026-12-24T18:59:45+00:00",
+   "taxable": true,
+   "barcode": "5060567864823",
+   "grams": 14,
+   "image_id": null,
+   "weight": 14.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 5644569772091,
+   "product_id": 4343331946555,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "E-SEMITEC-50-MOLEX-INC-CABLE"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 15767146332219,
+   "product_id": 4343331946555,
+   "position": 1,
+   "created_at": "2020-04-23T10:16:23+01:00",
+   "updated_at": "2020-04-23T10:16:23+01:00",
+   "alt": "Image of Thermistor Cartridge",
+   "width": 3064,
+   "height": 3064,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/thermistor-Hero.jpg?v=1587633383",
+   "variant_ids": []
+  },
+  {
+   "id": 15767174447163,
+   "product_id": 4343331946555,
+   "position": 2,
+   "created_at": "2020-04-23T10:18:24+01:00",
+   "updated_at": "2020-04-23T10:18:24+01:00",
+   "alt": "Image of Thermistor Cartridge",
+   "width": 2584,
+   "height": 2584,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/thermistor-Detail.jpg?v=1587633504",
+   "variant_ids": []
+  },
+  {
+   "id": 15767174807611,
+   "product_id": 4343331946555,
+   "position": 3,
+   "created_at": "2020-04-23T10:18:26+01:00",
+   "updated_at": "2020-04-23T10:18:26+01:00",
+   "alt": "Image of Thermistor Cartridge",
+   "width": 3232,
+   "height": 3232,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/thermistor-Context.jpg?v=1587633506",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 15767146332219,
+  "product_id": 4343331946555,
+  "position": 1,
+  "created_at": "2020-04-23T10:16:23+01:00",
+  "updated_at": "2020-04-23T10:16:23+01:00",
+  "alt": "Image of Thermistor Cartridge",
+  "width": 3064,
+  "height": 3064,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/thermistor-Hero.jpg?v=1587633383",
+  "variant_ids": []
+ }
+}

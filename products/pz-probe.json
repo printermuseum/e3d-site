@@ -1,0 +1,108 @@
+{
+ "id": 7295031705659,
+ "title": "PZ Probe™",
+ "body_html": "<div class=\"OutlineElement Ltr SCXW137883809 BCX0\">\n<p class=\"Paragraph SCXW137883809 BCX0\"><span data-contrast=\"auto\" lang=\"EN-GB\" class=\"TextRun SCXW137883809 BCX0\"><span class=\"NormalTextRun SCXW137883809 BCX0\">PZ Probe</span><span class=\"NormalTextRun SCXW137883809 BCX0\">™</span><span class=\"NormalTextRun SCXW137883809 BCX0\"> is E3D’s compact bed </span><span class=\"NormalTextRun SCXW137883809 BCX0\">levelling system that </span><span class=\"NormalTextRun SCXW137883809 BCX0\">comes</span><span class=\"NormalTextRun SCXW137883809 BCX0\"> equipped with a compatible PZ Board to allow </span><span class=\"NormalTextRun SCXW137883809 BCX0\">users to </span><span class=\"NormalTextRun SCXW137883809 BCX0\">integrate contact probing into existing setups beyond the Revo ecosystem.</span><span class=\"NormalTextRun SCXW137883809 BCX0\"> Please note that PZ Probe cannot be integrated into a standard Revo Voron sink, if you want to use PZ Probe bed levelling on your Voron then we recommend that you purchase this Coldside <a href=\"https://e3d-online.com/products/revo-pz-probe-voron-edition\" title=\"PZ Probe\">kit</a>. </span></span></p>\n<p class=\"Paragraph SCXW137883809 BCX0\"><strong><span class=\"EOP SCXW137883809 BCX0\" data-ccp-props='{\"201341983\":0,\"335559739\":160,\"335559740\":259}'>Please note, do not exceed 5V.</span></strong></p>\n</div>\n<div class=\"OutlineElement Ltr SCXW137883809 BCX0\">\n<p class=\"Paragraph SCXW137883809 BCX0\"><span data-contrast=\"auto\" lang=\"EN-GB\" class=\"TextRun SCXW137883809 BCX0\"><span class=\"NormalTextRun SCXW137883809 BCX0\">Whether </span><span class=\"NormalTextRun SCXW137883809 BCX0\">it’s</span><span class=\"NormalTextRun SCXW137883809 BCX0\"> for a 3D printing application or something entirely different – this kit gives you flexibility with two different communication methods (I2C, UART) and allows for triggering on the compression or expansion of the piezoelectric element. Imagine using your PZ washer to probe with an integrated extruder, use it as an X, Y or Z probe or measure tool offsets with a tool changer!</span></span><span class=\"EOP SCXW137883809 BCX0\" data-ccp-props='{\"201341983\":0,\"335559739\":160,\"335559740\":259}'> </span></p>\n</div>\n<div class=\"OutlineElement Ltr SCXW137883809 BCX0\">\n<h3 class=\"Paragraph SCXW137883809 BCX0\">\n<span data-contrast=\"auto\" lang=\"EN-GB\" class=\"TextRun SCXW137883809 BCX0\"><span class=\"NormalTextRun SCXW137883809 BCX0\">Configuring the PZ Probe Board</span></span><span class=\"EOP SCXW137883809 BCX0\" data-ccp-props='{\"201341983\":0,\"335559739\":160,\"335559740\":259}'> </span>\n</h3>\n</div>\n<div class=\"OutlineElement Ltr SCXW137883809 BCX0\">\n<p class=\"Paragraph SCXW137883809 BCX0\"><span data-contrast=\"auto\" lang=\"EN-GB\" class=\"TextRun SCXW137883809 BCX0\"><span class=\"NormalTextRun SCXW137883809 BCX0\">The </span><span class=\"NormalTextRun SCXW137883809 BCX0\">PZ </span><span class=\"NormalTextRun SCXW137883809 BCX0\">Board</span><span class=\"NormalTextRun SCXW137883809 BCX0\"> can be </span><span class=\"NormalTextRun SCXW137883809 BCX0\">customised</span><span class=\"NormalTextRun SCXW137883809 BCX0\"> in </span></span><a rel=\"noopener\" href=\"https://e3d-online.com/pages/e3d-support-pz-probe\" target=\"_blank\"><span data-contrast=\"none\" lang=\"EN-GB\" class=\"TextRun Underlined SCXW137883809 BCX0\"><span class=\"NormalTextRun SCXW137883809 BCX0\" data-ccp-charstyle=\"Hyperlink\">5 different ways</span></span></a><span data-contrast=\"auto\" lang=\"EN-GB\" class=\"TextRun SCXW137883809 BCX0\"><span class=\"NormalTextRun SCXW137883809 BCX0\">, allowing you to choose the communication device that best suits you. </span><span class=\"NormalTextRun SCXW137883809 BCX0\">Various</span><span class=\"NormalTextRun SCXW137883809 BCX0\"> commands can be used to fine-tune the settings, which are then saved to the preset of your choice. Further details about the PZ Probe configuration and commands are available in </span><span class=\"NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW137883809 BCX0\">our</span><span class=\"NormalTextRun SCXW137883809 BCX0\"> </span></span><a rel=\"noopener\" href=\"https://e3d-online.com/pages/e3d-support-pz-probe\" target=\"_blank\"><span data-contrast=\"none\" lang=\"EN-GB\" class=\"TextRun Underlined SCXW137883809 BCX0\"><span class=\"NormalTextRun SCXW137883809 BCX0\" data-ccp-charstyle=\"Hyperlink\">technical datasheet</span></span></a><span data-contrast=\"auto\" lang=\"EN-GB\" class=\"TextRun SCXW137883809 BCX0\"><span class=\"NormalTextRun SCXW137883809 BCX0\">.</span></span><span class=\"EOP SCXW137883809 BCX0\" data-ccp-props='{\"201341983\":0,\"335559739\":160,\"335559740\":259}'> <br><br><strong>Please note: </strong>The PZ Probe is an experimental device and may require additional configuration, fine-tuning and troubleshooting. The PZ Washer is sensitive to damage from excessive force, or damage to the FFC. Care should be taken at all times. Do not disassemble the PZ Voron Heatsink.<br></span></p>\n</div>",
+ "vendor": "E3D",
+ "product_type": "",
+ "created_at": "2024-08-01T10:37:05+01:00",
+ "handle": "pz-probe",
+ "updated_at": "2026-12-24T19:33:20+00:00",
+ "published_at": "2025-11-25T10:58:26+00:00",
+ "template_suffix": "dr-flag",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41795912728635,
+   "product_id": 7295031705659,
+   "title": "Default Title",
+   "price": "36.75",
+   "sku": "PIEZO-WASHER",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2024-08-01T10:37:06+01:00",
+   "updated_at": "2026-12-24T19:33:20+00:00",
+   "taxable": true,
+   "barcode": "5063384001983",
+   "grams": 39,
+   "image_id": null,
+   "weight": 39.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9365391343675,
+   "product_id": 7295031705659,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 73833373237628,
+   "product_id": 7295031705659,
+   "position": 1,
+   "created_at": "2025-04-16T11:38:05+01:00",
+   "updated_at": "2025-04-16T11:38:13+01:00",
+   "alt": "Image of PZ Probe",
+   "width": 1920,
+   "height": 1920,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/bedcloseup.189.png?v=1744799893",
+   "variant_ids": []
+  },
+  {
+   "id": 32468746895419,
+   "product_id": 7295031705659,
+   "position": 2,
+   "created_at": "2024-08-29T15:25:07+01:00",
+   "updated_at": "2025-04-16T11:38:13+01:00",
+   "alt": "Image of PZ Probe",
+   "width": 2027,
+   "height": 2408,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/PZWasherKit_V2.png?v=1744799893",
+   "variant_ids": []
+  },
+  {
+   "id": 32414655610939,
+   "product_id": 7295031705659,
+   "position": 3,
+   "created_at": "2024-08-07T15:33:49+01:00",
+   "updated_at": "2025-04-16T11:38:13+01:00",
+   "alt": "Image of PZ Probe",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/PZBoard1.png?v=1744799893",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 73833373237628,
+  "product_id": 7295031705659,
+  "position": 1,
+  "created_at": "2025-04-16T11:38:05+01:00",
+  "updated_at": "2025-04-16T11:38:13+01:00",
+  "alt": "Image of PZ Probe",
+  "width": 1920,
+  "height": 1920,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/bedcloseup.189.png?v=1744799893",
+  "variant_ids": []
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "id": 4343332077627,
+ "title": "Volcano Block for Sensor Cartridges",
+ "body_html": "<p>This Volcano heater block allows you to use our new thermistor cartridges, as well as a high temperature, high accuracy PT100 temperature sensors.</p>\n<p>These are the newer version of the Volcano heater block, and are equivalent to what is comes in an eruption or power pack kit. With this heater block you can use the supplied M3 grub screw to quickly and easily secure or release your temperature sensor.</p>\n<p>The heater block also comes with spare M3 Socket Screws to clamp the heater cartridge. This kit does not include either electronic component, however.</p>\n<p>To upgrade your Volcano to PT100, go <a href=\"http://e3d-online.com/V6-PT100-Sensor-Kit\">here</a> :)</p>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2019-12-09T16:06:12+00:00",
+ "handle": "volcano-block-for-sensor-cartridges",
+ "updated_at": "2026-12-24T19:00:13+00:00",
+ "published_at": "2023-01-24T14:06:52+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "HeaterBlocks",
+ "variants": [
+  {
+   "id": 31134359388219,
+   "product_id": 4343332077627,
+   "title": "VOLCANO-BLOCK-CARTRIDGE-ALU",
+   "price": "12.70",
+   "sku": "VOLCANO-BLOCK-CARTRIDGE-ALU",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "VOLCANO-BLOCK-CARTRIDGE-ALU",
+   "option2": null,
+   "option3": null,
+   "created_at": "2019-12-09T16:06:12+00:00",
+   "updated_at": "2026-12-24T19:00:13+00:00",
+   "taxable": true,
+   "barcode": "5063384000221",
+   "grams": 11,
+   "image_id": null,
+   "weight": 11.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 5644569903163,
+   "product_id": 4343332077627,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "VOLCANO-BLOCK-CARTRIDGE-ALU"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 15881699491899,
+   "product_id": 4343332077627,
+   "position": 1,
+   "created_at": "2020-04-30T16:51:46+01:00",
+   "updated_at": "2020-04-30T16:51:46+01:00",
+   "alt": "Image of Vocano Block for Sensor Cartridges",
+   "width": 2368,
+   "height": 2368,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/heaterblock-volcano_a657d1bf-1f24-40ee-b60f-7b36a2b362a2.jpg?v=1588261906",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 15881699491899,
+  "product_id": 4343332077627,
+  "position": 1,
+  "created_at": "2020-04-30T16:51:46+01:00",
+  "updated_at": "2020-04-30T16:51:46+01:00",
+  "alt": "Image of Vocano Block for Sensor Cartridges",
+  "width": 2368,
+  "height": 2368,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/heaterblock-volcano_a657d1bf-1f24-40ee-b60f-7b36a2b362a2.jpg?v=1588261906",
+  "variant_ids": []
+ }
+}

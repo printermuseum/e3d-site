@@ -179,7 +179,7 @@ Help Centre
 
 ![](../../pictures/Mounting_roto_motor_fcd3d595-1d37-4a62-9cbe-3a4e92165d75.svg)
 
-* You can get yourself a Roto Motor [here](https://e3d-online.com/products/roto-motor?_pos=1&_sid=1320cfe97&_ss=r&variant=41550188970043).
+* You can get yourself a Roto Motor [here](../../products/roto-motor/index.html).
 
 ![](../../pictures/Roto_motor_mounted_fbd0b55f-88ad-487e-ba76-97fee4ba819a.svg)
 

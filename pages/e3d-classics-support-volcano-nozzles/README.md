@@ -99,7 +99,7 @@ The Volcano nozzle Hot tightening guide focuses on the hotside; the process is t
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](https://e3d-online.com/products/hotend-cleaning-filament-1-75mm-0-1kg) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
 * Warm pull (internal cleaning method)
 * Cold pull (internal cleaning method)
 * Brass brush (external cleaning method)
@@ -114,7 +114,7 @@ The Volcano nozzle Hot tightening guide focuses on the hotside; the process is t
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](https://e3d-online.com/products/hotend-cleaning-filament-1-75mm-0-1kg) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
 * Warm pull (internal cleaning method)
 * Cold pull (internal cleaning method)
 * Brass brush (external cleaning method)
@@ -129,7 +129,7 @@ The Volcano nozzle Hot tightening guide focuses on the hotside; the process is t
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](https://e3d-online.com/products/hotend-cleaning-filament-1-75mm-0-1kg) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
 * Warm pull (internal cleaning method)
 * Cold pull (internal cleaning method)
 * Brass brush (external cleaning method)
@@ -144,7 +144,7 @@ The Volcano nozzle Hot tightening guide focuses on the hotside; the process is t
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](https://e3d-online.com/products/hotend-cleaning-filament-1-75mm-0-1kg) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
 * Warm pull (internal cleaning method)
 * Cold pull (internal cleaning method)
 * Brass brush (external cleaning method)
@@ -159,7 +159,7 @@ The Volcano nozzle Hot tightening guide focuses on the hotside; the process is t
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](https://e3d-online.com/products/hotend-cleaning-filament-1-75mm-0-1kg) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
 
 #### Non-recommended cleaning methods
 

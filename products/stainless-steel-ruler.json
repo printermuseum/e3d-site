@@ -1,0 +1,84 @@
+{
+ "id": 4343323820091,
+ "title": "Stainless Steel Ruler",
+ "body_html": "<style type=\"text/css\" xml=\"space\"><!--\ntd {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}\n--></style>\n<p><span data-sheets-value='{\"1\":2,\"2\":\"150mm Stainless Steel Ruler (6\\\").\\n-MM &amp; Inches.\\n-Conversion Table On the Rear.\\n\"}' data-sheets-userformat='{\"2\":513,\"3\":[null,0],\"12\":0}'>Stainless Steel Ruler, available in two sizes. Choose from 150mm (6\") or 300mm (12\").</span></p>\n<p><span data-sheets-value='{\"1\":2,\"2\":\"150mm Stainless Steel Ruler (6\\\").\\n-MM &amp; Inches.\\n-Conversion Table On the Rear.\\n\"}' data-sheets-userformat='{\"2\":513,\"3\":[null,0],\"12\":0}'>-MM &amp; Inches<br>-Conversion Table On the Rear.<br></span></p>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2019-12-09T15:57:58+00:00",
+ "handle": "stainless-steel-ruler",
+ "updated_at": "2026-12-24T18:56:03+00:00",
+ "published_at": "2023-01-24T14:07:35+00:00",
+ "template_suffix": "StandardConfigurable",
+ "published_scope": "global",
+ "tags": "Tools",
+ "variants": [
+  {
+   "id": 41152359465019,
+   "product_id": 4343323820091,
+   "title": "Default Title",
+   "price": "1.25",
+   "sku": "T-RULER-STEEL-150MM",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2023-03-06T04:52:57+00:00",
+   "updated_at": "2026-12-24T18:56:03+00:00",
+   "taxable": true,
+   "barcode": "4056337207",
+   "grams": 20,
+   "image_id": null,
+   "weight": 20.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 5644560105531,
+   "product_id": 4343323820091,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 13436286992443,
+   "product_id": 4343323820091,
+   "position": 1,
+   "created_at": "2019-12-13T09:37:08+00:00",
+   "updated_at": "2019-12-13T09:37:08+00:00",
+   "alt": "Image of Stainless Steel Ruler",
+   "width": 600,
+   "height": 600,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/t-150mm-steel-ruler_02_1_d2f43c56-cb04-4e09-b4bb-13c56be0633d.jpg?v=1576229828",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 13436286992443,
+  "product_id": 4343323820091,
+  "position": 1,
+  "created_at": "2019-12-13T09:37:08+00:00",
+  "updated_at": "2019-12-13T09:37:08+00:00",
+  "alt": "Image of Stainless Steel Ruler",
+  "width": 600,
+  "height": 600,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/t-150mm-steel-ruler_02_1_d2f43c56-cb04-4e09-b4bb-13c56be0633d.jpg?v=1576229828",
+  "variant_ids": []
+ }
+}

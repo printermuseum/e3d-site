@@ -1,0 +1,96 @@
+{
+ "id": 4343333453883,
+ "title": "HotEnd Cleaning Filament - 1.75mm - 0.1kg",
+ "body_html": "<p>This eSun filament cleans contamination from your HotEnd, and allows you to switch between filaments with extremely different processing temperatures easily.</p>\n<p>This filament is manufactured from a commercial extruder purging and cleaning compound. It contains a compound that adheres to most polymers and byproducts while also containing small particles that act as a very mild abrasive to help remove things like charred residue and whatever other gunk may end up in there.</p>\n<p>Another great feature is the filaments extremely wide processing temperature of 160°C - 300°C, this coupled with it's ability to remove residual plastic makes it a great option for use between filaments with vastly different processing temperatures.</p>",
+ "vendor": "E3D",
+ "product_type": "Filament",
+ "created_at": "2019-12-09T16:07:28+00:00",
+ "handle": "hotend-cleaning-filament-1-75mm-0-1kg",
+ "updated_at": "2026-12-24T19:00:37+00:00",
+ "published_at": "2023-01-24T14:06:49+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "Cleaning, Nylon",
+ "variants": [
+  {
+   "id": 31134362173499,
+   "product_id": 4343333453883,
+   "title": "F-E3D-175-CLEAN",
+   "price": "17.80",
+   "sku": "F-E3D-175-CLEAN",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "F-E3D-175-CLEAN",
+   "option2": null,
+   "option3": null,
+   "created_at": "2019-12-09T16:07:29+00:00",
+   "updated_at": "2026-12-24T19:00:37+00:00",
+   "taxable": true,
+   "barcode": "5061011015860",
+   "grams": 141,
+   "image_id": null,
+   "weight": 141.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 5644571410491,
+   "product_id": 4343333453883,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "F-E3D-175-CLEAN"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 15895984144443,
+   "product_id": 4343333453883,
+   "position": 1,
+   "created_at": "2020-05-01T16:20:01+01:00",
+   "updated_at": "2020-05-01T16:20:01+01:00",
+   "alt": "Image of HotEnd Cleaning Filament",
+   "width": 3017,
+   "height": 2260,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/cleaning-filament-hero.jpg?v=1588346401",
+   "variant_ids": []
+  },
+  {
+   "id": 32633017139259,
+   "product_id": 4343333453883,
+   "position": 2,
+   "created_at": "2024-10-22T09:39:07+01:00",
+   "updated_at": "2024-10-22T09:39:08+01:00",
+   "alt": "Image of HotEnd Cleaning Filament",
+   "width": 1500,
+   "height": 1500,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/61l2l1w4jJL._SL1500.jpg?v=1729586348",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 15895984144443,
+  "product_id": 4343333453883,
+  "position": 1,
+  "created_at": "2020-05-01T16:20:01+01:00",
+  "updated_at": "2020-05-01T16:20:01+01:00",
+  "alt": "Image of HotEnd Cleaning Filament",
+  "width": 3017,
+  "height": 2260,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/cleaning-filament-hero.jpg?v=1588346401",
+  "variant_ids": []
+ }
+}

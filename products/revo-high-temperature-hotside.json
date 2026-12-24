@@ -1,0 +1,605 @@
+{
+ "id": 7181191446587,
+ "title": "Revo® High-Temperature Hotside",
+ "body_html": "<p><span>These Hotside kits allow Revo users to upgrade their set-ups to enable reliable printing at higher temperatures with materials such as PEEK or PEI.</span><span> </span></p>\n<h3><span>High Temperature, Abrasive-Resistant Nozzles</span></h3>\n<p><span>Much like </span><a href=\"https://e3d-online.com/products/revo-nozzles\"><span>ObXidian</span></a><span>, HT-Abrasive nozzles have a hardened steel tip and copper spreader segment to optimise the transmission of heat to the heatsink. This assembly is then coated with Chromium Nitride to provide abrasive resistance up to 500°C. </span><span> </span></p>\n<h3><span>Fully Customisable</span></h3>\n<p><span>Configure your ideal high temperature HotEnd. Choose between a </span><a href=\"https://e3d-online.com/products/pt100-temperature-sensor\"><span>PT100</span></a><span> or </span><a href=\"https://e3d-online.com/products/pt1000-temperature-sensor\"><span>PT1000</span></a><span>, as well as either a </span><span><a href=\"https://e3d-online.com/products/standard-heater-cartridge-40w\" title=\"Standard Heater Cartridge\" rel=\"noopener\" target=\"_blank\">standard heater cartridge</a><a href=\"https://e3d-online.com/products/high-precision-heater-cartridges\"></a></span><span> (up to 400<span>°C</span>) or </span><a href=\"https://e3d-online.com/products/revo-high-temperature-heater-cartridge\"><span>high temperature heater cartridge</span></a><span> (up to 500<span>°C</span>).</span></p>\n<h3><span>Rapid Identification</span></h3>\n<p><span>HT-Abrasive nozzles are grey in colour and have their sizes engraved into them with easy-to-read numbers, so there are no confusing identification markers to learn!</span></p>\n<p> </p>\n<p><span><strong>Please note:</strong></span></p>\n<ul>\n<li><span>If your printer is not already using PT100 sensing then an amplifier board will be required to use the PT100 variants.</span></li>\n<li><span>You may need to adjust your Z offset when changing nozzles. We do not recommend the use of abrasive materials with 0.25mm nozzles.</span></li>\n<li><span>The particle size, especially with fibres, can often be larger than 0.25mm, significantly increasing the risk of clogging the nozzle. Extension cables are not included. The <a href=\"https://e3d-online.com/products/revo-extension-cable-kit?_pos=1&amp;_sid=76cb287bb&amp;_ss=r\" title=\"Revo Extension Kit\" rel=\"noopener\" target=\"_blank\">revo extension cable kit</a> can be used with chamber temperatures up to 80°C. If you require a higher operating temperature you will need to source the extension cables yourself.</span></li>\n</ul>\n<p> </p>\n<p> </p>\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reseller</a>.</p>",
+ "vendor": "E3D",
+ "product_type": "",
+ "created_at": "2023-08-22T09:42:46+01:00",
+ "handle": "revo-high-temperature-hotside",
+ "updated_at": "2026-12-24T19:14:12+00:00",
+ "published_at": "2026-11-30T15:04:39+00:00",
+ "template_suffix": "dr-flag",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41437847453755,
+   "product_id": 7181191446587,
+   "title": "PT100 / High-Temperature (500°C) / Single Nozzle Kit",
+   "price": "160.15",
+   "sku": "REVO-HOT-PT100-UHT-AS-HTA",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "PT100",
+   "option2": "High-Temperature (500°C)",
+   "option3": "Single Nozzle Kit",
+   "created_at": "2023-08-22T09:42:47+01:00",
+   "updated_at": "2026-12-24T19:14:12+00:00",
+   "taxable": true,
+   "barcode": "5060567869781",
+   "grams": 131,
+   "image_id": 31450721517627,
+   "weight": 131.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41437847355451,
+   "product_id": 7181191446587,
+   "title": "PT100 / High-Precision (400°C) / Fully Loaded Kit",
+   "price": "235.95",
+   "sku": "REVO-HOT-PT100-HT-AS-HTA-FL",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "PT100",
+   "option2": "High-Precision (400°C)",
+   "option3": "Fully Loaded Kit",
+   "created_at": "2023-08-22T09:42:46+01:00",
+   "updated_at": "2026-12-24T19:14:12+00:00",
+   "taxable": true,
+   "barcode": "5060567869811",
+   "grams": 152,
+   "image_id": 31450721484859,
+   "weight": 152.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41437931601979,
+   "product_id": 7181191446587,
+   "title": "PT1000 / High-Precision (400°C) / No Nozzle",
+   "price": "73.10",
+   "sku": "REVO-HOT-PT1K-HT-AS-SPK",
+   "position": 3,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "PT1000",
+   "option2": "High-Precision (400°C)",
+   "option3": "No Nozzle",
+   "created_at": "2023-08-22T14:55:18+01:00",
+   "updated_at": "2026-12-24T19:14:12+00:00",
+   "taxable": true,
+   "barcode": "5061011010230",
+   "grams": 26,
+   "image_id": 31450721583163,
+   "weight": 26.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41437847388219,
+   "product_id": 7181191446587,
+   "title": "PT100 / High-Temperature (500°C) / Fully Loaded Kit",
+   "price": "272.50",
+   "sku": "REVO-HOT-PT100-UHT-AS-HTA-FL",
+   "position": 4,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "PT100",
+   "option2": "High-Temperature (500°C)",
+   "option3": "Fully Loaded Kit",
+   "created_at": "2023-08-22T09:42:47+01:00",
+   "updated_at": "2026-12-24T19:14:12+00:00",
+   "taxable": true,
+   "barcode": "5060567869774",
+   "grams": 152,
+   "image_id": 31450721419323,
+   "weight": 152.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41437931569211,
+   "product_id": 7181191446587,
+   "title": "PT100 / High-Temperature (500°C) / No Nozzle",
+   "price": "109.60",
+   "sku": "REVO-HOT-PT100-UHT-AS-SPK",
+   "position": 5,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "PT100",
+   "option2": "High-Temperature (500°C)",
+   "option3": "No Nozzle",
+   "created_at": "2023-08-22T14:55:18+01:00",
+   "updated_at": "2026-12-24T19:14:12+00:00",
+   "taxable": true,
+   "barcode": "5061011010247",
+   "grams": 26,
+   "image_id": 31450721386555,
+   "weight": 26.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41437847420987,
+   "product_id": 7181191446587,
+   "title": "PT100 / High-Precision (400°C) / Single Nozzle Kit",
+   "price": "123.60",
+   "sku": "REVO-HOT-PT100-HT-AS-HTA",
+   "position": 6,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "PT100",
+   "option2": "High-Precision (400°C)",
+   "option3": "Single Nozzle Kit",
+   "created_at": "2023-08-22T09:42:47+01:00",
+   "updated_at": "2026-12-24T19:14:12+00:00",
+   "taxable": true,
+   "barcode": "5060567869828",
+   "grams": 131,
+   "image_id": 31450721321019,
+   "weight": 131.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41437931536443,
+   "product_id": 7181191446587,
+   "title": "PT100 / High-Precision (400°C) / No Nozzle",
+   "price": "73.10",
+   "sku": "REVO-HOT-PT100-HT-AS-SPK",
+   "position": 7,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "PT100",
+   "option2": "High-Precision (400°C)",
+   "option3": "No Nozzle",
+   "created_at": "2023-08-22T14:55:18+01:00",
+   "updated_at": "2026-12-24T19:14:12+00:00",
+   "taxable": true,
+   "barcode": "5061011010223",
+   "grams": 26,
+   "image_id": 31450721255483,
+   "weight": 26.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41437931634747,
+   "product_id": 7181191446587,
+   "title": "PT1000 / High-Temperature (500°C) / No Nozzle",
+   "price": "109.60",
+   "sku": "REVO-HOT-PT1K-UHT-AS-SPK",
+   "position": 8,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "PT1000",
+   "option2": "High-Temperature (500°C)",
+   "option3": "No Nozzle",
+   "created_at": "2023-08-22T14:55:18+01:00",
+   "updated_at": "2026-12-24T19:14:12+00:00",
+   "taxable": true,
+   "barcode": "5061011010254",
+   "grams": 26,
+   "image_id": 31450721452091,
+   "weight": 26.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41437847912507,
+   "product_id": 7181191446587,
+   "title": "PT1000 / High-Temperature (500°C) / Fully Loaded Kit",
+   "price": "272.50",
+   "sku": "REVO-HOT-PT1K-UHT-AS-HTA-FL",
+   "position": 9,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "PT1000",
+   "option2": "High-Temperature (500°C)",
+   "option3": "Fully Loaded Kit",
+   "created_at": "2023-08-22T09:45:04+01:00",
+   "updated_at": "2026-12-24T19:14:12+00:00",
+   "taxable": true,
+   "barcode": "5060567869750",
+   "grams": 152,
+   "image_id": 31450721353787,
+   "weight": 152.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41437847945275,
+   "product_id": 7181191446587,
+   "title": "PT1000 / High-Temperature (500°C) / Single Nozzle Kit",
+   "price": "160.15",
+   "sku": "REVO-HOT-PT1K-UHT-AS-HTA",
+   "position": 10,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "PT1000",
+   "option2": "High-Temperature (500°C)",
+   "option3": "Single Nozzle Kit",
+   "created_at": "2023-08-22T09:45:04+01:00",
+   "updated_at": "2026-12-24T19:14:12+00:00",
+   "taxable": true,
+   "barcode": "5060567869767",
+   "grams": 131,
+   "image_id": 31450721288251,
+   "weight": 131.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41437847846971,
+   "product_id": 7181191446587,
+   "title": "PT1000 / High-Precision (400°C) / Fully Loaded Kit",
+   "price": "235.95",
+   "sku": "REVO-HOT-PT1K-HT-AS-HTA-FL",
+   "position": 11,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "PT1000",
+   "option2": "High-Precision (400°C)",
+   "option3": "Fully Loaded Kit",
+   "created_at": "2023-08-22T09:45:04+01:00",
+   "updated_at": "2026-12-24T19:14:12+00:00",
+   "taxable": true,
+   "barcode": "5060567869798",
+   "grams": 152,
+   "image_id": 31450721648699,
+   "weight": 152.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41438733041723,
+   "product_id": 7181191446587,
+   "title": "PT1000 / High-Precision (400°C) / Single Nozzle Kit",
+   "price": "123.60",
+   "sku": "REVO-HOT-PT1K-HT-AS-HTA",
+   "position": 12,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "PT1000",
+   "option2": "High-Precision (400°C)",
+   "option3": "Single Nozzle Kit",
+   "created_at": "2023-08-23T11:59:42+01:00",
+   "updated_at": "2026-12-24T19:14:12+00:00",
+   "taxable": true,
+   "barcode": "5060567869804",
+   "grams": 131,
+   "image_id": 31450721550395,
+   "weight": 131.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9210317439035,
+   "product_id": 7181191446587,
+   "name": "Sensor Type",
+   "position": 1,
+   "values": [
+    "PT100",
+    "PT1000"
+   ]
+  },
+  {
+   "id": 9210317471803,
+   "product_id": 7181191446587,
+   "name": "Heater Type",
+   "position": 2,
+   "values": [
+    "High-Temperature (500°C)",
+    "High-Precision (400°C)"
+   ]
+  },
+  {
+   "id": 9210317799483,
+   "product_id": 7181191446587,
+   "name": "Kit Type",
+   "position": 3,
+   "values": [
+    "Single Nozzle Kit",
+    "Fully Loaded Kit",
+    "No Nozzle"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 31450721255483,
+   "product_id": 7181191446587,
+   "position": 1,
+   "created_at": "2023-08-30T09:48:46+01:00",
+   "updated_at": "2023-08-30T09:48:47+01:00",
+   "alt": "Image of Revo High-Temperatre Hotside",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/PT100HT.png?v=1693385327",
+   "variant_ids": [
+    41437931536443
+   ]
+  },
+  {
+   "id": 31450721386555,
+   "product_id": 7181191446587,
+   "position": 2,
+   "created_at": "2023-08-30T09:48:46+01:00",
+   "updated_at": "2023-08-30T09:48:48+01:00",
+   "alt": "Image of Revo High-Temperatre Hotside",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/PT100UHT.png?v=1693385328",
+   "variant_ids": [
+    41437931569211
+   ]
+  },
+  {
+   "id": 31450721583163,
+   "product_id": 7181191446587,
+   "position": 3,
+   "created_at": "2023-08-30T09:48:46+01:00",
+   "updated_at": "2023-08-30T09:48:49+01:00",
+   "alt": "Image of Revo High-Temperatre Hotside",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/PT1000HT.png?v=1693385329",
+   "variant_ids": [
+    41437931601979
+   ]
+  },
+  {
+   "id": 31450721452091,
+   "product_id": 7181191446587,
+   "position": 4,
+   "created_at": "2023-08-30T09:48:46+01:00",
+   "updated_at": "2023-08-30T09:48:48+01:00",
+   "alt": "Image of Revo High-Temperatre Hotside",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/PT1000UHT.png?v=1693385328",
+   "variant_ids": [
+    41437931634747
+   ]
+  },
+  {
+   "id": 31450721484859,
+   "product_id": 7181191446587,
+   "position": 5,
+   "created_at": "2023-08-30T09:48:46+01:00",
+   "updated_at": "2023-08-30T09:48:49+01:00",
+   "alt": "Image of Revo High-Temperatre Hotside",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RevoHTPT100FullyLoadedKit.png?v=1693385329",
+   "variant_ids": [
+    41437847355451
+   ]
+  },
+  {
+   "id": 31450721321019,
+   "product_id": 7181191446587,
+   "position": 6,
+   "created_at": "2023-08-30T09:48:46+01:00",
+   "updated_at": "2023-08-30T09:48:48+01:00",
+   "alt": "Image of Revo High-Temperatre Hotside",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RevoHTPT100SingleNozzleKit.png?v=1693385328",
+   "variant_ids": [
+    41437847420987
+   ]
+  },
+  {
+   "id": 31450721648699,
+   "product_id": 7181191446587,
+   "position": 7,
+   "created_at": "2023-08-30T09:48:46+01:00",
+   "updated_at": "2023-08-30T09:48:50+01:00",
+   "alt": "Image of Revo High-Temperatre Hotside",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RevoHTPT1000FullyLoadedKit.png?v=1693385330",
+   "variant_ids": [
+    41437847846971
+   ]
+  },
+  {
+   "id": 31450721550395,
+   "product_id": 7181191446587,
+   "position": 8,
+   "created_at": "2023-08-30T09:48:46+01:00",
+   "updated_at": "2023-08-30T09:48:49+01:00",
+   "alt": "Image of Revo High-Temperatre Hotside",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RevoHTPT1000SingleNozzleKit.png?v=1693385329",
+   "variant_ids": [
+    41438733041723
+   ]
+  },
+  {
+   "id": 31450721419323,
+   "product_id": 7181191446587,
+   "position": 9,
+   "created_at": "2023-08-30T09:48:46+01:00",
+   "updated_at": "2023-08-30T09:48:48+01:00",
+   "alt": "Image of Revo High-Temperatre Hotside",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RevoUHTPT100FullyLoadedKit.png?v=1693385328",
+   "variant_ids": [
+    41437847388219
+   ]
+  },
+  {
+   "id": 31450721517627,
+   "product_id": 7181191446587,
+   "position": 10,
+   "created_at": "2023-08-30T09:48:46+01:00",
+   "updated_at": "2023-08-30T09:48:49+01:00",
+   "alt": "Image of Revo High-Temperatre Hotside",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RevoUHTPT100SingleNozzleKit.png?v=1693385329",
+   "variant_ids": [
+    41437847453755
+   ]
+  },
+  {
+   "id": 31450721353787,
+   "product_id": 7181191446587,
+   "position": 11,
+   "created_at": "2023-08-30T09:48:46+01:00",
+   "updated_at": "2023-08-30T09:48:48+01:00",
+   "alt": "Image of Revo High-Temperatre Hotside",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RevoUHTPT1000FullyLoadedKit.png?v=1693385328",
+   "variant_ids": [
+    41437847912507
+   ]
+  },
+  {
+   "id": 31450721288251,
+   "product_id": 7181191446587,
+   "position": 12,
+   "created_at": "2023-08-30T09:48:46+01:00",
+   "updated_at": "2023-08-30T09:48:47+01:00",
+   "alt": "Image of Revo High-Temperatre Hotside",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RevoUHTPT1000SingleNozzleKit.png?v=1693385327",
+   "variant_ids": [
+    41437847945275
+   ]
+  }
+ ],
+ "image": {
+  "id": 31450721255483,
+  "product_id": 7181191446587,
+  "position": 1,
+  "created_at": "2023-08-30T09:48:46+01:00",
+  "updated_at": "2023-08-30T09:48:47+01:00",
+  "alt": "Image of Revo High-Temperatre Hotside",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/PT100HT.png?v=1693385327",
+  "variant_ids": [
+   41437931536443
+  ]
+ }
+}

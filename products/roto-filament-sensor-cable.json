@@ -1,0 +1,84 @@
+{
+ "id": 7215238643771,
+ "title": "Roto Filament Sensor Cable",
+ "body_html": "<p data-mce-fragment=\"1\">A spare 1m cable for use with the roto filament sensor</p>",
+ "vendor": "E3D",
+ "product_type": "Cables",
+ "created_at": "2023-11-20T14:03:02+00:00",
+ "handle": "roto-filament-sensor-cable",
+ "updated_at": "2026-12-24T19:19:12+00:00",
+ "published_at": "2024-01-15T09:58:28+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41547809521723,
+   "product_id": 7215238643771,
+   "title": "Default Title",
+   "price": "3.75",
+   "sku": "E-CABLE-FILAMENT-SENSOR",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2023-11-20T14:03:02+00:00",
+   "updated_at": "2026-12-24T19:19:12+00:00",
+   "taxable": true,
+   "barcode": "5061011010087",
+   "grams": 15,
+   "image_id": null,
+   "weight": 15.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9252049977403,
+   "product_id": 7215238643771,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 32073657057339,
+   "product_id": 7215238643771,
+   "position": 1,
+   "created_at": "2024-04-03T10:28:17+01:00",
+   "updated_at": "2024-04-03T10:28:19+01:00",
+   "alt": "Image of Roto Filament Sensor Cable",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/rotofilamentsensorcable.jpg?v=1712136499",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 32073657057339,
+  "product_id": 7215238643771,
+  "position": 1,
+  "created_at": "2024-04-03T10:28:17+01:00",
+  "updated_at": "2024-04-03T10:28:19+01:00",
+  "alt": "Image of Roto Filament Sensor Cable",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/rotofilamentsensorcable.jpg?v=1712136499",
+  "variant_ids": []
+ }
+}

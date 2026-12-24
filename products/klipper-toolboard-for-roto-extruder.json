@@ -1,0 +1,96 @@
+{
+ "id": 7263679152187,
+ "title": "Klipper ToolBoard for Roto Extruder",
+ "body_html": "<p><span>Explore the advanced capabilities of smarter extrusion with the Roto Klipper ToolBoard, designed by Robert Lorincz. This ToolBoard simplifies your wiring setup and introduces features like input shaping directly onto the Toolboard.</span></p>\n<p>Please note that this Toolboard does not come with the Roto Extruder, you can buy that seperately <a rel=\"noopener\" title=\"Roto Extruder\" href=\"https://e3d-online.com/products/roto-extruder\" target=\"_blank\">here</a>.</p>\n<h3 class=\"MsoNormal\">Roto ready</h3>\n<p class=\"MsoNormal\">Optimized to work directly with the Roto Extruder, this Klipper compatible Toolboard mounts directly to the Roto allowing for compact simple wiring using the automotive grade USB interface. To protect against electrical hazards the Toolboard is supplied with an adaptor board which has onboard protection circuits to safeguard the Raspberry PI USB port.</p>\n<p class=\"MsoNormal\"><img src=\"https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RotoKlipperToolBoardConnections.png?v=1716368926\" alt=\"\"></p>\n<h3 class=\"MsoNormal\">Adaptability</h3>\n<p class=\"MsoNormal\"><b> </b><br>With flexibility and futureproofing in mind, the board accepts both thermistor and PT1000 inputs, meaning you can use both the standard Revo Heater Cores and the High Temperature Hotsides. This allows a maximum print temperature of 500C (for details about ambient and actively heated chambers, refer to the <a href=\"https://e3d-online.com/pages/help-centre-roto\" title=\"E3D LDO Roto Klipper ToolBoard Datasheet\" rel=\"noopener\" target=\"_blank\">datasheet</a>).</p>\n<h3 class=\"MsoNormal\">Safety focused</h3>\n<p class=\"MsoNormal\">The Roto Klipper Toolboard is built around Robert’s design philosophy of robustness and safeguarding against common user errors and 3D printer defects, taking inspiration from the automotive industry, where protection against hazards is paramount. For a more detailed deep dive into the protections in place, please refer to the <a href=\"https://e3d-online.com/pages/help-centre-roto\" title=\"E3D LDO Roto Klipper ToolBoard\" rel=\"noopener\" target=\"_blank\">datasheet.</a></p>",
+ "vendor": "E3D",
+ "product_type": "ToolBoard",
+ "created_at": "2024-05-07T10:53:25+01:00",
+ "handle": "klipper-toolboard-for-roto-extruder",
+ "updated_at": "2026-12-24T19:29:11+00:00",
+ "published_at": "2024-05-22T16:33:54+01:00",
+ "template_suffix": "dr-flag",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41708633030715,
+   "product_id": 7263679152187,
+   "title": "Default Title",
+   "price": "52.50",
+   "sku": "178-KLIPPER-TB-KIT",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2024-05-07T10:53:27+01:00",
+   "updated_at": "2026-12-24T19:29:11+00:00",
+   "taxable": true,
+   "barcode": "5063384000276",
+   "grams": 100,
+   "image_id": null,
+   "weight": 100.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9320216821819,
+   "product_id": 7263679152187,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 32242841124923,
+   "product_id": 7263679152187,
+   "position": 1,
+   "created_at": "2024-05-22T09:51:43+01:00",
+   "updated_at": "2024-05-22T10:02:53+01:00",
+   "alt": "Image of Klipper ToolBoard for Roto Extruder",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Roto_Klipper_ToolBoard_Context.jpg?v=1716368573",
+   "variant_ids": []
+  },
+  {
+   "id": 32242841092155,
+   "product_id": 7263679152187,
+   "position": 2,
+   "created_at": "2024-05-22T09:51:43+01:00",
+   "updated_at": "2024-05-22T10:02:53+01:00",
+   "alt": "Image of Klipper ToolBoard for Roto Extruder",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Roto_Klipper_ToolBoard.jpg?v=1716368573",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 32242841124923,
+  "product_id": 7263679152187,
+  "position": 1,
+  "created_at": "2024-05-22T09:51:43+01:00",
+  "updated_at": "2024-05-22T10:02:53+01:00",
+  "alt": "Image of Klipper ToolBoard for Roto Extruder",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Roto_Klipper_ToolBoard_Context.jpg?v=1716368573",
+  "variant_ids": []
+ }
+}

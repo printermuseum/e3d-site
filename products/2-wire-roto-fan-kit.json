@@ -1,0 +1,96 @@
+{
+ "id": 7215239266363,
+ "title": "2 Wire Roto Fan Kit",
+ "body_html": "<p data-mce-fragment=\"1\">A spare 2 wire roto fan for use with the roto extruder.</p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Please note:</strong> This is a 5V fan. Do not plug directly into a 12/24V power supply without the use of a 5V regulator board.</p>",
+ "vendor": "E3D",
+ "product_type": "",
+ "created_at": "2023-11-20T14:09:19+00:00",
+ "handle": "2-wire-roto-fan-kit",
+ "updated_at": "2026-12-24T19:19:28+00:00",
+ "published_at": "2024-01-15T10:02:25+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41547810471995,
+   "product_id": 7215239266363,
+   "title": "Default Title",
+   "price": "10.50",
+   "sku": "E-FAN-35-35-7-5V-2WIRE-INC-CABLE",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2023-11-20T14:09:19+00:00",
+   "updated_at": "2026-12-24T19:19:28+00:00",
+   "taxable": true,
+   "barcode": "5061011010155",
+   "grams": 21,
+   "image_id": null,
+   "weight": 21.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9252050927675,
+   "product_id": 7215239266363,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 31685697077307,
+   "product_id": 7215239266363,
+   "position": 1,
+   "created_at": "2023-11-22T12:03:57+00:00",
+   "updated_at": "2023-11-22T12:03:58+00:00",
+   "alt": "Image of 2 Wire Roto Fan Kit",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Untitled-1_4fae39c4-2316-4229-a63e-45b4d1c43cab.jpg?v=1700654638",
+   "variant_ids": []
+  },
+  {
+   "id": 31685697241147,
+   "product_id": 7215239266363,
+   "position": 2,
+   "created_at": "2023-11-22T12:04:08+00:00",
+   "updated_at": "2023-11-22T12:04:10+00:00",
+   "alt": "Image of 2 Wire Roto Fan Kit",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/12_366a1885-ee90-4838-b3ea-c8ab992b7a64.png?v=1700654650",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 31685697077307,
+  "product_id": 7215239266363,
+  "position": 1,
+  "created_at": "2023-11-22T12:03:57+00:00",
+  "updated_at": "2023-11-22T12:03:58+00:00",
+  "alt": "Image of 2 Wire Roto Fan Kit",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Untitled-1_4fae39c4-2316-4229-a63e-45b4d1c43cab.jpg?v=1700654638",
+  "variant_ids": []
+ }
+}

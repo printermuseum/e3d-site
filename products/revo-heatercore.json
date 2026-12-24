@@ -1,0 +1,342 @@
+{
+ "id": 6719616090171,
+ "title": "Revo™ HeaterCores",
+ "body_html": "<p>The HeaterCore secures onto a Revo-compatible cold side using a <a href=\"http://www.e3d-online.com/products/revo-spring-triple-pack\">Revo HeaterCore spring</a> (included). After it’s attached, just screw in a <a href=\"http://www.e3d-online.com/products/revo-nozzles\">Revo Nozzle</a>, and you’re ready for simple, tool-free nozzle swaps that don’t need hot tightening.</p>\n<p>Heats up much faster than a typical heater block. It’s also designed to be much safer – a positive temperature coefficient (PTC) means power reduces as it gets hotter, reducing hazards in the event of a thermal runaway</p>\n<p>Learn everything you need to know about the Revo HeaterCore in <a href=\"https://e3d-online.com/blogs/news/revo-heatercore-features\">our blog</a>.</p>\n<p><strong>Please note:</strong></p>\n<p>Check your 3D printer’s power supply to get the correct rated components before purchasing. If you need help, check out this <a href=\"https://e3d-online.com/blogs/news/12v-vs-24v\">blog</a>.Make sure you select the appropriate thermistor type for the firmware you are currently using. For example, typical E3D setups use the 104-NT thermistor (number 5 in marlin). For Creality machines, you should select the 100k option (number 1 in Marlin).</p>\n<ul data-mce-fragment=\"1\"></ul>",
+ "vendor": "E3D",
+ "product_type": "Heater core",
+ "created_at": "2021-12-08T13:40:20+00:00",
+ "handle": "revo-heatercore",
+ "updated_at": "2026-12-24T19:06:46+00:00",
+ "published_at": "2025-06-04T09:43:09+01:00",
+ "template_suffix": "product",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 39842664841275,
+   "product_id": 6719616090171,
+   "title": "12V / 104-NT (E3D) / 40W",
+   "price": "22.60",
+   "sku": "RC-CORE-12V-AS-SPRING",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "12V",
+   "option2": "104-NT (E3D)",
+   "option3": "40W",
+   "created_at": "2021-12-08T13:40:40+00:00",
+   "updated_at": "2026-12-24T19:06:46+00:00",
+   "taxable": true,
+   "barcode": "5063384001181",
+   "grams": 12,
+   "image_id": 30281883222075,
+   "weight": 12.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41147778793531,
+   "product_id": 6719616090171,
+   "title": "12V / 100k (Creality) / 40W",
+   "price": "22.60",
+   "sku": "RC-CORE-CREALITY-12V-AS-SPRING",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "12V",
+   "option2": "100k (Creality)",
+   "option3": "40W",
+   "created_at": "2023-03-03T09:35:29+00:00",
+   "updated_at": "2026-12-24T19:06:46+00:00",
+   "taxable": true,
+   "barcode": "5061011010452",
+   "grams": 110,
+   "image_id": 31683105456187,
+   "weight": 110.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 39842664874043,
+   "product_id": 6719616090171,
+   "title": "24V / 104-NT (E3D) / 40W",
+   "price": "22.60",
+   "sku": "RC-CORE-24V-AS-SPRING",
+   "position": 3,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "24V",
+   "option2": "104-NT (E3D)",
+   "option3": "40W",
+   "created_at": "2021-12-08T13:40:40+00:00",
+   "updated_at": "2026-12-24T19:06:46+00:00",
+   "taxable": true,
+   "barcode": "5063384001174",
+   "grams": 135,
+   "image_id": 30281883222075,
+   "weight": 135.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41245338697787,
+   "product_id": 6719616090171,
+   "title": "24V / 104-NT (E3D) / 60W",
+   "price": "26.25",
+   "sku": "RC-CORE-24V-60W-AS-SPRING",
+   "position": 4,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "24V",
+   "option2": "104-NT (E3D)",
+   "option3": "60W",
+   "created_at": "2023-05-17T10:39:07+01:00",
+   "updated_at": "2026-12-24T19:06:46+00:00",
+   "taxable": true,
+   "barcode": "5060567868937",
+   "grams": 10,
+   "image_id": 30281883222075,
+   "weight": 10.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41147778760763,
+   "product_id": 6719616090171,
+   "title": "24V / 100k (Creality) / 40W",
+   "price": "22.60",
+   "sku": "RC-CORE-CREALITY-24V-AS-SPRING",
+   "position": 5,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "24V",
+   "option2": "100k (Creality)",
+   "option3": "40W",
+   "created_at": "2023-03-03T09:35:29+00:00",
+   "updated_at": "2026-12-24T19:06:46+00:00",
+   "taxable": true,
+   "barcode": "5061011010445",
+   "grams": 110,
+   "image_id": 31683105456187,
+   "weight": 110.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41549447168059,
+   "product_id": 6719616090171,
+   "title": "24V / 100k (Creality Sprite) / 40W",
+   "price": "22.60",
+   "sku": "REVO-SPRITE-CORE-AS-SPRING",
+   "position": 6,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "24V",
+   "option2": "100k (Creality Sprite)",
+   "option3": "40W",
+   "created_at": "2023-11-21T11:27:08+00:00",
+   "updated_at": "2026-12-24T19:06:46+00:00",
+   "taxable": true,
+   "barcode": "5061011018649",
+   "grams": 10,
+   "image_id": 31682645196859,
+   "weight": 10.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 8632087969851,
+   "product_id": 6719616090171,
+   "name": "Voltage",
+   "position": 1,
+   "values": [
+    "12V",
+    "24V"
+   ]
+  },
+  {
+   "id": 9104500817979,
+   "product_id": 6719616090171,
+   "name": "Thermistor type",
+   "position": 2,
+   "values": [
+    "104-NT (E3D)",
+    "100k (Creality)",
+    "100k (Creality Sprite)"
+   ]
+  },
+  {
+   "id": 9154589687867,
+   "product_id": 6719616090171,
+   "name": "Power",
+   "position": 3,
+   "values": [
+    "40W",
+    "60W"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 31683133079611,
+   "product_id": 6719616090171,
+   "position": 1,
+   "created_at": "2023-11-21T14:25:29+00:00",
+   "updated_at": "2023-11-21T14:25:32+00:00",
+   "alt": "Image of Revo HeaterCores",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/allheatercores.jpg?v=1700576732",
+   "variant_ids": []
+  },
+  {
+   "id": 29355754979387,
+   "product_id": 6719616090171,
+   "position": 2,
+   "created_at": "2022-03-15T10:38:44+00:00",
+   "updated_at": "2023-11-21T14:25:32+00:00",
+   "alt": "Image of Revo HeaterCores",
+   "width": 3018,
+   "height": 3018,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MicrosoftTeams-image_1.jpg?v=1700576732",
+   "variant_ids": []
+  },
+  {
+   "id": 30281883222075,
+   "product_id": 6719616090171,
+   "position": 3,
+   "created_at": "2022-08-25T11:56:37+01:00",
+   "updated_at": "2023-11-21T14:25:32+00:00",
+   "alt": "Image of Revo HeaterCores",
+   "width": 2897,
+   "height": 2443,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/P1630421.jpg?v=1700576732",
+   "variant_ids": [
+    39842664841275,
+    39842664874043,
+    41245338697787
+   ]
+  },
+  {
+   "id": 31682645196859,
+   "product_id": 6719616090171,
+   "position": 4,
+   "created_at": "2023-11-21T11:28:46+00:00",
+   "updated_at": "2023-11-21T14:25:32+00:00",
+   "alt": "Image of Revo HeaterCores",
+   "width": 1080,
+   "height": 1080,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RevoCrealitySpriteHeaterCore.png?v=1700576732",
+   "variant_ids": [
+    41549447168059
+   ]
+  },
+  {
+   "id": 31683105456187,
+   "product_id": 6719616090171,
+   "position": 5,
+   "created_at": "2023-11-21T14:07:01+00:00",
+   "updated_at": "2023-11-21T14:25:32+00:00",
+   "alt": "Image of Revo HeaterCores",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RevoCrealityHeaterCore.jpg?v=1700576732",
+   "variant_ids": [
+    41147778760763,
+    41147778793531
+   ]
+  },
+  {
+   "id": 29355817238587,
+   "product_id": 6719616090171,
+   "position": 6,
+   "created_at": "2022-03-15T10:50:49+00:00",
+   "updated_at": "2023-11-21T14:25:32+00:00",
+   "alt": "Image of Revo HeaterCores",
+   "width": 3018,
+   "height": 3018,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MicrosoftTeams-image_2.jpg?v=1700576732",
+   "variant_ids": []
+  },
+  {
+   "id": 29355817271355,
+   "product_id": 6719616090171,
+   "position": 7,
+   "created_at": "2022-03-15T10:50:49+00:00",
+   "updated_at": "2023-11-21T14:25:32+00:00",
+   "alt": "Image of Revo HeaterCores",
+   "width": 3018,
+   "height": 3018,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MicrosoftTeams-image_3.jpg?v=1700576732",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 31683133079611,
+  "product_id": 6719616090171,
+  "position": 1,
+  "created_at": "2023-11-21T14:25:29+00:00",
+  "updated_at": "2023-11-21T14:25:32+00:00",
+  "alt": "Image of Revo HeaterCores",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/allheatercores.jpg?v=1700576732",
+  "variant_ids": []
+ }
+}

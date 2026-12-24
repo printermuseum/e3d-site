@@ -1,0 +1,60 @@
+{
+ "id": 6642532155451,
+ "title": "Desktop Metal Hemera 175 Coldside",
+ "body_html": "<p>cc-dm-hemera-175-coldside-as</p>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2021-08-09T16:41:27+01:00",
+ "handle": "cc-dm-hemera-175-coldside-as",
+ "updated_at": "2026-12-24T19:04:31+00:00",
+ "published_at": "2023-01-24T14:05:46+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "b2b, Desktop Metal",
+ "variants": [
+  {
+   "id": 40890354630715,
+   "product_id": 6642532155451,
+   "title": "Desktop Metal Hemera 175 Coldside",
+   "price": "74.90",
+   "sku": "CC-DM-HEMERA-175-COLDSIDE-AS",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Desktop Metal Hemera 175 Coldside",
+   "option2": null,
+   "option3": null,
+   "created_at": "2022-10-19T18:58:17+01:00",
+   "updated_at": "2026-12-24T19:04:31+00:00",
+   "taxable": true,
+   "barcode": "5060567865875",
+   "grams": 324,
+   "image_id": null,
+   "weight": 324.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 8532503134267,
+   "product_id": 6642532155451,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Desktop Metal Hemera 175 Coldside"
+   ]
+  }
+ ],
+ "images": [],
+ "image": null
+}

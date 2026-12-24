@@ -1,0 +1,112 @@
+{
+ "id": 7313853317179,
+ "title": "Creality High Flow ObXidian®  Unicorn Nozzles",
+ "body_html": "<p class=\"MsoNormal\">These premium, high-flow Unicorn nozzles are an official collaboration between E3D and Creality, designed specifically for use with their K1C, K1 Max and Ender 3 V3/Plus 3D printers.</p>\n<p class=\"MsoNormal\">They feature an all-metal integrated nozzle and HeatBreak, offering superior thermal performance that prevents thermal runaway and filament leaks. Additionally, the nozzles are engineered for quick and easy nozzle changes, taking less than 5 minutes to replace.</p>\n<h3 class=\"MsoNormal\">High Flow</h3>\n<p class=\"MsoNormal\">E3D's unique multi-channel internal design divides the filament path into four separate channels, significantly increasing the surface area in contact with the filament. This enhancement results in a higher volumetric flow rate, allowing the nozzles to reach a maximum flow rate of up to <a style=\"mso-comment-reference: DR_1; mso-comment-date: 20241023T1129; mso-comment-done: yes;\">45 mm³/s</a><span class=\"MsoCommentReference\"><span style=\"font-size: 8.0pt; line-height: 115%;\"><!-- [if !supportAnnotations]--><a class=\"msocomanchor\" id=\"_anchor_1\" href=\"#_msocom_1\" name=\"_msoanchor_1\">[DR1]</a><!--[endif]--><span style=\"mso-special-character: comment;\"> </span></span></span>, supporting high-speed printing at 600 mm/s.</p>\n<p class=\"MsoNormal\">That means you can expect more reliable and consistent extrusion at the same speeds <i>or</i> bump up the volumetric flow rate limit in the slicer to utilise the motion systems' capabilities fully.</p>\n<p class=\"MsoNormal\">Check out the full volumetric flow rate comparisons <a href=\"https://e3d-online.com/pages/high-flow-obxidian-unicorn-nozzle-datasheet\" title=\"E3D Creality Unicorn ObXidian Datasheet\">here</a>.</p>\n<h3 class=\"MsoNormal\">Abrasion Resistant</h3>\n<p class=\"MsoNormal\">With a wear resistance orders of magnitude higher than any other E3D nozzle, ObXidian is really hard, making it the perfect nozzle for printing abrasive/filled polymers. This is achieved by pairing a hardened steel insert with our E3DLC™ coating. This specially formulated coating also embeds non-stick properties into the Nozzle itself, meaning considerably less plastic build-up around the Nozzle.</p>\n<h3 class=\"MsoNormal\">Improved Layer Adhesion</h3>\n<p class=\"MsoNormal\">High speed printing often sacrifices visual and functional aspects in favour of speed, but these nozzles maintain interlayer adhesion strength even at higher speeds; resulting in the correct filament finish and strong parts for functional applications.</p>\n<h3 class=\"MsoNormal\">Quad-Metal Construction</h3>\n<p class=\"MsoNormal\">To reduce the risk of heat creep, these nozzles feature a titanium HeatBreak with a sharp thermal gradient, ensuring the cold side remains cool while the hot side stays hot.</p>\n<h3 class=\"MsoNormal\">Supported filaments:</h3>\n<p class=\"MsoNormal\">PLA, ABS, PETG, TPU, PP, PC, PA, PLA-CF, ABS-CF, PETG-CF, PC-CF, PA-CF</p>\n<p class=\"MsoNormal\"><span>Some filled materials contain particles that are close to, if not larger than, s</span>ome of the smaller industry standard nozzle sizes, including up to 0.4mm<span>. Attempting to print such materials through these nozzle sizes significantly increases the risk a jam. Please check your filament manufacturer’s datasheet for recommended minimum nozzle orifice diameter to ensure that the nozzle/hotend you choose is suitable for your use case.</span></p>\n<div style=\"mso-element: comment-list;\">\n<!-- [if !supportAnnotations]-->\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reseller</a>.</p>\n<br><!--[endif]-->\n<div style=\"mso-element: comment;\">\n<!-- [if !supportAnnotations]-->\n<div id=\"_com_1\" class=\"msocomtxt\">\n<!--[endif]--><span style=\"mso-comment-author: 'Daniel Rock'; mso-comment-providerid: AD; mso-comment-userid: 'S::danielrock\\@e3d-online\\.com::e514efd1-42dd-4563-89fc-f590ba9332f7';\"><!-- [if !supportAnnotations]--><a name=\"_msocom_1\"></a><!--[endif]--></span><!-- [if !supportAnnotations]-->\n</div>\n<!--[endif]-->\n</div>\n</div>",
+ "vendor": "E3D",
+ "product_type": "Nozzle",
+ "created_at": "2024-10-28T10:46:52+00:00",
+ "handle": "e3d-creality-high-flow-obxidian-unicorn-nozzles",
+ "updated_at": "2026-12-24T19:34:47+00:00",
+ "published_at": "2024-11-07T13:12:46+00:00",
+ "template_suffix": "dr-flag",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41877343567931,
+   "product_id": 7313853317179,
+   "title": "0.4mm",
+   "price": "52.00",
+   "sku": "CREALITY-01-NOZ-HF-OBX-0400-AS",
+   "position": 3,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.4mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2024-10-28T10:48:05+00:00",
+   "updated_at": "2026-12-24T19:34:47+00:00",
+   "taxable": true,
+   "barcode": "5063384000399",
+   "grams": 10,
+   "image_id": 32656899014715,
+   "weight": 10.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9387423498299,
+   "product_id": 7313853317179,
+   "name": "Nozzle Diameter",
+   "position": 1,
+   "values": [
+    "0.4mm"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 32656899014715,
+   "product_id": 7313853317179,
+   "position": 1,
+   "created_at": "2024-10-31T14:04:01+00:00",
+   "updated_at": "2025-02-19T13:22:20+00:00",
+   "alt": "Image of Creality High Flow ObXidian®  Unicorn Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Creality_K1_Nozzle.299.png?v=1739971340",
+   "variant_ids": [
+    41877343567931
+   ]
+  },
+  {
+   "id": 32656917102651,
+   "product_id": 7313853317179,
+   "position": 2,
+   "created_at": "2024-10-31T14:14:30+00:00",
+   "updated_at": "2025-02-19T13:22:36+00:00",
+   "alt": "Image of Creality High Flow ObXidian®  Unicorn Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/HFObXCutaway.png?v=1739971356",
+   "variant_ids": []
+  },
+  {
+   "id": 73524987691388,
+   "product_id": 7313853317179,
+   "position": 3,
+   "created_at": "2025-03-24T15:42:26+00:00",
+   "updated_at": "2025-03-24T15:42:30+00:00",
+   "alt": "Image of Creality High Flow ObXidian®  Unicorn Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Setup.506.png?v=1742830950",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 32656899014715,
+  "product_id": 7313853317179,
+  "position": 1,
+  "created_at": "2024-10-31T14:04:01+00:00",
+  "updated_at": "2025-02-19T13:22:20+00:00",
+  "alt": "Image of Creality High Flow ObXidian®  Unicorn Nozzles",
+  "width": 1000,
+  "height": 1000,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Creality_K1_Nozzle.299.png?v=1739971340",
+  "variant_ids": [
+   41877343567931
+  ]
+ }
+}

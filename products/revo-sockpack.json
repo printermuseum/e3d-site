@@ -1,0 +1,84 @@
+{
+ "id": 6719611437115,
+ "title": "Fully Loaded Sock Pack",
+ "body_html": "<p><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/0259/1948/8059/files/nozzle_size_callouts-01_480x480.png?v=1645441611\" style=\"display: block; margin-left: auto; margin-right: auto;\"></p>\n<p>The Revo Fully Loaded Sock Pack contains two socks for each <a href=\"https://e3d-online.com/products/revo-nozzles\">Revo Nozzle</a> size and an additional two for the <a href=\"https://e3d-online.com/products/revo-heatercore\">Revo HeaterCore</a>.</p>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2021-12-08T13:33:33+00:00",
+ "handle": "revo-sockpack",
+ "updated_at": "2026-12-24T19:06:29+00:00",
+ "published_at": "2023-01-24T14:05:25+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 39842647212091,
+   "product_id": 6719611437115,
+   "title": "Default Title",
+   "price": "6.60",
+   "sku": "REVO-FL-SOCK-PACK",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2021-12-08T13:33:33+00:00",
+   "updated_at": "2026-12-24T19:06:29+00:00",
+   "taxable": true,
+   "barcode": "5063384001198",
+   "grams": 15,
+   "image_id": null,
+   "weight": 15.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 8632080957499,
+   "product_id": 6719611437115,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 28952499650619,
+   "product_id": 6719611437115,
+   "position": 1,
+   "created_at": "2021-12-10T09:34:58+00:00",
+   "updated_at": "2026-04-29T13:58:04+01:00",
+   "alt": "Image of Fully Loaded Sock Pack",
+   "width": 534,
+   "height": 534,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/sockpackwhitespace.jpg?v=1777467484",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 28952499650619,
+  "product_id": 6719611437115,
+  "position": 1,
+  "created_at": "2021-12-10T09:34:58+00:00",
+  "updated_at": "2026-04-29T13:58:04+01:00",
+  "alt": "Image of Fully Loaded Sock Pack",
+  "width": 534,
+  "height": 534,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/sockpackwhitespace.jpg?v=1777467484",
+  "variant_ids": []
+ }
+}

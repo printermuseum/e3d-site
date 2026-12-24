@@ -1,0 +1,93 @@
+{
+ "id": 4343325065275,
+ "title": "V6 HotEnd - Metal Only",
+ "body_html": "<p><strong>V6 metal only kit</strong></p>\n<p>A kit including only the metal parts of the V6 HotEnd.                                                                                                    </p>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2019-12-09T15:58:54+00:00",
+ "handle": "v6-hotend-metal-only",
+ "updated_at": "2026-12-24T18:56:16+00:00",
+ "published_at": "2025-04-02T13:44:20+01:00",
+ "template_suffix": "StandardConfigurable",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 40924270100539,
+   "product_id": 4343325065275,
+   "title": "1.75mm / Direct Drive",
+   "price": "35.20",
+   "sku": "V6-175-MO",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "1.75mm",
+   "option2": "Direct Drive",
+   "option3": null,
+   "created_at": "2022-11-02T18:18:40+00:00",
+   "updated_at": "2026-12-24T18:56:16+00:00",
+   "taxable": true,
+   "barcode": "7025854867",
+   "grams": 42,
+   "image_id": null,
+   "weight": 42.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 5644561612859,
+   "product_id": 4343325065275,
+   "name": "Input Diameter",
+   "position": 1,
+   "values": [
+    "1.75mm"
+   ]
+  },
+  {
+   "id": 9022261788731,
+   "product_id": 4343325065275,
+   "name": "Input Type",
+   "position": 2,
+   "values": [
+    "Direct Drive"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 15893242904635,
+   "product_id": 4343325065275,
+   "position": 1,
+   "created_at": "2020-05-01T11:50:23+01:00",
+   "updated_at": "2020-05-01T11:50:24+01:00",
+   "alt": "Image of V6 Metal Only HotEnd",
+   "width": 2250,
+   "height": 1685,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/v6-metal-parts-only.jpg?v=1588330224",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 15893242904635,
+  "product_id": 4343325065275,
+  "position": 1,
+  "created_at": "2020-05-01T11:50:23+01:00",
+  "updated_at": "2020-05-01T11:50:24+01:00",
+  "alt": "Image of V6 Metal Only HotEnd",
+  "width": 2250,
+  "height": 1685,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/v6-metal-parts-only.jpg?v=1588330224",
+  "variant_ids": []
+ }
+}

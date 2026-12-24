@@ -1,0 +1,84 @@
+{
+ "id": 4343340040251,
+ "title": "PTFE Bowden Tubing (100mm) (1.75mm Filament)",
+ "body_html": "<p><span>The tubing used is a specially selected PTFE fluoropolymer that has superior properties for use in a Bowden system (Such as higher Youngs-modulus for less stretching in tension).</span></p>\n<p>Orders will be fulfilled in a single length of tubing where possible. </p>\n<p><b>Please Note:</b><span> </span></p>\n<p><strong>-</strong> This product only includes the tubing and no Threaded Bowden coupling.<span> </span></p>\n<p><span><strong>-</strong> For the Motion System, each tool requires 2 metres (20 units). </span></p>\n<p><span><strong>-</strong> Price is per 100mm, i.e. if you are looking for 1000mm (1m) of tubing you would need to order 10 x quantity.</span></p>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2019-12-09T16:11:39+00:00",
+ "handle": "ptfe-bowden-tubing-100mm-1-75mm-filament",
+ "updated_at": "2026-12-24T19:01:30+00:00",
+ "published_at": "2023-01-24T14:06:39+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "Tubing",
+ "variants": [
+  {
+   "id": 31134381178939,
+   "product_id": 4343340040251,
+   "title": "M-BOWDEN-TUBING-175",
+   "price": "0.35",
+   "sku": "M-BOWDEN-TUBING-175",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "M-BOWDEN-TUBING-175",
+   "option2": null,
+   "option3": null,
+   "created_at": "2019-12-09T16:11:39+00:00",
+   "updated_at": "2026-12-24T19:01:30+00:00",
+   "taxable": true,
+   "barcode": "5060567864465",
+   "grams": 2,
+   "image_id": null,
+   "weight": 2.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 5644578717755,
+   "product_id": 4343340040251,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "M-BOWDEN-TUBING-175"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 13436377137211,
+   "product_id": 4343340040251,
+   "position": 1,
+   "created_at": "2019-12-13T09:46:01+00:00",
+   "updated_at": "2019-12-13T09:46:01+00:00",
+   "alt": "Image of PTFE Bowden Tubing",
+   "width": 1000,
+   "height": 750,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/PTFE-Tubing_28_71898b12-f8d1-4f47-bf16-01fb84aea13b.jpg?v=1576230361",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 13436377137211,
+  "product_id": 4343340040251,
+  "position": 1,
+  "created_at": "2019-12-13T09:46:01+00:00",
+  "updated_at": "2019-12-13T09:46:01+00:00",
+  "alt": "Image of PTFE Bowden Tubing",
+  "width": 1000,
+  "height": 750,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/PTFE-Tubing_28_71898b12-f8d1-4f47-bf16-01fb84aea13b.jpg?v=1576230361",
+  "variant_ids": []
+ }
+}

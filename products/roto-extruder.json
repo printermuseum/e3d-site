@@ -1,0 +1,226 @@
+{
+ "id": 7215667052603,
+ "title": "Roto Extruder",
+ "body_html": "<p style=\"text-align: center;\"><iframe title=\"YouTube video player\" src=\"https://www.youtube.com/embed/W6GxPZUM0k4?si=R66SJYv6p9wvwi3p\" height=\"315\" width=\"560\"></iframe></p>\n<p>Roto is the extruder that Revo deserves. It carefully balances weight (140g) and force (70N+) to provide the lightest, most power-dense 3D printing extruder on the market.</p>\n<h3>Lightweight yet full of force</h3>\n<p>The roto gearbox consists of a planetary initial stage followed by a spur secondary stage with a dual hobb third stage. To put it concisely, this results in enough extrusion force to fully utilise our Revo High Flow nozzles' maximum volumetric flow rates while providing a favourable motor stall (rather than filament grind) failure mode.</p>\n<p><img height=\"114\" width=\"548\" src=\"https://cdn.shopify.com/s/files/1/0259/1948/8059/files/roto_for_borochure.563_500x.png?v=1699979618\" alt=\"roto for borochure.563.png__PID:cb22a9a9-0e66-4140-95fc-495f0860a987\"></p>\n<h3>Maintenance minded</h3>\n<p>Ease of use was a major consideration in the design of Roto. To access the hobbs all you need to do is remove three bolts to remove the heatsink and filament path whilst leaving the body of your extruder mounted in situ.</p>\n<p>We have also revamped the filament tensioning system, providing a simple bi-stable mechanism that either provides the optimal tension or completely releases the tension to help with filament loading and cold pulls. This means you can change the nozzle and release the filament with one hand.</p>\n<h3>Cool Design</h3>\n<p>Roto features a first of its kind 3D printed metal heatsink. SLM 3D printing gave us unparalleled design freedom, which means beyond the obvious cool factor of using this technology, the design has been highly optimised. The heatsink prevents heat creep by reducing heat build-up via conduction <strong><em>and</em></strong> directs air through the air-break to disrupt the radiating heat from the HotSide, resulting in the most thermally effective heatsink we have ever produced.</p>\n<h3>Standard… or smart</h3>\n<p>Roto's evolution doesn't stop at the base performance characteristics you're used to. Upgrade to the sensored bundle to add filament monitoring, an action button, fan speed monitoring and heatsink temperature monitoring to your arsenal. With all these improvements, you can implement peace of mind within your workflow with remote monitoring and quick, simple maintenance for the most hands-off 3D printing experience ever.</p>\n<p>Want more juicy details? Visit our <a href=\"https://e3d-online.com/blogs/news/introducing-roto\" title=\"Roto blog\">blog</a> for a further deep dive into what makes Revo Roto the most power dense extruder on the market.</p>\n<h3>Pair with your perfect Hotside</h3>\n<p><span data-contrast=\"auto\">Pair your Roto Extruder with one of our carefully curated Hotside packs to ensure your printing needs are met, straight out of the box. All Hotside packs come with your heating and sensing elements plus a variety of nozzles for you to start quick swapping with. Select from the following options:</span><span data-contrast=\"auto\"> </span><span data-ccp-props='{\"201341983\":0,\"335559739\":0,\"335559740\":240}'> </span></p>\n<p><span data-contrast=\"auto\"><a rel=\"noopener\" title=\"Starter Packs\" href=\"https://e3d-online.com/products/revo-starter-packs\" target=\"_blank\"><strong>Starter</strong></a> - Ideal for users printing at standard speeds with PLA, PETG and ASA</span><span data-contrast=\"auto\"> </span><span data-ccp-props='{\"201341983\":0,\"335559739\":0,\"335559740\":240}'> </span></p>\n<p><span data-contrast=\"auto\"><a rel=\"noopener\" title=\"High Flow Hotside Kits\" href=\"https://e3d-online.com/products/revo-high-flow-packs\" target=\"_blank\"><strong>High Flow</strong></a> - Perfect if you're looking to push your Prusa printer's print speed capabilities to the limit</span><span data-contrast=\"auto\"> </span><span data-ccp-props='{\"201341983\":0,\"335559739\":0,\"335559740\":240}'> </span></p>\n<p><span data-contrast=\"auto\"><a rel=\"noopener\" title=\"High Flow Hotside Kits\" href=\"https://e3d-online.com/products/revo-high-flow-packs\" target=\"_blank\"><strong>High Flow X</strong></a> - All the benefits of the High Flow pack with the bonus of abrasive resistance for printing with fibre filled materials</span><span data-contrast=\"auto\"> </span><span data-ccp-props='{\"201341983\":0,\"335559739\":0,\"335559740\":240}'></span><br></p>\n<p><br></p>\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reseller</a>.</p>",
+ "vendor": "E3D",
+ "product_type": "Extruder",
+ "created_at": "2023-11-22T11:28:38+00:00",
+ "handle": "roto-extruder",
+ "updated_at": "2026-12-24T19:20:46+00:00",
+ "published_at": "2023-12-01T13:42:53+00:00",
+ "template_suffix": "product",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41550088372283,
+   "product_id": 7215667052603,
+   "title": "Sensored",
+   "price": "162.75",
+   "sku": "REVO-ROTO-COLDSIDE-SENSOR-AS",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Sensored",
+   "option2": null,
+   "option3": null,
+   "created_at": "2023-11-22T11:28:39+00:00",
+   "updated_at": "2026-12-24T19:20:46+00:00",
+   "taxable": true,
+   "barcode": "5061011015136",
+   "grams": 285,
+   "image_id": 32036449157179,
+   "weight": 285.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41550088339515,
+   "product_id": 7215667052603,
+   "title": "Standard",
+   "price": "120.75",
+   "sku": "REVO-ROTO-COLDSIDE-AS",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Standard",
+   "option2": null,
+   "option3": null,
+   "created_at": "2023-11-22T11:28:39+00:00",
+   "updated_at": "2026-12-24T19:20:46+00:00",
+   "taxable": true,
+   "barcode": "5061011015129",
+   "grams": 280,
+   "image_id": 32036449189947,
+   "weight": 280.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41550088306747,
+   "product_id": 7215667052603,
+   "title": "Bowden",
+   "price": "120.75",
+   "sku": "REVO-ROTO-COLDSIDE-BOW-AS",
+   "position": 3,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Bowden",
+   "option2": null,
+   "option3": null,
+   "created_at": "2023-11-22T11:28:38+00:00",
+   "updated_at": "2026-12-24T19:20:46+00:00",
+   "taxable": true,
+   "barcode": "5061011018946",
+   "grams": 200,
+   "image_id": 32036449222715,
+   "weight": 200.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9252684824635,
+   "product_id": 7215667052603,
+   "name": "Kit type",
+   "position": 1,
+   "values": [
+    "Sensored",
+    "Standard",
+    "Bowden"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 32036448960571,
+   "product_id": 7215667052603,
+   "position": 1,
+   "created_at": "2024-03-22T13:59:49+00:00",
+   "updated_at": "2024-03-22T14:00:13+00:00",
+   "alt": "Image of Roto Extruder",
+   "width": 1024,
+   "height": 1024,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/rotoforborochure.522.png?v=1711116013",
+   "variant_ids": []
+  },
+  {
+   "id": 31687397539899,
+   "product_id": 7215667052603,
+   "position": 2,
+   "created_at": "2023-11-23T08:55:33+00:00",
+   "updated_at": "2024-03-22T14:00:13+00:00",
+   "alt": "Image of Roto Extruder",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RotoSensored.jpg?v=1711116013",
+   "variant_ids": []
+  },
+  {
+   "id": 31687397408827,
+   "product_id": 7215667052603,
+   "position": 3,
+   "created_at": "2023-11-23T08:55:33+00:00",
+   "updated_at": "2024-03-22T14:00:13+00:00",
+   "alt": "Image of Roto Extruder",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RotoBowden.jpg?v=1711116013",
+   "variant_ids": []
+  },
+  {
+   "id": 31687397474363,
+   "product_id": 7215667052603,
+   "position": 4,
+   "created_at": "2023-11-23T08:55:34+00:00",
+   "updated_at": "2024-03-22T14:00:13+00:00",
+   "alt": "Image of Roto Extruder",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RotoStandard.jpg?v=1711116013",
+   "variant_ids": []
+  },
+  {
+   "id": 32036449189947,
+   "product_id": 7215667052603,
+   "position": 5,
+   "created_at": "2024-03-22T14:00:53+00:00",
+   "updated_at": "2024-03-22T14:00:55+00:00",
+   "alt": "Image of Roto Extruder",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/REVO-ROTO-COLDSIDE-AS.png?v=1711116055",
+   "variant_ids": [
+    41550088339515
+   ]
+  },
+  {
+   "id": 32036449222715,
+   "product_id": 7215667052603,
+   "position": 6,
+   "created_at": "2024-03-22T14:00:53+00:00",
+   "updated_at": "2024-03-22T14:00:56+00:00",
+   "alt": "Image of Roto Extruder",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/REVO-ROTO-COLDSIDE-BOW-AS.png?v=1711116056",
+   "variant_ids": [
+    41550088306747
+   ]
+  },
+  {
+   "id": 32036449157179,
+   "product_id": 7215667052603,
+   "position": 7,
+   "created_at": "2024-03-22T14:00:53+00:00",
+   "updated_at": "2024-03-22T14:00:55+00:00",
+   "alt": "Image of Roto Extruder",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/REVO-ROTO-COLDSIDE-SENSOR-AS.png?v=1711116055",
+   "variant_ids": [
+    41550088372283
+   ]
+  }
+ ],
+ "image": {
+  "id": 32036448960571,
+  "product_id": 7215667052603,
+  "position": 1,
+  "created_at": "2024-03-22T13:59:49+00:00",
+  "updated_at": "2024-03-22T14:00:13+00:00",
+  "alt": "Image of Roto Extruder",
+  "width": 1024,
+  "height": 1024,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/rotoforborochure.522.png?v=1711116013",
+  "variant_ids": []
+ }
+}

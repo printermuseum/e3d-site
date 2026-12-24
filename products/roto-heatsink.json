@@ -1,0 +1,96 @@
+{
+ "id": 7215220949051,
+ "title": "Roto Heatsink",
+ "body_html": "<p data-mce-fragment=\"1\">A spare 3D metal SLM printed heatsink for the Roto extruder. This kit also includes the dowel pin. Collet and collet clips are sold separately <a href=\"https://e3d-online.com/products/collet-clips-pack-of-2?_pos=1&amp;_sid=1f95b8781&amp;_ss=r\" target=\"_blank\" title=\"Collet clips\" rel=\"noopener noreferrer\">here</a>.</p>",
+ "vendor": "E3D",
+ "product_type": "Heatsink",
+ "created_at": "2023-11-20T11:46:07+00:00",
+ "handle": "roto-heatsink",
+ "updated_at": "2026-12-24T19:18:08+00:00",
+ "published_at": "2024-01-15T10:00:11+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41547762827323,
+   "product_id": 7215220949051,
+   "title": "Default Title",
+   "price": "44.10",
+   "sku": "ROTO-SINK-AS",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2023-11-20T11:46:07+00:00",
+   "updated_at": "2026-12-24T19:18:08+00:00",
+   "taxable": true,
+   "barcode": "5061011010025",
+   "grams": 21,
+   "image_id": null,
+   "weight": 21.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9252023992379,
+   "product_id": 7215220949051,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 31685681020987,
+   "product_id": 7215220949051,
+   "position": 1,
+   "created_at": "2023-11-22T11:39:40+00:00",
+   "updated_at": "2023-11-22T11:39:41+00:00",
+   "alt": "Image of Roto Heatsink",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/3_8cf84db9-8518-413b-8671-5bab0867d70f.png?v=1700653181",
+   "variant_ids": []
+  },
+  {
+   "id": 31685681053755,
+   "product_id": 7215220949051,
+   "position": 2,
+   "created_at": "2023-11-22T11:39:44+00:00",
+   "updated_at": "2023-11-22T11:39:45+00:00",
+   "alt": "Image of Roto Heatsink",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/4_4f0ed673-f37f-4bc3-99c8-2ebad864f497.png?v=1700653185",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 31685681020987,
+  "product_id": 7215220949051,
+  "position": 1,
+  "created_at": "2023-11-22T11:39:40+00:00",
+  "updated_at": "2023-11-22T11:39:41+00:00",
+  "alt": "Image of Roto Heatsink",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/3_8cf84db9-8518-413b-8671-5bab0867d70f.png?v=1700653181",
+  "variant_ids": []
+ }
+}

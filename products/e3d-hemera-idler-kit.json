@@ -1,0 +1,84 @@
+{
+ "id": 4343319134267,
+ "title": "E3D Hemera Idler Kit",
+ "body_html": "<p><span style=\"font-weight: 400;\">A replacement E3D Hemera Idler kit. This includes:</span></p>\n<ul>\n<li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Idler main body</span></li>\n<li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Thumbscrew</span></li>\n<li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Idler dowel pin</span></li>\n<li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Spring </span></li>\n<li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">M3 square nut</span></li>\n<li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Sliding block</span></li>\n<li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Spring block.</span></li>\n</ul>\n<ul></ul>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2019-12-09T15:55:42+00:00",
+ "handle": "e3d-hemera-idler-kit",
+ "updated_at": "2026-12-24T18:54:50+00:00",
+ "published_at": "2023-01-24T14:07:51+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 31134326358075,
+   "product_id": 4343319134267,
+   "title": "HEMERA-175-IDLER-KIT",
+   "price": "4.05",
+   "sku": "HEMERA-175-IDLER-KIT",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "HEMERA-175-IDLER-KIT",
+   "option2": null,
+   "option3": null,
+   "created_at": "2019-12-09T15:55:42+00:00",
+   "updated_at": "2026-12-24T18:54:50+00:00",
+   "taxable": true,
+   "barcode": "8000021595",
+   "grams": 14,
+   "image_id": null,
+   "weight": 14.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 5644555059259,
+   "product_id": 4343319134267,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "HEMERA-175-IDLER-KIT"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 15542673440827,
+   "product_id": 4343319134267,
+   "position": 1,
+   "created_at": "2020-04-09T11:42:33+01:00",
+   "updated_at": "2020-04-09T11:42:33+01:00",
+   "alt": "Image of Hemera Idler Kit",
+   "width": 1384,
+   "height": 1183,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/IdlerKit.jpg?v=1586428953",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 15542673440827,
+  "product_id": 4343319134267,
+  "position": 1,
+  "created_at": "2020-04-09T11:42:33+01:00",
+  "updated_at": "2020-04-09T11:42:33+01:00",
+  "alt": "Image of Hemera Idler Kit",
+  "width": 1384,
+  "height": 1183,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/IdlerKit.jpg?v=1586428953",
+  "variant_ids": []
+ }
+}

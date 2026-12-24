@@ -1,0 +1,84 @@
+{
+ "id": 6719627165755,
+ "title": "Revo™ Spring Triple Pack",
+ "body_html": "<p>Lost the spring for your <a href=\"http://www.e3d-online.com/products/revo-heatercore\" title=\"Revo HeaterCore\" target=\"_blank\">Revo HeaterCore</a>? Don’t worry, we sell spares!</p>\n<p> </p>\n<p>- Keeps the HeaterCore into good thermal contact with a <a href=\"http://www.e3d-online.com/products/revo-nozzles\" title=\"Revo Nozzle\" target=\"_blank\">Revo Nozzle</a></p>\n<p><span>- Effective in attaching Revo HeaterCore to heatsink  </span></p>\n<p><span>- Compatible with: Revo Micro, Revo Six, Revo Voron, Revo CR , Revo Roto and Revo Hemera</span></p>\n<p><br></p>\n<p><span data-contrast=\"auto\" data-mce-fragment=\"1\">Learn more about the RapidChange Revo ecosystem in <a title=\"Introducing RapidChange Revo\" href=\"https://e3d-online.com/blogs/news/rapidchangerevo\" target=\"_blank\">our blog</a>.</span><span data-ccp-props='{\"201341983\":0,\"335559739\":160,\"335559740\":259}' data-mce-fragment=\"1\"> </span></p>\n<p> </p>\n<p><span>Please note this item is not compatible with V6 ecosystem heatsinks, but it is compatible with Revo Six!</span></p>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2021-12-08T13:55:44+00:00",
+ "handle": "revo-spring-triple-pack",
+ "updated_at": "2026-12-24T19:07:12+00:00",
+ "published_at": "2023-01-24T14:05:25+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 39842703573051,
+   "product_id": 6719627165755,
+   "title": "Default Title",
+   "price": "2.00",
+   "sku": "RC-SPRING-3PACK",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2021-12-08T13:55:44+00:00",
+   "updated_at": "2026-12-24T19:07:12+00:00",
+   "taxable": true,
+   "barcode": "8000029552",
+   "grams": 1,
+   "image_id": null,
+   "weight": 1.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 8632103895099,
+   "product_id": 6719627165755,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 28944727474235,
+   "product_id": 6719627165755,
+   "position": 1,
+   "created_at": "2021-12-08T15:08:35+00:00",
+   "updated_at": "2026-04-29T13:52:41+01:00",
+   "alt": "Image of Revo Spring Triple Pack",
+   "width": 534,
+   "height": 534,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/springtriplepack.jpg?v=1777467161",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 28944727474235,
+  "product_id": 6719627165755,
+  "position": 1,
+  "created_at": "2021-12-08T15:08:35+00:00",
+  "updated_at": "2026-04-29T13:52:41+01:00",
+  "alt": "Image of Revo Spring Triple Pack",
+  "width": 534,
+  "height": 534,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/springtriplepack.jpg?v=1777467161",
+  "variant_ids": []
+ }
+}

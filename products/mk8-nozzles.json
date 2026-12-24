@@ -1,0 +1,246 @@
+{
+ "id": 6907872673851,
+ "title": "E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers",
+ "body_html": "<p style=\"margin: 0cm; vertical-align: baseline;\" class=\"paragraph\"><span>E3D's brass MK8 nozzles have optimal thermal properties for everyday printing, providing smooth layers for standard non-abrasive applications. Use our small nozzle orifices to achieve fine details or larger nozzle orifice sizes for more substantial, stronger prints. E3D’s MK8 Nozzles use the same tried and tested internal geometry as our V6 and Revo range of Nozzles. Helping you to avoid high back pressure issues.</span><span> </span><br></p>\n<p style=\"margin: 0cm; vertical-align: baseline;\" class=\"paragraph\"> </p>\n<p><strong>Compatibility</strong><br>A full list of compatible printers can be found <a rel=\"noopener\" title=\"MK8 Compatibility\" href=\"https://e3d-online.zendesk.com/hc/en-us/articles/6001996167197-MK8-Nozzle-compatibility-list\" target=\"_blank\">here</a><br><br></p>\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reseller</a>.<span class=\"eop\"><span style=\"font-size: 11.0pt; font-family: 'Calibri',sans-serif;\"></span></span><span class=\"eop\"><span style=\"font-size: 11.0pt; font-family: 'Calibri',sans-serif;\"></span></span></p>",
+ "vendor": "E3D",
+ "product_type": "Nozzle",
+ "created_at": "2022-07-08T13:12:48+01:00",
+ "handle": "mk8-nozzles",
+ "updated_at": "2026-12-24T19:09:59+00:00",
+ "published_at": "2025-11-03T09:36:22+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "MK8, T4",
+ "variants": [
+  {
+   "id": 40923981742139,
+   "product_id": 6907872673851,
+   "title": "Brass / 1.75mm / 0.25mm",
+   "price": "12.50",
+   "sku": "MK8-NOZZLE-0250",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Brass",
+   "option2": "1.75mm",
+   "option3": "0.25mm",
+   "created_at": "2022-11-02T16:22:25+00:00",
+   "updated_at": "2026-12-24T19:09:59+00:00",
+   "taxable": true,
+   "barcode": "800000030331",
+   "grams": 2,
+   "image_id": null,
+   "weight": 2.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 40924047999035,
+   "product_id": 6907872673851,
+   "title": "Brass / 1.75mm / 0.40mm",
+   "price": "9.40",
+   "sku": "MK8-NOZZLE-0400",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Brass",
+   "option2": "1.75mm",
+   "option3": "0.40mm",
+   "created_at": "2022-11-02T16:51:05+00:00",
+   "updated_at": "2026-12-24T19:09:59+00:00",
+   "taxable": true,
+   "barcode": "0800000030324",
+   "grams": 2,
+   "image_id": null,
+   "weight": 2.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 40923103625275,
+   "product_id": 6907872673851,
+   "title": "Brass / 1.75mm / 0.60mm",
+   "price": "12.50",
+   "sku": "MK8-NOZZLE-0600",
+   "position": 3,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Brass",
+   "option2": "1.75mm",
+   "option3": "0.60mm",
+   "created_at": "2022-11-02T11:05:29+00:00",
+   "updated_at": "2026-12-24T19:09:59+00:00",
+   "taxable": true,
+   "barcode": "800000030348",
+   "grams": 2,
+   "image_id": null,
+   "weight": 2.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 40923103658043,
+   "product_id": 6907872673851,
+   "title": "Brass / 1.75mm / 0.80mm",
+   "price": "12.50",
+   "sku": "MK8-NOZZLE-0800",
+   "position": 4,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Brass",
+   "option2": "1.75mm",
+   "option3": "0.80mm",
+   "created_at": "2022-11-02T11:05:29+00:00",
+   "updated_at": "2026-12-24T19:09:59+00:00",
+   "taxable": true,
+   "barcode": "800000030355",
+   "grams": 2,
+   "image_id": null,
+   "weight": 2.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 8864605110331,
+   "product_id": 6907872673851,
+   "name": "Material",
+   "position": 1,
+   "values": [
+    "Brass"
+   ]
+  },
+  {
+   "id": 9022075306043,
+   "product_id": 6907872673851,
+   "name": "Size",
+   "position": 2,
+   "values": [
+    "1.75mm"
+   ]
+  },
+  {
+   "id": 9022075338811,
+   "product_id": 6907872673851,
+   "name": "Nozzle Diameter",
+   "position": 3,
+   "values": [
+    "0.25mm",
+    "0.40mm",
+    "0.60mm",
+    "0.80mm"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 30253660045371,
+   "product_id": 6907872673851,
+   "position": 1,
+   "created_at": "2022-08-18T13:06:09+01:00",
+   "updated_at": "2023-05-24T16:34:23+01:00",
+   "alt": "Image of MK8 Nozzles",
+   "width": 3395,
+   "height": 3395,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MK81.png?v=1684942463",
+   "variant_ids": []
+  },
+  {
+   "id": 30253657751611,
+   "product_id": 6907872673851,
+   "position": 2,
+   "created_at": "2022-08-18T13:04:57+01:00",
+   "updated_at": "2023-05-24T16:34:39+01:00",
+   "alt": "Image of MK8 Nozzles",
+   "width": 3395,
+   "height": 3395,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MK8.6.png?v=1684942479",
+   "variant_ids": []
+  },
+  {
+   "id": 30253658046523,
+   "product_id": 6907872673851,
+   "position": 3,
+   "created_at": "2022-08-18T13:05:11+01:00",
+   "updated_at": "2023-05-24T16:34:52+01:00",
+   "alt": "Image of MK8 Nozzles",
+   "width": 3395,
+   "height": 3395,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MK8.8.png?v=1684942492",
+   "variant_ids": []
+  },
+  {
+   "id": 30253658177595,
+   "product_id": 6907872673851,
+   "position": 4,
+   "created_at": "2022-08-18T13:05:15+01:00",
+   "updated_at": "2023-05-24T16:35:23+01:00",
+   "alt": "Image of MK8 Nozzles",
+   "width": 3395,
+   "height": 3395,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MK8.25.png?v=1684942523",
+   "variant_ids": []
+  },
+  {
+   "id": 30253657686075,
+   "product_id": 6907872673851,
+   "position": 5,
+   "created_at": "2022-08-18T13:04:53+01:00",
+   "updated_at": "2023-05-24T16:35:33+01:00",
+   "alt": "Image of MK8 Nozzles",
+   "width": 3344,
+   "height": 3344,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MK8.4.png?v=1684942533",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 30253660045371,
+  "product_id": 6907872673851,
+  "position": 1,
+  "created_at": "2022-08-18T13:06:09+01:00",
+  "updated_at": "2023-05-24T16:34:23+01:00",
+  "alt": "Image of MK8 Nozzles",
+  "width": 3395,
+  "height": 3395,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MK81.png?v=1684942463",
+  "variant_ids": []
+ }
+}

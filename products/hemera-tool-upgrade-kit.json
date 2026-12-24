@@ -1,0 +1,84 @@
+{
+ "id": 4619023515707,
+ "title": "Hemera Tool Upgrade Kit",
+ "body_html": "<p><span style=\"font-weight: 400;\">Use this kit to turn an existing Revo Hemera XS unit into a Direct Hemera Tool for the E3D ToolChanger.</span></p>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2020-03-06T11:44:57+00:00",
+ "handle": "hemera-tool-upgrade-kit",
+ "updated_at": "2026-12-24T19:01:57+00:00",
+ "published_at": "2023-01-24T14:06:33+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 32570077020219,
+   "product_id": 4619023515707,
+   "title": "TC-TOOL-HEMERA-KIT",
+   "price": "89.40",
+   "sku": "TC-TOOL-HEMERA-KIT",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "TC-TOOL-HEMERA-KIT",
+   "option2": null,
+   "option3": null,
+   "created_at": "2020-03-06T11:44:57+00:00",
+   "updated_at": "2026-12-24T19:01:57+00:00",
+   "taxable": true,
+   "barcode": "8000024214",
+   "grams": 90,
+   "image_id": null,
+   "weight": 90.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 5981599105083,
+   "product_id": 4619023515707,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "TC-TOOL-HEMERA-KIT"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 31074242199611,
+   "product_id": 4619023515707,
+   "position": 1,
+   "created_at": "2023-03-29T16:18:40+01:00",
+   "updated_at": "2023-03-29T16:18:41+01:00",
+   "alt": "Image of Heatsink with Coupling",
+   "width": 4080,
+   "height": 3072,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MicrosoftTeams-image_335.png?v=1680103121",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 31074242199611,
+  "product_id": 4619023515707,
+  "position": 1,
+  "created_at": "2023-03-29T16:18:40+01:00",
+  "updated_at": "2023-03-29T16:18:41+01:00",
+  "alt": "Image of Heatsink with Coupling",
+  "width": 4080,
+  "height": 3072,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/MicrosoftTeams-image_335.png?v=1680103121",
+  "variant_ids": []
+ }
+}

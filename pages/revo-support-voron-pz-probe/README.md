@@ -451,7 +451,7 @@ We recommend the following resolutions:
 * Increase sensitivity by decreasing threshold. Refer to "Preset Settings" under "User Guide" tab for more details about the "threshold" parameter.
 * Check extension wire continuity.
 
-Make sure there is no plastic on the nozzle tip, as this can interfere with probing. For reliable probing, [clean the nozzle](https://e3d-online.com/pages/revo-nozzle-datasheet) before printing and set the nozzle temperature to 50°C below the print temperature.
+Make sure there is no plastic on the nozzle tip, as this can interfere with probing. For reliable probing, [clean the nozzle](../revo-nozzle-datasheet/index.html) before printing and set the nozzle temperature to 50°C below the print temperature.
 
 ## Compliance
 

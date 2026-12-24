@@ -1,0 +1,225 @@
+{
+ "id": 7215240511547,
+ "title": "Revo® High-Temperature Nozzles",
+ "body_html": "<p><span data-contrast=\"auto\"><span class=\"TextRun SCXW211461292 BCX0\" lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW211461292 BCX0\">Revo® HT nozzles are made from a copper nozzle and copper </span><span class=\"NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW211461292 BCX0\">spreader to</span><span class=\"NormalTextRun SCXW211461292 BCX0\"> </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW211461292 BCX0\">optimise</span><span class=\"NormalTextRun SCXW211461292 BCX0\"> the transmission of heat.</span><span class=\"NormalTextRun SCXW211461292 BCX0\"> The nozzle is then coated with Chromium Nitride for </span><span class=\"NormalTextRun SCXW211461292 BCX0\">additional</span><span class=\"NormalTextRun SCXW211461292 BCX0\"> corrosion prevention and non-stick properties for printing up to 500°C. </span></span><span data-ccp-props='{\"134233117\":false,\"134233118\":false,\"201341983\":0,\"335559738\":0,\"335559739\":240,\"335559740\":259}' class=\"EOP SCXW211461292 BCX0\"> </span></span></p>\n<h3><span data-contrast=\"auto\">Frustration-free</span></h3>\n<p><span data-contrast=\"auto\">Each Revo Nozzle is a preassembled nozzle and HeatBreak in one unit, so there’s no hazardous hot tightening and no chance of incorrect assembly. Say goodbye to frustrating HotEnd leaks and enjoy reliable 3D printing! </span><span data-contrast=\"auto\"> </span><span data-ccp-props='{\"201341983\":0,\"335559739\":160,\"335559740\":259}'> </span></p>\n<h3><span data-contrast=\"auto\">Rapid identification</span></h3>\n<p><span data-contrast=\"auto\">HT nozzles are grey in colour and have their sizes engraved into them with easy-to-read numbers.</span><span data-ccp-props='{\"201341983\":0,\"335559739\":160,\"335559740\":259}'> </span></p>\n<p><b><span data-contrast=\"auto\">Please note: </span></b><span data-ccp-props='{\"201341983\":0,\"335559739\":160,\"335559740\":259}'> </span></p>\n<blockquote>\n<p><span data-contrast=\"auto\" style=\"font-size: 0.875rem;\">Whilst HT nozzles can be used with 40W &amp; 60W </span><a href=\"https://e3d-online.com/products/revo-heatercore\" style=\"font-size: 0.875rem;\"><span data-contrast=\"none\">HeaterCores</span></a><span data-contrast=\"auto\" style=\"font-size: 0.875rem;\">, they will be temperature limited to 300°C. To print up to 500°C, we advise that you upgrade to one of our <a href=\"https://e3d-online.com/products/revo-high-temperature-hotside\" title=\"HT Hotside Kits\" target=\"_blank\">Revo High Temperature Hotside kits</a>.</span><span data-ccp-props='{\"201341983\":0,\"335559739\":160,\"335559740\":259}' style=\"font-size: 0.875rem;\"> </span></p>\n</blockquote>\n<p> </p>\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reseller</a>.</p>\n<ul></ul>",
+ "vendor": "E3D",
+ "product_type": "Nozzle",
+ "created_at": "2023-11-20T14:17:00+00:00",
+ "handle": "revo-high-temperature-nozzle",
+ "updated_at": "2026-12-24T19:20:10+00:00",
+ "published_at": "2023-11-28T13:58:54+00:00",
+ "template_suffix": "dr-flag",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41547812274235,
+   "product_id": 7215240511547,
+   "title": "Single Nozzle / 0.4mm",
+   "price": "41.50",
+   "sku": "RC-NOZZLE-HT-AS-0400-SPK",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Single Nozzle",
+   "option2": "0.4mm",
+   "option3": null,
+   "created_at": "2023-11-20T14:17:00+00:00",
+   "updated_at": "2026-12-24T19:20:10+00:00",
+   "taxable": true,
+   "barcode": "5061011011923",
+   "grams": 8,
+   "image_id": 31991604674619,
+   "weight": 8.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41547812339771,
+   "product_id": 7215240511547,
+   "title": "Single Nozzle / 0.6mm",
+   "price": "41.50",
+   "sku": "RC-NOZZLE-HT-AS-0600-SPK",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Single Nozzle",
+   "option2": "0.6mm",
+   "option3": null,
+   "created_at": "2023-11-20T14:17:00+00:00",
+   "updated_at": "2026-12-24T19:20:10+00:00",
+   "taxable": true,
+   "barcode": "5061011011930",
+   "grams": 8,
+   "image_id": 31991604772923,
+   "weight": 8.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41547812307003,
+   "product_id": 7215240511547,
+   "title": "Single Nozzle / 0.8mm",
+   "price": "41.50",
+   "sku": "RC-NOZZLE-HT-AS-0800-SPK",
+   "position": 3,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Single Nozzle",
+   "option2": "0.8mm",
+   "option3": null,
+   "created_at": "2023-11-20T14:17:00+00:00",
+   "updated_at": "2026-12-24T19:20:10+00:00",
+   "taxable": true,
+   "barcode": "5061011011947",
+   "grams": 80,
+   "image_id": 31991604805691,
+   "weight": 80.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9252052631611,
+   "product_id": 7215240511547,
+   "name": "Pack Size",
+   "position": 1,
+   "values": [
+    "Single Nozzle"
+   ]
+  },
+  {
+   "id": 9252052664379,
+   "product_id": 7215240511547,
+   "name": "Nozzle Diameter",
+   "position": 2,
+   "values": [
+    "0.4mm",
+    "0.6mm",
+    "0.8mm"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 31991604805691,
+   "product_id": 7215240511547,
+   "position": 1,
+   "created_at": "2024-03-11T15:45:31+00:00",
+   "updated_at": "2024-03-11T15:45:58+00:00",
+   "alt": "Image of Revo High-Temperature Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0800_HT.80_1ebd872f-e9b2-4cd5-8587-111eb4109e02.png?v=1710171958",
+   "variant_ids": [
+    41547812307003
+   ]
+  },
+  {
+   "id": 31991604772923,
+   "product_id": 7215240511547,
+   "position": 2,
+   "created_at": "2024-03-11T15:45:31+00:00",
+   "updated_at": "2024-03-11T15:45:58+00:00",
+   "alt": "Image of Revo High-Temperature Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0600_HT.79_4dd2b739-857a-47ee-a653-a8cc44cce09a.png?v=1710171958",
+   "variant_ids": [
+    41547812339771
+   ]
+  },
+  {
+   "id": 31991604674619,
+   "product_id": 7215240511547,
+   "position": 3,
+   "created_at": "2024-03-11T15:45:31+00:00",
+   "updated_at": "2024-03-11T15:45:58+00:00",
+   "alt": "Image of Revo High-Temperature Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0400_HT.78_27bfba01-9092-4457-9636-c947bb55d9e9.png?v=1710171958",
+   "variant_ids": [
+    41547812274235
+   ]
+  },
+  {
+   "id": 31680375914555,
+   "product_id": 7215240511547,
+   "position": 4,
+   "created_at": "2023-11-20T14:38:40+00:00",
+   "updated_at": "2024-03-11T15:45:58+00:00",
+   "alt": "Image of Revo High-Temperature Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0.4HT.png?v=1710171958",
+   "variant_ids": []
+  },
+  {
+   "id": 31680376275003,
+   "product_id": 7215240511547,
+   "position": 5,
+   "created_at": "2023-11-20T14:38:53+00:00",
+   "updated_at": "2024-03-11T15:45:58+00:00",
+   "alt": "Image of Revo High-Temperature Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0.8HT.png?v=1710171958",
+   "variant_ids": []
+  },
+  {
+   "id": 31680376700987,
+   "product_id": 7215240511547,
+   "position": 6,
+   "created_at": "2023-11-20T14:39:05+00:00",
+   "updated_at": "2024-03-11T15:45:58+00:00",
+   "alt": "Image of Revo High-Temperature Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0.6HT.png?v=1710171958",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 31991604805691,
+  "product_id": 7215240511547,
+  "position": 1,
+  "created_at": "2024-03-11T15:45:31+00:00",
+  "updated_at": "2024-03-11T15:45:58+00:00",
+  "alt": "Image of Revo High-Temperature Nozzles",
+  "width": 1000,
+  "height": 1000,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0800_HT.80_1ebd872f-e9b2-4cd5-8587-111eb4109e02.png?v=1710171958",
+  "variant_ids": [
+   41547812307003
+  ]
+ }
+}

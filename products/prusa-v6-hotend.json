@@ -1,0 +1,161 @@
+{
+ "id": 5024958808123,
+ "title": "Prusa V6 24V HotEnd For Prusa MK3",
+ "body_html": "<p><b>Prusa drop-in replacement </b></p>\n<p><span style=\"font-weight: 400;\">It features a Prusa-specific heatbreak with custom internal geometry, providing more reliability with retractions when using the MMU.</span></p>\n<p><span style=\"font-weight: 400;\">Ships with a Prusa specific thermistor with a pre-prepared extension cable for a drop-in replacement experience.</span></p>\n<p><b>Please note:</b></p>\n<p>This Hot End does not come with the specific PTFE used by Prusa; please retain the PTFE from your existing Hot End. or follow the Prusa guides to correctly prepare your PTFE tube.</p>\n<p> </p>\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reselle</a>r.</p>\n<p> </p>",
+ "vendor": "E3D",
+ "product_type": "hot end",
+ "created_at": "2020-09-03T15:11:53+01:00",
+ "handle": "prusa-v6-hotend",
+ "updated_at": "2026-12-24T19:03:36+00:00",
+ "published_at": "2025-06-06T09:07:17+01:00",
+ "template_suffix": "product",
+ "published_scope": "global",
+ "tags": "1.75mm, 12V, 24V, Air-cooled, Direct, HotEnd, Prusa",
+ "variants": [
+  {
+   "id": 41266339250235,
+   "product_id": 5024958808123,
+   "title": "Assembled / 24V",
+   "price": "63.05",
+   "sku": "PRUSA-V6-175-24V-AS",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Assembled",
+   "option2": "24V",
+   "option3": null,
+   "created_at": "2023-06-06T10:13:31+01:00",
+   "updated_at": "2026-12-24T19:03:36+00:00",
+   "taxable": true,
+   "barcode": "8000020535",
+   "grams": 110,
+   "image_id": null,
+   "weight": 110.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41266338496571,
+   "product_id": 5024958808123,
+   "title": "Kit / 24V",
+   "price": "52.15",
+   "sku": "PRUSA-V6-175-24V",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Kit",
+   "option2": "24V",
+   "option3": null,
+   "created_at": "2023-06-06T10:11:04+01:00",
+   "updated_at": "2026-12-24T19:03:36+00:00",
+   "taxable": true,
+   "barcode": "8000020573",
+   "grams": 70,
+   "image_id": null,
+   "weight": 70.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 6467074555963,
+   "product_id": 5024958808123,
+   "name": "Kit Type",
+   "position": 1,
+   "values": [
+    "Assembled",
+    "Kit"
+   ]
+  },
+  {
+   "id": 9160254947387,
+   "product_id": 5024958808123,
+   "name": "Voltage",
+   "position": 2,
+   "values": [
+    "24V"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 16842848043067,
+   "product_id": 5024958808123,
+   "position": 1,
+   "created_at": "2020-09-03T15:18:39+01:00",
+   "updated_at": "2020-09-03T15:18:39+01:00",
+   "alt": "Image of Prusa V6 24V HotEnd For Prusa MK3",
+   "width": 3074,
+   "height": 2304,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/prusa-hotend-Hero-noptfe-noflush_22fe7719-b0bf-432c-a23f-ab3033412287.jpg?v=1599142719",
+   "variant_ids": []
+  },
+  {
+   "id": 16842848108603,
+   "product_id": 5024958808123,
+   "position": 2,
+   "created_at": "2020-09-03T15:18:42+01:00",
+   "updated_at": "2023-06-06T10:19:23+01:00",
+   "alt": "Image of Prusa V6 24V HotEnd For Prusa MK3",
+   "width": 560,
+   "height": 560,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/prusa-hotend-Context_b75d3ba3-28c5-4aee-9a03-5b6c44296855.jpg?v=1686043163",
+   "variant_ids": []
+  },
+  {
+   "id": 16842848174139,
+   "product_id": 5024958808123,
+   "position": 3,
+   "created_at": "2020-09-03T15:18:52+01:00",
+   "updated_at": "2020-09-03T15:18:52+01:00",
+   "alt": "Image of Prusa V6 24V HotEnd For Prusa MK3",
+   "width": 748,
+   "height": 560,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/prusa-hotend-Context2_62f86bd4-2e78-40df-ad7f-62217296c30d.jpg?v=1599142732",
+   "variant_ids": []
+  },
+  {
+   "id": 16842848239675,
+   "product_id": 5024958808123,
+   "position": 4,
+   "created_at": "2020-09-03T15:18:57+01:00",
+   "updated_at": "2020-09-03T15:18:57+01:00",
+   "alt": "Image of Prusa V6 24V HotEnd For Prusa MK3",
+   "width": 4800,
+   "height": 3596,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/prusa-hotend-Detail_87d5a792-7e2b-4e4b-bdb3-de1e8284dddd.jpg?v=1599142737",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 16842848043067,
+  "product_id": 5024958808123,
+  "position": 1,
+  "created_at": "2020-09-03T15:18:39+01:00",
+  "updated_at": "2020-09-03T15:18:39+01:00",
+  "alt": "Image of Prusa V6 24V HotEnd For Prusa MK3",
+  "width": 3074,
+  "height": 2304,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/prusa-hotend-Hero-noptfe-noflush_22fe7719-b0bf-432c-a23f-ab3033412287.jpg?v=1599142719",
+  "variant_ids": []
+ }
+}

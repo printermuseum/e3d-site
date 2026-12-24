@@ -1,0 +1,84 @@
+{
+ "id": 4343326277691,
+ "title": "ColorFabb Carbon Fibre XT-CF20 1.75mm Filament",
+ "body_html": "<p>Based on colorFabb_XT,<span> </span><strong>XT-CF20</strong><span> </span>is a carbon fiber composite material. Loaded with no less than 20% specially sourced carbon fibers we have developed a very stiff and tough 3D printing filament made for functional parts. It is truly a professional printers go-to material, especially for users looking for high melt strength, high melt viscosity and good dimensional accuracy and stability.</p>\n<p style=\"margin: 0px 0px 1em; padding: 0px; font-family: Arial, Helvetica, sans-serif; line-height: 18px;\"><strong style=\"margin: 0px; padding: 0px;\">APPLICATIONS :</strong></p>\n<p style=\"margin: 0px 0px 1em; padding: 0px; font-family: Arial, Helvetica, sans-serif; line-height: 18px;\">Just think of all the great applications for a variety industries, that now will have a material that performs according to expectations. Functionality, stiffness, dimensional stability, heat resistant, what more can you ask? Applications in the RC Industry / Drones / Aerospace / Automotive / Prototyping and many more can now be developed on your desktop 3D Printer.</p>\n<table cellpadding=\"1\" cellspacing=\"1\" summary=\"Technical Specifications\" border=\"0\" style=\"line-height: 1.6em; width: 260px;\">\n<caption></caption>\n<thead>\n<tr>\n<th scope=\"col\" style=\"width: 140px;\"><span style=\"font-size: 12px; font-weight: normal;\">Property</span></th>\n<th scope=\"col\"><span style=\"font-size: 12px; font-weight: normal;\">Value</span></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><span style=\"font-size: 12px;\">Diameter</span></td>\n<td><span style=\"font-size: 12px;\">1.75mm ± 0.05</span></td>\n</tr>\n<tr>\n<td><span style=\"font-size: 12px;\">Minimum Weight</span></td>\n<td><span style=\"font-size: 12px;\">750g</span></td>\n</tr>\n<tr>\n<td><span style=\"font-size: 12px;\">Processing Temp.</span></td>\n<td><span style=\"font-size: 12px;\">240 - 260°C</span></td>\n</tr>\n<tr>\n<td>Stiffness</td>\n<td>6.2GPa</td>\n</tr>\n<tr>\n<td><span style=\"font-size: 12px;\">Tg</span></td>\n<td><span style=\"font-size: 12px;\">80°C</span></td>\n</tr>\n<tr>\n<td><span style=\"font-size: 12px;\">Density</span></td>\n<td>1.370g/cm3</td>\n</tr>\n</tbody>\n</table>\n<p> </p>\n<p><strong>Please note</strong>: <br><br>- A special point of attention is the abrasive nature of the carbon fibers. In general these fibers will accelerate the nozzle-wear of brass nozzles, much faster than unfilled filaments. We recommend to use from stainless steel nozzles or nozzles made with hardened copper alloys</p>",
+ "vendor": "ColorFabb",
+ "product_type": "Filament",
+ "created_at": "2019-12-09T16:00:16+00:00",
+ "handle": "colorfabb-carbon-fibre-xt-cf20",
+ "updated_at": "2026-12-24T18:57:03+00:00",
+ "published_at": "2023-01-24T14:07:22+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "carbonfibre, colorfabb",
+ "variants": [
+  {
+   "id": 31134341922875,
+   "product_id": 4343326277691,
+   "title": "1.75mm",
+   "price": "43.90",
+   "sku": "F-COLORFABB-175-XT-CF20",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "1.75mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2019-12-09T16:00:17+00:00",
+   "updated_at": "2026-12-24T18:57:03+00:00",
+   "taxable": true,
+   "barcode": "5061011015297",
+   "grams": 1200,
+   "image_id": null,
+   "weight": 1200.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 5644563480635,
+   "product_id": 4343326277691,
+   "name": "Filament Diameter",
+   "position": 1,
+   "values": [
+    "1.75mm"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 13436297936955,
+   "product_id": 4343326277691,
+   "position": 1,
+   "created_at": "2019-12-13T09:38:31+00:00",
+   "updated_at": "2019-12-13T09:38:31+00:00",
+   "alt": "Image of ColorFabb Carbon Fibre XT-CF20 Filament",
+   "width": 537,
+   "height": 537,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/xt-cf20-300_16_1_3ec8611a-d65e-460c-8d65-c09d8f0b894e.jpg?v=1576229911",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 13436297936955,
+  "product_id": 4343326277691,
+  "position": 1,
+  "created_at": "2019-12-13T09:38:31+00:00",
+  "updated_at": "2019-12-13T09:38:31+00:00",
+  "alt": "Image of ColorFabb Carbon Fibre XT-CF20 Filament",
+  "width": 537,
+  "height": 537,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/xt-cf20-300_16_1_3ec8611a-d65e-460c-8d65-c09d8f0b894e.jpg?v=1576229911",
+  "variant_ids": []
+ }
+}

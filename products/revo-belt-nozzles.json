@@ -1,0 +1,228 @@
+{
+ "id": 7136509427771,
+ "title": "Revo® Belt & Non Planar Nozzles",
+ "body_html": "<h3 class=\"whitespace-normal break-words\">Revo® Belt Nozzles for Belt Printing &amp; Non-Planar 3D Printing</h3>\n<p class=\"whitespace-normal break-words\">Designed specifically for belt printing and non-planar 3D printing applications, these advanced 3D printer nozzles feature extended reach technology, enabling precise 45-degree printing with Revo HotEnds. Perfect for belt 3D printers and non-planar printing techniques that require angled extrusion paths and complex geometries. Tool-free nozzle swapping in under 60 seconds – no hot tightening required!</p>\n<h3 class=\"whitespace-normal break-words\">Versatile 3D Printing Nozzle Sizes for Every Project</h3>\n<p class=\"whitespace-normal break-words\">Revo Belt Nozzles are available in three precision-engineered sizes – 0.4mm, 0.6mm and 0.8mm 3D printer nozzles. Quick-change nozzle technology lets you experiment with different nozzle diameters effortlessly. Optimise your 3D printer setup for ultra-fine detail printing or high-speed large object printing. Create tiny miniatures with exceptional resolution or explore advanced non-planar 3D printing techniques for support-free complex geometries.</p>\n<h3 class=\"whitespace-normal break-words\">Reliable 3D Printer HotEnd Technology</h3>\n<p class=\"whitespace-normal break-words\">Each Revo Nozzle combines a precision nozzle and HeatBreak in one preassembled unit, eliminating dangerous hot tightening procedures and assembly errors. Preassembled means no more HotEnd leaks – just consistent, professional-quality 3D printing results for both traditional and cutting-edge printing applications.</p>\n<h3 class=\"whitespace-normal break-words\">Easy 3D Printer Nozzle Identification System</h3>\n<p class=\"whitespace-normal break-words\">Colour-coded silicone socks enable instant nozzle size recognition. Each precision 3D printer nozzle features laser-engraved size markings with clear, readable numbers – no complex identification systems to memorize.</p>\n<p class=\"whitespace-normal break-words\"><strong>Please Note:</strong></p>\n<ul class=\"[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7\">\n<li class=\"whitespace-normal break-words\">Revo® Nozzles are not compatible with V6-style 3D printer heater blocks</li>\n<li class=\"whitespace-normal break-words\">Z-offset calibration may be required when changing 3D printer nozzles</li>\n</ul>\n<p> </p>\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reseller</a>.</p>",
+ "vendor": "E3D",
+ "product_type": "Nozzle",
+ "created_at": "2023-05-30T16:23:45+01:00",
+ "handle": "revo-belt-nozzles",
+ "updated_at": "2026-12-24T19:13:33+00:00",
+ "published_at": "2023-06-07T12:04:38+01:00",
+ "template_suffix": "dr-flag",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41258525720635,
+   "product_id": 7136509427771,
+   "title": "0.4mm",
+   "price": "19.45",
+   "sku": "RC-NOZZLE-BELT-AS-0400-SPK",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.4mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2023-05-30T16:23:45+01:00",
+   "updated_at": "2026-12-24T19:13:33+00:00",
+   "taxable": true,
+   "barcode": "5060567869477",
+   "grams": 8,
+   "image_id": 31991458201659,
+   "weight": 8.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41258525753403,
+   "product_id": 7136509427771,
+   "title": "0.6mm",
+   "price": "19.45",
+   "sku": "RC-NOZZLE-BELT-AS-0600-SPK",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.6mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2023-05-30T16:23:45+01:00",
+   "updated_at": "2026-12-24T19:13:33+00:00",
+   "taxable": true,
+   "barcode": "5060567869484",
+   "grams": 8,
+   "image_id": 31991458299963,
+   "weight": 8.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41258525786171,
+   "product_id": 7136509427771,
+   "title": "0.8mm",
+   "price": "19.45",
+   "sku": "RC-NOZZLE-BELT-AS-0800-SPK",
+   "position": 3,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.8mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2023-05-30T16:23:45+01:00",
+   "updated_at": "2026-12-24T19:13:33+00:00",
+   "taxable": true,
+   "barcode": "5060567869897",
+   "grams": 8,
+   "image_id": 31991458234427,
+   "weight": 8.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9158121586747,
+   "product_id": 7136509427771,
+   "name": "Nozzle Diameter",
+   "position": 1,
+   "values": [
+    "0.4mm",
+    "0.6mm",
+    "0.8mm"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 31991458201659,
+   "product_id": 7136509427771,
+   "position": 1,
+   "created_at": "2024-03-11T15:28:02+00:00",
+   "updated_at": "2024-03-11T15:28:28+00:00",
+   "alt": "Image of Revo® Belt & Non Planar Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0400_SF_Brass_Belt.53.png?v=1710170908",
+   "variant_ids": [
+    41258525720635
+   ]
+  },
+  {
+   "id": 31991458299963,
+   "product_id": 7136509427771,
+   "position": 2,
+   "created_at": "2024-03-11T15:28:02+00:00",
+   "updated_at": "2024-03-11T15:28:23+00:00",
+   "alt": "Image of Revo® Belt & Non Planar Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0600_SF_Brass_Belt.54.png?v=1710170903",
+   "variant_ids": [
+    41258525753403
+   ]
+  },
+  {
+   "id": 31991458234427,
+   "product_id": 7136509427771,
+   "position": 3,
+   "created_at": "2024-03-11T15:28:02+00:00",
+   "updated_at": "2024-03-11T15:28:28+00:00",
+   "alt": "Image of Revo® Belt & Non Planar Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0800_SF_Brass_Belt.55.png?v=1710170908",
+   "variant_ids": [
+    41258525786171
+   ]
+  },
+  {
+   "id": 31214958313531,
+   "product_id": 7136509427771,
+   "position": 4,
+   "created_at": "2023-06-06T13:22:01+01:00",
+   "updated_at": "2024-03-11T15:28:28+00:00",
+   "alt": "Image of Revo Belt & Non Planar Nozzles",
+   "width": 1980,
+   "height": 1980,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Belt0.61.jpg?v=1710170908",
+   "variant_ids": []
+  },
+  {
+   "id": 31214958346299,
+   "product_id": 7136509427771,
+   "position": 5,
+   "created_at": "2023-06-06T13:22:01+01:00",
+   "updated_at": "2024-03-11T15:28:28+00:00",
+   "alt": "Image of Revo Belt & Non Planar Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Belt0.41.png?v=1710170908",
+   "variant_ids": []
+  },
+  {
+   "id": 31214958379067,
+   "product_id": 7136509427771,
+   "position": 6,
+   "created_at": "2023-06-06T13:22:01+01:00",
+   "updated_at": "2024-03-11T15:28:28+00:00",
+   "alt": "Image of Revo Belt & Non Planar Nozzles",
+   "width": 2046,
+   "height": 2046,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Belt0.81.png?v=1710170908",
+   "variant_ids": []
+  },
+  {
+   "id": 31214966964283,
+   "product_id": 7136509427771,
+   "position": 7,
+   "created_at": "2023-06-06T13:27:49+01:00",
+   "updated_at": "2024-03-11T15:28:28+00:00",
+   "alt": "Image of Revo Belt & Non Planar Nozzles",
+   "width": 2160,
+   "height": 2160,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/BeltMacroAll2.jpg?v=1710170908",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 31991458201659,
+  "product_id": 7136509427771,
+  "position": 1,
+  "created_at": "2024-03-11T15:28:02+00:00",
+  "updated_at": "2024-03-11T15:28:28+00:00",
+  "alt": "Image of Revo® Belt & Non Planar Nozzles",
+  "width": 1000,
+  "height": 1000,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0400_SF_Brass_Belt.53.png?v=1710170908",
+  "variant_ids": [
+   41258525720635
+  ]
+ }
+}

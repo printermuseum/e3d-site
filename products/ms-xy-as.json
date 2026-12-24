@@ -1,0 +1,60 @@
+{
+ "id": 6642530648123,
+ "title": "MS-XY-AS",
+ "body_html": "<div data-mce-fragment=\"1\">MS-XY-AS</div>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2021-08-09T16:40:44+01:00",
+ "handle": "ms-xy-as",
+ "updated_at": "2026-12-24T19:04:05+00:00",
+ "published_at": "2023-01-24T14:06:01+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 39579047985211,
+   "product_id": 6642530648123,
+   "title": "Default Title",
+   "price": "768.10",
+   "sku": "MS-XY-AS",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2021-08-09T16:40:44+01:00",
+   "updated_at": "2026-12-24T19:04:05+00:00",
+   "taxable": true,
+   "barcode": "8000001039",
+   "grams": 5100,
+   "image_id": null,
+   "weight": 5100.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 8532501528635,
+   "product_id": 6642530648123,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [],
+ "image": null
+}

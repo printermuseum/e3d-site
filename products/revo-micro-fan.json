@@ -1,0 +1,84 @@
+{
+ "id": 6719647875131,
+ "title": "Revo™ Micro Fan",
+ "body_html": "<p>This tiny 5V fan is designed to fit a <a href=\"http://www.e3d-online.com/products/revo-micro\">Revo Micro</a> heatsink. A compact 5V regulator board is included to step down a maximum input of 24V – <a href=\"https://e3d-online.com/blogs/news/12v-vs-24v\">a standard used by most popular 3D printers today</a>.</p>\n<p><strong>Please note:</strong> The regulator board must be used with this fan if the input voltage is over 5V. An input over 5V without a regulator will break the fan!</p>\n<p>- Designed for Revo Micro heatsink</p>\n<p>- Quiet performance</p>\n<p>- Maximum fan input: 5V</p>\n<p>- Maximum regulator input: 24V</p>\n<p>- Dimensions: 20 x 20 x 10mm</p>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2021-12-08T14:22:32+00:00",
+ "handle": "revo-micro-fan",
+ "updated_at": "2026-12-24T19:08:11+00:00",
+ "published_at": "2023-01-24T14:05:23+00:00",
+ "template_suffix": null,
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 39842774319163,
+   "product_id": 6719647875131,
+   "title": "Default Title",
+   "price": "19.85",
+   "sku": "E-FAN-20-20-10-5V-BOARD-REG",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2021-12-08T14:22:32+00:00",
+   "updated_at": "2026-12-24T19:08:11+00:00",
+   "taxable": true,
+   "barcode": "5061011014023",
+   "grams": 295,
+   "image_id": null,
+   "weight": 295.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 8632133091387,
+   "product_id": 6719647875131,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 28953644171323,
+   "product_id": 6719647875131,
+   "position": 1,
+   "created_at": "2021-12-10T16:54:21+00:00",
+   "updated_at": "2021-12-10T16:54:22+00:00",
+   "alt": "Image of Revo Micro Fan",
+   "width": 800,
+   "height": 534,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/microfan_63dc1ef4-734a-4bb1-b829-639a6c5687d8.jpg?v=1639155262",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 28953644171323,
+  "product_id": 6719647875131,
+  "position": 1,
+  "created_at": "2021-12-10T16:54:21+00:00",
+  "updated_at": "2021-12-10T16:54:22+00:00",
+  "alt": "Image of Revo Micro Fan",
+  "width": 800,
+  "height": 534,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/microfan_63dc1ef4-734a-4bb1-b829-639a6c5687d8.jpg?v=1639155262",
+  "variant_ids": []
+ }
+}

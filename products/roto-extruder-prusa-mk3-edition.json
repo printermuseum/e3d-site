@@ -1,0 +1,96 @@
+{
+ "id": 7245075906619,
+ "title": "Roto Extruder Prusa MK3 Edition",
+ "body_html": "<p><b><span data-contrast=\"auto\">Please note: This Extruder kit is not compatible with the Prusa MK3.5.</span></b></p>\n<p>Please note, this kit is designed specifically for use with a Prusa MK3. If you're planning to install Roto on a different 3D printer then please use this <a rel=\"noopener\" title=\"Roto Extruder\" href=\"https://e3d-online.com/products/roto-extruder\" target=\"_blank\">link</a>.</p>\n<p>Roto is the extruder that Revo deserves. It carefully balances weight (140g) and force (70N+) to provide the lightest, most power-dense 3D printing extruder on the market.</p>\n<h3>Lightweight yet full of force</h3>\n<p>The roto gearbox consists of a planetary initial stage followed by a spur secondary stage with a dual hobb third stage. To put it concisely, this results in enough extrusion force to fully utilise our Revo High Flow nozzles' maximum volumetric flow rates while providing a favourable motor stall (rather than filament grind) failure mode.</p>\n<p><img height=\"114\" width=\"548\" src=\"https://cdn.shopify.com/s/files/1/0259/1948/8059/files/roto_for_borochure.563_500x.png?v=1699979618\" alt=\"roto for borochure.563.png__PID:cb22a9a9-0e66-4140-95fc-495f0860a987\"></p>\n<h3>Maintenance minded</h3>\n<p>Ease of use was a major consideration in the design of Roto. To access the hobbs all you need to do is remove three bolts to remove the heatsink and filament path whilst leaving the body of your extruder mounted in situ.</p>\n<p>We have also revamped the filament tensioning system, providing a simple bi-stable mechanism that either provides the optimal tension or completely releases the tension to help with filament loading and cold pulls. This means you can change the nozzle and release the filament with one hand.</p>\n<h3>Cool Design</h3>\n<p>Roto features a first of its kind 3D printed metal heatsink. SLM 3D printing gave us unparalleled design freedom, which means beyond the obvious cool factor of using this technology, the design has been highly optimised. The heatsink prevents heat creep by reducing heat build-up via conduction <strong><em>and</em></strong> directs air through the air-break to disrupt the radiating heat from the HotSide, resulting in the most thermally effective heatsink we have ever produced.</p>\n<h3>Standard… or smart</h3>\n<p>Roto's evolution doesn't stop at the base performance characteristics you're used to. Why not add the <a href=\"https://e3d-online.com/products/roto-sensor-prusa\" title=\"MK3 Roto Filament Sensor\">MK3 Roto Filament sensor</a> to your printer to implement peace of mind within your workflow with remote monitoring and quick, simple maintenance for the most hands-off 3D printing experience ever.</p>\n<p>Want more juicy details? Visit our <a href=\"https://e3d-online.com/blogs/news/introducing-roto\" title=\"Roto blog\">blog</a> for a further deep dive into what makes Revo Roto the most power dense extruder on the market.</p>\n<h3><strong>Pair with your perfect Hotside</strong></h3>\n<p><span data-contrast=\"auto\">Pair your Roto Extruder with one of our carefully curated Hotside packs to ensure your printing needs are met, straight out of the box. All Hotside packs come with your heating and sensing elements plus a variety of nozzles for you to start quick swapping with. Select from the following options:</span><span data-contrast=\"auto\"> </span><span data-ccp-props='{\"201341983\":0,\"335559739\":0,\"335559740\":240}'> </span></p>\n<p><span data-contrast=\"auto\"><a rel=\"noopener\" title=\"Starter Packs\" href=\"https://e3d-online.com/products/revo-starter-packs\" target=\"_blank\"><strong>Starter</strong></a> - Ideal for users printing at standard speeds with PLA, PETG and ASA</span><span data-contrast=\"auto\"> </span><span data-ccp-props='{\"201341983\":0,\"335559739\":0,\"335559740\":240}'> </span></p>\n<p><span data-contrast=\"auto\"><a rel=\"noopener\" title=\"High Flow Hotside Kits\" href=\"https://e3d-online.com/products/revo-high-flow-packs\" target=\"_blank\"><strong>High Flow</strong></a> - Perfect if you're looking to push your Prusa printer's print speed capabilities to the limit</span><span data-contrast=\"auto\"> </span><span data-ccp-props='{\"201341983\":0,\"335559739\":0,\"335559740\":240}'> </span></p>\n<p><span data-contrast=\"auto\"><a rel=\"noopener\" title=\"High Flow Hotside Kits\" href=\"https://e3d-online.com/products/revo-high-flow-packs\" target=\"_blank\"><strong>High Flow X</strong></a> - All the benefits of the High Flow pack with the bonus of abrasive resistance for printing with fibre filled materials</span><span data-contrast=\"auto\"> </span><span data-ccp-props='{\"201341983\":0,\"335559739\":0,\"335559740\":240}'> </span><br><strong></strong></p>\n<h3>Please note:</h3>\n<ul>\n<li>This kit does not include the Roto Filament Sensor as it is only compatible with the MK3S and MK3S+. You can purchase it separately <a href=\"https://e3d-online.com/products/roto-sensor-prusa\" title=\"Roto MK3 Filament Sensor\" rel=\"noopener\" target=\"_blank\">here</a>.<br>\n</li>\n<li>We have not tested MMU1, 2 or 3 units with roto and are therefore unable to provide support for these configurations.</li>\n<li>This kit is not compatible with the Prusa MK3.5</li>\n</ul>\n<p><iframe title=\"YouTube video player\" src=\"https://www.youtube.com/embed/_VfmMN_hClE?si=QU35J1F9ZH_oNwJC\" height=\"315\" width=\"560\"></iframe> <iframe title=\"YouTube video player\" src=\"https://www.youtube.com/embed/W6GxPZUM0k4?si=R66SJYv6p9wvwi3p\" height=\"315\" width=\"560\"></iframe></p>\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reseller</a>.</p>",
+ "vendor": "E3D",
+ "product_type": "Extruder",
+ "created_at": "2024-03-26T10:18:31+00:00",
+ "handle": "roto-extruder-prusa-mk3-edition",
+ "updated_at": "2026-12-24T19:28:01+00:00",
+ "published_at": "2025-04-30T09:34:04+01:00",
+ "template_suffix": "dr-flag",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41679000338491,
+   "product_id": 7245075906619,
+   "title": "Default Title",
+   "price": "131.25",
+   "sku": "REVO-ROTO-COLDSIDE-MK3-AS",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2024-03-26T10:18:31+00:00",
+   "updated_at": "2026-12-24T19:28:01+00:00",
+   "taxable": true,
+   "barcode": "5063384000382",
+   "grams": 270,
+   "image_id": null,
+   "weight": 270.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9288751382587,
+   "product_id": 7245075906619,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 32054138241083,
+   "product_id": 7245075906619,
+   "position": 1,
+   "created_at": "2024-03-27T10:02:27+00:00",
+   "updated_at": "2024-03-27T10:02:29+00:00",
+   "alt": "Image pf Roto Extruder Prusa MK3 Edition",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RotoMK3.327.png?v=1711533749",
+   "variant_ids": []
+  },
+  {
+   "id": 32054138273851,
+   "product_id": 7245075906619,
+   "position": 2,
+   "created_at": "2024-03-27T10:02:31+00:00",
+   "updated_at": "2024-03-27T10:02:32+00:00",
+   "alt": "Image pf Roto Extruder Prusa MK3 Edition",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RotoMK3Coldside.323.png?v=1711533752",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 32054138241083,
+  "product_id": 7245075906619,
+  "position": 1,
+  "created_at": "2024-03-27T10:02:27+00:00",
+  "updated_at": "2024-03-27T10:02:29+00:00",
+  "alt": "Image pf Roto Extruder Prusa MK3 Edition",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/RotoMK3.327.png?v=1711533749",
+  "variant_ids": []
+ }
+}

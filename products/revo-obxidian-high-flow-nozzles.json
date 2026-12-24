@@ -1,0 +1,390 @@
+{
+ "id": 7213484179515,
+ "title": "Revo High Flow ObXidian® Nozzles",
+ "body_html": "<p>With a wear resistance that is several orders of magnitude higher than any other E3D nozzle, and indeed any other generic hardened steel nozzle on the market, ObXidian® is really hard. This is achieved by pairing a tool steel insert with our new E3DLC<span>™</span><span> coating. This specially formulated coating also embeds non-stick properties into the Nozzle itself resulting in considerably less plastic build up around the Nozzle. </span></p>\n<p style=\"text-align: center;\"><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/PbrpfWRpiZc?si=Lj17nvhPmI1iDBKH\" title=\"YouTube video player\"></iframe></p>\n<h3>Higher Flow</h3>\n<p>Revo ObXidian® High Flow increases your setup's volumetric flow rate, enabling you to print abrasive materials faster!</p>\n<h3>How does this work?</h3>\n<p>Revo® High Flow maintains the exact same form factor as standard Revo HotEnds; this means there is no need to adjust your pre-existing mount and fan duct setups! These <a href=\"https://e3d-online.com/blogs/news/revo-high-flow\">High Flow nozzles</a> use a unique custom internal geometry to increase the surface area for improved thermal transfer to the filament.</p>\n<h3>More nozzle sizes</h3>\n<p>Revo ObXidian® High Flow unlocks higher flow for existing 0.4mm, 0.60mm, and 0.80mm nozzle sizes and adds 1.00mm, 1.20mm, and 1.40mm nozzle sizes to your arsenal of abrasive resistant nozzles.</p>\n<h3>Experiment freely</h3>\n<p>With nozzle swapping this easy, you’re free to experiment with different nozzles for different applications. In the event of issues like clogged nozzles, simply unscrew one and effortlessly replace it with a new one. This leads to a significant reduction in your 3D printer's downtime and only means one thing, more time for 3D printing!</p>\n<h3>Frustration-free</h3>\n<p>Each Revo Nozzle is a preassembled nozzle and HeatBreak in one unit, so there’s no hazardous hot tightening and no chance of incorrect assembly. Say goodbye to frustrating HotEnd leaks and enjoy reliable 3D printing!</p>\n<h3>Rapid identification</h3>\n<p>Identify nozzle sizes at a glance, thanks to a colour-coded silicone sock. Plus, each Revo Nozzle has its size engraved into it with easy-to-read numbers, so there are no confusing identification markers to learn!</p>\n<p><strong>Please note:</strong></p>\n<ul>\n<li>Revo® Nozzles are not compatible with V6-style HeaterBlocks</li>\n<li>You may need to adjust your Z offset when changing nozzles.</li>\n<li>\n<p><span>ObXidian® coated nozzles are exceptionally wear resistant compared to other products on the market and significantly outperform other hardened nozzles. </span><span>Improvements in ‘exotic’ engineering filaments mean that some new materials which include aggressive fillers, including but not limited to Polymaker’s PolyMide range (<span data-teams=\"true\"><span dir=\"ltr\" class=\"ui-provider a b c d e f g h i j k l m n o p q r s t u v w x y z ab ac ae af ag ah ai aj ak\">PA612-CF, PA6-CF, PA6-GF and PA12-CF)</span></span>, can cause significant wear on even ObXidian nozzles. E3D is actively developing even more specialist solutions for these materials. In the meantime please be aware that even the rainbows and unicorns in your ObXidian nozzle are not everlasting under extreme material conditions.</span></p>\n</li>\n<li>\n<p><span></span><span>Some filled materials contain particles that are close to, if not larger than, s</span>ome of the smaller industry standard nozzle sizes, including up to 0.4mm<span>. Attempting to print such materials through these nozzle sizes significantly increases the risk a jam. Please check your filament manufacturer’s datasheet for recommended minimum nozzle orifice diameter to ensure that the nozzle/hotend you choose is suitable for your use case.</span><br></p>\n</li>\n</ul>\n<p> </p>\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reseller</a>.</p>\n<p> </p>",
+ "vendor": "E3D",
+ "product_type": "Nozzle",
+ "created_at": "2023-11-15T13:34:59+00:00",
+ "handle": "revo-obxidian-high-flow-nozzles",
+ "updated_at": "2026-12-24T19:16:54+00:00",
+ "published_at": "2026-12-14T12:45:11+00:00",
+ "template_suffix": "dr-flag",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41612190318651,
+   "product_id": 7213484179515,
+   "title": "0.40mm",
+   "price": "55.15",
+   "sku": "RC-NOZZLE-HF-OBX-0400-AS-SPK",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.40mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2024-01-29T13:28:05+00:00",
+   "updated_at": "2026-12-24T19:16:54+00:00",
+   "taxable": true,
+   "barcode": "5061011016379",
+   "grams": 9,
+   "image_id": 31991474257979,
+   "weight": 9.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41705566240827,
+   "product_id": 7213484179515,
+   "title": "0.60mm",
+   "price": "55.15",
+   "sku": "RC-NOZZLE-HF-OBX-0600-AS-SPK",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.60mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2024-05-02T10:58:00+01:00",
+   "updated_at": "2026-12-24T19:16:54+00:00",
+   "taxable": true,
+   "barcode": "5061011016386",
+   "grams": 9,
+   "image_id": 31991474061371,
+   "weight": 9.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41612190384187,
+   "product_id": 7213484179515,
+   "title": "0.80mm",
+   "price": "55.15",
+   "sku": "RC-NOZZLE-HF-OBX-0800-AS-SPK",
+   "position": 3,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.80mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2024-01-29T13:28:05+00:00",
+   "updated_at": "2026-12-24T19:16:54+00:00",
+   "taxable": true,
+   "barcode": "5061011016393",
+   "grams": 9,
+   "image_id": 31991473864763,
+   "weight": 9.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41612190416955,
+   "product_id": 7213484179515,
+   "title": "1.00mm",
+   "price": "55.15",
+   "sku": "RC-NOZZLE-HF-OBX-1000-AS-SPK",
+   "position": 4,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "1.00mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2024-01-29T13:28:05+00:00",
+   "updated_at": "2026-12-24T19:16:54+00:00",
+   "taxable": true,
+   "barcode": "5061011016409",
+   "grams": 9,
+   "image_id": 31991474094139,
+   "weight": 9.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41612190449723,
+   "product_id": 7213484179515,
+   "title": "1.20mm",
+   "price": "55.15",
+   "sku": "RC-NOZZLE-HF-OBX-1200-AS-SPK",
+   "position": 5,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "1.20mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2024-01-29T13:28:05+00:00",
+   "updated_at": "2026-12-24T19:16:54+00:00",
+   "taxable": true,
+   "barcode": "5061011016416",
+   "grams": 9,
+   "image_id": 31991473930299,
+   "weight": 9.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41612190482491,
+   "product_id": 7213484179515,
+   "title": "1.40mm",
+   "price": "55.15",
+   "sku": "RC-NOZZLE-HF-OBX-1400-AS-SPK",
+   "position": 6,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "1.40mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2024-01-29T13:28:05+00:00",
+   "updated_at": "2026-12-24T19:16:54+00:00",
+   "taxable": true,
+   "barcode": "5061011016423",
+   "grams": 9,
+   "image_id": 31991474192443,
+   "weight": 9.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9273171279931,
+   "product_id": 7213484179515,
+   "name": "Nozzle Diameter",
+   "position": 1,
+   "values": [
+    "0.40mm",
+    "0.60mm",
+    "0.80mm",
+    "1.00mm",
+    "1.20mm",
+    "1.40mm"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 31991474257979,
+   "product_id": 7213484179515,
+   "position": 1,
+   "created_at": "2024-03-11T15:29:37+00:00",
+   "updated_at": "2024-03-11T15:31:02+00:00",
+   "alt": "Image of Revo High Flow ObXidian® Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0400_HF_OBX.71.png?v=1710171062",
+   "variant_ids": [
+    41612190318651
+   ]
+  },
+  {
+   "id": 31991474061371,
+   "product_id": 7213484179515,
+   "position": 2,
+   "created_at": "2024-03-11T15:29:37+00:00",
+   "updated_at": "2024-03-11T15:31:02+00:00",
+   "alt": "Image of Revo High Flow ObXidian® Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0600_HF_OBX.72.png?v=1710171062",
+   "variant_ids": [
+    41705566240827
+   ]
+  },
+  {
+   "id": 31991473864763,
+   "product_id": 7213484179515,
+   "position": 3,
+   "created_at": "2024-03-11T15:29:37+00:00",
+   "updated_at": "2024-03-11T15:31:02+00:00",
+   "alt": "Image of Revo High Flow ObXidian® Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0800_HF_OBX.73.png?v=1710171062",
+   "variant_ids": [
+    41612190384187
+   ]
+  },
+  {
+   "id": 31991474094139,
+   "product_id": 7213484179515,
+   "position": 4,
+   "created_at": "2024-03-11T15:29:37+00:00",
+   "updated_at": "2024-03-11T15:31:02+00:00",
+   "alt": "Image of Revo High Flow ObXidian® Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/1000_HF_OBX.74.png?v=1710171062",
+   "variant_ids": [
+    41612190416955
+   ]
+  },
+  {
+   "id": 31991473930299,
+   "product_id": 7213484179515,
+   "position": 5,
+   "created_at": "2024-03-11T15:29:37+00:00",
+   "updated_at": "2024-03-11T15:31:02+00:00",
+   "alt": "Image of Revo High Flow ObXidian® Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/1400_HF_OBX.77.png?v=1710171062",
+   "variant_ids": [
+    41612190449723
+   ]
+  },
+  {
+   "id": 31991474192443,
+   "product_id": 7213484179515,
+   "position": 6,
+   "created_at": "2024-03-11T15:29:37+00:00",
+   "updated_at": "2024-03-11T15:31:02+00:00",
+   "alt": "Image of Revo High Flow ObXidian® Nozzles",
+   "width": 1000,
+   "height": 1000,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/1200_HF_OBX.76.png?v=1710171062",
+   "variant_ids": [
+    41612190482491
+   ]
+  },
+  {
+   "id": 31841017135163,
+   "product_id": 7213484179515,
+   "position": 7,
+   "created_at": "2024-01-30T14:07:23+00:00",
+   "updated_at": "2024-03-11T15:31:02+00:00",
+   "alt": "Image of Revo High Flow ObXidian® Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/obx1400.png?v=1710171062",
+   "variant_ids": []
+  },
+  {
+   "id": 31841017102395,
+   "product_id": 7213484179515,
+   "position": 8,
+   "created_at": "2024-01-30T14:07:23+00:00",
+   "updated_at": "2024-03-11T15:31:02+00:00",
+   "alt": "Image of Revo High Flow ObXidian® Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/obx1200.png?v=1710171062",
+   "variant_ids": []
+  },
+  {
+   "id": 31841017167931,
+   "product_id": 7213484179515,
+   "position": 9,
+   "created_at": "2024-01-30T14:07:23+00:00",
+   "updated_at": "2024-03-11T15:31:02+00:00",
+   "alt": "Image of Revo High Flow ObXidian® Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/obx1000.png?v=1710171062",
+   "variant_ids": []
+  },
+  {
+   "id": 31841017200699,
+   "product_id": 7213484179515,
+   "position": 10,
+   "created_at": "2024-01-30T14:07:23+00:00",
+   "updated_at": "2024-03-11T15:31:00+00:00",
+   "alt": "Image of Revo High Flow ObXidian® Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/obx0800.png?v=1710171060",
+   "variant_ids": []
+  },
+  {
+   "id": 31841017266235,
+   "product_id": 7213484179515,
+   "position": 11,
+   "created_at": "2024-01-30T14:07:23+00:00",
+   "updated_at": "2024-03-11T15:31:00+00:00",
+   "alt": "Image of Revo High Flow ObXidian® Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/obx0600.png?v=1710171060",
+   "variant_ids": []
+  },
+  {
+   "id": 31841017233467,
+   "product_id": 7213484179515,
+   "position": 12,
+   "created_at": "2024-01-30T14:07:23+00:00",
+   "updated_at": "2024-03-11T15:31:00+00:00",
+   "alt": "Image of Revo High Flow ObXidian® Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/obx0400.png?v=1710171060",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 31991474257979,
+  "product_id": 7213484179515,
+  "position": 1,
+  "created_at": "2024-03-11T15:29:37+00:00",
+  "updated_at": "2024-03-11T15:31:02+00:00",
+  "alt": "Image of Revo High Flow ObXidian® Nozzles",
+  "width": 1000,
+  "height": 1000,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0400_HF_OBX.71.png?v=1710171062",
+  "variant_ids": [
+   41612190318651
+  ]
+ }
+}

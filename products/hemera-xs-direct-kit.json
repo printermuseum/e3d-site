@@ -1,0 +1,140 @@
+{
+ "id": 6867547127867,
+ "title": "V6 Hemera XS Direct Kit",
+ "body_html": "<h3>Shorter and lighter</h3>\n<p><span>V6 Hemera XS is 92g lighter and 11mm shorter than classic Hemera. A custom stepper motor means it can move faster on your 3D printer’s motion system with less inertia than classic Hemera, reducing print artefacts such as ghosting. Its compact size also means it occupies less space inside your 3D printer’s build volume – useful for smaller 3D printers.</span></p>\n<h3>\n<span data-contrast=\"none\" class=\"TextRun SCXW192325267 BCX0\"><span class=\"NormalTextRun SCXW192325267 BCX0\">Upgradable for all performance requirements</span></span><span class=\"EOP SCXW192325267 BCX0\" data-ccp-props='{\"201341983\":0,\"335551550\":1,\"335551620\":1,\"335559740\":276}'></span>\n</h3>\n<p><span data-contrast=\"none\" class=\"TextRun SCXW99127404 BCX0\"><span class=\"NormalTextRun SCXW99127404 BCX0\">Built around the E3D ecosystem, Hemera is adaptable to meet your performance requirements. Print PLA at 600mm³/min with the standard V6 heater block or scale up to print carbon fibre reinforced PEEK at 6600mm³/m at 450C with the<span> </span><a href=\"https://e3d-online.com/collections/hotends/products/supervolcano-upgrade-kit\" title=\"SuperVolcano Link\" target=\"_blank\">SuperVolcano HeaterBlock</a><span> </span>and<span> </span><a href=\"https://e3d-online.com/collections/nozzles\" title=\"NozzleX link\" target=\"_blank\">NozzleX</a>.</span></span></p>\n<h3>Easily adaptable</h3>\n<p>The T slot mounting system means you can easily<span> </span><a title=\"Mounting Guide\" href=\"https://e3d-online.zendesk.com/hc/en-us/articles/5722860978205-Hemera-XS-Datasheet\">design mounts</a><span> </span>for your 3D printer to get you set up as quickly as possible.</p>\n<h3>\n<span data-contrast=\"none\" class=\"TextRun SCXW19588240 BCX0\"><span class=\"NormalTextRun SCXW19588240 BCX0\">A system designed to work together</span></span><span class=\"EOP SCXW19588240 BCX0\" data-ccp-props='{\"201341983\":0,\"335551550\":1,\"335551620\":1,\"335559740\":276}'></span>\n</h3>\n<p><span data-contrast=\"none\" class=\"TextRun SCXW220146155 BCX0\"><span class=\"NormalTextRun SCXW220146155 BCX0\">Integration is key to a responsive extrusion system. Hemera is a compact single unit built under one roof by one engineering team. Our parts work together with known tolerances and guaranteed compatibility, so there is no risk of purchasing a component from a 3rd party that doesn’t quite work.</span></span><span class=\"EOP SCXW220146155 BCX0\" data-ccp-props='{\"201341983\":0,\"335559740\":276}'></span></p>\n<h3>Compatible</h3>\n<p><span>Hemera maintains compatibility with the V6, Volcano and SuperVolcano heater blocks and nozzles.</span></p>\n<h3>More information</h3>\n<p>For more detailed information about Hemera’s features please see our<span> </span><a href=\"https://e3d-online.com/blogs/news/revo-hemera-xs?_pos=1&amp;_sid=94d97ac0d&amp;_ss=r\" title=\"Hemera XS Blog\" target=\"_blank\">blog</a></p>\n<p><b>Please note:</b></p>\n<p><span data-contrast=\"none\" class=\"TextRun SCXW143778174 BCX0\"><span class=\"NormalTextRun SCXW143778174 BCX0\">Whilst Hemera’s custom motor is similar to a NEMA 17, it isn’t a standard NEMA 17. Therefore, Hemera is not compatible with other NEMA 17 motors and you will not be able to swap the motor with either a compact but powerful, slimline motor or other 3rd party motors.</span></span><span class=\"EOP SCXW143778174 BCX0\" data-ccp-props='{\"201341983\":0,\"335559740\":276}'></span></p>\n<p>Hemera is only available in 1.75mm.</p>\n<p> </p>\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from<span> </span><a href=\"https://e3d-online.com/pages/reseller-map\" title=\"E3D Reseller Map\" rel=\"noopener\" target=\"_blank\">your local E3D Reseller</a>.</p>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2022-05-25T15:52:07+01:00",
+ "handle": "hemera-xs-direct-kit",
+ "updated_at": "2026-12-24T19:09:39+00:00",
+ "published_at": "2023-01-24T14:05:12+00:00",
+ "template_suffix": "pf-51bfc578",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 40402616188987,
+   "product_id": 6867547127867,
+   "title": "12V",
+   "price": "134.00",
+   "sku": "HEMERA-XS-175-D-12V",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "12V",
+   "option2": null,
+   "option3": null,
+   "created_at": "2022-05-25T16:01:22+01:00",
+   "updated_at": "2026-12-24T19:09:39+00:00",
+   "taxable": true,
+   "barcode": "8000030039",
+   "grams": 399,
+   "image_id": null,
+   "weight": 399.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 40402616221755,
+   "product_id": 6867547127867,
+   "title": "24V",
+   "price": "134.00",
+   "sku": "HEMERA-XS-175-D-24V",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "24V",
+   "option2": null,
+   "option3": null,
+   "created_at": "2022-05-25T16:01:22+01:00",
+   "updated_at": "2026-12-24T19:09:39+00:00",
+   "taxable": true,
+   "barcode": "8000030022",
+   "grams": 399,
+   "image_id": null,
+   "weight": 399.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 8814336540731,
+   "product_id": 6867547127867,
+   "name": "Voltage",
+   "position": 1,
+   "values": [
+    "12V",
+    "24V"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 29959728889915,
+   "product_id": 6867547127867,
+   "position": 1,
+   "created_at": "2022-06-16T13:51:51+01:00",
+   "updated_at": "2022-06-16T13:52:28+01:00",
+   "alt": "Image of V6 Hemera XS Direct Kit",
+   "width": 4592,
+   "height": 3448,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/V6HemeraXS2.0.png?v=1655383948",
+   "variant_ids": []
+  },
+  {
+   "id": 29959728857147,
+   "product_id": 6867547127867,
+   "position": 2,
+   "created_at": "2022-06-16T13:51:51+01:00",
+   "updated_at": "2022-06-16T13:52:28+01:00",
+   "alt": "Image of V6 Hemera XS Direct Kit",
+   "width": 4592,
+   "height": 3448,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/V6HemeraXS3.0.png?v=1655383948",
+   "variant_ids": []
+  },
+  {
+   "id": 29959728824379,
+   "product_id": 6867547127867,
+   "position": 3,
+   "created_at": "2022-06-16T13:51:51+01:00",
+   "updated_at": "2022-06-16T13:52:28+01:00",
+   "alt": "Image of V6 Hemera XS Direct Kit",
+   "width": 4592,
+   "height": 3448,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/V6HemeraXS1.0.png?v=1655383948",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 29959728889915,
+  "product_id": 6867547127867,
+  "position": 1,
+  "created_at": "2022-06-16T13:51:51+01:00",
+  "updated_at": "2022-06-16T13:52:28+01:00",
+  "alt": "Image of V6 Hemera XS Direct Kit",
+  "width": 4592,
+  "height": 3448,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/V6HemeraXS2.0.png?v=1655383948",
+  "variant_ids": []
+ }
+}

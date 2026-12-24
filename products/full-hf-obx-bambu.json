@@ -1,0 +1,209 @@
+{
+ "id": 7257056673851,
+ "title": "High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1",
+ "body_html": "<p><span>E3D are very proud to be the <strong>only </strong><a rel=\"noopener\" title=\"Dr Tao Blog\" href=\"https://blog.bambulab.com/bambulab_e3d/\" target=\"_blank\">officially approved</a> manufacturer of aftermarket Bambu Lab HotEnds! These ObXidian High Flow HotEnds were developed in collaboration with Bambu Lab, bringing you one of the most compact, lightweight and, more importantly, performant HotEnds to date. </span></p>\n<h3>High Flow</h3>\n<p><span>There's no denying that the Bambu Lab X1 and P1 series printers are built for speed. However, the motion system, as remarkable as it is, has headroom to be even better. That's where E3D High Flow technology comes in. Using our internal nozzle modification, we've managed to increase the volumetric flow rate of the HotEnd by 60%! That means you can expect more reliable and consistent extrusion at the same speeds <strong><em>or</em></strong> bump up the volumetric flow rate limit in the slicer to utilise the motion systems' capabilities fully.</span></p>\n<p style=\"text-align: center;\"><iframe height=\"400px\" width=\"700px\" src=\"https://cdn.shopify.com/videos/c/o/v/603fd15a51824cb88b372699b900969c.mp4\"> </iframe></p>\n<h3>Smooth and Hard</h3>\n<p><span>We've applied our E3DLC™ coating to the nozzle and heater parts, adding even more abrasive resistance for all your fibre-filled fun and a non-stick protective layer to prevent plastic build-up on the Nozzle.</span></p>\n<div style=\"text-align: center;\"><img src=\"https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Frame_1123861589_600x600.png?v=1750775450\" alt=\"Demonstration of the ObXidian Non-stick coating\" style=\"margin-bottom: 16px; float: none;\"></div>\n<h3>Improved Layer Adhesion</h3>\n<p>High speed printing often sacrifices visual and functional aspects in favour of speed but these Hotends maintain interlayer adhesion strength even at higher speeds; resulting in the correct filament finish and strong parts for functional applications. Don't just take our word for it though - check out <a href=\"https://www.youtube.com/watch?v=PPyiACzsLWM&amp;t\" title=\"Layer Adhesion Bambu Lab\" rel=\"noopener\" target=\"_blank\">this video</a> from Printing Perspective where he puts it to the test!</p>\n<div style=\"text-align: center;\"><img src=\"https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Frame_1860522_600x600.png?v=1750775355\" alt=\"A graph demonstrating increasev olumentric flow rate of the E3D High Flow ObXidian HotEnd\" style=\"margin-bottom: 16px; float: none;\"></div>\n<h3>No Compromise</h3>\n<p>All of these new additions come in the same form factor as your stock Bambu. Simply drop-in place with no adjustment to the mount or part cooling required. Complete the upgrade in under 5 mins with our <a href=\"https://youtu.be/QcwIUCE7Lp0\" title=\"Upgrade Video\" rel=\"noopener\" target=\"_blank\">installation video guide</a>.</p>\n<h3>Compatibility</h3>\n<p><span>These kits come in two different variants with matching connectors for the X1 series and P1 series printers.<br><strong></strong></span></p>\n<p><span><iframe title=\"YouTube video player\" src=\"https://www.youtube.com/embed/Ow_JVG3pZD8?si=6Ym9vDaKokzTX8Mr\" height=\"315\" width=\"560\"></iframe><iframe title=\"YouTube video player\" src=\"https://www.youtube.com/embed/PPyiACzsLWM?si=I5J8E8vE2T1ICE7k\" height=\"315\" width=\"560\"></iframe><iframe title=\"YouTube video player\" src=\"https://www.youtube.com/embed/YSYqc_MW634?si=ViJ5_3f36S4vPyQV\" height=\"315\" width=\"560\"></iframe></span></p>\n<p><span><iframe title=\"YouTube video player\" src=\"https://www.youtube.com/embed/P5lxPLEVGB4?si=EUMGHKNHlznbLeKL\" height=\"315\" width=\"560\"></iframe></span></p>\n<h3><span>Please note:<br></span></h3>\n<ul>\n<li><span>The X1 and P1 E3D Bambu Lab ObXidian High Flow Hotends are not compatible with the X1E printer.</span></li>\n<li>\n<span>ObXidian® coated nozzles are exceptionally wear resistant compared to other products on the market and significantly outperform other hardened nozzles. </span><span>Improvements in ‘exotic’ engineering filaments mean that some new materials which include aggressive fillers, including but not limited to Polymaker’s Fiberon range (<span data-teams=\"true\"><span dir=\"ltr\" class=\"ui-provider a b c d e f g h i j k l m n o p q r s t u v w x y z ab ac ae af ag ah ai aj ak\">PA612-CF, PA6-CF, PA6-GF and PA12-CF)</span></span>, can cause significant wear on even ObXidian nozzles. E3D is actively developing even more specialist solutions for these materials. In the meantime please be aware that even the rainbows and unicorns in your ObXidian nozzle are not everlasting under extreme material conditions.</span>\n</li>\n<li>\n<span>Some filled materials contain particles that are close to, if not larger than, s</span>ome of the smaller industry standard nozzle sizes, including up to 0.4mm<span>. Attempting to print such materials through these nozzle sizes significantly increases the risk a jam. Please check your filament manufacturer’s datasheet for recommended minimum nozzle orifice diameter to ensure that the nozzle/hotend you choose is suitable for your use case.</span>\n</li>\n</ul>\n<p> </p>\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reseller</a>.</p>\n<p> </p>\n<p><em>E3D gives a small royalty to Bambu Lab for every sale of this Bambu-approved upgrade. Bambu gives all this license fee back to the community, and is generously donating 50% to the Sanjay Mortimer Foundation, a charity set up to support young neurodiverse people with a talent for engineering.</em><br></p>",
+ "vendor": "E3D",
+ "product_type": "HotEnd",
+ "created_at": "2024-04-24T16:18:37+01:00",
+ "handle": "full-hf-obx-bambu",
+ "updated_at": "2026-12-24T19:28:56+00:00",
+ "published_at": "2026-01-20T14:14:17+00:00",
+ "template_suffix": "dr-flag",
+ "published_scope": "global",
+ "tags": "restock-min-inventory-300",
+ "variants": [
+  {
+   "id": 41700993269819,
+   "product_id": 7257056673851,
+   "title": "X1-Carbon / 0.40 mm",
+   "price": "94.50",
+   "sku": "BAMBU-HF-OBX-X1-AS-0400-SPK",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "X1-Carbon",
+   "option2": "0.40 mm",
+   "option3": null,
+   "created_at": "2024-04-24T16:18:38+01:00",
+   "updated_at": "2026-12-24T19:28:56+00:00",
+   "taxable": true,
+   "barcode": "5063384001440",
+   "grams": 31,
+   "image_id": 32176615227451,
+   "weight": 31.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41700993302587,
+   "product_id": 7257056673851,
+   "title": "X1-Carbon / 0.60 mm",
+   "price": "94.50",
+   "sku": "BAMBU-HF-OBX-X1-AS-0600-SPK",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "X1-Carbon",
+   "option2": "0.60 mm",
+   "option3": null,
+   "created_at": "2024-04-24T16:18:38+01:00",
+   "updated_at": "2026-12-24T19:28:56+00:00",
+   "taxable": true,
+   "barcode": "5063384001457",
+   "grams": 31,
+   "image_id": 32176615227451,
+   "weight": 31.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41701000806459,
+   "product_id": 7257056673851,
+   "title": "P1 Series / 0.40 mm",
+   "price": "94.50",
+   "sku": "BAMBU-HF-OBX-P1-AS-0400-SPK",
+   "position": 3,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "P1 Series",
+   "option2": "0.40 mm",
+   "option3": null,
+   "created_at": "2024-04-24T16:46:36+01:00",
+   "updated_at": "2026-12-24T19:28:56+00:00",
+   "taxable": true,
+   "barcode": "5063384001471",
+   "grams": 31,
+   "image_id": 32176615194683,
+   "weight": 31.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41701000839227,
+   "product_id": 7257056673851,
+   "title": "P1 Series / 0.60 mm",
+   "price": "94.50",
+   "sku": "BAMBU-HF-OBX-P1-AS-0600-SPK",
+   "position": 4,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "P1 Series",
+   "option2": "0.60 mm",
+   "option3": null,
+   "created_at": "2024-04-24T16:46:36+01:00",
+   "updated_at": "2026-12-24T19:28:56+00:00",
+   "taxable": true,
+   "barcode": "5063384001488",
+   "grams": 31,
+   "image_id": 32176615194683,
+   "weight": 31.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9308756836411,
+   "product_id": 7257056673851,
+   "name": "Printer Model",
+   "position": 1,
+   "values": [
+    "X1-Carbon",
+    "P1 Series"
+   ]
+  },
+  {
+   "id": 9308753002555,
+   "product_id": 7257056673851,
+   "name": "Nozzle Diameter",
+   "position": 2,
+   "values": [
+    "0.40 mm",
+    "0.60 mm"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 32176615227451,
+   "product_id": 7257056673851,
+   "position": 1,
+   "created_at": "2024-05-01T09:54:11+01:00",
+   "updated_at": "2026-03-17T10:24:33+00:00",
+   "alt": "Image of High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Bambu_Lab_HotEnd_For_X1C.jpg?v=1773743073",
+   "variant_ids": [
+    41700993269819,
+    41700993302587
+   ]
+  },
+  {
+   "id": 32176615194683,
+   "product_id": 7257056673851,
+   "position": 2,
+   "created_at": "2024-05-01T09:54:11+01:00",
+   "updated_at": "2026-03-17T10:25:20+00:00",
+   "alt": "Image of High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0.6_Bambu_Lab_HotEnd_for_P1P_P1S.jpg?v=1773743120",
+   "variant_ids": [
+    41701000806459,
+    41701000839227
+   ]
+  }
+ ],
+ "image": {
+  "id": 32176615227451,
+  "product_id": 7257056673851,
+  "position": 1,
+  "created_at": "2024-05-01T09:54:11+01:00",
+  "updated_at": "2026-03-17T10:24:33+00:00",
+  "alt": "Image of High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Bambu_Lab_HotEnd_For_X1C.jpg?v=1773743073",
+  "variant_ids": [
+   41700993269819,
+   41700993302587
+  ]
+ }
+}
