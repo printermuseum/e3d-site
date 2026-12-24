@@ -123,7 +123,7 @@ If you’re using a ram-purge oozeless extrusion technique we find that Lite6 ca
 6. Clean off the remaining Scaffold with scourer pads or scrubbing brushes (for easily accessible areas) bottle brushes (for small openings)
 7. Dry the part - take note that there may be some water incursion into the model from soaking that can leak out over time
 
-***Scaffold opens up new possibilities in design freedom. Large overhangs, protruding features and complex models are now all possible thanks to Scaffold. We're incredibly proud of it and hope that you enjoy creating with it as much as we do. Try Scaffold for yourself as part of our [spoolWorks](http://e3d-online.com/SpoolWorks) range, available directly from [E3D-Online](http://e3d-online.com/SpoolWorks/E3D-300-SCAFFOLD-GREY)***
+***Scaffold opens up new possibilities in design freedom. Large overhangs, protruding features and complex models are now all possible thanks to Scaffold. We're incredibly proud of it and hope that you enjoy creating with it as much as we do. Try Scaffold for yourself as part of our [spoolWorks](../../../SpoolWorks/index.html) range, available directly from [E3D-Online](../../../SpoolWorks/E3D-300-SCAFFOLD-GREY/index.html)***
 
 ![](../../../pictures/Scaffold7_large.jpg)
 

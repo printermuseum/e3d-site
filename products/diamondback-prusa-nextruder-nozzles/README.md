@@ -52,7 +52,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](https://e3d-online.com/policies/shipping-policy) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
 
 Quantity
 
@@ -122,7 +122,7 @@ Avoid additional charges and lead time by ordering from [your local E3D Reseller
 
 ## Documentation
 
-[DiamondBack Prusa Nextruder Nozzle Datasheet](https://e3d-online.com/pages/prusa-mk4-diamondback "E3D DiamondBack Prusa Nextruder Nozzle Datasheet")
+[DiamondBack Prusa Nextruder Nozzle Datasheet](../../pages/prusa-mk4-diamondback/index.html "E3D DiamondBack Prusa Nextruder Nozzle Datasheet")
 
 ## What's In The Box
 

@@ -79,7 +79,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](https://e3d-online.com/policies/shipping-policy) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
 
 Quantity
 
@@ -165,7 +165,7 @@ Identify nozzle sizes at a glance, thanks to a colour-coded silicone sock. Plus,
 
 ### Lets talk numbers
 
-Empirically providing useful volumetric flow rate figures is a challenging task. To make our figures as close to real use cases as possible, we have stuck to a semi-standardised testing procedure. For full details on our Volumetric flow rate findings, please refer to our [Documentation](https://e3d-online.com/pages/revo-nozzle-maximum-flow-rates "Max flow rates").
+Empirically providing useful volumetric flow rate figures is a challenging task. To make our figures as close to real use cases as possible, we have stuck to a semi-standardised testing procedure. For full details on our Volumetric flow rate findings, please refer to our [Documentation](../../pages/revo-nozzle-maximum-flow-rates/index.html "Max flow rates").
 
 **Summary:**
 
@@ -182,7 +182,7 @@ Avoid additional charges and lead time by ordering from [your local E3D Reseller
 ## Documentation
 
 * [Revo Nozzle Datasheet](../../pages/revo-nozzle-datasheet/index.html "Revo Nozzle Datasheet")
-* [Revo Nozzle Maximum Flow Rates](https://e3d-online.com/pages/revo-nozzle-maximum-flow-rates "Revo Nozzle Maximum Flow Rates")
+* [Revo Nozzle Maximum Flow Rates](../../pages/revo-nozzle-maximum-flow-rates/index.html "Revo Nozzle Maximum Flow Rates")
 * [Revo Nozzle Volumetric Flow Rate Calculator](../../pages/revo-high-flow-volumetric-flow-rate-calculator/index.html "E3D Revo Nozzle Volumetric Flow Rate Calculator")
 
 ## Frequently Asked Questions

@@ -1,17 +1,61 @@
 # Pages
 
 
+## Bowden
+
+- [Discontinued Product – E3D](Bowden/README.md)
+
+## ColorFabb_XT_175
+
+- [Discontinued Product – E3D](ColorFabb_XT_175/README.md)
+
+## E3D-Everyday-Filament
+
+- [Discontinued Product – E3D](E3D-Everyday-Filament/README.md)
+
+## E3D-Everyday-PLA-175
+
+- [Discontinued Product – E3D](E3D-Everyday-PLA-175/README.md)
+
+## Extra-Nozzles
+
+- [All Nozzles – E3D](Extra-Nozzles/README.md)
+
+## HIPS-natural-1.75mm-500g
+
+- [Discontinued Product – E3D](HIPS-natural-1.75mm-500g/README.md)
+
+## RichRap-Extruder
+
+- [Discontinued Product – E3D](RichRap-Extruder/README.md)
+
+## SpoolWorks
+
+- [Discontinued Product – E3D](SpoolWorks/E3D-300-SCAFFOLD-GREY/README.md)
+- [Discontinued Product – E3D](SpoolWorks/README.md)
+
+## The-Kraken
+
+- [Discontinued Product – E3D](The-Kraken/README.md)
+
 ## blogs
 
 - [Revo Support: Revo Nozzles – E3D](blogs/help-centre/revo-nozzle-datasheet/README.md)
 - [0.15mm High-resolution nozzles: For really very extremely small prints – E3D](blogs/news/0-15mm-high-resolution-nozzles-for-really-very-extremely-small-prints/README.md)
+- [10 Years of E3D x Prusa](blogs/news/10-years-of-e3d-x-prusa/README.md)
 - [12V vs 24V – Which is right for me? – E3D](blogs/news/12v-vs-24v/README.md)
+- [2025 wrapped: E3D edition](blogs/news/2025-wrapped-e3d-edition/README.md)
+- [2026 wrapped: E3D edition](blogs/news/2026-wrapped-e3d-edition/README.md)
 - [Recap: E3D at 3D Meetup Sweden 2022](blogs/news/3d-meetup-sweden-2022/README.md)
 - [3D Meetup Sweden in a Nutshell – E3D](blogs/news/3d-meetup-sweden-in-a-nutshell/README.md)
+- [5 common 3D printing nightmares! And how to solve them – E3D](blogs/news/5-common-3d-printing-nightmares-and-how-to-solve-them/README.md)
 - [60 Second Tips: Bowden v Direct Drive – E3D](blogs/news/60-second-tips-bowden-v-direct-drive/README.md)
 - [60 Second Tips: Storing your filament – E3D](blogs/news/60-second-tips-storing-your-filament/README.md)
 - [3D printing tips: 7 ways to improve your 3D printing experience   E3D](blogs/news/7-ways-to-improve-your-3d-printing-experience/README.md)
+- [A collaboration: E3D x Biqu](blogs/news/a-collaboration-e3d-x-biqu/README.md)
+- [Sanjay Mortimer: A legacy that will live on forever – E3D](blogs/news/a-legacy-that-will-live-on-forever/README.md)
 - [A Long-Awaited BigBox Update – E3D](blogs/news/a-long-awaited-bigbox-update/README.md)
+- [An update to our patent pledge – E3D](blogs/news/an-update-to-our-patent-pledge/README.md)
 - [Anatomy of a 3D Printer HotEnd – E3D](blogs/news/anatomy-of-a-hotend/README.md)
 - [Appearances can be Deceiving. – E3D](blogs/news/appearances-can-be-deceiving/README.md)
 - [Are Abrasives Killing Your Nozzle? – E3D](blogs/news/are-abrasives-killing-your-nozzle/README.md)
@@ -23,6 +67,10 @@
 - [3D printing competition – E3D](blogs/news/brad-s-community-competition/README.md)
 - [Handling customs clearance and duties post Brexit – E3D](blogs/news/brexit/README.md)
 - [Bringing an end to BearingGate: Improving Titan and Titan Aero – E3D](blogs/news/bringing-an-end-to-bearinggate-improving-titan-and-titan-aero/README.md)
+- [Case Study: TRILAB Delta 3D Printers – E3D](blogs/news/case-study-trilab-delta-3d-printers/README.md)
+- [E3D Creality Unicorn Nozzles: Print Faster & Stronger Than Ever!](blogs/news/creality-unicorn-nozzles-print-faster-stronger-than-ever/README.md)
+- [Stronger Together: E3D acquires ZODIAC](blogs/news/e3d-acquires-zodiac/README.md)
+- [E3D and BCN3D: A reliable HotEnd for premium 3D print quality](blogs/news/e3d-and-bcn3d/README.md)
 - [E3D and Hydra Research](blogs/news/e3d-and-hydra-research/README.md)
 - [E3D and LulzBot: Building toolheads that perform](blogs/news/e3d-and-lulzbot-building-toolheads-that-perform/README.md)
 - [E3D and ProTubeVR: 3D printing to win](blogs/news/e3d-and-protubevr/README.md)
@@ -32,10 +80,15 @@
 - [E3D helps APEX Racing achieve their dreams](blogs/news/e3d-helps-apex-racing-achieve-their-dreams/README.md)
 - [E3D Hemera: A 3D printer extrusion system you will worship](blogs/news/e3d-hemera-a-3d-printer-extrusion-system/README.md)
 - [E3D Hemera - A Next Generation Extrusion System](blogs/news/e3d-hemera-a-next-generation-extrusion-system/README.md)
+- [E3D meets Allie Katz](blogs/news/e3d-meets-allie-katz/README.md)
 - [E3D meets De3DPrintMan](blogs/news/e3d-meets-de3dprintman/README.md)
 - [E3D meets NERO 3D   E3D](blogs/news/e3d-meets-nero-3d/README.md)
+- [E3D Meets Olivia - QDP2D](blogs/news/e3d-meets-olivia-qdp2d/README.md)
+- [E3D meets Proper Printing](blogs/news/e3d-meets-proper-printing/README.md)
+- [E3D meets Zach Burhop   E3D](blogs/news/e3d-meets-zach-burhop/README.md)
 - [We've launched our new website! – E3D](blogs/news/e3d-online-launch-new-website/README.md)
 - [E3D and intellectual property](blogs/news/e3d-s-no-nonsense-to-the-point-approach-to-ip/README.md)
+- [E3D selected for Innovate UK Business Growth’s Scaleup Programme!](blogs/news/e3d-selected-for-innovate-uk-business-growth-s-scaleup-programme/README.md)
 - [E3D St Patrick's Day competition 2022](blogs/news/e3d-st-patricks-day-2022/README.md)
 - [E3D meets Chris's Basement](blogs/news/e3d-talks-to-chris-basement/README.md)
 - [E3D Tool-Changer and Motion System: Beta 30 incoming!](blogs/news/e3d-tool-changer-and-motion-system-beta-30-incoming/README.md)
@@ -46,9 +99,11 @@
 - [Win a Revo HotEnd! - Easter competition 2022 – E3D](blogs/news/easter-competition-2022/README.md)
 - [Edge: The filament we always wanted – E3D](blogs/news/edge-the-filament-we-always-wanted/README.md)
 - [Experiencing Midwest RepRap Festival for the first time (MRRF Review) – E3D](blogs/news/experiencing-midwest-reprap-festival-mrrf-for-the-first-time/README.md)
+- [Extreme abrasion resistance: Introducing the E3D DiamondBack HotEnd fo](blogs/news/extreme-abrasion-resistance-introducing-the-e3d-diamondbakc-hotend-for-bambu-lab-x1c-p1p-p1s-3d-printers/README.md)
 - [E3D community shoutouts: Fantasy Forge](blogs/news/fantasy-forge/README.md)
 - [Finish your print quicker than ever before, the SuperVolcano has erupt – E3D](blogs/news/finish-your-print-quicker-than-ever-before-the-supervolcano-has-erupted/README.md)
 - [Design challenge! Win a Flowalistik Signature Edition Hemera – E3D](blogs/news/flowalistikcomp/README.md)
+- [Formnext 2026: From Conversations to Creations – E3D](blogs/news/formnext-2026-from-conversations-to-creations/README.md)
 - [Gates belts, pulleys and idlers now available! – E3D](blogs/news/gates-belts-pulleys-and-idlers-now-available/README.md)
 - [Buy Hemera now – E3D](blogs/news/hemera-back-in-stock/README.md)
 - [Hemera Changelog- what we've changed before relaunch – E3D](blogs/news/hemera-changelog/README.md)
@@ -57,13 +112,21 @@
 - [Hi, E3D here. We need to talk to you about groovemount.](blogs/news/hi-e3d-here-we-need-to-talk-to-you-about-groovemount/README.md)
 - [3D Printing History: The RepRap Project – E3D](blogs/news/history-of-reprap/README.md)
 - [How E3D expanded production during a pandemic](blogs/news/how-e3d-expanded-production/README.md)
+- [How to prepare Prusa slicer for Revo High Flow – E3D](blogs/news/how-to-prepare-prusa-slicer-for-revo-high-flow/README.md)
+- [E3D Help Centre](blogs/news/how-to-prepare-prusaslicer-for-revo-high-flow/README.md)
 - [E3D Blog](blogs/news/README.md)
+- [Introducing Bastion coated gears: Your printer's best defence against – E3D](blogs/news/introducing-bastion-coated-gears-your-printers-best-defence-against-wear/README.md)
+- [Introducing High Flow ObXidian HotEnds For Bambu Lab X1C, P1P, & P1S P – E3D](blogs/news/introducing-e3d-bambu-hf-obxidian_hotend/README.md)
 - [Introducing E3D's 60 Second Tips!](blogs/news/introducing-e3ds-60-second-tips/README.md)
+- [FlowCore™ Technology and Our Commitment to Collaborative Additive Manu – E3D](blogs/news/introducing-flowcore/README.md)
+- [Introducing PZ Probe – E3D](blogs/news/introducing-pz-probe/README.md)
 - [Introducing T-Fill: Proper British tea from E3D](blogs/news/introducing-t-fill-proper-british-tea-from-e3d/README.md)
 - [Introducing the legendary Cyclops and Chimera – E3D](blogs/news/introducing-the-legendary-cyclops-and-chimera/README.md)
+- [It’s been a year: here’s an update on our IP Policy and how it’s been – E3D](blogs/news/ipblog/README.md)
 - [E3D community shoutouts: The Witcher by Jason Walker](blogs/news/jason-walker/README.md)
 - [E3D community shoutouts   E3D](blogs/news/johangude/README.md)
 - [Pre-order E3D Revo now!   E3D](blogs/news/join-the-revolution/README.md)
+- [June Competition 2022: Win a Revo HotEnd of your choice! – E3D](blogs/news/june-competition-2022/README.md)
 - [Lite6: The low-cost, high-quality HotEnd for everyone! – E3D](blogs/news/lite6-the-low-cost-high-quality-hotend-for-everyone/README.md)
 - [A Case Study in Collaboration with Lulzbot – E3D](blogs/news/lulzbotcasestudy/README.md)
 - [Meet our partners: 3DJake – E3D](blogs/news/meet-our-partners-3djake/README.md)
@@ -75,35 +138,56 @@
 - [My month as a special guest at E3D](blogs/news/my-month-as-a-special-guest-at-e3d/README.md)
 - [Introducing E3D Nozzle X](blogs/news/nozzle-x-the-one-nozzle-to-rule-them-all/README.md)
 - [Nozzles and Blocks and Hobbs, oh my! – E3D](blogs/news/nozzles-and-blocks-and-hobbs-oh-my/README.md)
+- [Introducing ObXiDian® 500: E3D takes printing to the next level](blogs/news/obxidian500/README.md)
 - [Open Source, Design Patents, and E3D](blogs/news/open-source-design-patents-and-e3d/README.md)
 - [Overcoming logistics challenges with 3D printing – E3D](blogs/news/overcoming-logistics-challenges-with-3d-printing/README.md)
 - [Printing the unprintable using breakaway support on the Kraken – E3D](blogs/news/printing-the-unprintable-using-breakaway-support-on-the-kraken/README.md)
 - [Calling all Prusa users: It's time for an upgrade! – E3D](blogs/news/prusaupgrades/README.md)
 - [RapidChange Revo: 3D printing accessibility for everyone   E3D](blogs/news/rapidchange-revo-accessibility-for-everyone/README.md)
+- [RapidChange Revo™ High Flow & Intellectual Property – E3D](blogs/news/rapidchange-revo%E2%84%A2-high-flow-intellectual-property/README.md)
 - [Introducing RapidChange Revo™ – E3D](blogs/news/rapidchangerevo/README.md)
+- [Really very extremely small 3D prints: Revo edition – E3D](blogs/news/really-very-extremely-small-3d-prints-revo-edition/README.md)
 - [Research and Development: Motion System and Tool-Changer – E3D](blogs/news/research-and-development-motion-system-and-tool-changer/README.md)
 - [Revo cold sides: Everything you need to know   E3D](blogs/news/revo-cold-sides/README.md)
 - [Revo HeaterCore: Everything you need to know   E3D](blogs/news/revo-heatercore-features/README.md)
+- [Revo™ Hemera XS: A powerful, lightweight dual-drive extrusion system f – E3D](blogs/news/revo-hemera-xs/README.md)
+- [Revo™ High Flow – E3D](blogs/news/revo-high-flow/README.md)
 - [RapidChange Revo™ Nozzles: Easy to screw in, hard to screw up – E3D](blogs/news/revo-nozzle-features/README.md)
+- [Revo ObXidian™ by E3D: Everything you need to know](blogs/news/revo-obxidian%E2%84%A2-by-e3d-everything-you-need-to-know/README.md)
 - [6 Revo spares you can buy today – E3D](blogs/news/revo-spares-you-can-buy-today/README.md)
+- [Revo™ Voron from E3D: Available to buy now!](blogs/news/revo-voron-available-now/README.md)
+- [Revo™ CR for Creality 3D Printers: Available to buy now! – E3D](blogs/news/revo%E2%84%A2-cr-from-e3d-available-to-buy-now/README.md)
+- [Roto: Unlock additional performance from your printer with Roto. It’s – E3D](blogs/news/roto-unlock-additional-performance-from-your-printer-with-roto-it-s-all-the-extruder-you-need-without-unnecessary-bulk/README.md)
+- [Sanjay Mortimer: Five years on, a legacy that keeps on growing – E3D](blogs/news/sanjay-mortimer-five-years-on-a-legacy-that-keeps-on-growing/README.md)
+- [True legends never die: How the mind of one extraordinary man impacted the lives of countless others – E3D](blogs/news/sanjay-mortimer-foundation-update/README.md)
 - [Remembering Sanjay Mortimer: 1989 - 2021 – E3D](blogs/news/sanjaymortimer/README.md)
+- [Say goodbye to surprise fees: We now offer global DDP shipping – E3D](blogs/news/say-goodbye-to-surprise-fees-we-now-offer-global-ddp-shipping/README.md)
 - [Scaffold: A Soluble Support for Total Geometric Freedom – E3D](blogs/news/scaffold-a-soluble-support-for-total-geometric-freedom/README.md)
 - [Scaffold: More than just support? Experimenting with soluble moulds fo – E3D](blogs/news/scaffold-more-than-just-support-experimenting-with-soluble-moulds-for-composite-parts/README.md)
 - [Silicone socks: Cleaner nozzles and sharper prints – E3D](blogs/news/silicone-socks-cleaner-nozzles-and-sharper-prints/README.md)
 - [Slaying the Dragon-Off: 2015 Winners – E3D](blogs/news/slaying-the-dragon-off-2015-winners/README.md)
 - [Snap to it! With MatX and Scaffold Snap – E3D](blogs/news/snap-to-it-with-matx-and-scaffold-snap/README.md)
+- [Spring Chicken: An E3D Stress Test](blogs/news/spring-chicken-an-e3d-stress-test/README.md)
 - [Taking Cyclops and Chimera to the Next Level – E3D](blogs/news/taking-cyclops-and-chimera-to-the-next-level/README.md)
 - [TCT 2017 - Behind the Scenes with E3D](blogs/news/tct-2017-behind-the-scenes-with-e3d/README.md)
 - [The '80s called, they want their logo back – E3D](blogs/news/the-80s-called-they-want-their-logo-back/README.md)
 - [The E3D ToolChanger - Beta 30 is taking shape!](blogs/news/the-e3d-toolchanger-beta-30-is-taking-shape/README.md)
 - [The E3D ToolChanger - Pricing Breakdown](blogs/news/the-e3d-toolchanger-pricing-breakdown/README.md)
 - [The E3D V6 HotEnd Design and Details](blogs/news/the-e3d-v6-hotend-design-and-details/README.md)
+- [The evolution of E3D’s high flow technology](blogs/news/the-evolution-of-e3d-s-high-flow-technology/README.md)
+- [The launch of E3D Rewards!](blogs/news/the-launch-of-e3d-rewards/README.md)
+- [The Sanjay Mortimer Foundation – E3D](blogs/news/the-sanjay-mortimer-foundation/README.md)
 - [Titan Aero: What do you get if you cross a Titan with a V6? – E3D](blogs/news/titan-aero-what-do-you-get-if-you-cross-a-titan-with-a-v6/README.md)
 - [Titan: The lightweight, easy-to-use extruder from E3D](blogs/news/titan-the-lightweight-easy-to-use-extruder-from-e3d/README.md)
 - [ToolChanger stl Design Competition – E3D](blogs/news/toolchanger-stl-design-competition/README.md)
 - [ToolChanger: The update you've all been waiting for... – E3D](blogs/news/toolchanger-the-update-youve-all-been-waiting-for/README.md)
+- [Unlock faster, stronger prints on your Bambu Lab A1 + A1 Mini – E3D](blogs/news/unlock-faster-stronger-prints-on-your-bambu-lab-a1-a1-mini/README.md)
+- [Valentines Day Heart - Stress Test Competition 2025 – E3D](blogs/news/valentines-day-comp/README.md)
 - [Volcano: Print bigger, faster, and stronger – E3D](blogs/news/volcano-print-bigger-faster-and-stronger/README.md)
+- [Water is Cool. – E3D](blogs/news/water-is-cool-1/README.md)
 - [FDM 3D printing extrusion system experts   E3D](blogs/news/why-e3d/README.md)
+- [The difference between high flow and high speed in 3D printing – E3D](blogs/news/why-high-flow-printing-doesnt-always-mean-high-speed-printing/README.md)
+- [Introducing Zodiac by E3D](blogs/news/zodiac-by-e3d/README.md)
 - [⚠️ E3D's High Temperature Products Have Launched ⚠️](blogs/news/%E2%9A%A0%EF%B8%8F-e3ds-high-temperature-products-have-launched-%E2%9A%A0%EF%B8%8F/README.md)
 
 ## collections
@@ -112,9 +196,13 @@
 - [Summer Sale – E3D](collections/2026-summer-sale/README.md)
 - [All Brands – E3D](collections/all-brands/README.md)
 - [All E3D products for discount codes excludes Duet](collections/all-e3d-products-for-discount-codes/README.md)
+- [All E3D products for discount codes excludes Duet – Page 2](collections/all-e3d-products-for-discount-codes%40page%3D2/README.md)
+- [All E3D products for discount codes excludes Duet – Page 3](collections/all-e3d-products-for-discount-codes%40page%3D3/README.md)
+- [All E3D products for discount codes excludes Duet – Page 4](collections/all-e3d-products-for-discount-codes%40page%3D4/README.md)
 - [All Printer Upgrades – E3D](collections/all-printer-upgrades/README.md)
 - [All products collection – E3D](collections/all-products-collection/README.md)
 - [All Spares – E3D](collections/all-spares/README.md)
+- [E3D Homepage](collections/all/README.md)
 - [E3D Premium Bambu Lab HotEnds](collections/bambu-hotends/README.md)
 - [E3D   Bambu Lab A1/A1 Mini Upgrades](collections/bambu-lab-a1-hotends/README.md)
 - [Bambu Lab High Flow ObXidian – E3D](collections/bambu-lab-high-flow-obxidian/README.md)
@@ -200,6 +288,8 @@
 - [Newest Products – E3D](collections/newest-products/README.md)
 - [E3D Premium Prusa MK4/XL/CoreOne Nozzle Upgrades](collections/nextruder-upgrades/README.md)
 - [All Nozzles – E3D](collections/nozzles/README.md)
+- [All Nozzles – Page 2 – E3D](collections/nozzles%40page%3D2/README.md)
+- [All Nozzles – Page 3 – E3D](collections/nozzles%40page%3D3/README.md)
 - [ObXidian® Nozzles – E3D](collections/obx-nozzles/README.md)
 - [E3D   ObXiDian 500 For Bambu Lab](collections/obxidian-500-for-bambu-lab/README.md)
 - [ObXiDian 500 Prusa Nextruder Nozzles – E3D](collections/obxidian-500-prusa-nextruder/README.md)
@@ -230,6 +320,8 @@
 - [RELATED_PRODUCTS Nozzles – E3D](collections/related_products-nozzles/README.md)
 - [RELATED_PRODUCTS Prusa spares – E3D](collections/related_products-prusa-spares/README.md)
 - [RELATED_PRODUCTS Revo – E3D](collections/related_products-revo/README.md)
+- [RELATED_PRODUCTS Revo – Page 2 – E3D](collections/related_products-revo%40page%3D2/README.md)
+- [RELATED_PRODUCTS Revo – Page 3 – E3D](collections/related_products-revo%40page%3D3/README.md)
 - [RELATED_PRODUCTS Titan – E3D](collections/related_products-titan/README.md)
 - [RELATED_PRODUCTS ToolChanger – E3D](collections/related_products-toolchanger/README.md)
 - [RELATED_PRODUCTS V6 Hotends – E3D](collections/related_products-v6-hotends/README.md)
@@ -252,6 +344,7 @@
 - [Revo Spares – E3D](collections/revo-spares/README.md)
 - [Revo Voron Spares – E3D](collections/revo-voron-spares/README.md)
 - [E3D   RapidChange Revo™   Tool-free nozzle changing system](collections/revo/README.md)
+- [E3D   RapidChange Revo™   Tool-free nozzle changing system – Page 2](collections/revo%40page%3D2/README.md)
 - [Roto Spares – E3D](collections/roto-spares/README.md)
 - [Roto – E3D](collections/roto/README.md)
 - [Summer Sale 2022 HotEnds & Extruders – E3D](collections/summer-sale-2022-hotends-extruders/README.md)
@@ -369,6 +462,7 @@
 - [Makr 3D Case Study – E3D](pages/makr-3d-case-study/README.md)
 - [Modix Case Study – E3D](pages/modix-case-study/README.md)
 - [Nozzle Material Comparison – E3D](pages/nozzle-material-comparison-1/README.md)
+- [Prusa Support: DiamondBack Nextruder Nozzles – E3D](pages/prusa-mk4-diamondback/README.md)
 - [Prusa Support: High Flow ObXidian Nextruder Nozzles – E3D](pages/prusa-mk4-support-high-flow-obxidian/README.md)
 - [Prusa Support: ObXidian Nextruder Nozzles – E3D](pages/prusa-nextrduder-nozzle-datasheet/README.md)
 - [Prusa Support: Brass Nextruder Nozzles – E3D](pages/prusa-support-brass-nextruder-nozzles/README.md)
@@ -383,8 +477,10 @@
 - [PZ Probe Standalone – E3D](pages/pz-probe-standalone/README.md)
 - [E3D Reseller Map](pages/reseller-map/README.md)
 - [E3D   Revo Configurator   Unlock tool free nozzle changing](pages/revo-configurator/README.md)
+- [E3D & DiamondBack   Extreme Wear Resistant Nozzles](pages/revo-diamondback/README.md)
 - [Revo Volumetric Flow Rate Calculator – E3D](pages/revo-high-flow-volumetric-flow-rate-calculator/README.md)
 - [Revo Support: Revo Nozzles – E3D](pages/revo-nozzle-datasheet/README.md)
+- [Revo Support: Revo Nozzles – E3D](pages/revo-nozzle-maximum-flow-rates/README.md)
 - [Revo Support: 40W 104NT HeaterCore – E3D](pages/revo-support-40w-104nt-heatercore/README.md)
 - [Revo Support: 40W Creality HeaterCore – E3D](pages/revo-support-40w-creality-heatercore/README.md)
 - [Revo Support: 40W Sprite HeaterCore – E3D](pages/revo-support-40w-sprite-heatercore/README.md)
@@ -425,6 +521,7 @@
 - [Revo Support – E3D](pages/revo-support/README.md)
 - [Sanjay Mortimer Foundation – E3D](pages/sanjay-mortimer-foundation/README.md)
 - [Student Discount – E3D](pages/student-discount/README.md)
+- [E3D User and Experimentation Promise](pages/terms-and-conditions-user-error/README.md)
 - [ToolChanger Support: Motion System – E3D](pages/toolchanger-support-motion-system/README.md)
 - [ToolChanger Support – E3D](pages/toolchanger-support/README.md)
 - [Ultimaker Case Study – E3D](pages/ultimaker-case-study/README.md)
@@ -432,6 +529,13 @@
 - [Vector3D Actual Print Speed Calculator – E3D](pages/vector3d-actual-print-speed-calculator/README.md)
 - [Vector3D Extrusion Speed to Flow Rate Calculator – E3D](pages/vector3d-extrusion-speed-to-flow-rate-calculator/README.md)
 - [Vector3D Volumetric Flow Rate Calculator – E3D](pages/vector3d-volumetric-flow-rate-calculator/README.md)
+
+## policies
+
+- [Privacy policy – E3D](policies/privacy-policy/README.md)
+- [Refund policy – E3D](policies/refund-policy/README.md)
+- [Shipping policy – E3D](policies/shipping-policy/README.md)
+- [Terms of service – E3D](policies/terms-of-service/README.md)
 
 ## products
 
@@ -558,6 +662,7 @@
 - [E3D Revo ObXidian® Nozzles](products/revo-obxidian-nozzles/README.md)
 - [E3D   Revo Prusa Coldside Kits   Unlock tool free nozzle changing](products/revo-prusa-coldside-kits/README.md)
 - [E3D Revo Voron PZ Probe™ Coldside](products/revo-pz-probe-voron-edition/README.md)
+- [E3D Revo Voron PZ Probe™ Coldside](products/revo-pz-probe%E2%84%A2-voron-edition/README.md)
 - [Revo Six Coldside Kits – E3D](products/revo-six-coldside-kits/README.md)
 - [Revo™ Six Heatsink   E3D](products/revo-six-heatsink/README.md)
 - [E3D   Revo Configurator   Unlock tool free nozzle changing](products/revo-six/README.md)
@@ -566,6 +671,7 @@
 - [E3D Revo Starter Packs](products/revo-starter-packs/README.md)
 - [Revo Voron Coldside Kit – E3D](products/revo-voron-coldside-kits/README.md)
 - [Revo™ Voron HeatSink   3D printer upgrades – E3D](products/revo-voron-heatsink/README.md)
+- [E3D   Revo Configurator   Unlock tool free nozzle changing](products/revo-voron/README.md)
 - [E3D Roto Extruder MK3 Edition](products/roto-extruder-prusa-mk3-edition/README.md)
 - [E3D Roto Extruder](products/roto-extruder/README.md)
 - [E3D Roto Filament Sensor Cable](products/roto-filament-sensor-cable/README.md)

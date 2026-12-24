@@ -3,13 +3,13 @@
 
 # Win a Revo HotEnd! - Easter competition 2022 – E3D
 
-![Easter themed stress test print](https://e3d-online.com/cdn/shop/articles/MicrosoftTeams-image-_39.jpg?v=1649335583&width=1100)
+![Easter themed stress test print](../../../cdn/shop/articles/MicrosoftTeams-image-_39.jpg)
 
 Share
 
 Link
 
-*TL;DR: 3D print our model for a chance to win a Revo Micro or Revo Six kit of your choice!*![Easter themed stress test print](https://cdn.shopify.com/s/files/1/0259/1948/8059/files/MicrosoftTeams-image-_39_6d4c09c0-593f-44c8-b534-fddb40e9766d_1024x1024.jpg?v=1649335407)Another competition and another opportunity to win a Revo HotEnd! This Easter, we’ve got another stress test for your printer. This one's got some serious overhangs. Do you think your 3D printer can handle it?
+*TL;DR: 3D print our model for a chance to win a Revo Micro or Revo Six kit of your choice!*![Easter themed stress test print](../../../pictures/MicrosoftTeams-image-_39_6d4c09c0-593f-44c8-b534-fddb40e9766d.jpg)Another competition and another opportunity to win a Revo HotEnd! This Easter, we’ve got another stress test for your printer. This one's got some serious overhangs. Do you think your 3D printer can handle it?
 
 # Prizes
 

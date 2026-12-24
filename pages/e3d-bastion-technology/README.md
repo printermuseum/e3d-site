@@ -9,7 +9,7 @@
 
 Bastion™ is a specialist coating for gears and hobbs. Purpose built for sliding wear, it delivers smoother extrusion, lower maintenance, longer life, and exceptional performance with abrasive materials.
 
-[Shop Upgrades](../../products/bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/index.html)[Read The Blog](https://e3d-online.com/blogs/news/introducing-bastion-coated-gears-your-printers-best-defence-against-wear)[Contact Sales](../contact-us/index.html)
+[Shop Upgrades](../../products/bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/index.html)[Read The Blog](../../blogs/news/introducing-bastion-coated-gears-your-printers-best-defence-against-wear/index.html)[Contact Sales](../contact-us/index.html)
 
 ![](../../cdn/shop/files/Bambu_Gear_Setup.934.png)
 

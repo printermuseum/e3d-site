@@ -11,7 +11,7 @@ Link
 
 [Video](https://www.youtube.com/embed/wEw4UDUUbIE)
 
-Now we have finished doing all the pre-launch testing of [The Kraken](http://e3d-online.com/The-Kraken) which involved printing rather dull and un-interesting objects to test performance we have finally got round to having some fun! I wanted to share our experiences in the hope that some of our techniques may be of use.
+Now we have finished doing all the pre-launch testing of [The Kraken](../../../The-Kraken/index.html) which involved printing rather dull and un-interesting objects to test performance we have finally got round to having some fun! I wanted to share our experiences in the hope that some of our techniques may be of use.
 
 Over the last few days we have been working to print conventionally unprintable objects. In the process we used three combinations of materials:
 
@@ -36,7 +36,7 @@ We were running the latest version of Marlin pulled straight from GitHub, config
 
 **The Kraken:**
 
-The Kraken was configured as sold using the four 0.4mm nozzles. Others sizes are [available](http://e3d-online.com/Extra-Nozzles).
+The Kraken was configured as sold using the four 0.4mm nozzles. Others sizes are [available](../../../Extra-Nozzles/index.html).
 
 The leveling technique we used was as follows:
 
@@ -48,9 +48,9 @@ The leveling technique we used was as follows:
 We did not use a radiator in the cooling system, and the total volume of water was under 1L. You can see in the photo above that the reservoir is just a tupperware with some holes cut in the lid. High tech stuff.
 
 **Bowden:**
-We used 3 of our all-time favorite extruders - [RichRap's Geared Bowden Extruder.](http://e3d-online.com/RichRap-Extruder)
+We used 3 of our all-time favorite extruders - [RichRap's Geared Bowden Extruder.](../../../RichRap-Extruder/index.html)
 
-We initially used fairly long (800mm) lengths of [bowden](http://e3d-online.com/Bowden) tubing but experienced quite a bit of oozing from the nozzles, so early on this was cut down to ~400mm and the extruders mounted to the top of the machine. In general, keeping your bowden tubes as short as reasonably possible allows you to have more control over your extrusion. We were a bit worried by some people buying up to 8m of tubing with their Kraken!
+We initially used fairly long (800mm) lengths of [bowden](../../../Bowden/index.html) tubing but experienced quite a bit of oozing from the nozzles, so early on this was cut down to ~400mm and the extruders mounted to the top of the machine. In general, keeping your bowden tubes as short as reasonably possible allows you to have more control over your extrusion. We were a bit worried by some people buying up to 8m of tubing with their Kraken!
 
 **Carriage:**
 At the beginning we were so keen to get The Kraken up and running we designed an adaptor for the existing Mendel90 carriage. This was so unbelievably ugly I am not prepared to embarrass E3D by sharing it. The moment Tony Lock released his Kraken carriage [in this fantastic post](http://blog.think3dprint3d.com/2014/01/4-extruder-printing-duet-kraken.html) about The Kraken we had it printing. If you have a Mendel90, we recommend you doing the same (thanks Tony!).
@@ -78,7 +78,7 @@ Right, enough about the setup and on to the printing. Our test print for this w
 
 **Printing PLA using \_XT as support**
 
-[PLA](http://e3d-online.com/E3D-Everyday-PLA-175) and [ColorFabb \_XT](http://e3d-online.com/ColorFabb_XT_175) are a promising combination for printing using support material for a number of reasons;
+[PLA](../../../E3D-Everyday-PLA-175/index.html) and [ColorFabb \_XT](../../../ColorFabb_XT_175/index.html) are a promising combination for printing using support material for a number of reasons;
 
 1. They print at similar temperatures both at the extruder and on the bed
 2. They both stick well to blue-tape (we added some hairspray to make them really stick)
@@ -90,7 +90,7 @@ The main drawback was that the \_XT oozed whilst the nozzle wasn't printing, d
 
 **Printing ABS using HIPS as support**
 
-For aesthetics we used our own [E3D Everyday](http://e3d-online.com/E3D-Everyday-Filament) ABS and HIPS filaments which are colour matched by our manufacturer. What this means is that any traces of the support material left behind are invisible. We don't have colour matched HIPS in stock at the moment, but we do sell [Natural HIPS](http://e3d-online.com/HIPS-natural-1.75mm-500g) for anyone that wants to give this a go.
+For aesthetics we used our own [E3D Everyday](../../../E3D-Everyday-Filament/index.html) ABS and HIPS filaments which are colour matched by our manufacturer. What this means is that any traces of the support material left behind are invisible. We don't have colour matched HIPS in stock at the moment, but we do sell [Natural HIPS](../../../HIPS-natural-1.75mm-500g/index.html) for anyone that wants to give this a go.
 
 As with the \_XT and PLA combinations a key point here is the similarity in printing parameters. i.e. both stick onto an ABS-Juice coated glass bed running at 125ºC and print within 10ºC of each other.
 

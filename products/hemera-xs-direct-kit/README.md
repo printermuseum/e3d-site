@@ -57,7 +57,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](https://e3d-online.com/policies/shipping-policy) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
 
 Quantity
 
@@ -112,7 +112,7 @@ Hemera maintains compatibility with the V6, Volcano and SuperVolcano heater bloc
 
 ### More information
 
-For more detailed information about Hemera’s features please see our [blog](https://e3d-online.com/blogs/news/revo-hemera-xs?_pos=1&_sid=94d97ac0d&_ss=r "Hemera XS Blog")
+For more detailed information about Hemera’s features please see our [blog](../../blogs/news/revo-hemera-xs/index.html "Hemera XS Blog")
 
 **Please note:**
 

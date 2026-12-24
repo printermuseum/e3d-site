@@ -64,7 +64,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](https://e3d-online.com/policies/shipping-policy) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
 
 Quantity
 
@@ -142,7 +142,7 @@ Each Revo Nozzle is a preassembled nozzle and HeatBreak in one unit, so there’
 
 Identify nozzle sizes at a glance, thanks to a colour-coded silicone sock. Plus, each Revo Nozzle has its size engraved into it with easy-to-read numbers, so there are no confusing identification markers to learn.
 
-Read our Revo DiamondBack Nozzle blog [here](https://e3d-online.com/pages/revo-diamondback).
+Read our Revo DiamondBack Nozzle blog [here](../../pages/revo-diamondback/index.html).
 
 Some filled materials contain particles that are close to, if not larger than, some of the smaller industry standard nozzle sizes, including up to 0.4mm. Attempting to print such materials through these nozzle sizes significantly increases the risk a jam. Please check your filament manufacturer’s datasheet for recommended minimum nozzle orifice diameter to ensure that the nozzle/hotend you choose is suitable for your use case.
 

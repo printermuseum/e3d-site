@@ -67,7 +67,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](https://e3d-online.com/policies/shipping-policy) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
 
 Quantity
 
@@ -125,7 +125,7 @@ Revo ObXidian® High Flow increases your setup's volumetric flow rate, enabling 
 
 ### How does this work?
 
-Revo® High Flow maintains the exact same form factor as standard Revo HotEnds; this means there is no need to adjust your pre-existing mount and fan duct setups! These [High Flow nozzles](https://e3d-online.com/blogs/news/revo-high-flow) use a unique custom internal geometry to increase the surface area for improved thermal transfer to the filament.
+Revo® High Flow maintains the exact same form factor as standard Revo HotEnds; this means there is no need to adjust your pre-existing mount and fan duct setups! These [High Flow nozzles](../../blogs/news/revo-high-flow/index.html) use a unique custom internal geometry to increase the surface area for improved thermal transfer to the filament.
 
 ### More nozzle sizes
 

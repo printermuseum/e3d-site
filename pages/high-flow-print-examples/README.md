@@ -7,7 +7,7 @@
 
 ## Your cart is empty
 
-[Continue shopping](https://e3d-online.com/collections/all)
+[Continue shopping](../../collections/all/index.html)
 
 Have an account?
 
@@ -25,9 +25,9 @@ Loading...
 
 £0.00 GBP
 
-Taxes, discounts and [shipping](https://e3d-online.com/policies/shipping-policy) calculated at checkout.
+Taxes, discounts and [shipping](../../policies/shipping-policy/index.html) calculated at checkout.
 
-[Please note our warehouse will be closed from 23rd December to 4th January for Christmas 🎄](https://e3d-online.com/policies/shipping-policy)
+[Please note our warehouse will be closed from 23rd December to 4th January for Christmas 🎄](../../policies/shipping-policy/index.html)
 
 ## Subscribe to our emails
 

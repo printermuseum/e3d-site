@@ -23,7 +23,7 @@ Key outcomes
 
 ## The partner
 
-[Bondtech AB](https://www.bondtech.se/?v=7885444af42e "https://www.bondtech.se/?v=7885444af42e") created, and continuously develops, technology that minimizes or removes 3D printing risks while adding more resolution and control to the filament extrusion process. E3D first collaborated with Bondtech back in 2023 as we [licensed their Core Heating Technology (CHT) for our Revo High Flow nozzles](https://e3d-online.com/blogs/news/rapidchange-revo%E2%84%A2-high-flow-intellectual-property?_pos=1&_sid=9c72ea5b8&_ss=r "https://e3d-online.com/blogs/news/rapidchange-revo%E2%84%A2-high-flow-intellectual-property?_pos=1&_sid=9c72ea5b8&_ss=r"). 
+[Bondtech AB](https://www.bondtech.se/?v=7885444af42e "https://www.bondtech.se/?v=7885444af42e") created, and continuously develops, technology that minimizes or removes 3D printing risks while adding more resolution and control to the filament extrusion process. E3D first collaborated with Bondtech back in 2023 as we [licensed their Core Heating Technology (CHT) for our Revo High Flow nozzles](../../blogs/news/rapidchange-revo%E2%84%A2-high-flow-intellectual-property/index.html "https://e3d-online.com/blogs/news/rapidchange-revo%E2%84%A2-high-flow-intellectual-property?_pos=1&_sid=9c72ea5b8&_ss=r"). 
 
 Skip to March 2025 and Bondtech’s innovative INDX tool-changing system is first shown publicly, with the Founders Edition launched at Formnext in the November. INDX is an automatic tool-changing system using wireless induction heating and contactless temperature sensing to enable thin, passive tools. This architecture delivers rapid filament swaps and contamination-free multi-material printing with adaptive Dynamic Dual Drive technology.
 

@@ -17,7 +17,7 @@
 
 Looking to slash your print times and increase your printer’s productivity? Our high-flow upgrades boost your volumetric flow rates, speeding up your prints. Experience consistent extrusion and impeccable interlayer adhesion for robust, pristine prints as standard.
 
-[Shop now](../e3d-high-flow/index.html)[Learn More](https://e3d-online.com/blogs/news/the-evolution-of-e3d-s-high-flow-technology)
+[Shop now](../e3d-high-flow/index.html)[Learn More](../../blogs/news/the-evolution-of-e3d-s-high-flow-technology/index.html)
 
 ![](../../cdn/shop/files/Cutaway_0400.1123.png)
 
@@ -25,7 +25,7 @@ Looking to slash your print times and increase your printer’s productivity? Ou
 
 The unique coating on ObXidian and ObXiDian 500 nozzles provides exceptional wear-resistance that effortlessly outshines other hardened nozzles. This long-lasting, simple upgrade allows you to easily achieve picture-perfect prints with carbon and glass fibre filaments over and over again.... Oh and did we mention it’s also non-stick!
 
-[Shop now](../obxidian-500/index.html)[Learn More](https://e3d-online.com/blogs/news/obxidian500?_pos=1&_sid=b1efc31eb&_ss=r)
+[Shop now](../obxidian-500/index.html)[Learn More](../../blogs/news/obxidian500/index.html)
 
 ![](../../cdn/shop/files/Homepage_Images.png)
 
@@ -53,13 +53,13 @@ Our unique Bastion coating is specifically formulated to enhance gear and hobb l
 
 Dec 7, 2026
 
-Well, that went quickly! 2026 has been a big year for E3D, packed with new products, brand new collaborations and...](https://e3d-online.com/blogs/news/2026-wrapped-e3d-edition)[![Sanjay Mortimer: Five years on, a legacy that keeps on growing](../../cdn/shop/articles/Blog_Header_Images_1200_x_400_px_Shopify_Crop_Size_10.png)
+Well, that went quickly! 2026 has been a big year for E3D, packed with new products, brand new collaborations and...](../../blogs/news/2026-wrapped-e3d-edition/index.html)[![Sanjay Mortimer: Five years on, a legacy that keeps on growing](../../cdn/shop/articles/Blog_Header_Images_1200_x_400_px_Shopify_Crop_Size_10.png)
 
 ### Sanjay Mortimer: Five years on, a legacy that keeps on growing
 
 Nov 26, 2026
 
-It's hard to believe it's been five years since our dear friend and co-founder Sanjay Mortimer passed away. The time...](https://e3d-online.com/blogs/news/sanjay-mortimer-five-years-on-a-legacy-that-keeps-on-growing)
+It's hard to believe it's been five years since our dear friend and co-founder Sanjay Mortimer passed away. The time...](../../blogs/news/sanjay-mortimer-five-years-on-a-legacy-that-keeps-on-growing/index.html)
 
 [Read More](../../blogs/news/index.html)
 

@@ -43,7 +43,7 @@ Sheet](https://kaizen3dprints.com/products/holographic-magnetic-p-flat-sheets-vi
 
 The innovative ultra-hard coating in our [ObXiDian 500 range](../../collections/obxidian-500/index.html "ObXiDian® 500") delivers significant gains in abrasion resistance, performance, and durability, while also improving print quality thanks to its non-stick properties. These rainbow-finished, long-lasting, premium upgrades minimise maintenance and nozzle wear, allowing you to confidently produce cleaner, more reliable, high-quality prints with ANY filament.
 
-[Discover more in our blog](https://e3d-online.com/blogs/news/obxidian500)
+[Discover more in our blog](../../blogs/news/obxidian500/index.html)
 
 [![](../../cdn/shop/files/3D_Printopia_Landing_Page_Pucks_1.png)](../../collections/obxidian-500-prusa-nextruder/index.html)
 

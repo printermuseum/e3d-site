@@ -149,7 +149,7 @@ Since smashing into the world of extruders with Titan back in March 2016, the ne
 
 ### Water Cooling
 
-December brings a complete, compact water-cooling kit as well as the [Titan Aqua](https://e3d-online.com/blogs/news/water-is-cool-1? "Titan Aqua Blog"): a water-cooled cousin to the Titan Aero. These parts bring water-cooling for 3D printing within reach for many hobbyists. These products are now discontinued.
+December brings a complete, compact water-cooling kit as well as the [Titan Aqua](../../blogs/news/water-is-cool-1/index.html "Titan Aqua Blog"): a water-cooled cousin to the Titan Aero. These parts bring water-cooling for 3D printing within reach for many hobbyists. These products are now discontinued.
 
 ![](../../cdn/shop/files/Picture10_4baeae77-3649-4a2a-ba51-cbf641ba27cc.jpg)
 
@@ -197,7 +197,7 @@ This revolutionary new [ecosystem](../../collections/revo-nozzles/index.html "Re
 
 ### ObXidian
 
-With a wear resistance that is orders of magnitude higher than any other E3D nozzle, [ObXidian](https://e3d-online.com/blogs/news/revo-obxidian%E2%84%A2-by-e3d-everything-you-need-to-know "ObXidian Blog") is really hard. A tool steel insert is paired with our E3DLC™ coating which embeds non-stick properties into the nozzle itself, meaning considerably less plastic build-up for pristine, clog-free prints.
+With a wear resistance that is orders of magnitude higher than any other E3D nozzle, [ObXidian](../../blogs/news/revo-obxidian%E2%84%A2-by-e3d-everything-you-need-to-know/index.html "ObXidian Blog") is really hard. A tool steel insert is paired with our E3DLC™ coating which embeds non-stick properties into the nozzle itself, meaning considerably less plastic build-up for pristine, clog-free prints.
 
 ![](../../cdn/shop/files/Untitled_design_29.png)
 

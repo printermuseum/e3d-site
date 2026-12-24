@@ -15,7 +15,7 @@ The Sanjay Mortimer Foundation (SMF) is a charity established to find and assist
 
 [Get involved](https://www.sanjaymortimerfoundation.org/)
 
-![Portrait of Sanjay Mortimer](https://e3d-online.com/cdn/shop/files/MicrosoftTeams-image_21.avif?v=1795618286&width=1200)
+![Portrait of Sanjay Mortimer](../../cdn/shop/files/MicrosoftTeams-image_21.avif)
 
 01 / Our connection to the charity
 
@@ -33,7 +33,7 @@ Soon after Sanjay's tragic passing in 2021 the Sanjay Mortimer Foundation (SMF) 
 
 ![Foundation / early community photograph](../../cdn/shop/files/Sanjay-Hex_-_Copy.jpg)
 
-![SMF Star making or engineering](https://e3d-online.com/cdn/shop/files/Dominic1_JPG.avif?v=1795618760&width=1200)
+![SMF Star making or engineering](../../cdn/shop/files/Dominic1_JPG.avif)
 
 03 / Making a difference
 
@@ -54,17 +54,17 @@ The charity's support can include:
 
 So far the foundation has empowered 187 individuals (known as 'SMF Stars') to grow and thrive in their chosen fields and you can read countless case studies about the real-world impact of the foundation.
 
-* ![Zac](https://e3d-online.com/cdn/shop/files/Zac_Smith.avif?v=1795619021&width=700)
+* ![Zac](../../cdn/shop/files/Zac_Smith.avif)
 
   ### Zac
 
   As the winner of the inaugural TCT Rising Star award, along with being the very first SMF Star, 16 year old Zac embodies the spirit of innovation and visionary mindset that defined Sanjay Mortimer's life and work.
-* ![Charlotte](https://e3d-online.com/cdn/shop/files/CharlotteB.avif?v=1795619021&width=700)
+* ![Charlotte](../../cdn/shop/files/CharlotteB.avif)
 
   ### Charlotte
 
   Lottie is a young lady whose genuine passion for helping others through creative design and assistive technology shines through. She developed the idea for her dissertation project at Newcastle University to assist her friend with a lifelong physical disability.
-* ![Theodora](https://e3d-online.com/cdn/shop/files/Theadora_Powell_edited.avif?v=1795619221&width=700)
+* ![Theodora](../../cdn/shop/files/Theadora_Powell_edited.avif)
 
   ### Theodora
 

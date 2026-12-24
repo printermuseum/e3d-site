@@ -50,7 +50,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](https://e3d-online.com/policies/shipping-policy) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
 
 Quantity
 
@@ -143,7 +143,7 @@ Please see our datasheet for the recommended max volumetric flow rates. Please n
 
 **How do I print faster with these nozzles?**
 
-At the time of writing, there are no official profiles built into Prusa Slicer; however, we have a [guide](https://e3d-online.com/blogs/news/how-to-prepare-prusaslicer-for-revo-high-flow "How to edit your slicer guide") to show you how to edit the material volumetric flow rate limitations and how to boost the movement speed.
+At the time of writing, there are no official profiles built into Prusa Slicer; however, we have a [guide](../../blogs/news/how-to-prepare-prusaslicer-for-revo-high-flow/index.html "How to edit your slicer guide") to show you how to edit the material volumetric flow rate limitations and how to boost the movement speed.
 
 **Do I need to tune input shaping for these nozzles?**
 

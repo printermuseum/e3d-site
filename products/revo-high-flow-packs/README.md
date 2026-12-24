@@ -61,7 +61,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](https://e3d-online.com/policies/shipping-policy) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
 
 Quantity
 
@@ -102,7 +102,7 @@ Type
 ### Key features:
 
 * Increase your 3D printer’s output: Speed-focused printing, out of the box
-* [~70% flow rate boost](https://e3d-online.com/pages/revo-nozzle-maximum-flow-rates "Flow Rate Calculator") with patented high-flow technology
+* [~70% flow rate boost](../../pages/revo-nozzle-maximum-flow-rates/index.html "Flow Rate Calculator") with patented high-flow technology
 * [Brass High Flow](../revo-high-flow-nozzles/index.html "Brass High Flow") nozzles for everyday high-flow printing
 * 60W [HeaterCore](../revo-heatercore/index.html "HeaterCore") for peak performance
 * Free essentials: brass nozzle and silicone sock pack
@@ -114,7 +114,7 @@ Push your printer’s print speed capabilities to the limit with our Revo High F
 ### Key Features:
 
 * Industry-leading E3DLC™ coated ObXidian nozzles for wear resistance
-* [~55% flow rate boost](https://e3d-online.com/pages/revo-nozzle-maximum-flow-rates "Flow Rate Calculator") with patented high flow technology
+* [~55% flow rate boost](../../pages/revo-nozzle-maximum-flow-rates/index.html "Flow Rate Calculator") with patented high flow technology
 * [ObXidian High Flow](../revo-obxidian-high-flow-nozzles/index.html "High Flow ObXidian") nozzles for abrasive, high flow printing
 * [60W HeaterCore](../revo-heatercore/index.html "HeaterCore") for peak performance
 * Free essentials: brass nozzle and silicone sock pack
