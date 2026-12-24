@@ -7,7 +7,7 @@
 
 *(last updated January 2026)*
 
-We’ve been meaning to update our Patent Pledge for a while. [The original](https://e3d-online.com/pages/e3ds-original-patent-pledge "E3D's Original Patent Pledge") was written by Sanjay, whose vision, integrity, and sheer bloody-minded optimism helped shape not just E3D, but the RepRap and wider maker community around it. He wrote it at a time when a scrappy open-source movement was maturing into a real industry, and when clones and copycats were starting to threaten the invent make sell cycle that kept new ideas flowing. It has served us well, but the world has moved on – and so have we.
+We’ve been meaning to update our Patent Pledge for a while. [The original](../e3ds-original-patent-pledge/index.html "E3D's Original Patent Pledge") was written by Sanjay, whose vision, integrity, and sheer bloody-minded optimism helped shape not just E3D, but the RepRap and wider maker community around it. He wrote it at a time when a scrappy open-source movement was maturing into a real industry, and when clones and copycats were starting to threaten the invent make sell cycle that kept new ideas flowing. It has served us well, but the world has moved on – and so have we.
 
 This is our refreshed Patent Pledge. It keeps everything we promised before, adds clarity around how we now use IP, and reflects the reality that 3D printing is no longer just a hobbyist niche – it is a global industry with serious money, serious players, and serious consequences if we get IP wrong for everyone. We're also in a great position where, through fantastic working relationships with OEMs, we hope to bring everyone along for the ride.
 
@@ -17,13 +17,13 @@ E3D is still a company built *by* and *for* makers. We still believe that open h
 
 ![E3D Invent-Invest Cycle](../../pictures/E3D-profits_9c386ee8-9616-4828-b0be-be2ee6d2f3d0.png)
 
-Our [original Patent Pledge](https://e3d-online.com/pages/e3ds-original-patent-pledge "E3D's Original Patent Pledge") made a binding commitment that we would never enforce E3D patents against anything done privately and non commercially, or against academics conducting experiments and research. That commitment stands, unchanged and undiluted, and this new version is not a regression or a claw back of rights in any way. If you are an individual tinkering in your shed, a hacker space, a school, or a university lab, you remain safe from E3D patent enforcement – full stop.
+Our [original Patent Pledge](../e3ds-original-patent-pledge/index.html "E3D's Original Patent Pledge") made a binding commitment that we would never enforce E3D patents against anything done privately and non commercially, or against academics conducting experiments and research. That commitment stands, unchanged and undiluted, and this new version is not a regression or a claw back of rights in any way. If you are an individual tinkering in your shed, a hacker space, a school, or a university lab, you remain safe from E3D patent enforcement – full stop.
 
 We will also continue to open source designs where it makes sense, share knowledge, publish documentation, and support community projects, just as we always have. Open source is not dead at E3D; it is part of our DNA, and this Patent Pledge is one of the tools we use to protect it.
 
 ### How the world has changed
 
-When we published [our first Patent Pledge](https://e3d-online.com/pages/e3ds-original-patent-pledge "E3D's Original Patent Pledge"), the landscape was shifting from pure RepRap experimentation to more capable, polished printers built by emerging OEMs shipping at real volume. Most of those OEMs respected our work, but we also had to fight hard against low effort clones – frequently poor copies that infringed our designs, abused our trademarks, and misled customers while adding nothing back to the ecosystem. At that time, we leaned heavily on registered designs as a practical way to deal with blatant copying of our physical products.
+When we published [our first Patent Pledge](../e3ds-original-patent-pledge/index.html "E3D's Original Patent Pledge"), the landscape was shifting from pure RepRap experimentation to more capable, polished printers built by emerging OEMs shipping at real volume. Most of those OEMs respected our work, but we also had to fight hard against low effort clones – frequently poor copies that infringed our designs, abused our trademarks, and misled customers while adding nothing back to the ecosystem. At that time, we leaned heavily on registered designs as a practical way to deal with blatant copying of our physical products.
 
 Since then, the industry has exploded. Innovative OEMs have led a wave of growth that’s made high quality 3D printing more accessible than ever to individuals, businesses, and institutions. E3D has evolved with that shift: we are now less about single products in isolation and more about developing core technologies that underpin extrusion performance across entire platforms – things like extruder designs, Revo, ObXidian, High Flow, and other new technologies.
 
@@ -33,7 +33,7 @@ We still punch well above our weight in terms of innovation, but the risk profil
 
 To keep inventing at the level this industry now demands, we need tools that both protect our work and enable fair partnerships with serious OEMs and ecosystem players. That’s why, in addition to registered designs, trademarks, and trade secrets, we are now filing significantly more patents on core technologies. As an aside, a [report](https://www.epo.org/en/service-support/publications?size=n_10_n&sort-field=lastname_lowercase&sort-direction=desc) from 2023 shows that international patent families in 3D printing technologies were growing at an average annual rate of 26.3% – nearly eight times faster than for all technology fields combined in the same period (3.3%). This reflects the excitement we all have in the potential of 3D printing, but equally confirms to us that we need to be proactive.
 
-We approach patents with the same philosophy we set out in [the original Patent Pledge](https://e3d-online.com/pages/e3ds-original-patent-pledge "E3D's Original Patent Pledge"): 
+We approach patents with the same philosophy we set out in [the original Patent Pledge](../e3ds-original-patent-pledge/index.html "E3D's Original Patent Pledge"): 
 
 * We patent the specific things we actually invented, not the broadest possible concepts that block good faith innovation by others.
 * We use those patents to secure our ability to invest in R&D and to underpin robust, long term OEM relationships, aftermarket ecosystems, and shared value.
@@ -86,7 +86,7 @@ When we protect and license IP well, everyone wins: makers get better tools, OEM
 
 ### A reassurance to makers and academics
 
-To the grassroots makers, tinkerers, educators, and researchers who got us here: you are still at the heart of what we do. The spirit that informed Sanjay’s [original Patent Pledge](https://e3d-online.com/pages/e3ds-original-patent-pledge "E3D's Original Patent Pledge") is alive and well in this updated version. We are spelling things out more clearly for OEMs and industry players, and we are taking a firmer line with commercial infringement, but we are not turning our backs on the community that built E3D in the first place.
+To the grassroots makers, tinkerers, educators, and researchers who got us here: you are still at the heart of what we do. The spirit that informed Sanjay’s [original Patent Pledge](../e3ds-original-patent-pledge/index.html "E3D's Original Patent Pledge") is alive and well in this updated version. We are spelling things out more clearly for OEMs and industry players, and we are taking a firmer line with commercial infringement, but we are not turning our backs on the community that built E3D in the first place.
 
 So, to be absolutely explicit: 
 

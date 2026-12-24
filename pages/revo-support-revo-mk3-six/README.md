@@ -85,7 +85,7 @@ You will need:
 * Prusa MK3/MK3S/MK3S+
 * **24V Revo Six or Revo Six MK3 Edition**
 * *Double-check your printer before buying 12V or 24V. All MK3 Prusa Printers are 24V as standard.*
-* *Check out our Blog if you are unsure on whether you need a 12 or 24V Revo Six:* [12V vs 24V Blog](https://e3d-online.com/blogs/news/12v-vs-24v)
+* *Check out our Blog if you are unsure on whether you need a 12 or 24V Revo Six:* [12V vs 24V Blog](../../blogs/news/12v-vs-24v/index.html)
 
 ### [Start](#start)
 

@@ -97,7 +97,7 @@ Using the Revo nozzle as probe ensures a precise bed levelling mesh, leading to 
 
 The only new part to add to your existing Stealthburner set-up is a Flat Flex Cable, read more here about this super simple step. Check out SteveBuilds mount [here](https://www.printables.com/model/967076-e3d-pz-board-mount-voron-stealthburner), note that you will need 2 extra printed parts if you opt for this mount.
 
-Read more technical information in our [blog](https://e3d-online.com/blogs/news "PZ Probe Blog").
+Read more technical information in our [blog](../../blogs/news/index.html "PZ Probe Blog").
 
 **Compatibility:** Revo PZ Probe Voron is compatible with Voron Stealth burner.
 

@@ -110,4 +110,4 @@ Our best prints were achieved with the following Cura parameters:
 
 [Video](https://www.youtube.com/embed/WbggvdXT7D4)
 
-[Back to blog](https://e3d-online.com/blogs/news)
+[Back to blog](../index.html)

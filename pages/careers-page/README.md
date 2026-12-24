@@ -46,7 +46,7 @@ Our team are friendly and supportive, the heartbeat of our fun, creative, and in
 No vacancies available right now. Please check back soon.
 
 \*By applying you agree to our
-[Job Applicant Privacy Notice](https://e3d-online.com/pages/job-applicant-privacy-notice)
+[Job Applicant Privacy Notice](../job-applicant-privacy-notice/index.html)
 
 ## Benefits
 

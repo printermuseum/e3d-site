@@ -96,7 +96,7 @@ V6 Hemera XS is 92g lighter and 11mm shorter than classic Hemera. A custom stepp
 
 ### Upgradable for all performance requirements
 
-Built around the E3D ecosystem, Hemera is adaptable to meet your performance requirements. Print PLA at 600mm³/min with the standard V6 heater block or scale up to print carbon fibre reinforced PEEK at 6600mm³/m at 450C with the [SuperVolcano HeaterBlock](https://e3d-online.com/collections/hotends/products/supervolcano-upgrade-kit "SuperVolcano Link") and [NozzleX](https://e3d-online.com/collections/nozzles "NozzleX link").
+Built around the E3D ecosystem, Hemera is adaptable to meet your performance requirements. Print PLA at 600mm³/min with the standard V6 heater block or scale up to print carbon fibre reinforced PEEK at 6600mm³/m at 450C with the [SuperVolcano HeaterBlock](https://e3d-online.com/collections/hotends/products/supervolcano-upgrade-kit "SuperVolcano Link") and [NozzleX](../../collections/nozzles/index.html "NozzleX link").
 
 ### Easily adaptable
 

@@ -76,4 +76,4 @@ This is a replacement heatsink for [Revo™ Six](../revo-six/index.html "Revo Si
 
 **Please note:** This heatsink is not compatible E3D V6 ecosystem parts.
 
-Learn all about RapidChange Revo™ in [the blog](https://e3d-online.com/blogs/news/rapidchangerevo).
+Learn all about RapidChange Revo™ in [the blog](../../blogs/news/rapidchangerevo/index.html).

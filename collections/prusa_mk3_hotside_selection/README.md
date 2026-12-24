@@ -1,0 +1,124 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://e3d-online.com/collections/prusa_mk3_hotside_selection from 2026-12-24. Text and pictures belong to E3D-Online Ltd.
+
+# prusa_mk3_hotside_selection – E3D
+
+# prusa\_mk3\_hotside\_selection
+
+## Sort by:
+
+## 2 products
+
+## Filter:
+
+[Remove all](index.html)
+
+Price
+
+The highest price is £136.50
+
+£
+
+From
+
+To
+
+Voltage
+(0)
+
+Voltage
+
+* 12V (1)
+  12V (1 product)
+* 24V (1)
+  24V (1 product)
+
+* 12V (1)
+  12V (1 product)
+* 24V (1)
+  24V (1 product)
+
+## Sort by:
+
+Filter and sort
+Filter
+
+## Filter and sort
+
+## Filter
+
+2 products
+
+Price
+
+The highest price is £136.50
+
+£
+
+From
+
+£
+
+To
+
+[Clear](index.html)
+
+Voltage
+
+* 12V (1)
+  12V (1 products)
+* 24V (1)
+  24V (1 products)
+
+[Clear](index.html)
+
+Sort by:
+
+[Remove all](index.html)
+
+[Remove all](index.html)
+
+## 2 products
+
+* ![Image of Revo Starter Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-12V24V.png)
+  ![](../../cdn/shop/files/REVO-HOT-KIT-CR-12V24V.png)
+
+  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/index.html)
+
+  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/index.html)
+
+  Regular price
+
+  £42.00 GBP
+
+  Regular price
+
+  Sale price
+
+  £42.00 GBP
+
+  Unit price
+
+  /
+   per
+* ![Image of Revo High Flow Hotside Packs](../../cdn/shop/files/Revo_HotSide_Pack_Bags.165.png)
+  ![](../../cdn/shop/files/Revo_HotSide_Pack_Bags.164.png)
+
+  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/index.html)
+
+  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/index.html)
+
+  Regular price
+
+  From £94.50 GBP
+
+  Regular price
+
+  Sale price
+
+  From £94.50 GBP
+
+  Unit price
+
+  /
+   per

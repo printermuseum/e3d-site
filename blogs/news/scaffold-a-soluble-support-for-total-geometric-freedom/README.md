@@ -129,4 +129,4 @@ If you’re using a ram-purge oozeless extrusion technique we find that Lite6 ca
 
 Models: ['Fennec Fox'](https://www.thingiverse.com/thing:20748) by Physics\_Dude | ['Knotted Orbit'](https://www.thingiverse.com/thing:512210) by emmett | ['Right Leg Long Bones'](https://www.thingiverse.com/thing:157696) by Mooselake |['Customizable balls in cage'](https://www.thingiverse.com/thing:649898) by rpural | ['Spiral Chess Set'](https://www.thingiverse.com/thing:470700) by BigBadBison
 
-[Back to blog](https://e3d-online.com/blogs/news)
+[Back to blog](../index.html)

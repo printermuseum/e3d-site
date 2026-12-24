@@ -99,7 +99,7 @@ This kit includes a Hemera heatsink with a revised design that’s compatible wi
 
 - You may need to adjust your Z offset when changing nozzles.
 
-- This kit comes in 12V or 24V options. Not sure which one you need? [Read our explainer blog](https://e3d-online.com/blogs/news/12v-vs-24v)!
+- This kit comes in 12V or 24V options. Not sure which one you need? [Read our explainer blog](../../blogs/news/12v-vs-24v/index.html)!
 
 ## Documentation
 

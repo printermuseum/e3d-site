@@ -74,4 +74,4 @@ Revo Micro’s small size is made possible by a manufacturing process that gives
 
 - Lightweight construction takes the strain off your motion system for greater speed performance
 
-Learn all about RapidChange Revo™ in [the blog](https://e3d-online.com/blogs/news/rapidchangerevo).
+Learn all about RapidChange Revo™ in [the blog](../../blogs/news/rapidchangerevo/index.html).

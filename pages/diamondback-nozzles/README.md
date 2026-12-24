@@ -7,7 +7,7 @@
 
 This collaboration combines E3D's decade of extrusion expertise with the hardest material on Earth, delivering the ultimate nozzle solutions on the market. Unlock the possibility of metal and ceramic printing on your desktop FDM printer.
 
-[Shop Now](https://e3d-online.com/collections/diamondback-nozzles)
+[Shop Now](../../collections/diamondback-nozzles/index.html)
 
 ![](../../cdn/shop/files/Diamondback_logo_color.webp)
 

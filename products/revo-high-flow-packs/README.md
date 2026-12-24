@@ -123,7 +123,7 @@ All the benefits of our High Flow Pack with the bonus of abrasion resistance. Ou
 
 ### Pair with your Revo Coldside of choice
 
-If you don't already own a Revo Hotend then you will need to pair your chosen Hotside with a relevant Revo Coldside to complete your new setup. View your options [here](https://e3d-online.com/collections/revo-coldsides "Revo Coldside Options").
+If you don't already own a Revo Hotend then you will need to pair your chosen Hotside with a relevant Revo Coldside to complete your new setup. View your options [here](../../collections/revo-coldsides/index.html "Revo Coldside Options").
 
 ### Buying Outside the UK?
 

@@ -19,13 +19,13 @@ If you have any questions or require legacy support, please don't hesitate to co
 
 * [![Prusa Upgrades](../../cdn/shop/collections/6.png)
 
-  ### Prusa Upgrades](https://e3d-online.com/collections/prusa-upgrades)
+  ### Prusa Upgrades](../../collections/prusa-upgrades/index.html)
 * [![Bambu Lab Upgrades](../../cdn/shop/collections/Untitled_design_86.png)
 
-  ### Bambu Lab Upgrades](https://e3d-online.com/collections/bambu-hotends)
+  ### Bambu Lab Upgrades](../../collections/bambu-hotends/index.html)
 * [![Voron Upgrades](../../cdn/shop/collections/1584980215_VoronDesignLogoThumb.png.a5b44d3544eb6fec2f913cc5ec1425c7_2.png)
 
-  ### Voron Upgrades](https://e3d-online.com/collections/voron-upgrades-1)
+  ### Voron Upgrades](../../collections/voron-upgrades-1/index.html)
 * [![Creality Upgrades](../../cdn/shop/collections/Untitled_design_13_bcb7b1fb-2846-4c87-80c6-77b6f1436bc4.png)
 
-  ### Creality Upgrades](https://e3d-online.com/collections/creality-upgrades)
+  ### Creality Upgrades](../../collections/creality-upgrades/index.html)

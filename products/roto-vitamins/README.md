@@ -95,7 +95,7 @@ The kit includes a 1mm dowel pin that provides a smooth ramp for the idler clip 
 
 ### Additional Upgrades
 
-Explore our [Toolboard](https://e3d-online.com/collections/toolboards) and [filament monitoring](../roto-filament-sensor/index.html) options to enhance your hands-off printing experience.
+Explore our [Toolboard](../../collections/toolboards/index.html) and [filament monitoring](../roto-filament-sensor/index.html) options to enhance your hands-off printing experience.
 
 ### Perfectly Paired With Voron
 

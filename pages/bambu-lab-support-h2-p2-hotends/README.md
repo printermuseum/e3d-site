@@ -7,4 +7,4 @@
 
 Help Centre
 
-[### DiamondBack HotEnd](https://e3d-online.com/pages/diamondback-h2-p2-hotend)[### ObXiDian 500 HotEnd](../bambu-lab-support-h2-p2-high-flow-obxidian-500-hotend/index.html)
+[### DiamondBack HotEnd](../diamondback-h2-p2-hotend/index.html)[### ObXiDian 500 HotEnd](../bambu-lab-support-h2-p2-high-flow-obxidian-500-hotend/index.html)

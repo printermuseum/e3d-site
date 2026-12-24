@@ -17,7 +17,7 @@ Whether you're creating detailed miniatures or need robust, speedy prints, these
 
 ## Filter:
 
-[Remove all](https://e3d-online.com/collections/e3d-v6-nozzles)
+[Remove all](../../collections/e3d-v6-nozzles/index.html)
 
 Printer Compatibility
 (0)
@@ -106,7 +106,7 @@ Printer Compatibility
 * Prusa Mini (4)
   Prusa Mini (4 products)
 
-[Clear](https://e3d-online.com/collections/e3d-v6-nozzles)
+[Clear](../../collections/e3d-v6-nozzles/index.html)
 
 Parent Product
 
@@ -121,7 +121,7 @@ Parent Product
 * Chimera (1)
   Chimera (1 products)
 
-[Clear](https://e3d-online.com/collections/e3d-v6-nozzles)
+[Clear](../../collections/e3d-v6-nozzles/index.html)
 
 Price
 
@@ -135,20 +135,20 @@ From
 
 To
 
-[Clear](https://e3d-online.com/collections/e3d-v6-nozzles)
+[Clear](../../collections/e3d-v6-nozzles/index.html)
 
 Filament Diameter
 
 * 1.75mm (4)
   1.75mm (4 products)
 
-[Clear](https://e3d-online.com/collections/e3d-v6-nozzles)
+[Clear](../../collections/e3d-v6-nozzles/index.html)
 
 Sort by:
 
-[Remove all](https://e3d-online.com/collections/e3d-v6-nozzles)
+[Remove all](../../collections/e3d-v6-nozzles/index.html)
 
-[Remove all](https://e3d-online.com/collections/e3d-v6-nozzles)
+[Remove all](../../collections/e3d-v6-nozzles/index.html)
 
 ## 4 products
 

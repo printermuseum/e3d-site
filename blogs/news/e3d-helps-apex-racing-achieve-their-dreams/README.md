@@ -31,4 +31,4 @@ Elliot from APEX Racing explains; “E3D’s sponsorship is extremely important 
 
 Fast forward to 2026 and APEX Racing are now competing in their third year following two regional final wins and competing at the UK National Finals. Their mission is to compete competitively and eventually proceed to the STEM Racing world finals which will be held in Singapore later this year! We have huge faith that this driven young team will smash their goals and it’s been an honour to support them. We can’t wait to see what’s down the road for them in the future.
 
-[Back to blog](https://e3d-online.com/blogs/news)
+[Back to blog](../index.html)

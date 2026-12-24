@@ -109,7 +109,7 @@ Using the machining tools at their school, the pair created the V4 HotEnd. When 
 
 ### Multi-Extrusion
 
-This was the year of multi-extrusion when [Kraken](../../blogs/news/printing-the-unprintable-using-breakaway-support-on-the-kraken/index.html "Kraken Blog"), [Cyclops](https://e3d-online.com/blogs/news/introducing-the-legendary-cyclops-and-chimera?_pos=2&_sid=a6cc391aa&_ss=r&goal=0_020f658fcc-de842763a8-&mc_cid=de842763a8&mc_eid=UNIQID "Cyclops Blog") and [Chimera](https://e3d-online.com/blogs/news/introducing-the-legendary-cyclops-and-chimera "Chimera Blog") (all now discontinued) were added to the ecosystem.
+This was the year of multi-extrusion when [Kraken](../../blogs/news/printing-the-unprintable-using-breakaway-support-on-the-kraken/index.html "Kraken Blog"), [Cyclops](../../blogs/news/introducing-the-legendary-cyclops-and-chimera/index.html "Cyclops Blog") and [Chimera](../../blogs/news/introducing-the-legendary-cyclops-and-chimera/index.html "Chimera Blog") (all now discontinued) were added to the ecosystem.
 
 ![](../../cdn/shop/files/Untitled_design_17.png)
 
@@ -133,7 +133,7 @@ Local professional maker and engineer Greg shows the boys his latest brainchild:
 
 ### Prusa Joins the Party
 
-[Josef Prusa](https://e3d-online.com/collections/prusa-upgrades "Prusa Upgrades") takes on the V6 as the HotEnd for i3 MK2, rapidly becoming the biggest 3D printer-manufacturer to include the V6 as standard.
+[Josef Prusa](../../collections/prusa-upgrades/index.html "Prusa Upgrades") takes on the V6 as the HotEnd for i3 MK2, rapidly becoming the biggest 3D printer-manufacturer to include the V6 as standard.
 
 ![](../../cdn/shop/files/Untitled_design_19_a130da39-95cb-4d6a-ad15-a0006919eefb.png)
 
@@ -141,7 +141,7 @@ Local professional maker and engineer Greg shows the boys his latest brainchild:
 
 ### Titan Aero
 
-Since smashing into the world of extruders with Titan back in March 2016, the next logical step was to integrate a HotEnd into it, compress it as much as possible and make an ultra-compact all-in-one extruder and HotEnd and thus [Titan Aero](https://e3d-online.com/blogs/news/titan-aero-what-do-you-get-if-you-cross-a-titan-with-a-v6? "Titan Aero Blog") (now discontinued) was born.
+Since smashing into the world of extruders with Titan back in March 2016, the next logical step was to integrate a HotEnd into it, compress it as much as possible and make an ultra-compact all-in-one extruder and HotEnd and thus [Titan Aero](../../blogs/news/titan-aero-what-do-you-get-if-you-cross-a-titan-with-a-v6/index.html "Titan Aero Blog") (now discontinued) was born.
 
 ![](../../cdn/shop/files/Untitled_design_20_e80ee6ff-e211-435d-a48a-290d65c7307e.png)
 
@@ -157,7 +157,7 @@ December brings a complete, compact water-cooling kit as well as the [Titan Aqua
 
 ### Nozzle X
 
-[Nozzle X](https://e3d-online.com/blogs/news/nozzle-x-the-one-nozzle-to-rule-them-all "Nozzle X Blog") joins the E3D nozzle range. With a layer of hard, slick nickel plating plus E3D's NEW WS2 nano coating which means that with one of these bad boys users never have to worry about hot molten polymers sticking their nozzles again.
+[Nozzle X](../../blogs/news/nozzle-x-the-one-nozzle-to-rule-them-all/index.html "Nozzle X Blog") joins the E3D nozzle range. With a layer of hard, slick nickel plating plus E3D's NEW WS2 nano coating which means that with one of these bad boys users never have to worry about hot molten polymers sticking their nozzles again.
 
 ![](../../cdn/shop/files/Untitled_design_21.png)
 
@@ -165,7 +165,7 @@ December brings a complete, compact water-cooling kit as well as the [Titan Aqua
 
 ### SuperVolcano
 
-A seriously hot upgrade! Boasting up to 11x the volumetric throughput of our V6, [SuperVolcano](https://e3d-online.com/blogs/news/finish-your-print-quicker-than-ever-before-the-supervolcano-has-erupted "SuperVolcano Blog") allows users to print BIGGER, stronger, and faster than ever before!
+A seriously hot upgrade! Boasting up to 11x the volumetric throughput of our V6, [SuperVolcano](../../blogs/news/finish-your-print-quicker-than-ever-before-the-supervolcano-has-erupted/index.html "SuperVolcano Blog") allows users to print BIGGER, stronger, and faster than ever before!
 
 ![](../../cdn/shop/files/Untitled_design_26.png)
 
@@ -173,7 +173,7 @@ A seriously hot upgrade! Boasting up to 11x the volumetric throughput of our V6,
 
 ### The E3D ToolChanger
 
-E3D developed a (now discontinued) [tool-changing research development platform](https://e3d-online.com/blogs/news/asmbl "ToolChanger Blog") that allowed up to 4 (multi-material/multi-function) tools (imagine lasers, subtractive tools, pick & place, paste extruders, cameras and anything else you can dream up), to be utilised during a single print.
+E3D developed a (now discontinued) [tool-changing research development platform](../../blogs/news/asmbl/index.html "ToolChanger Blog") that allowed up to 4 (multi-material/multi-function) tools (imagine lasers, subtractive tools, pick & place, paste extruders, cameras and anything else you can dream up), to be utilised during a single print.
 
 ![](../../cdn/shop/files/Untitled_design_25.png)
 
@@ -189,7 +189,7 @@ E3D developed a (now discontinued) [tool-changing research development platform]
 
 ### RapidChange Revo
 
-This revolutionary new [ecosystem](https://e3d-online.com/collections/revo-nozzles "Revo") allows Prusa, Creality, and Voron users to easily change their nozzles in under 30 seconds, using only their fingers tips!
+This revolutionary new [ecosystem](../../collections/revo-nozzles/index.html "Revo") allows Prusa, Creality, and Voron users to easily change their nozzles in under 30 seconds, using only their fingers tips!
 
 ![](../../cdn/shop/files/Untitled_design_28.png)
 
@@ -221,7 +221,7 @@ At just 140g and outputting 60N+ of extrusion force, [Roto](../../products/roto-
 
 ### Bambu Lab X1/P1 Upgrades
 
-ObXidian High Flow HotEnds made available on the E3D and Bambu Lab webstores for the [X1/P1 series](https://e3d-online.com/collections/bambu-hotends "Bambu Lab X1/P1"). These simple upgrades provide an additional 60% flowrate compared to the standard Bambu HotEnd as well as the non-stick and super wear resistant properties that ObXidian users have come to know and love.
+ObXidian High Flow HotEnds made available on the E3D and Bambu Lab webstores for the [X1/P1 series](../../collections/bambu-hotends/index.html "Bambu Lab X1/P1"). These simple upgrades provide an additional 60% flowrate compared to the standard Bambu HotEnd as well as the non-stick and super wear resistant properties that ObXidian users have come to know and love.
 
 ![](../../cdn/shop/files/Untitled_design_33_9d25ce81-fdca-4e3a-bf62-6d71b281eac7.png)
 
@@ -237,7 +237,7 @@ ObXidian High Flow HotEnds made available on the E3D and Bambu Lab webstores for
 
 ### ObXiDian 500 : Next-level Nozzle Coating
 
-With the ability to print ANY filament up to 500°C and a wear-resistance to make your stock nozzle tremble in its boots, [ObXiDian 500](https://e3d-online.com/collections/obxidian-500 "ObXiDian 500") (available for Bambu Lab, Prusa, and Revo ecosystems) becomes the ultimate upgrade for serious 3D printing fans.
+With the ability to print ANY filament up to 500°C and a wear-resistance to make your stock nozzle tremble in its boots, [ObXiDian 500](../../collections/obxidian-500/index.html "ObXiDian 500") (available for Bambu Lab, Prusa, and Revo ecosystems) becomes the ultimate upgrade for serious 3D printing fans.
 
 ## Our Support
 

@@ -120,11 +120,11 @@ The HeaterCore secures onto a Revo-compatible cold side using a [Revo HeaterCore
 
 Heats up much faster than a typical heater block. It’s also designed to be much safer – a positive temperature coefficient (PTC) means power reduces as it gets hotter, reducing hazards in the event of a thermal runaway
 
-Learn everything you need to know about the Revo HeaterCore in [our blog](https://e3d-online.com/blogs/news/revo-heatercore-features).
+Learn everything you need to know about the Revo HeaterCore in [our blog](../../blogs/news/revo-heatercore-features/index.html).
 
 **Please note:**
 
-Check your 3D printer’s power supply to get the correct rated components before purchasing. If you need help, check out this [blog](https://e3d-online.com/blogs/news/12v-vs-24v).Make sure you select the appropriate thermistor type for the firmware you are currently using. For example, typical E3D setups use the 104-NT thermistor (number 5 in marlin). For Creality machines, you should select the 100k option (number 1 in Marlin).
+Check your 3D printer’s power supply to get the correct rated components before purchasing. If you need help, check out this [blog](../../blogs/news/12v-vs-24v/index.html).Make sure you select the appropriate thermistor type for the firmware you are currently using. For example, typical E3D setups use the 104-NT thermistor (number 5 in marlin). For Creality machines, you should select the 100k option (number 1 in Marlin).
 
 ## Documentation
 

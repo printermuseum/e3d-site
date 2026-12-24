@@ -168,7 +168,7 @@ Avoid additional charges and lead times by ordering from your local E3D Reseller
 
 ## Documentation
 
-[Bambu Lab H2/P2/X2/A2 DiamondBack HotEnd Datasheet](https://e3d-online.com/pages/diamondback-h2-p2-hotend "Bambu Lab H2/P2 DiamondBack HotEnd Datasheet")
+[Bambu Lab H2/P2/X2/A2 DiamondBack HotEnd Datasheet](../../pages/diamondback-h2-p2-hotend/index.html "Bambu Lab H2/P2 DiamondBack HotEnd Datasheet")
 
 ## What's In The Box
 
@@ -214,4 +214,4 @@ The heatsink is aluminium, the heatbreak is titanium, the body of the hotside is
 Yes, it is possible to install two different nozzle types on a dual head printer so long as you adjust the flow settings in Bambu Slicer accordingly. When using a High Flow ObXiDian 500 HotEnd you should select ‘High Flow’ and for a DiamondBack HotEnd you should select ‘Standard’ flow.
 
 **Do I need to change any calibration settings when using this HotEnd?**
-Only if you have a dual head printer. In this case you’ll need to run a manual High Precision Nozzle Offset calibration on the printer itself and also click 'Off' on the 'Nozzle Offset Calibration' toggle in Bambu Slicer before you print anything. Please see the [product datasheet](https://e3d-online.com/pages/diamondback-h2-p2-hotend "H2/P2/X2 DiamondBack HotEnd Datasheet") for more guidance.
+Only if you have a dual head printer. In this case you’ll need to run a manual High Precision Nozzle Offset calibration on the printer itself and also click 'Off' on the 'Nozzle Offset Calibration' toggle in Bambu Slicer before you print anything. Please see the [product datasheet](../../pages/diamondback-h2-p2-hotend/index.html "H2/P2/X2 DiamondBack HotEnd Datasheet") for more guidance.

@@ -64,8 +64,8 @@ GB
 
 We’ve developed this Revo-compatible HeatSink in collaboration with Team Voron. It’s intended for use with the [Voron StealthBurner](https://vorondesign.com/voron_stealthburner "Voron StealthBurner"), which includes an integrated cold side fan. (Note: This means this kit will ship without a fan!)
 
-* Uses [Revo Nozzles](https://e3d-online.com/blogs/news/revo-nozzle-features "Revo Nozzles") (sold separately) – change nozzles cold, no tools, no hot tightening
-* Works with a [Revo HeaterCore](https://e3d-online.com/blogs/news/revo-heatercore-features "Revo HeaterCore") (sold separately) for faster heat-ups
+* Uses [Revo Nozzles](../../blogs/news/revo-nozzle-features/index.html "Revo Nozzles") (sold separately) – change nozzles cold, no tools, no hot tightening
+* Works with a [Revo HeaterCore](../../blogs/news/revo-heatercore-features/index.html "Revo HeaterCore") (sold separately) for faster heat-ups
 * Rigid mounting using 4 x M3 x 0.5 bolts
 * Ultra-lightweight construction for improved speed performance
 

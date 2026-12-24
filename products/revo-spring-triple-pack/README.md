@@ -70,6 +70,6 @@ Lost the spring for your [Revo HeaterCore](../revo-heatercore/index.html "Revo H
 
 - Compatible with: Revo Micro, Revo Six, Revo Voron, Revo CR , Revo Roto and Revo Hemera
 
-Learn more about the RapidChange Revo ecosystem in [our blog](https://e3d-online.com/blogs/news/rapidchangerevo "Introducing RapidChange Revo").
+Learn more about the RapidChange Revo ecosystem in [our blog](../../blogs/news/rapidchangerevo/index.html "Introducing RapidChange Revo").
 
 Please note this item is not compatible with V6 ecosystem heatsinks, but it is compatible with Revo Six!

@@ -7,17 +7,17 @@
 
 ### Shop upgradesby brand
 
-* [![Prusa Logo](../../cdn/shop/files/Untitled_design_34_b6e8b9d2-b29e-482b-90fc-0ab502c1ce35.png)](https://e3d-online.com/collections/prusa-upgrades)
-* [![Creality Logo](../../cdn/shop/files/Untitled_design_35_3e64b178-7cc1-4874-8887-3946e2f2f2a6.png)](https://e3d-online.com/collections/creality-upgrades)
-* [![Bambu Lab Logo](../../cdn/shop/files/bambu-lab-3d-printers-512x212-1_1.png)](https://e3d-online.com/collections/bambu-hotends)
-* [![Voron Logo](../../cdn/shop/files/Untitled_design_32_826a5208-94f6-447d-a307-b52c18ec4a19.png)](https://e3d-online.com/collections/voron-upgrades-1)
-* [![DiamondBack Logo](../../cdn/shop/files/Website_homepage_Logos.png)](https://e3d-online.com/collections/diamondback-nozzles)
+* [![Prusa Logo](../../cdn/shop/files/Untitled_design_34_b6e8b9d2-b29e-482b-90fc-0ab502c1ce35.png)](../../collections/prusa-upgrades/index.html)
+* [![Creality Logo](../../cdn/shop/files/Untitled_design_35_3e64b178-7cc1-4874-8887-3946e2f2f2a6.png)](../../collections/creality-upgrades/index.html)
+* [![Bambu Lab Logo](../../cdn/shop/files/bambu-lab-3d-printers-512x212-1_1.png)](../../collections/bambu-hotends/index.html)
+* [![Voron Logo](../../cdn/shop/files/Untitled_design_32_826a5208-94f6-447d-a307-b52c18ec4a19.png)](../../collections/voron-upgrades-1/index.html)
+* [![DiamondBack Logo](../../cdn/shop/files/Website_homepage_Logos.png)](../../collections/diamondback-nozzles/index.html)
 
 ## Print Faster
 
 Looking to slash your print times and increase your printer’s productivity? Our high-flow upgrades boost your volumetric flow rates, speeding up your prints. Experience consistent extrusion and impeccable interlayer adhesion for robust, pristine prints as standard.
 
-[Shop now](https://e3d-online.com/collections/e3d-high-flow)[Learn More](https://e3d-online.com/blogs/news/the-evolution-of-e3d-s-high-flow-technology)
+[Shop now](../../collections/e3d-high-flow/index.html)[Learn More](https://e3d-online.com/blogs/news/the-evolution-of-e3d-s-high-flow-technology)
 
 ![](../../cdn/shop/files/Cutaway_0400.1123.png)
 
@@ -25,7 +25,7 @@ Looking to slash your print times and increase your printer’s productivity? Ou
 
 The unique coating on ObXidian and ObXiDian 500 nozzles provides exceptional wear-resistance that effortlessly outshines other hardened nozzles. This long-lasting, simple upgrade allows you to easily achieve picture-perfect prints with carbon and glass fibre filaments over and over again.... Oh and did we mention it’s also non-stick!
 
-[Shop now](https://e3d-online.com/collections/obxidian-500)[Learn More](https://e3d-online.com/blogs/news/obxidian500?_pos=1&_sid=b1efc31eb&_ss=r)
+[Shop now](../../collections/obxidian-500/index.html)[Learn More](https://e3d-online.com/blogs/news/obxidian500?_pos=1&_sid=b1efc31eb&_ss=r)
 
 ![](../../cdn/shop/files/Homepage_Images.png)
 
@@ -33,7 +33,7 @@ The unique coating on ObXidian and ObXiDian 500 nozzles provides exceptional wea
 
 Unlock hardcore printing with ANY filament on your desktop printer! DiamondBack HotEnds and nozzles give you the freedom to experiment with even the gnarliest of filled filaments and will keep on printing long after the stock option has worn out.
 
-[Shop now](https://e3d-online.com/collections/diamondback-nozzles)[Learn More](../../pages/diamondback-nozzles/index.html)
+[Shop now](../../collections/diamondback-nozzles/index.html)[Learn More](../../pages/diamondback-nozzles/index.html)
 
 ![](../../cdn/shop/files/E3DLC_top_layer_for_non-stick_2.png)
 
@@ -41,7 +41,7 @@ Unlock hardcore printing with ANY filament on your desktop printer! DiamondBack 
 
 Our unique Bastion coating is specifically formulated to enhance gear and hobb longevity by reducing stress and friction during printing. Get buttery smooth extrusion every time no matter what filament you’re using.
 
-[Shop now](../bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/index.html)[Learn More](https://e3d-online.com/pages/e3d-bastion-technology?srsltid=AfmBOopASHHp5aiSONc9uFO0D72q-OviZ40s47Wa4kl5vkpNHJIEM_AG)
+[Shop now](../bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/index.html)[Learn More](../../pages/e3d-bastion-technology/index.html)
 
 ![](../../cdn/shop/files/Bambu_Gear_Setup.934.png)
 
@@ -61,7 +61,7 @@ Nov 26, 2026
 
 It's hard to believe it's been five years since our dear friend and co-founder Sanjay Mortimer passed away. The time...](https://e3d-online.com/blogs/news/sanjay-mortimer-five-years-on-a-legacy-that-keeps-on-growing)
 
-[Read More](https://e3d-online.com/blogs/news)
+[Read More](../../blogs/news/index.html)
 
 ## New products
 

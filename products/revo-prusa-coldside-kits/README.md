@@ -150,4 +150,4 @@ No, you can continue to use your regular Prusa Slicer settings, no changes neede
 The standard Prusa V6 firmware is incompatible with the Revo upgrade. Download the correct firmware from [here](https://github.com/prusa3d/Prusa-Firmware/releases).
 
 **Do I need a 12V or 24V Revo Six?**
-This will depend on your printer’s power supply. Check out [our blog on this topic](https://e3d-online.com/blogs/news/12v-vs-24v) for more information.
+This will depend on your printer’s power supply. Check out [our blog on this topic](../../blogs/news/12v-vs-24v/index.html) for more information.
