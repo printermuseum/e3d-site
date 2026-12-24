@@ -1,8 +1,7 @@
 <!-- Archive copy, not the shop's own page. -->
 > Archive copy of https://e3d-online.com/blogs/news/printing-the-unprintable-using-breakaway-support-on-the-kraken from 2026-12-24. Text and pictures belong to E3D-Online Ltd.
 
-# Printing the unprintable using breakaway support on the Kraken
- – E3D
+# Printing the unprintable using breakaway support on the Kraken – E3D
 
 ![Printing the unprintable using breakaway support on the Kraken](../../../cdn/shop/articles/kraken-detail.jpg)
 

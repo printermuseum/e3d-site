@@ -1,8 +1,7 @@
 <!-- Archive copy, not the shop's own page. -->
 > Archive copy of https://e3d-online.com/pages/prusa-support from 2026-12-24. Text and pictures belong to E3D-Online Ltd.
 
-# Prusa Support
- – E3D
+# Prusa Support – E3D
 
 # E3D Help Centre
 

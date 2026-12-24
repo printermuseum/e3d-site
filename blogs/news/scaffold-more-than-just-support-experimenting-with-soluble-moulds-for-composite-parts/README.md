@@ -1,8 +1,7 @@
 <!-- Archive copy, not the shop's own page. -->
 > Archive copy of https://e3d-online.com/blogs/news/scaffold-more-than-just-support-experimenting-with-soluble-moulds-for-composite-parts from 2026-12-24. Text and pictures belong to E3D-Online Ltd.
 
-# Scaffold: More than just support? Experimenting with soluble moulds fo
- – E3D
+# Scaffold: More than just support? Experimenting with soluble moulds fo – E3D
 
 ![Scaffold: More than just support? Experimenting with soluble moulds for composite parts](../../../cdn/shop/articles/scaff1-1024x439.jpg)
 

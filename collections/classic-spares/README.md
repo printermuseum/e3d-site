@@ -1,8 +1,7 @@
 <!-- Archive copy, not the shop's own page. -->
 > Archive copy of https://e3d-online.com/collections/classic-spares from 2026-12-24. Text and pictures belong to E3D-Online Ltd.
 
-# Classic Spares
- – E3D
+# Classic Spares – E3D
 
 # Classic Spares
 

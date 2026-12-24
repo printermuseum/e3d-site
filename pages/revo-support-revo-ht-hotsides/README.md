@@ -1,8 +1,7 @@
 <!-- Archive copy, not the shop's own page. -->
 > Archive copy of https://e3d-online.com/pages/revo-support-revo-ht-hotsides from 2026-12-24. Text and pictures belong to E3D-Online Ltd.
 
-# Revo Support: Revo HT Hotsides
- – E3D
+# Revo Support: Revo HT Hotsides – E3D
 
 # E3D Help Centre
 
