@@ -1,0 +1,178 @@
+{
+ "id": 15634893635964,
+ "title": "ObXiDian® 500 Prusa Nextruder Nozzles",
+ "body_html": "<p><img src=\"https://cdn.shopify.com/s/files/1/0259/1948/8059/files/OBXD_SF_Prusa_1.png?v=1762526881\" alt=\"\"></p>\n<p>Powered by brand new ObXiDian® 500 technology, these premium nozzles are an official collaboration between E3D and Prusa.  The unique coating on the nozzles makes them at least 5 times more wear resistant than our popular ObXidian range! Users will get exceptional wear-resistance that effortlessly outshines other hardened nozzles. This long-lasting, simple upgrade allows you to easily achieve pristine prints with ANY filament over and over again!<br></p>\n<p> </p>\n<h3>Unlock printing with gnarly filaments</h3>\n<p>Most abrasive materials simply won’t wear an ObXiDian 500 nozzle. Upgrade so you can print with any filament you like (including UV-reactive/ “glow in the dark” filaments) without endless maintenance.</p>\n<p> </p>\n<h3>Long lifespan nozzles</h3>\n<p>Our ObXiDian 500 technology significantly extends nozzle life by making the primary wear points on the nozzle several orders of magnitude more wear-resistant than other steel nozzles on the market. Better for your pocket, and the planet.</p>\n<p> </p>\n<h3>Beautifully smooth and strong</h3>\n<p>The optimised thermal performance of these nozzles improves the interlayer adhesion of your prints. Think pristine filament finishes and stronger parts for functional applications.</p>\n<p> </p>\n<h3>No more sticky situations</h3>\n<p>The state-of-the-art coating applied to the nozzle has a low surface energy to prevent filament build-up. This makes it easier to clean the nozzle between prints and also drastically reduces the likelihood of print crashes and cosmetic defects in your prints.</p>\n<p> </p>\n<h3>Effortless upgrade</h3>\n<p>Changing a nozzle on your Prusa printer is super simple! Watch the video to find out more.</p>\n<p><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/X1sxxiHaKmo?si=dpL6e3UT-rPHth-_\" title=\"YouTube video player\"></iframe></p>\n<p> </p>\n<h3>Buying outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a href=\"https://e3d-online.com/pages/reseller-map\" title=\"E3D Reseller Map\" rel=\"noopener\" target=\"_blank\">your local E3D Reseller</a>.</p>\n<p> </p>\n<h3>Please note:</h3>\n<p>ObXiDian 500 nozzles are exceptionally wear resistant compared to other products on the market and significantly outperform other hardened nozzles. Improvements in ‘exotic’ engineering filaments mean that some new materials which include aggressive fillers, including but not limited to Polymaker’s Fiberon range, can cause significant wear on even ObXiDian 500 nozzles. E3D is actively developing even more specialist solutions for these materials. In the meantime please be aware that your ObXiDian 500 nozzle will not be everlasting under extreme material conditions.</p>\n<p>Some filled materials contain particles that are close to, if not larger than, some of the smaller industry standard nozzle sizes, including up to 0.4mm. Attempting to print such materials through these nozzle sizes significantly increases the risk of a jam. Please check your filament manufacturer’s datasheet for recommended minimum nozzle orifice diameter to ensure that the nozzle you choose is suitable for your use case.<br></p>",
+ "vendor": "E3D",
+ "product_type": "Nozzle",
+ "created_at": "2025-10-10T10:35:06+01:00",
+ "handle": "obxidian-500-prusa-nextruder-nozzles",
+ "updated_at": "2026-12-24T19:37:58+00:00",
+ "published_at": "2026-12-03T15:21:02+00:00",
+ "template_suffix": "",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 55854556381564,
+   "product_id": 15634893635964,
+   "title": "0.4mm",
+   "price": "54.60",
+   "sku": "PRUSA-MK4-NOZZLE-OBD-AS-0400",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.4mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2025-10-10T10:35:48+01:00",
+   "updated_at": "2026-12-24T19:37:58+00:00",
+   "taxable": true,
+   "barcode": "5063384004564",
+   "grams": 11,
+   "image_id": 77826584674684,
+   "weight": 0.0109,
+   "weight_unit": "kg",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 55854556414332,
+   "product_id": 15634893635964,
+   "title": "0.6mm",
+   "price": "54.60",
+   "sku": "PRUSA-MK4-NOZZLE-OBD-AS-0600",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.6mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2025-10-10T10:35:48+01:00",
+   "updated_at": "2026-12-24T19:37:58+00:00",
+   "taxable": true,
+   "barcode": "5063384004571",
+   "grams": 11,
+   "image_id": 77826585133436,
+   "weight": 0.0109,
+   "weight_unit": "kg",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 56247772119420,
+   "product_id": 15634893635964,
+   "title": "0.8mm",
+   "price": "54.60",
+   "sku": "PRUSA-MK4-NOZZLE-OBD-AS-0800",
+   "position": 3,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.8mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2026-01-19T16:30:33+00:00",
+   "updated_at": "2026-12-24T19:37:58+00:00",
+   "taxable": true,
+   "barcode": "5063384004588",
+   "grams": 11,
+   "image_id": null,
+   "weight": 0.0109,
+   "weight_unit": "kg",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 18054991511932,
+   "product_id": 15634893635964,
+   "name": "Nozzle Diameter",
+   "position": 1,
+   "values": [
+    "0.4mm",
+    "0.6mm",
+    "0.8mm"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 77826585133436,
+   "product_id": 15634893635964,
+   "position": 1,
+   "created_at": "2025-11-06T15:27:15+00:00",
+   "updated_at": "2025-11-06T15:27:20+00:00",
+   "alt": "Image of ObXiDian® 500 Prusa Nextruder Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0600_OBD_PRUSA_SF.851.png?v=1762442840",
+   "variant_ids": [
+    55854556414332
+   ]
+  },
+  {
+   "id": 77826584674684,
+   "product_id": 15634893635964,
+   "position": 2,
+   "created_at": "2025-11-06T15:27:13+00:00",
+   "updated_at": "2025-11-06T15:27:17+00:00",
+   "alt": "Image of ObXiDian® 500 Prusa Nextruder Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0400_OBD_PRUSA_SF.850.png?v=1762442837",
+   "variant_ids": [
+    55854556381564
+   ]
+  },
+  {
+   "id": 77632309166460,
+   "product_id": 15634893635964,
+   "position": 3,
+   "created_at": "2025-10-17T15:04:30+01:00",
+   "updated_at": "2025-10-17T15:05:07+01:00",
+   "alt": "Image of ObXiDian® 500 Prusa Nextruder Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0400_obx_sf.820.png?v=1760709907",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 77826585133436,
+  "product_id": 15634893635964,
+  "position": 1,
+  "created_at": "2025-11-06T15:27:15+00:00",
+  "updated_at": "2025-11-06T15:27:20+00:00",
+  "alt": "Image of ObXiDian® 500 Prusa Nextruder Nozzles",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/0600_OBD_PRUSA_SF.851.png?v=1762442840",
+  "variant_ids": [
+   55854556414332
+  ]
+ }
+}

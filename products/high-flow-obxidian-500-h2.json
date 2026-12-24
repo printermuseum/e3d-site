@@ -1,0 +1,156 @@
+{
+ "id": 15650852962684,
+ "title": "High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2",
+ "body_html": "<div style=\"text-align: left;\"><img src=\"https://cdn.shopify.com/s/files/1/0259/1948/8059/files/OBXD_BL_HF_H2P2_3.png?v=1792500932\" alt=\"\"></div>\n<p>Powered by brand new ObXiDian® 500 technology, these premium HotEnds are an official collaboration between E3D and Bambu Lab. The unique coating on the nozzles makes them at least 5 times more wear resistant than our popular ObXidian range! Users will get exceptional wear-resistance that effortlessly outshines other hardened nozzles. This long-lasting, simple upgrade allows you to easily achieve pristine prints with ANY filament over and over again! E3D are very proud to be the <strong><span style=\"text-decoration: underline;\">only</span> officially approved</strong> manufacturer of aftermarket Bambu Lab HotEnds.<br><br></p>\n<h3>Go with the higher flow</h3>\n<p>The innovative 4 channel internal nozzle modification of this HotEnd significantly improves heat transfer through the filament and allows you to boost your volumetric flow rate by over 60%! That means you can expect more reliable and consistent extrusion at the same speeds <em><strong>or </strong></em>bump up the volumetric flow rate limit in the slicer to utilise the motion systems' capabilities fully.<br></p>\n<p><br></p>\n<h3>High quality at high speed</h3>\n<p>High-speed printing often sacrifices visual and functional aspects in favour of speed, but these HotEnds maintain interlayer adhesion strength even at higher speeds, resulting in the perfect filament finish and strong parts for functional applications. </p>\n<p> </p>\n<h3>Unlock printing with gnarly filaments</h3>\n<p>Most abrasive materials <strong>simply won’t wear</strong> an ObXiDian 500 nozzle. Upgrade so you can print with any filament you like (including UV-reactive/ “glow in the dark” filaments) without endless maintenance.</p>\n<p> </p>\n<h3>Long lifespan nozzles</h3>\n<p>Our ObXiDian 500 technology significantly extends nozzle life by making the primary wear points on the nozzle several orders of magnitude more wear-resistant than other steel nozzles on the market. Better for your pocket, and the planet.</p>\n<p> </p>\n<h3>No more sticky situations</h3>\n<p>The state-of-the-art coating applied to the nozzle has a low surface energy to prevent filament build-up. This makes it easier to clean the nozzle between prints and also drastically reduces the likelihood of print crashes and cosmetic defects in your prints.<br></p>\n<h3>\n<br>Effortless upgrade</h3>\n<p>These magnetic HotEnds couldn’t be easier to install. The heater and temperature wires are built into the toolhead so all you need to do is unclip the existing HotEnd, slot in the new one and you’re good to go. No physical adjustment to the mount or part-cooling is required.<br></p>\n<p><iframe title=\"YouTube video player\" src=\"https://www.youtube.com/embed/lrQQGC4ucq8?si=sBoEiGQBZ1kVbFu1\" height=\"315\" width=\"560\"></iframe></p>\n<p><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/Y-pUEQUVMeo?si=uEEjvr_pA7qG-aPF\" title=\"YouTube video player\"></iframe></p>\n<p><iframe title=\"YouTube video player\" src=\"https://www.youtube.com/embed/uEs7kcbughY?si=KkIsmd5lhTNQUdLK\" height=\"315\" width=\"560\"></iframe></p>\n<p><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/zs5YV2KuHXI?si=7L6m7-IE4qA0uxjX\" title=\"YouTube video player\"></iframe></p>\n<h3>Buying outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reseller</a>.</p>\n<p> </p>\n<p><em>E3D gives a small royalty to Bambu Lab for every sale of this Bambu-approved H2D/H2C/H2S/P2S/X2D/A2L upgrade. Bambu gives all this license fee back to the community, and is generously donating 50% to the Sanjay Mortimer Foundation, a charity set up to support young neurodiverse people with a talent for engineering.</em></p>\n<p> </p>\n<h3>Please note:</h3>\n<p>ObXiDian 500 nozzles are exceptionally wear resistant compared to other products on the market and significantly outperform other hardened nozzles. Improvements in ‘exotic’ engineering filaments mean that some new materials which include aggressive fillers, including but not limited to Polymaker’s Fiberon range, can cause significant wear on even ObXiDian 500 nozzles. E3D is actively developing even more specialist solutions for these materials. In the meantime please be aware that your ObXiDian 500 nozzle will not be everlasting under extreme material conditions.</p>\n<p>Some filled materials contain particles that are close to, if not larger than, some of the smaller industry standard nozzle sizes, including up to 0.4mm. Attempting to print such materials through these nozzle sizes significantly increases the risk of a jam. Please check your filament manufacturer’s datasheet for recommended minimum nozzle orifice diameter to ensure that the nozzle/HotEnd you choose is suitable for your use case.</p>",
+ "vendor": "E3D",
+ "product_type": "HotEnd",
+ "created_at": "2025-10-17T12:32:40+01:00",
+ "handle": "high-flow-obxidian-500-h2",
+ "updated_at": "2026-12-24T19:39:32+00:00",
+ "published_at": "2026-11-12T16:40:41+00:00",
+ "template_suffix": "dr-flag",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 55878312853884,
+   "product_id": 15650852962684,
+   "title": "0.40mm",
+   "price": "94.50",
+   "sku": "BAMBU-HF-OBD-H2-P2-0400-SPK",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.40mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2025-10-17T12:32:40+01:00",
+   "updated_at": "2026-12-24T19:39:32+00:00",
+   "taxable": true,
+   "barcode": "5063384004298",
+   "grams": 31,
+   "image_id": 86022608585084,
+   "weight": 0.031,
+   "weight_unit": "kg",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 55878312886652,
+   "product_id": 15650852962684,
+   "title": "0.60mm",
+   "price": "94.50",
+   "sku": "BAMBU-HF-OBD-H2-P2-0600-SPK",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.60mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2025-10-17T12:32:40+01:00",
+   "updated_at": "2026-12-24T19:39:32+00:00",
+   "taxable": true,
+   "barcode": "5063384004304",
+   "grams": 31,
+   "image_id": 85687640949116,
+   "weight": 0.031,
+   "weight_unit": "kg",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 18072434934140,
+   "product_id": 15650852962684,
+   "name": "Nozzle Diameter",
+   "position": 1,
+   "values": [
+    "0.40mm",
+    "0.60mm"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 86022608617852,
+   "product_id": 15650852962684,
+   "position": 1,
+   "created_at": "2026-11-13T16:35:13+00:00",
+   "updated_at": "2026-11-13T16:35:16+00:00",
+   "alt": "Image of High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/ObXiDian_500_H2P2X2A2_Black_0.6mm_1.png?v=1794587716",
+   "variant_ids": []
+  },
+  {
+   "id": 86022608585084,
+   "product_id": 15650852962684,
+   "position": 2,
+   "created_at": "2026-11-13T16:35:13+00:00",
+   "updated_at": "2026-11-13T16:35:16+00:00",
+   "alt": "Image of High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/ObXiDian_500_H2P2X2A2_Black_0.6mm_2.png?v=1794587716",
+   "variant_ids": [
+    55878312853884
+   ]
+  },
+  {
+   "id": 85687640981884,
+   "product_id": 15650852962684,
+   "position": 3,
+   "created_at": "2026-10-20T13:48:32+01:00",
+   "updated_at": "2026-10-20T13:48:35+01:00",
+   "alt": "Image of High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/ObX_500_0.6mm_Black_H2P2X2A2.png?v=1792500515",
+   "variant_ids": []
+  },
+  {
+   "id": 85687640949116,
+   "product_id": 15650852962684,
+   "position": 4,
+   "created_at": "2026-10-20T13:48:32+01:00",
+   "updated_at": "2026-10-20T13:48:35+01:00",
+   "alt": "Image of High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/ObXiDian_500_H2P2X2A2_Black_0.6mm.png?v=1792500515",
+   "variant_ids": [
+    55878312886652
+   ]
+  }
+ ],
+ "image": {
+  "id": 86022608617852,
+  "product_id": 15650852962684,
+  "position": 1,
+  "created_at": "2026-11-13T16:35:13+00:00",
+  "updated_at": "2026-11-13T16:35:16+00:00",
+  "alt": "Image of High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/ObXiDian_500_H2P2X2A2_Black_0.6mm_1.png?v=1794587716",
+  "variant_ids": []
+ }
+}

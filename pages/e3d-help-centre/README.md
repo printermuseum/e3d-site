@@ -17,8 +17,8 @@ Help Centre
 
 ### Creality Support](../creality-support/index.html)[![PZ Probe Standalone](../../cdn/shop/files/bedcloseup.189.png)
 
-### PZ Probe Standalone](https://e3d-online.com/pages/pz-probe-standalone)[![E3D Classics Support](../../cdn/shop/files/v6-hero.jpg)
+### PZ Probe Standalone](../pz-probe-standalone/index.html)[![E3D Classics Support](../../cdn/shop/files/v6-hero.jpg)
 
 ### E3D Classics Support](../e3d-classics-support/index.html)[![Useful Tools](../../cdn/shop/files/untitled.836.png)
 
-### Useful Tools](https://e3d-online.com/pages/useful-tools)[### ToolChanger](../toolchanger-support/index.html)
+### Useful Tools](../useful-tools/index.html)[### ToolChanger](../toolchanger-support/index.html)

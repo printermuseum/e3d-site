@@ -1,0 +1,84 @@
+{
+ "id": 16160334381436,
+ "title": "DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2",
+ "body_html": "<p>This triple pack of silicone socks are compatible with the <a href=\"https://e3d-online.com/products/diamondback-hotend-for-bambu-lab-h2d-h2c-h2s-p2s\" title=\"DiamondBack HotEnds for Bambu Lab H2, P2, X2 and A2\" rel=\"noopener\" target=\"_blank\">DiamondBack HotEnds for Bambu Lab H2, P2, X2, and A2 printers</a>. The socks maintain HotEnd temperature and prevent filament from getting onto the nozzle which can affect print quality. <br><br>We supply the socks in a 3 pack because while they are designed to be as durable as possible, they will eventually wear away or perish. Your mileage will vary depending on the temperatures used and the materials you print with.<br><br>Installation is simple - see video below for guidance. <br><br><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/h5tEcbgwV6E?si=kcmg05LJAQrjj7eY\" title=\"YouTube video player\"></iframe><br></p>\n<h3>Buying Outside the UK?<br>\n</h3>\n<p>Avoid additional charges and lead time by ordering from <a href=\"https://e3d-online.com/pages/reseller-map\" title=\"E3D Reseller Map\" rel=\"noopener\" target=\"_blank\">your local E3D Reseller</a>.</p>",
+ "vendor": "E3D",
+ "product_type": "",
+ "created_at": "2026-10-14T10:13:36+01:00",
+ "handle": "diamondback-silicone-heatsocks-for-bambu-lab-h2-p2-x2-a2",
+ "updated_at": "2026-12-24T19:41:59+00:00",
+ "published_at": "2026-10-29T13:08:04+00:00",
+ "template_suffix": "",
+ "published_scope": "web",
+ "tags": "",
+ "variants": [
+  {
+   "id": 57665396638076,
+   "product_id": 16160334381436,
+   "title": "Default Title",
+   "price": "4.75",
+   "sku": "BA-DB-SOCK-3PK",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2026-10-14T10:13:36+01:00",
+   "updated_at": "2026-12-24T19:41:59+00:00",
+   "taxable": true,
+   "barcode": "5063384005424",
+   "grams": 3,
+   "image_id": null,
+   "weight": 0.003,
+   "weight_unit": "kg",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 18670149665148,
+   "product_id": 16160334381436,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 85599299633532,
+   "product_id": 16160334381436,
+   "position": 1,
+   "created_at": "2026-10-14T10:13:12+01:00",
+   "updated_at": "2026-10-14T10:13:15+01:00",
+   "alt": "Image of DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/DiamondBackSocksforwebsite.png?v=1791969195",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 85599299633532,
+  "product_id": 16160334381436,
+  "position": 1,
+  "created_at": "2026-10-14T10:13:12+01:00",
+  "updated_at": "2026-10-14T10:13:15+01:00",
+  "alt": "Image of DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/DiamondBackSocksforwebsite.png?v=1791969195",
+  "variant_ids": []
+ }
+}

@@ -22,7 +22,7 @@ of
 * Enable tool-free room temperature nozzle changing.
 * Direct compatibility with the Stealthburner ToolHead
 * Combine with your choice of Revo HotSide kits to get the exact performance you are looking for.
-* [Use our configurator for more options](https://e3d-online.com/pages/revo-configurator "E3D Build your own Revo kit.")
+* [Use our configurator for more options](../../pages/revo-configurator/index.html "E3D Build your own Revo kit.")
 
 Regular price
 

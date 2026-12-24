@@ -64,7 +64,7 @@ GB
 
 ## Description
 
-This is a replacement heatsink for [Revo™ Six](http://www.e3d-online.com/products/revo-six "Revo Six"). It works with a [Revo HeaterCore](../revo-heatercore/index.html "Revo HeaterCore") and [Revo Nozzles](../revo-nozzles/index.html "Revo Nozzle").
+This is a replacement heatsink for [Revo™ Six](../revo-six/index.html "Revo Six"). It works with a [Revo HeaterCore](../revo-heatercore/index.html "Revo HeaterCore") and [Revo Nozzles](../revo-nozzles/index.html "Revo Nozzle").
 
 - Compatible with 1.75mm filaments
 

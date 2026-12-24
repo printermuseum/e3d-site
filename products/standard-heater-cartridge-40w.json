@@ -1,0 +1,191 @@
+{
+ "id": 15223152509308,
+ "title": "Standard Heater Cartridge 40W",
+ "body_html": "<p>Purpose-made 40W heater cartridges for E3D HotEnds with a maximum temperature rating of 400<span>°C</span>. These aren’t the same as the low-quality parts often seen in clones and have a considerably higher internal build quality.<br></p>\n<p><span style=\"font-weight: 400;\"><strong>Please note:</strong> <br>Double-check the power supply before choosing either 12V or 24V.</span></p>",
+ "vendor": "E3D Online",
+ "product_type": "",
+ "created_at": "2025-04-28T10:20:43+01:00",
+ "handle": "standard-heater-cartridge-40w",
+ "updated_at": "2026-12-24T19:36:25+00:00",
+ "published_at": "2026-11-12T16:43:17+00:00",
+ "template_suffix": "dr-flag",
+ "published_scope": "global",
+ "tags": "Heater cartridges",
+ "variants": [
+  {
+   "id": 55158165406076,
+   "product_id": 15223152509308,
+   "title": "12V / 40W",
+   "price": "8.95",
+   "sku": "E-HEATER-12V-40W",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "12V",
+   "option2": "40W",
+   "option3": null,
+   "created_at": "2025-04-28T10:20:44+01:00",
+   "updated_at": "2026-12-24T19:36:25+00:00",
+   "taxable": true,
+   "barcode": "5061011014252",
+   "grams": 27,
+   "image_id": 31687468023867,
+   "weight": 27.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 55158165471612,
+   "product_id": 15223152509308,
+   "title": "24V / 40W",
+   "price": "8.95",
+   "sku": "E-HEATER-24V-40W",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "24V",
+   "option2": "40W",
+   "option3": null,
+   "created_at": "2025-04-28T10:20:44+01:00",
+   "updated_at": "2026-12-24T19:36:25+00:00",
+   "taxable": true,
+   "barcode": "5061011014306",
+   "grams": 27,
+   "image_id": 31687468056635,
+   "weight": 27.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 17604673044860,
+   "product_id": 15223152509308,
+   "name": "Voltage",
+   "position": 1,
+   "values": [
+    "12V",
+    "24V"
+   ]
+  },
+  {
+   "id": 17604673077628,
+   "product_id": 15223152509308,
+   "name": "Wattage",
+   "position": 2,
+   "values": [
+    "40W"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 31687468023867,
+   "product_id": 15223152509308,
+   "position": 1,
+   "created_at": "2023-11-23T10:51:28+00:00",
+   "updated_at": "2023-11-23T10:52:17+00:00",
+   "alt": "Image of Standard Heater Cartridge 40W",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Red_Heater.jpg?v=1700736737",
+   "variant_ids": [
+    55158165406076
+   ]
+  },
+  {
+   "id": 31687467991099,
+   "product_id": 15223152509308,
+   "position": 2,
+   "created_at": "2023-11-23T10:51:28+00:00",
+   "updated_at": "2023-11-23T10:52:17+00:00",
+   "alt": "Image of Standard Heater Cartridge 40W",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Yellow_Heater.jpg?v=1700736737",
+   "variant_ids": []
+  },
+  {
+   "id": 31687468056635,
+   "product_id": 15223152509308,
+   "position": 3,
+   "created_at": "2023-11-23T10:51:28+00:00",
+   "updated_at": "2023-11-23T10:52:17+00:00",
+   "alt": "Image of Standard Heater Cartridge 40W",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/White_Heater.jpg?v=1700736737",
+   "variant_ids": [
+    55158165471612
+   ]
+  },
+  {
+   "id": 31687467958331,
+   "product_id": 15223152509308,
+   "position": 4,
+   "created_at": "2023-11-23T10:51:28+00:00",
+   "updated_at": "2023-11-23T10:52:17+00:00",
+   "alt": "Image of Standard Heater Cartridge 40W",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Blue_Heater.jpg?v=1700736737",
+   "variant_ids": []
+  },
+  {
+   "id": 15944799486011,
+   "product_id": 15223152509308,
+   "position": 5,
+   "created_at": "2020-05-05T14:38:12+01:00",
+   "updated_at": "2023-11-23T10:52:17+00:00",
+   "alt": "Image of Standard Heater Cartridge 40W",
+   "width": 4533,
+   "height": 3396,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/heatercartridge-group.jpg?v=1700736737",
+   "variant_ids": []
+  },
+  {
+   "id": 15929218990139,
+   "product_id": 15223152509308,
+   "position": 6,
+   "created_at": "2020-05-04T11:58:53+01:00",
+   "updated_at": "2023-11-23T10:52:17+00:00",
+   "alt": "Image of Standard Heater Cartridge 40W",
+   "width": 816,
+   "height": 612,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/products/heatercartridge-40w-detail.jpg?v=1700736737",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 31687468023867,
+  "product_id": 15223152509308,
+  "position": 1,
+  "created_at": "2023-11-23T10:51:28+00:00",
+  "updated_at": "2023-11-23T10:52:17+00:00",
+  "alt": "Image of Standard Heater Cartridge 40W",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Red_Heater.jpg?v=1700736737",
+  "variant_ids": [
+   55158165406076
+  ]
+ }
+}

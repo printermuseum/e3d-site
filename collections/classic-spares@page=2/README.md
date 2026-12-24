@@ -419,9 +419,9 @@ Sort by:
 * ![Image of Standard Heater Cartridge 40W](../../cdn/shop/files/Red_Heater.jpg)
   ![](../../cdn/shop/files/Yellow_Heater.jpg)
 
-  ### [Standard Heater Cartridge 40W](https://e3d-online.com/products/standard-heater-cartridge-40w)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
 
-  ### [Standard Heater Cartridge 40W](https://e3d-online.com/products/standard-heater-cartridge-40w)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
 
   Regular price
 

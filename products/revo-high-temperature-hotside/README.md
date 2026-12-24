@@ -140,7 +140,7 @@ Much like [ObXidian](../revo-nozzles/index.html), HT-Abrasive nozzles have a ha
 
 ### Fully Customisable
 
-Configure your ideal high temperature HotEnd. Choose between a [PT100](../pt100-temperature-sensor/index.html) or [PT1000](../pt1000-temperature-sensor/index.html), as well as either a [standard heater cartridge](https://e3d-online.com/products/standard-heater-cartridge-40w "Standard Heater Cartridge") (up to 400°C) or [high temperature heater cartridge](../revo-high-temperature-heater-cartridge/index.html) (up to 500°C).
+Configure your ideal high temperature HotEnd. Choose between a [PT100](../pt100-temperature-sensor/index.html) or [PT1000](../pt1000-temperature-sensor/index.html), as well as either a [standard heater cartridge](../standard-heater-cartridge-40w/index.html "Standard Heater Cartridge") (up to 400°C) or [high temperature heater cartridge](../revo-high-temperature-heater-cartridge/index.html) (up to 500°C).
 
 ### Rapid Identification
 
@@ -154,7 +154,7 @@ HT-Abrasive nozzles are grey in colour and have their sizes engraved into them w
 
 ### Buying Outside the UK?
 
-Avoid additional charges and lead time by ordering from [your local E3D Reseller](https://e3d-online.com/pages/reseller-map "E3D Reseller Map").
+Avoid additional charges and lead time by ordering from [your local E3D Reseller](../../pages/reseller-map/index.html "E3D Reseller Map").
 
 ## Documentation
 

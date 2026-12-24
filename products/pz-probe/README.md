@@ -83,7 +83,7 @@ The PZ Board can be customised in [5 different ways](../../pages/e3d-support-pz-
 
 ## Documentation
 
-[PZ Probe Datasheet](https://e3d-online.com/pages/pz-probe-standalone "PZ Probe Datasheet")
+[PZ Probe Datasheet](../../pages/pz-probe-standalone/index.html "PZ Probe Datasheet")
 
 ## What's In The Box
 

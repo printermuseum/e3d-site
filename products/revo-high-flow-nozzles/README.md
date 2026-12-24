@@ -177,13 +177,13 @@ Similarly, we have benchmarked standard filaments that are not necessarily desig
 
 ### Buying Outside the UK?
 
-Avoid additional charges and lead time by ordering from [your local E3D Reseller](https://e3d-online.com/pages/reseller-map "E3D Reseller Map").
+Avoid additional charges and lead time by ordering from [your local E3D Reseller](../../pages/reseller-map/index.html "E3D Reseller Map").
 
 ## Documentation
 
 * [Revo Nozzle Datasheet](../../pages/revo-nozzle-datasheet/index.html "Revo Nozzle Datasheet")
 * [Revo Nozzle Maximum Flow Rates](https://e3d-online.com/pages/revo-nozzle-maximum-flow-rates "Revo Nozzle Maximum Flow Rates")
-* [Revo Nozzle Volumetric Flow Rate Calculator](https://e3d-online.com/pages/revo-high-flow-volumetric-flow-rate-calculator "E3D Revo Nozzle Volumetric Flow Rate Calculator")
+* [Revo Nozzle Volumetric Flow Rate Calculator](../../pages/revo-high-flow-volumetric-flow-rate-calculator/index.html "E3D Revo Nozzle Volumetric Flow Rate Calculator")
 
 ## Frequently Asked Questions
 

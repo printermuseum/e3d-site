@@ -1,0 +1,134 @@
+{
+ "id": 14961062445436,
+ "title": "DiamondBack Creality Unicorn Nozzles",
+ "body_html": "<p class=\"MsoNormal\">These premium DiamondBack Creality Unicorn nozzles bring you the most extreme Unicorn Nozzle solution to date. Designed specifically for use with their K1C, K1 Max and Ender 3 V3/Plus 3D printers.</p>\n<h3 class=\"MsoNormal\"><span lang=\"EN-US\" style=\"mso-ansi-language: EN-US;\">Why Choose Diamond? </span></h3>\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"mso-ansi-language: EN-US;\">The rapid development of fibre, metal and ceramic filaments has increased the need for abrasion-resistant nozzles. Compared with all the nozzle options on the market, DiamondBack’s diamonds deliver unmatched wear-resistance and versatility. </span></p>\n<h3 class=\"MsoNormal\"><span lang=\"EN-US\" style=\"mso-ansi-language: EN-US;\">Smooth and Hard</span></h3>\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"mso-ansi-language: EN-US;\">Unlock extreme wear resistance thanks to DiamondBack’s Polycrystalline Diamond (PCD) tips. These diamonds are composed of thousands of tiny diamond crystals with a proprietary binder that forms a matrix of crystals joined with diamond-to-diamond bonds. They retain the hardness properties of diamond whilst reducing the inherent brittleness of a single-crystal diamond, making them a fantastic choice for printing with engineering grade metal and ceramic-filled filaments.</span></p>\n<h3 class=\"MsoNormal\"><span lang=\"EN-US\" style=\"mso-ansi-language: EN-US;\">Precision Printing</span></h3>\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"mso-ansi-language: EN-US;\">DiamondBack nozzles rely on a solid diamond tip to improve precision 3D printing. The tip is not a diamond coating, but rather a solid diamond insert made from <b><i>the</i></b> hardest material in the world. </span></p>\n<h3 class=\"MsoNormal\"><span lang=\"EN-US\" style=\"mso-ansi-language: EN-US;\">Longevity</span></h3>\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"mso-ansi-language: EN-US;\">The PCD used in these Creality Unicorn Nozzles significantly extends nozzle life. It provides best-in-class thermal conductivity which improves interlayer adhesion for stronger prints, and the low coefficient of friction combined with a polished tip creates super smooth top layers with an ironing-like effect.</span></p>\n<h3 class=\"MsoNormal\"><span lang=\"EN-US\" style=\"mso-ansi-language: EN-US;\">Effortless Upgrade</span></h3>\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"mso-ansi-language: EN-US;\">These HotEnds are a drop-in replacement for your stock Creality Unicorn Nozzle, no adjustment to the mount or part cooling is required. Maintain your stock print profiles as they are a perfect match!</span></p>\n<p class=\"MsoNormal\"><span>Some filled materials contain particles that are close to, if not larger than, s</span>ome of the smaller industry standard nozzle sizes, including up to 0.4mm<span>. Attempting to print such materials through these nozzle sizes significantly increases the risk a jam. Please check your filament manufacturer’s datasheet for recommended minimum nozzle orifice diameter to ensure that the nozzle/hotend you choose is suitable for your use case.</span></p>\n<p class=\"MsoNormal\"> </p>\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reseller</a>.</p>",
+ "vendor": "E3D",
+ "product_type": "Nozzle",
+ "created_at": "2025-01-14T09:38:46+00:00",
+ "handle": "diamondback-creality-unicorn-nozzles",
+ "updated_at": "2026-12-24T19:35:57+00:00",
+ "published_at": "2026-01-22T12:11:57+00:00",
+ "template_suffix": "dr-flag",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 54875164705148,
+   "product_id": 14961062445436,
+   "title": "0.40mm",
+   "price": "104.50",
+   "sku": "CREALITY-01-NOZ-DIAMOND-0400-AS",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.40mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2025-01-14T09:38:46+00:00",
+   "updated_at": "2026-12-24T19:35:57+00:00",
+   "taxable": true,
+   "barcode": "5063384003017",
+   "grams": 32,
+   "image_id": 72703396282748,
+   "weight": 32.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 54875164737916,
+   "product_id": 14961062445436,
+   "title": "0.60mm",
+   "price": "104.50",
+   "sku": "CREALITY-01-NOZ-DIAMOND-0600-AS",
+   "position": 3,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.60mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2025-01-14T09:38:46+00:00",
+   "updated_at": "2026-12-24T19:35:57+00:00",
+   "taxable": true,
+   "barcode": "5063384003024",
+   "grams": 32,
+   "image_id": 72703396282748,
+   "weight": 32.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 17293804175740,
+   "product_id": 14961062445436,
+   "name": "Nozzle Diameter",
+   "position": 1,
+   "values": [
+    "0.40mm",
+    "0.60mm"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 72703396282748,
+   "product_id": 14961062445436,
+   "position": 1,
+   "created_at": "2025-01-15T14:10:20+00:00",
+   "updated_at": "2025-01-15T14:10:23+00:00",
+   "alt": "Image of DiamondBack Creality Unicorn Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/OBXHFCUTAWAYACCURATE.351.png?v=1736950223",
+   "variant_ids": [
+    54875164705148,
+    54875164737916
+   ]
+  },
+  {
+   "id": 72756317323644,
+   "product_id": 14961062445436,
+   "position": 2,
+   "created_at": "2025-01-22T11:48:34+00:00",
+   "updated_at": "2025-01-22T11:49:10+00:00",
+   "alt": "Image of DiamondBack Creality Unicorn Nozzles",
+   "width": 1151,
+   "height": 1151,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/untitled.421_69d35ca7-f57f-4175-a17e-2641ae6f19ea.png?v=1737546550",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 72703396282748,
+  "product_id": 14961062445436,
+  "position": 1,
+  "created_at": "2025-01-15T14:10:20+00:00",
+  "updated_at": "2025-01-15T14:10:23+00:00",
+  "alt": "Image of DiamondBack Creality Unicorn Nozzles",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/OBXHFCUTAWAYACCURATE.351.png?v=1736950223",
+  "variant_ids": [
+   54875164705148,
+   54875164737916
+  ]
+ }
+}

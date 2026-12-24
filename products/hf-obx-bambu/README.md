@@ -122,13 +122,13 @@ The E3D High Flow HotEnd is compatible with the X1, X1 Carbon, P1S, and P1P.
 
 **Please note:**
 
-* This product only contains the metal only parts. If you'd like to purchase a fully assembled version then you can do so [here](https://e3d-online.com/products/ass-hf-obx-bambu "Fully Assembled Bambu Hotend").
+* This product only contains the metal only parts. If you'd like to purchase a fully assembled version then you can do so [here](../ass-hf-obx-bambu/index.html "Fully Assembled Bambu Hotend").
 * ObXidian® coated nozzles are exceptionally wear resistant compared to other products on the market and significantly outperform other hardened nozzles. Improvements in ‘exotic’ engineering filaments mean that some new materials which include aggressive fillers, including but not limited to Polymaker’s PolyMide range (PA612-CF, PA6-CF, PA6-GF and PA12-CF), can cause significant wear on even ObXidian nozzles. E3D is actively developing even more specialist solutions for these materials. In the meantime please be aware that even the rainbows and unicorns in your ObXidian nozzle are not everlasting under extreme material conditions.
 * Some filled materials contain particles that are close to, if not larger than, some of the smaller industry standard nozzle sizes, including up to 0.4mm. Attempting to print such materials through these nozzle sizes significantly increases the risk a jam. Please check your filament manufacturer’s datasheet for recommended minimum nozzle orifice diameter to ensure that the nozzle/hotend you choose is suitable for your use case.
 
 ### Buying Outside the UK?
 
-Avoid additional charges and lead time by ordering from [your local E3D Reseller](https://e3d-online.com/pages/reseller-map "E3D Reseller Map").
+Avoid additional charges and lead time by ordering from [your local E3D Reseller](../../pages/reseller-map/index.html "E3D Reseller Map").
 
 *E3D gives a small royalty to Bambu Lab for every sale of this Bambu-approved upgrade. Bambu gives all this license fee back to the community, and is generously donating 50% to the Sanjay Mortimer Foundation, a charity set up to support young neurodiverse people with a talent for engineering.*
 

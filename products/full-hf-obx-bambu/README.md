@@ -134,7 +134,7 @@ These kits come in two different variants with matching connectors for the X1 se
 
 ### Buying Outside the UK?
 
-Avoid additional charges and lead time by ordering from [your local E3D Reseller](https://e3d-online.com/pages/reseller-map "E3D Reseller Map").
+Avoid additional charges and lead time by ordering from [your local E3D Reseller](../../pages/reseller-map/index.html "E3D Reseller Map").
 
 *E3D gives a small royalty to Bambu Lab for every sale of this Bambu-approved upgrade. Bambu gives all this license fee back to the community, and is generously donating 50% to the Sanjay Mortimer Foundation, a charity set up to support young neurodiverse people with a talent for engineering.*
 

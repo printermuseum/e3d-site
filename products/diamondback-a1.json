@@ -1,0 +1,156 @@
+{
+ "id": 15535729901948,
+ "title": "DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L",
+ "body_html": "<p><!--StartFragment --></p>\n<p><span class=\"cf0\">These premium </span><span class=\"cf0\">HotEnds</span><span class=\"cf0\"> are an official collaboration between E3D, </span><a href=\"https://ussynthetic.com/\" title=\"DiamondBack Nozzles\" rel=\"noopener\" target=\"_blank\"><span class=\"cf0\">DiamondBack</span></a><span class=\"cf0\">, and <a href=\"https://bambulab.com/en-gb\" title=\"Bambu Lab Homepage\" rel=\"noopener\" target=\"_blank\">Bambu Lab</a> - bringing the most extreme abrasion resistance possible for your A1 and A2 machine. E3D are very proud to be the <strong>only </strong><a rel=\"noopener\" title=\"Bambu Lab x E3D: Our First Step to Embrace the Aftermarket - blog post\" href=\"https://blog.bambulab.com/bambulab_e3d/\" target=\"_blank\">officially approved manufacturer of aftermarket Bambu Lab </a></span><a rel=\"noopener\" title=\"Bambu Lab x E3D: Our First Step to Embrace the Aftermarket - blog post\" href=\"https://blog.bambulab.com/bambulab_e3d/\" target=\"_blank\"><span class=\"cf0\">HotEnds</span></a><span class=\"cf0\">.</span></p>\n<p><strong><span class=\"cf0\"><!--StartFragment --></span></strong></p>\n<h3 class=\"pf0\"><span class=\"cf0\">Why Choose Diamond?</span></h3>\n<p class=\"pf0\"><span class=\"cf0\">Thanks to being made from the hardest material on Earth, these <a rel=\"noopener\" title=\"DiamondBack Nozzles\" href=\"https://e3d-online.com/pages/diamondback-nozzles?srsltid=AfmBOoq0MFGFD1YwGgLXsr0n7ubEb8ifY0WeuJhvVA2MBLxGh7vf8w2X\" target=\"_blank\">Polycrystalline Diamond (PCD)</a> nozzles deliver unmatched wear-resistance and versatility compared to all other options on the market. They are composed of thousands of tiny diamond crystals with a proprietary binder that forms a matrix of crystals joined with diamond-to-diamond bonds.</span></p>\n<p class=\"pf0\"><span class=\"cf0\">And what does that mean for you? In essence, with this upgrade you’re getting ultra-durable nozzles that withstand even the toughest 3D printing challenges. You'll be able to print anything on your A1 and A2 </span><span class=\"cf1\">– from fibre-filled to metal and ceramic filaments – without needing to worry about pesky materials destroying the nozzle</span><span class=\"cf0\">. Check out the video below to see how the PCD is made!</span></p>\n<p><iframe width=\"600\" height=\"315\" src=\"https://www.youtube.com/embed/6o5RprIJmfA?si=wZHy8ug7UvfyA_z3\" title=\"YouTube video player\"></iframe></p>\n<p class=\"pf0\"> </p>\n<p><strong><span class=\"cf0\"><!--EndFragment --></span></strong></p>\n<h3><span class=\"cf0\">Precision Printing</span></h3>\n<p><span class=\"cf0\">Your prints will benefit from the nozzle’s solid diamond tip which improves precision – making for more aesthetically beautiful prints compared to the stock </span><span class=\"cf0\">HotEnd’s</span><span class=\"cf0\"> output. You heard that right, a SOLID diamond is going to help make your prints as pristine as they can be.</span></p>\n<h3><span class=\"cf0\">Longevity</span></h3>\n<p><span class=\"cf0\">The PCD used in these </span><span class=\"cf0\">HotEnds</span><span class=\"cf0\"> significantly extends nozzle life. So once you’ve installed your upgrade you won’t have to worry about getting a new nozzle again. Better for your pocket, and the planet. </span></p>\n<h3><span class=\"cf0\">Smooth and Strong</span></h3>\n<p><span class=\"cf0\">The PCD used in the </span><span class=\"cf0\">HotEnd</span><span class=\"cf0\"> also provides best-in-class thermal conductivity which improves interlayer adhesion for stronger prints. And to top it all off the low coefficient of friction combined with a polished tip creates super smooth top layers with an <a rel=\"noopener\" title=\"Bambu Lab Wiki - Ironing\" href=\"https://wiki.bambulab.com/en/software/bambu-studio/parameter/ironing\" target=\"_blank\">ironing-like effect</a>. </span></p>\n<h3><span class=\"cf0\">Effortless Upgrade</span></h3>\n<p><span class=\"cf0\">These magnetic </span><span class=\"cf0\">HotEnds</span><span class=\"cf0\"> couldn’t be easier to install. The heater and temperature wires are built into the tool head so all you need to do is unclip the existing </span><span class=\"cf0\">HotEnd</span><span class=\"cf0\">, slot in the new one and you’re good to go. No physical adjustment to the mount or part-cooling is required.</span></p>\n<p><iframe title=\"YouTube video player\" src=\"https://www.youtube.com/embed/LLu-PkitqIQ?si=fKgvITAdsMZ41lXO\" height=\"315\" width=\"560\"></iframe></p>\n<h3><span class=\"cf0\">Buying outside the UK?</span></h3>\n<p><span class=\"cf0\">Avoid additional charges and lead times by ordering from your local <a title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\">E3D Reseller</a>.</span></p>\n<h3><span class=\"cf1\">Please note: </span></h3>\n<ul>\n<li>\n<span class=\"cf0\">Some filled materials contain particles that are close to, if not larger than, some of the smaller industry standard nozzle sizes, including up to 0.4mm. Attempting to print such materials through these nozzle sizes significantly increases the risk of a jam. Please check your filament manufacturer’s datasheet for recommended minimum nozzle orifice diameter to ensure that the nozzle/</span><span class=\"cf0\">HotEnd</span><span class=\"cf0\"> you choose is suitable for your use case.</span>\n</li>\n<li><span class=\"cf0\">Please note, these HotEnds are not compatible with the Bambu Lab H2 Series printers. </span></li>\n</ul>\n<p><!--EndFragment --></p>",
+ "vendor": "E3D",
+ "product_type": "Nozzle",
+ "created_at": "2025-08-27T15:26:12+01:00",
+ "handle": "diamondback-a1",
+ "updated_at": "2026-12-24T19:37:38+00:00",
+ "published_at": "2025-10-08T13:15:19+01:00",
+ "template_suffix": "",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 55681625457020,
+   "product_id": 15535729901948,
+   "title": "0.40mm",
+   "price": "79.30",
+   "sku": "BAMBU-DIAMOND-A1-AS-0400-SPK",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.40mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2025-08-27T15:26:12+01:00",
+   "updated_at": "2026-12-24T19:37:38+00:00",
+   "taxable": true,
+   "barcode": "5063384004915",
+   "grams": 130,
+   "image_id": 77030348128636,
+   "weight": 130.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 55681625489788,
+   "product_id": 15535729901948,
+   "title": "0.60mm",
+   "price": "79.30",
+   "sku": "BAMBU-DIAMOND-A1-AS-0600-SPK",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.60mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2025-08-27T15:26:12+01:00",
+   "updated_at": "2026-12-24T19:37:38+00:00",
+   "taxable": true,
+   "barcode": "5063384004922",
+   "grams": 130,
+   "image_id": 77030345474428,
+   "weight": 130.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 17945892979068,
+   "product_id": 15535729901948,
+   "name": "Nozzle Diameter",
+   "position": 1,
+   "values": [
+    "0.40mm",
+    "0.60mm"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 77030363824508,
+   "product_id": 15535729901948,
+   "position": 1,
+   "created_at": "2025-09-04T10:39:33+01:00",
+   "updated_at": "2025-09-04T10:40:27+01:00",
+   "alt": "Image of DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Bambu_A1_DB_04.675.png?v=1756978827",
+   "variant_ids": []
+  },
+  {
+   "id": 77030345474428,
+   "product_id": 15535729901948,
+   "position": 2,
+   "created_at": "2025-09-04T10:37:51+01:00",
+   "updated_at": "2025-09-04T10:40:27+01:00",
+   "alt": "Image of DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Bambu_A1_DB_04.684.png?v=1756978827",
+   "variant_ids": [
+    55681625489788
+   ]
+  },
+  {
+   "id": 77030348128636,
+   "product_id": 15535729901948,
+   "position": 3,
+   "created_at": "2025-09-04T10:38:02+01:00",
+   "updated_at": "2025-09-04T10:40:27+01:00",
+   "alt": "Image of DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Bambu_A1_DB_04.682.png?v=1756978827",
+   "variant_ids": [
+    55681625457020
+   ]
+  },
+  {
+   "id": 77030486540668,
+   "product_id": 15535729901948,
+   "position": 4,
+   "created_at": "2025-09-04T10:50:21+01:00",
+   "updated_at": "2025-09-04T10:50:26+01:00",
+   "alt": "Image of DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Bambu_A1_DB_04.677.png?v=1756979426",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 77030363824508,
+  "product_id": 15535729901948,
+  "position": 1,
+  "created_at": "2025-09-04T10:39:33+01:00",
+  "updated_at": "2025-09-04T10:40:27+01:00",
+  "alt": "Image of DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Bambu_A1_DB_04.675.png?v=1756978827",
+  "variant_ids": []
+ }
+}

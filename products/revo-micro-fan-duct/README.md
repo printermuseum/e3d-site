@@ -62,7 +62,7 @@ CN
 
 ## Description
 
-A black injection moulded fan duct for your [Revo Micro](http://www.e3d-online.com/products/revo-micro). This replacement fan duct clips snugly around the [Revo Micro heatsink](../revo-hemera-sink/index.html), and a [Revo Micro fan](../revo-micro-fan/index.html) clips into the other side.
+A black injection moulded fan duct for your [Revo Micro](../revo-micro/index.html). This replacement fan duct clips snugly around the [Revo Micro heatsink](../revo-hemera-sink/index.html), and a [Revo Micro fan](../revo-micro-fan/index.html) clips into the other side.
 
 - Injection moulded polycarbonate design
 

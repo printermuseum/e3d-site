@@ -1,0 +1,132 @@
+{
+ "id": 15946595336572,
+ "title": "Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P & P1S",
+ "body_html": "<p><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Product_Page_Banner_Images_4.png?v=1781620149\"></p>\n<h3>Print tougher for longer</h3>\n<p>Equipped with E3D’s exclusive ultra-hard Bastion coating, these precision-engineered hardened-steel extruder gears and hobbs deliver exceptional performance with abrasive and fibre-filled filaments. Expertly crafted for optimised performance, each gear is coated with Bastion - a formulation specifically designed to minimise sliding wear. This reduces stress and friction, allowing the gears to maintain the same load as stock components for up to 70x longer than the stock option. Ideal for those printing with challenging filaments or high-volume users seeking reliable, long-lasting performance from their printer.</p>\n<h3>Gears that go the distance</h3>\n<p>The unique coating on these gears and hobbs is thinner than a human hair but packs a serious punch! Its exceptional combination of low friction and high hardness ensures long-lasting performance without compromising extrusion quality. With a 10–15% increase in load-carrying capacity compared to uncoated or stock options, these gears push through even the toughest filaments without frequent replacements.</p>\n<h3>Buttery-smooth extrusion time and time again</h3>\n<p>Stock hobb teeth get significantly worn down over time, reducing grip and print accuracy. Bastion coated hobbs maintain their performance for hundreds of hours. Enjoy consistent, precise extrusion, fewer clogs and jams, and smoother filament flow for cleaner prints with minimal artifacts or layer lines.</p>\n<p><br><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Bambu_Lab_New_Used_1.png?v=1781620281\"></p>\n<p><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Bastion_New_Used_1.png?v=1781620282\"></p>\n<p style=\"text-align: center;\"><em>Close-up photos showing our Bastion coated hobbs and the factory fit/stock Bambu Lab hobbs.  Both used hobbs went through 12 months equivalent of printing with at least 20kg of fibre-filled material, 10kg of glow in the dark along with all the standard test materials you’d expect.</em></p>\n<h3>Less maintenance, more printing</h3>\n<p>The self-lubricating graphite-like carbon bonds in the coating keeps gears running ultra-smooth, so you spend less time greasing your printer. Even without added oil, they outperform uncoated gears -but a small touch of lubrication every few months keeps them performing at peak efficiency.</p>\n<h3>Buying outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reseller.</a></p>",
+ "vendor": "E3D",
+ "product_type": "",
+ "created_at": "2026-04-08T13:35:36+01:00",
+ "handle": "bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s",
+ "updated_at": "2026-12-24T19:40:57+00:00",
+ "published_at": "2026-06-24T11:51:51+01:00",
+ "template_suffix": "",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 56607061475708,
+   "product_id": 15946595336572,
+   "title": "Default Title",
+   "price": "47.25",
+   "sku": "BAMBU-X1-P1-BASTION",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "Default Title",
+   "option2": null,
+   "option3": null,
+   "created_at": "2026-04-08T13:35:36+01:00",
+   "updated_at": "2026-12-24T19:40:57+00:00",
+   "taxable": true,
+   "barcode": "5063384005202",
+   "grams": 26,
+   "image_id": null,
+   "weight": 0.026,
+   "weight_unit": "kg",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 18402334441852,
+   "product_id": 15946595336572,
+   "name": "Title",
+   "position": 1,
+   "values": [
+    "Default Title"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 80402665341308,
+   "product_id": 15946595336572,
+   "position": 1,
+   "created_at": "2026-04-08T13:33:13+01:00",
+   "updated_at": "2026-04-08T13:33:19+01:00",
+   "alt": "Image of Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P",
+   "width": 1920,
+   "height": 1920,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/untitled.922_1.png?v=1775651599",
+   "variant_ids": []
+  },
+  {
+   "id": 80601185157500,
+   "product_id": 15946595336572,
+   "position": 2,
+   "created_at": "2026-04-14T11:35:38+01:00",
+   "updated_at": "2026-04-14T11:35:44+01:00",
+   "alt": "Image of Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Bambu_Gear_Setup.1110.png?v=1776162944",
+   "variant_ids": []
+  },
+  {
+   "id": 80601185026428,
+   "product_id": 15946595336572,
+   "position": 3,
+   "created_at": "2026-04-14T11:35:37+01:00",
+   "updated_at": "2026-04-14T11:35:56+01:00",
+   "alt": "Image of Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Bambu_Gear_Setup.1112.png?v=1776162956",
+   "variant_ids": []
+  },
+  {
+   "id": 80601185059196,
+   "product_id": 15946595336572,
+   "position": 4,
+   "created_at": "2026-04-14T11:35:37+01:00",
+   "updated_at": "2026-04-14T11:35:56+01:00",
+   "alt": "Image of Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Bambu_Gear_Setup.1113.png?v=1776162956",
+   "variant_ids": []
+  },
+  {
+   "id": 80601185124732,
+   "product_id": 15946595336572,
+   "position": 5,
+   "created_at": "2026-04-14T11:35:38+01:00",
+   "updated_at": "2026-04-14T11:35:56+01:00",
+   "alt": "Image of Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Bambu_Gear_Setup.1111.png?v=1776162956",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 80402665341308,
+  "product_id": 15946595336572,
+  "position": 1,
+  "created_at": "2026-04-08T13:33:13+01:00",
+  "updated_at": "2026-04-08T13:33:19+01:00",
+  "alt": "Image of Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P",
+  "width": 1920,
+  "height": 1920,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/untitled.922_1.png?v=1775651599",
+  "variant_ids": []
+ }
+}

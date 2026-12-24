@@ -1,0 +1,146 @@
+{
+ "id": 7313853513787,
+ "title": "Creality High Flow Brass Unicorn Nozzles",
+ "body_html": "<p class=\"MsoNormal\">These premium, high-flow Unicorn nozzles are an official collaboration between E3D and Creality, designed specifically for use with their K1C, K1 Max and Ender 3 V3/Plus 3D printers.</p>\n<p class=\"MsoNormal\">They feature an all-metal integrated nozzle and HeatBreak, offering superior thermal performance that prevents thermal runaway and filament leaks. Additionally, the nozzles are engineered for quick and easy nozzle changes, taking less than 5 minutes to replace.</p>\n<h3 class=\"MsoNormal\">High flow performance for high-speed printing</h3>\n<p class=\"MsoNormal\">E3D's unique multi-channel internal design divides the filament path into four separate channels, significantly increasing the surface area in contact with the filament. This enhancement results in a higher volumetric flow rate, allowing the nozzles to reach a maximum flow rate of up to 52 mm³/s, supporting high-speed printing at 600 mm/s.</p>\n<p class=\"MsoNormal\">That means you can expect more reliable and consistent extrusion at the same speeds <i>or</i> bump up the volumetric flow rate limit in the slicer to utilise the motion systems' capabilities fully.</p>\n<p class=\"MsoNormal\">Check out the full volumetric flow rate comparisons <a href=\"https://e3d-online.com/pages/high-flow-brass-unicorn-nozzle-datasheet\" title=\"E3D Creality Unicorn Datasheet\" rel=\"noopener\" target=\"_blank\">here.</a></p>\n<h3 class=\"MsoNormal\">Improved Layer Adhesion</h3>\n<p class=\"MsoNormal\">High speed printing often sacrifices visual and functional aspects in favour of speed, but these nozzles maintain interlayer adhesion strength even at higher speeds; resulting in the correct filament finish and strong parts for functional applications.</p>\n<h3 class=\"MsoNormal\">Tri-metal Construction</h3>\n<p class=\"MsoNormal\">To reduce the risk of heat creep, these nozzles feature a titanium HeatBreak with a sharp thermal gradient, ensuring the cold side remains cool while the hot side stays hot.</p>\n<h3 class=\"MsoNormal\">Supported filaments</h3>\n<p class=\"MsoNormal\">PLA, ABS, PETG, TPU, PP, PC, PA</p>\n<p class=\"MsoNormal\"> </p>\n<h3>Buying Outside the UK?</h3>\n<p>Avoid additional charges and lead time by ordering from <a rel=\"noopener\" title=\"E3D Reseller Map\" href=\"https://e3d-online.com/pages/reseller-map\" target=\"_blank\">your local E3D Reseller</a>.</p>",
+ "vendor": "E3D",
+ "product_type": "Nozzle",
+ "created_at": "2024-10-28T10:48:44+00:00",
+ "handle": "e3d-creality-high-flow-brass-unicorn-nozzles",
+ "updated_at": "2026-12-24T19:35:12+00:00",
+ "published_at": "2024-11-07T13:13:00+00:00",
+ "template_suffix": "dr-flag",
+ "published_scope": "global",
+ "tags": "",
+ "variants": [
+  {
+   "id": 41877343699003,
+   "product_id": 7313853513787,
+   "title": "0.4mm",
+   "price": "29.40",
+   "sku": "CREALITY-01-NOZ-HF-0400-AS",
+   "position": 1,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.4mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2024-10-28T10:48:45+00:00",
+   "updated_at": "2026-12-24T19:35:12+00:00",
+   "taxable": true,
+   "barcode": "5063384002546",
+   "grams": 10,
+   "image_id": 32656865558587,
+   "weight": 10.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  },
+  {
+   "id": 41877343764539,
+   "product_id": 7313853513787,
+   "title": "0.6mm",
+   "price": "29.40",
+   "sku": "CREALITY-01-NOZ-HF-0600-AS",
+   "position": 2,
+   "compare_at_price": "",
+   "fulfillment_service": "manual",
+   "inventory_management": "shopify",
+   "option1": "0.6mm",
+   "option2": null,
+   "option3": null,
+   "created_at": "2024-10-28T10:48:59+00:00",
+   "updated_at": "2026-12-24T19:35:12+00:00",
+   "taxable": true,
+   "barcode": "5063384002553",
+   "grams": 10,
+   "image_id": 32656865558587,
+   "weight": 10.0,
+   "weight_unit": "g",
+   "requires_shipping": true,
+   "quantity_rule": {
+    "min": 1,
+    "max": null,
+    "increment": 1
+   },
+   "price_currency": "GBP",
+   "compare_at_price_currency": "",
+   "quantity_price_breaks": []
+  }
+ ],
+ "options": [
+  {
+   "id": 9387423629371,
+   "product_id": 7313853513787,
+   "name": "Nozzle Diameter",
+   "position": 1,
+   "values": [
+    "0.4mm",
+    "0.6mm"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "id": 32656865558587,
+   "product_id": 7313853513787,
+   "position": 1,
+   "created_at": "2024-10-31T13:41:40+00:00",
+   "updated_at": "2025-02-19T13:21:35+00:00",
+   "alt": "Image of Creality High Flow Brass Unicorn Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/HF_Brass_0.6mm_1.png?v=1739971295",
+   "variant_ids": [
+    41877343699003,
+    41877343764539
+   ]
+  },
+  {
+   "id": 32656917364795,
+   "product_id": 7313853513787,
+   "position": 2,
+   "created_at": "2024-10-31T14:14:50+00:00",
+   "updated_at": "2025-02-19T13:21:53+00:00",
+   "alt": "Image of Creality High Flow Brass Unicorn Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/HFBrassCutaway.png?v=1739971313",
+   "variant_ids": []
+  },
+  {
+   "id": 73525535408508,
+   "product_id": 7313853513787,
+   "position": 3,
+   "created_at": "2025-03-24T16:55:51+00:00",
+   "updated_at": "2025-03-24T16:55:55+00:00",
+   "alt": "Image of Creality High Flow Brass Unicorn Nozzles",
+   "width": 2048,
+   "height": 2048,
+   "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/Setup.512.png?v=1742835355",
+   "variant_ids": []
+  }
+ ],
+ "image": {
+  "id": 32656865558587,
+  "product_id": 7313853513787,
+  "position": 1,
+  "created_at": "2024-10-31T13:41:40+00:00",
+  "updated_at": "2025-02-19T13:21:35+00:00",
+  "alt": "Image of Creality High Flow Brass Unicorn Nozzles",
+  "width": 2048,
+  "height": 2048,
+  "src": "https://cdn.shopify.com/s/files/1/0259/1948/8059/files/HF_Brass_0.6mm_1.png?v=1739971295",
+  "variant_ids": [
+   41877343699003,
+   41877343764539
+  ]
+ }
+}

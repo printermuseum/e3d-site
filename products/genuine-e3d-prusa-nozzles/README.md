@@ -107,7 +107,7 @@ Each Nozzle has its size engraved into it.
 
 ### Buying Outside the UK?
 
-Avoid additional charges and lead time by ordering from [your local E3D Reseller](https://e3d-online.com/pages/reseller-map "E3D Reseller Map").
+Avoid additional charges and lead time by ordering from [your local E3D Reseller](../../pages/reseller-map/index.html "E3D Reseller Map").
 
 ## Documentation
 

@@ -106,7 +106,7 @@ This Hot End does not come with the specific PTFE used by Prusa; please retain t
 
 ### Buying Outside the UK?
 
-Avoid additional charges and lead time by ordering from [your local E3D Reselle](https://e3d-online.com/pages/reseller-map "E3D Reseller Map")r.
+Avoid additional charges and lead time by ordering from [your local E3D Reselle](../../pages/reseller-map/index.html "E3D Reseller Map")r.
 
 ## Documentation
 

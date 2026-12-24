@@ -66,4 +66,4 @@ GB
 
 ## Description
 
-Suitable for use with [Revo CR](https://e3d-online.com/products/revo-creality "Revo CR").
+Suitable for use with [Revo CR](../revo-creality/index.html "Revo CR").

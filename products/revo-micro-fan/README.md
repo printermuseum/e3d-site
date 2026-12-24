@@ -62,7 +62,7 @@ CN
 
 ## Description
 
-This tiny 5V fan is designed to fit a [Revo Micro](http://www.e3d-online.com/products/revo-micro) heatsink. A compact 5V regulator board is included to step down a maximum input of 24V – [a standard used by most popular 3D printers today](https://e3d-online.com/blogs/news/12v-vs-24v).
+This tiny 5V fan is designed to fit a [Revo Micro](../revo-micro/index.html) heatsink. A compact 5V regulator board is included to step down a maximum input of 24V – [a standard used by most popular 3D printers today](https://e3d-online.com/blogs/news/12v-vs-24v).
 
 **Please note:** The regulator board must be used with this fan if the input voltage is over 5V. An input over 5V without a regulator will break the fan!
 

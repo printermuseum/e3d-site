@@ -71,13 +71,13 @@ GB
 
 ### V6 Adaptor for Prusa MK4/XL
 
-With this handy adaptor you can reuse all your existing [E3D V6 nozzles](https://e3d-online.com/products/v6-nozzles) with your Prusa MK 3.9, MK 3.9S, MK4, MK4S, XL, CORE One & CORE One L 3D printers with the Nextruder toolhead.
+With this handy adaptor you can reuse all your existing [E3D V6 nozzles](../v6-nozzles/index.html) with your Prusa MK 3.9, MK 3.9S, MK4, MK4S, XL, CORE One & CORE One L 3D printers with the Nextruder toolhead.
 
 **Please note**: We cannot be held responsible for leaking or damage to your printer if 3rd party V6 nozzles are used with the Nextruder to V6 adaptor.
 
 ### Buying Outside the UK?
 
-Avoid additional charges and lead time by ordering from [your local E3D Reseller](https://e3d-online.com/pages/reseller-map "E3D Reseller Map").
+Avoid additional charges and lead time by ordering from [your local E3D Reseller](../../pages/reseller-map/index.html "E3D Reseller Map").
 
 ## Documentation
 
