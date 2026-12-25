@@ -169,4 +169,4 @@ Thank you to the community for submitting so many excellent questions. Hope
 
 Follow E3D on [Instagram](https://www.instagram.com/e3donline/?hl=en) to participate in future #AskAnExpert Events.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

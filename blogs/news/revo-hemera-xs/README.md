@@ -109,4 +109,4 @@ Revo Hemera XS is available now! Buy from our webstore or from our global resell
 
 [**Buy Revo Hemera XS**](../../../products/revo-hemera-xs/index.html "Buy Revo Hemera XS")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

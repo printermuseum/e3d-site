@@ -19,7 +19,7 @@ of
 
 # DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S
 
-[## DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](HOME.md)
+[## DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](README.md)
 
 ## Product Features
 
@@ -77,7 +77,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../cdn/shop/files/BambuDiamondBack.59.png)
 ![Image of DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../cdn/shop/files/Untitled_design_19_bde1979e-d93b-4ad8-82e5-1d8f553f384d.png)

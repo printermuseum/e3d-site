@@ -15,7 +15,7 @@ A collection of V6 spares to ensure perfect functionality of your HotEnd.
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Parent Product
 (0)
@@ -110,7 +110,7 @@ Parent Product
 * SuperVolcano (1)
   SuperVolcano (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -124,14 +124,14 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Filament Diameter
 
 * 1.75mm (2)
   1.75mm (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Voltage
 
@@ -140,13 +140,13 @@ Voltage
 * 24V (1)
   24V (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 9 products
 

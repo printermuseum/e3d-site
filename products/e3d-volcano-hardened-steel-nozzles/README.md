@@ -14,7 +14,7 @@ of
 
 # E3D Volcano Hardened Steel Nozzles 1.75mm
 
-[## E3D Volcano Hardened Steel Nozzles 1.75mm](HOME.md)
+[## E3D Volcano Hardened Steel Nozzles 1.75mm](README.md)
 
 ## Product Features
 
@@ -67,7 +67,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of E3D Volcano Hardened Steel Nozzles 1.75mm](../../cdn/shop/files/nozzle-Volcano-HS.webp)
 

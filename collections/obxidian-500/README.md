@@ -15,7 +15,7 @@ The innovative ultra-hard coating in the ObXiDian 500 range delivers significant
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Printer Compatibility
 (0)
@@ -204,7 +204,7 @@ Printer Compatibility
 * Bambu Lab X2D (1)
   Bambu Lab X2D (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Parent Product
 
@@ -227,7 +227,7 @@ Parent Product
 * Revo Voron (2)
   Revo Voron (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -241,20 +241,20 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Maximum Temperature
 
 * 500°C (3)
   500°C (3 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 5 products
 

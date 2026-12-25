@@ -15,7 +15,7 @@ Unlock faster print speeds without changing your setup. Revo High Flow nozzles u
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Parent Product
 (0)
@@ -126,7 +126,7 @@ Parent Product
 * Revo Voron (3)
   Revo Voron (3 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -140,7 +140,7 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Voltage
 
@@ -149,7 +149,7 @@ Voltage
 * 24V (1)
   24V (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Maximum Temperature
 
@@ -158,13 +158,13 @@ Maximum Temperature
 * 500°C (1)
   500°C (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 4 products
 

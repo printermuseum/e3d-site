@@ -13,7 +13,7 @@ All the parts you need to convert your Revo Setup to print all the way up to 500
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Parent Product
 (0)
@@ -99,7 +99,7 @@ Parent Product
 * Revo Voron (4)
   Revo Voron (4 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -113,20 +113,20 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Maximum Temperature
 
 * 500°C (2)
   500°C (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 5 products
 

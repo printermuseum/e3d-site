@@ -41,4 +41,4 @@ Please remember that if you've had a bearing failure in the meantime you can [e
 
 If you're at all worried about your Titan lid, replacements are now available on [our website](https://e3d-online.com/titan-fix-kit-bearings-lid).
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

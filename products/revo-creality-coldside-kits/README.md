@@ -15,7 +15,7 @@ of
 
 # Revo Creality Coldside Kits
 
-[## Revo Creality Coldside Kits](HOME.md)
+[## Revo Creality Coldside Kits](README.md)
 
 ## Product Features
 
@@ -70,7 +70,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Creality Coldside Kits](../../cdn/shop/files/REVO-CR-COLD.png)
 ![Image of Revo Creality Coldside Kits](../../cdn/shop/files/REVO-CR-SPR-COLD_dc378b66-4f8b-410f-a5aa-d72045e4a032.png)

@@ -67,4 +67,4 @@ Our new and long-standing collaborations will see us continue to bring innovativ
 
 Thank you for choosing our products and for your continued support - here’s to an even more successful and creative year ahead!
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

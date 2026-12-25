@@ -11,9 +11,9 @@ You can edit your existing firmware either through the online [configuration to
 
 If you download a fresh version of RepRap Firmware you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.
 
-![Manual Editing:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/I6obaNjMQuUJxIK4.medium)
+![Manual Editing:](../../guide-pictures/I6obaNjMQuUJxIK4.jpg)
 
-![For firmware versions 1.16 and earlier, use the following G-Code command in the config.g file on the SD card: M305 P1 B4388](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/deDheTHljP4wQoT6.medium)
+![For firmware versions 1.16 and earlier, use the following G-Code command in the config.g file on the SD card: M305 P1 B4388](../../guide-pictures/deDheTHljP4wQoT6.jpg)
 
 2.1. Manual Editing:
 
@@ -55,7 +55,7 @@ B parameter: 4725
 C parameter: 7.06e-8
 ```
 
-![Manual editing:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/YOCPPgSE6MN6G15T.medium)
+![Manual editing:](../../guide-pictures/YOCPPgSE6MN6G15T.jpg)
 
 3.1. Manual editing:
 

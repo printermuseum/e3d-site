@@ -16,7 +16,7 @@ of
 
 # Thermistor Cartridge
 
-[## Thermistor Cartridge](HOME.md)
+[## Thermistor Cartridge](README.md)
 
 ## Product Features
 
@@ -54,7 +54,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Thermistor Cartridge](../../cdn/shop/products/thermistor-Hero.jpg)
 ![Image of Thermistor Cartridge](../../cdn/shop/products/thermistor-Detail.jpg)

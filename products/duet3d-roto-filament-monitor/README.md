@@ -17,7 +17,7 @@ of
 
 # Duet3D Roto Filament Monitor
 
-[## Duet3D Roto Filament Monitor](HOME.md)
+[## Duet3D Roto Filament Monitor](README.md)
 
 ## Product Features
 
@@ -55,7 +55,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Duet3D Roto Filament Monitor](../../cdn/shop/files/Duet_3_RFM_01.png)
 ![Image of Duet3D Roto Filament Monitor](../../cdn/shop/files/Duet_3_RFM_02.png)

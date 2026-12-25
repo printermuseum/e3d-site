@@ -97,4 +97,4 @@ LDO motors have come up with an option for the Klipper machines in the form of a
 
 [Buy yours today!](https://web.archive.org/web/20240309175751/https://e3d-online.com/products/roto-extruder?variant=41550088372283)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

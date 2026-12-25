@@ -16,7 +16,7 @@ of
 
 # ObXiDian® 500 Prusa Nextruder Nozzles
 
-[## ObXiDian® 500 Prusa Nextruder Nozzles](HOME.md)
+[## ObXiDian® 500 Prusa Nextruder Nozzles](README.md)
 
 ## Product Features
 
@@ -68,7 +68,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of ObXiDian® 500 Prusa Nextruder Nozzles](../../cdn/shop/files/0400_OBD_PRUSA_SF.850.png)
 ![Image of ObXiDian® 500 Prusa Nextruder Nozzles](../../cdn/shop/files/0600_OBD_PRUSA_SF.851.png)

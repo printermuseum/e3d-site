@@ -17,7 +17,7 @@ Search
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Price
 
@@ -73,9 +73,9 @@ Sort by:
 * Price, low to high
 * Price, high to low
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 4 results
 

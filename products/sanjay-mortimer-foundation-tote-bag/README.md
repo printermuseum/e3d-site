@@ -14,7 +14,7 @@ of
 
 # Sanjay Mortimer Foundation Cotton Tote Bag
 
-[## Sanjay Mortimer Foundation Cotton Tote Bag](HOME.md)
+[## Sanjay Mortimer Foundation Cotton Tote Bag](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Sanjay Mortimer Foundation Cotton Tote Bag](../../cdn/shop/files/Untitleddesign_16.png)
 

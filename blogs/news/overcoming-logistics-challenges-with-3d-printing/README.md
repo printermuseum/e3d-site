@@ -107,4 +107,4 @@ Many useful 3D printing applications are still waiting to be discovered, and weâ
 
 # [**Partner with E3D**](../../../pages/case-studies/README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

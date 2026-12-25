@@ -14,7 +14,7 @@ of
 
 # Revo™ Micro Fan
 
-[## Revo™ Micro Fan](HOME.md)
+[## Revo™ Micro Fan](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Micro Fan](../../cdn/shop/products/microfan_63dc1ef4-734a-4bb1-b829-639a6c5687d8.jpg)
 

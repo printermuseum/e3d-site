@@ -3,6 +3,6 @@
 
 # How can I keep my customer informed about documentation? – E3D Help Centre
 
-Please refer your customers to our [Help Centre](../../HOME.md) for documentation, assembly guides, and datasheets, etc. 
+Please refer your customers to our [Help Centre](../../README.md) for documentation, assembly guides, and datasheets, etc. 
 
 Using the subheadings for each product.

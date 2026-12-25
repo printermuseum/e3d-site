@@ -204,4 +204,4 @@ Pre-orders for Revo are now open and we expect to ship in March 2022. Pre-order 
 
 [**Pre-order Revo here**](../../../collections/revo/README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

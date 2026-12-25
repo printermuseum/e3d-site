@@ -66,4 +66,4 @@ We can’t wait to see your entries!
 
 **TeamE3D**
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

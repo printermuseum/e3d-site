@@ -39,4 +39,4 @@ Videos will stay succinct and focus on the core knowledge. Accompanying blog pos
 
 Check out the first episode [here!](https://youtu.be/e-ZOxdE7C-w)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

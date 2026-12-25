@@ -85,4 +85,4 @@ When all is said and done, what this really means is that you are going to get b
 
 [Upgrade your Bowden system now with Capricorn tubing from E3D.](http://e3d-online.com/capricorn-bowden-tubing)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

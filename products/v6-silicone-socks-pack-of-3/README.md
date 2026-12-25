@@ -16,7 +16,7 @@ of
 
 # V6 Silicone Socks (Pack of 3)
 
-[## V6 Silicone Socks (Pack of 3)](HOME.md)
+[## V6 Silicone Socks (Pack of 3)](README.md)
 
 ## Product Features
 
@@ -54,7 +54,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Pack of 3 V6 Silicone Socks](../../cdn/shop/products/silicone-sock-standard-hero.jpg)
 ![Image of Pack of 3 V6 Silicone Socks](../../cdn/shop/products/silicone-sock-standard-detail.jpg)

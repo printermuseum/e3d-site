@@ -14,7 +14,7 @@ of
 
 # Revo™ Voron HeatSink
 
-[## Revo™ Voron HeatSink](HOME.md)
+[## Revo™ Voron HeatSink](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Voron HeatSink](../../cdn/shop/products/TopDownView_1.jpg)
 

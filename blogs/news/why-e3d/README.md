@@ -103,4 +103,4 @@ Want your 3D printer to perform? [Partner with E3D today](../../../help-centre/
 
 [Explore partnership options](../../../help-centre/categories/360002673037-Sales-Enquiry/index.html "Partner with E3D")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

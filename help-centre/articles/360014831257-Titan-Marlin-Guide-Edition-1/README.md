@@ -11,7 +11,7 @@ If you're building a new printer, or simply want to upgrade to the latest versio
 
 If you download a fresh version of Marlin you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.
 
-![Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ghVRYfdpxmocLtPZ.medium)
+![Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software](../../guide-pictures/ghVRYfdpxmocLtPZ.jpg)
 
 2.  Almost all printers use Arduino IDE to upload fresh firmware, so download it                                                at <https://www.arduino.cc/en/Main/Software>
 
@@ -31,7 +31,7 @@ Find the file:
 Configuration.h
 ```
 
-![If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards!](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/3dLffpOwxSKFHQFm.medium)
+![If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards!](../../guide-pictures/3dLffpOwxSKFHQFm.jpg)
 
 5.  If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards!
 
@@ -59,7 +59,7 @@ or vice versa: 
 INVERT_E0_DIR
 ```
 
-![The next thing we'll have to update is your printer's E-steps-per-mm.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/AVNXVpiwHNXwqpvG.medium)
+![The next thing we'll have to update is your printer's E-steps-per-mm.](../../guide-pictures/AVNXVpiwHNXwqpvG.jpg)
 
 6.  The next thing we'll have to update is your printer's E-steps-per-mm.
 
@@ -79,7 +79,7 @@ EEPROM are special settings that can be changed without re-uploading new firmwar
 
 Not all printers have EEPROM settings, so if you can't update them, just update your firmware instead.
 
-![If you have an LCD Screen:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/6vDoSVIkBRMUqNCr.medium)
+![If you have an LCD Screen:](../../guide-pictures/6vDoSVIkBRMUqNCr.jpg)
 
 9. If you have an LCD Screen:
 
@@ -133,11 +133,11 @@ Update the following line with your new value in the E-steps spot:
 
 12. Upload your firmware as normal.
 
-![To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/F5rTEVcf3IgDqGHV.medium)
+![To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.](../../guide-pictures/F5rTEVcf3IgDqGHV.jpg)
 
-![Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cpEYV1xf5Mmern1b.medium)
+![Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)](../../guide-pictures/cpEYV1xf5Mmern1b.jpg)
 
-![Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker .](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/hIERPrIiWpLb5EGH.medium)
+![Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker .](../../guide-pictures/hIERPrIiWpLb5EGH.jpg)
 
 13. To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.
 
@@ -165,11 +165,11 @@ command to get around that.
 
 19. Eject your filament.
 
-![With a ruler or calipers, measure the distance between the two marks on your filament.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/XvIyAxALoAy4U6xW.medium)
+![With a ruler or calipers, measure the distance between the two marks on your filament.](../../guide-pictures/XvIyAxALoAy4U6xW.jpg)
 
-![If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/uOWpYYxKE4n1gVNb.medium)
+![If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value.](../../guide-pictures/uOWpYYxKE4n1gVNb.jpg)
 
-![Enter that new value into your firmware or EEPROM as you did before.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vwZaGwnNllOv3hMY.medium)
+![Enter that new value into your firmware or EEPROM as you did before.](../../guide-pictures/vwZaGwnNllOv3hMY.jpg)
 
 20. With a ruler or callipers, measure the distance between the two marks on your filament.
 

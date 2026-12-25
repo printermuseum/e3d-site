@@ -116,6 +116,6 @@ Don’t forget to check out [Allie’s portfolio](https://katzcreates.com/portfo
 
 Want to learn more about the makers and shakers in the 3D printing community? Keep an eye on the E3D blog!
 
-**[Explore E3D blog](../HOME.md)**
+**[Explore E3D blog](../README.md)**
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

@@ -27,4 +27,4 @@ All our love,
 
 Team E3D
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

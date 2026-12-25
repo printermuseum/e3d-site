@@ -14,7 +14,7 @@ of
 
 # Stainless Steel Ruler
 
-[## Stainless Steel Ruler](HOME.md)
+[## Stainless Steel Ruler](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Stainless Steel Ruler](../../cdn/shop/products/t-150mm-steel-ruler_02_1_d2f43c56-cb04-4e09-b4bb-13c56be0633d.jpg)
 

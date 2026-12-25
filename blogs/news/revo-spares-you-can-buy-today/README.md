@@ -113,4 +113,4 @@ We have more exciting Revo spares planned as the Revo ecosystem grows! Keep up t
 
 [Shop Revo](../../../collections/revo/index.html "Revo")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

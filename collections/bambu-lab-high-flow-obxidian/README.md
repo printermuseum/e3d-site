@@ -15,7 +15,7 @@ These premium Bambu Lab-approved HotEnds allow you to**print faster, stronger, 
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Printer Compatibility
 (0)
@@ -84,7 +84,7 @@ Printer Compatibility
 * Bambu Lab P1S (1)
   Bambu Lab P1S (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -98,13 +98,13 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 3 products
 

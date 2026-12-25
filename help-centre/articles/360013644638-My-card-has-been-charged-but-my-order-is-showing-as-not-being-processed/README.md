@@ -13,4 +13,4 @@ If the billing address postal code of the payment method doesn’t match wh
 
 If this hasn’t been the case please provide us your E3D account email, Postal/Zip Code, the amount, and date and time of your transaction and we shall investigate this for you.  
 
-You can do this with our contact us form -  [https://e3d-online.zendesk.com/hc/en-us](../../HOME.md)
+You can do this with our contact us form -  [https://e3d-online.zendesk.com/hc/en-us](../../README.md)

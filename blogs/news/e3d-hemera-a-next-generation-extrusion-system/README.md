@@ -207,4 +207,4 @@ We’ve spent a huge amount of time ensuring that this product is as compatible,
 
 ### Have we missed your favourite printer? Let us know via [facebook](https://www.facebook.com/e3donline/), [twitter](https://twitter.com/E3DOnline) or email us at support@e3d-online.com.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

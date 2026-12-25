@@ -14,7 +14,7 @@ of
 
 # Revo™ High-Temperature Heater Cartridge
 
-[## Revo™ High-Temperature Heater Cartridge](HOME.md)
+[## Revo™ High-Temperature Heater Cartridge](README.md)
 
 ## Product Features
 
@@ -61,7 +61,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo High Temperature HeaterBlock](../../cdn/shop/files/RevoHTHeaterCartridge.png)
 

@@ -15,7 +15,7 @@ of
 
 # Revo™ Micro HeatSink
 
-[## Revo™ Micro HeatSink](HOME.md)
+[## Revo™ Micro HeatSink](README.md)
 
 ## Product Features
 
@@ -53,7 +53,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Micro HeatSink](../../cdn/shop/products/Microsink.jpg)
 ![Image of Revo Micro HeatSink](../../cdn/shop/products/microsink2.jpg)

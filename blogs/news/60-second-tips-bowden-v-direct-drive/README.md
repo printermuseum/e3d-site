@@ -91,4 +91,4 @@ Ultimately, there are plenty of great printers out there, some of them are Bowde
 
 ![](../../../pictures/v6-hero_large.jpg)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

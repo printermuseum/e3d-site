@@ -14,7 +14,7 @@ of
 
 # Roto Filament Sensor
 
-[## Roto Filament Sensor](HOME.md)
+[## Roto Filament Sensor](README.md)
 
 ## Product Features
 
@@ -55,7 +55,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Roto Filament Sensor](../../cdn/shop/files/prusarotofilamentsensorandcable.jpg)
 

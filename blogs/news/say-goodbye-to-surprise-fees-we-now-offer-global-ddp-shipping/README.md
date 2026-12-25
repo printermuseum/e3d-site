@@ -37,4 +37,4 @@ We want shopping with E3D to feel as reliable as the parts we make. DDP is one m
 
 ### [**Browse the full E3D range >>**](../../../collections/all/index.html "E3D Homepage")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

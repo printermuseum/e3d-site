@@ -88,4 +88,4 @@ We're sure you’ve heard of our recent endeavours into the magical world of ‘
 
 We at E3D are both delighted and proud to be stocking Genuine Gates belts for our customers at long last. The effort that goes into their production and quality control really pays off. Gates offer a standard other belt providers just can’t reach. If you’re interested in purchasing official Gates Powergrip® belts please [click here.](../../../catalogsearch/result/README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

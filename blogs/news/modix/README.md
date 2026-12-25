@@ -78,4 +78,4 @@ Are you ready for your next big product launch? We’re relied on by the biggest
 
 # [Learn more](../../../help-centre/articles/360016429337-How-do-I-become-an-OEM-partner/README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

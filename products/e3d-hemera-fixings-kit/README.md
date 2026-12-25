@@ -14,7 +14,7 @@ of
 
 # Hemera Fixings Kit
 
-[## Hemera Fixings Kit](HOME.md)
+[## Hemera Fixings Kit](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Hemera Fixings Kit](../../cdn/shop/products/HermesFixings2.jpg)
 

@@ -16,7 +16,7 @@ of
 
 # Revo™ Hemera Heatsink
 
-[## Revo™ Hemera Heatsink](HOME.md)
+[## Revo™ Hemera Heatsink](README.md)
 
 ## Product Features
 
@@ -54,7 +54,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Hemera Heatsink](../../cdn/shop/products/HemeraSpring1_1.png)
 ![Image of Revo Hemera Heatsink](../../cdn/shop/products/HemeraSpring2_1.png)

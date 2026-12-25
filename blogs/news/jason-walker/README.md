@@ -81,4 +81,4 @@ Want to get featured on our community page? Get in touch with us on [Discord](ht
 
 **[Explore E3D community](https://e3d-online.com/pages/events "E3D community")**
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

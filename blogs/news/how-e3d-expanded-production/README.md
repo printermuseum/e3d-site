@@ -111,4 +111,4 @@ Thanks to these changes, our manufacturing capacity is stronger than ever, and w
 
 **[Discover Hemera](https://e3d-online.com/pages/hemera-feature-page "Discover Hemera")**
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

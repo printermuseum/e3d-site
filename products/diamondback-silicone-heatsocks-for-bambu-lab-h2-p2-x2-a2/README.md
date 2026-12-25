@@ -14,7 +14,7 @@ of
 
 # DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2
 
-[## DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2](HOME.md)
+[## DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2](README.md)
 
 ## Product Features
 
@@ -55,7 +55,7 @@ Country of Origin:
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2](../../cdn/shop/files/DiamondBackSocksforwebsite.png)
 

@@ -16,7 +16,7 @@ of
 
 # E3D V6 Hardened Steel 1.75mm Nozzle
 
-[## E3D V6 Hardened Steel 1.75mm Nozzle](HOME.md)
+[## E3D V6 Hardened Steel 1.75mm Nozzle](README.md)
 
 ## Product Features
 
@@ -73,7 +73,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of E3D V6 Hardened Steel 1.75mm Nozzle](../../cdn/shop/files/Nozzlecollection.116.png)
 ![Image of E3D V6 Hardened Steel 1.75mm Nozzle](../../cdn/shop/files/V6-HS-hero.webp)

@@ -117,4 +117,4 @@ Here's to everything the next five years will bring.
 
 [If you would like to donate to the SMF click here >>](https://www.sanjaymortimerfoundation.org/donate "Donate to the Sanjay Mortimer Foundation")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

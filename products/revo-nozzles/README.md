@@ -20,7 +20,7 @@ of
 
 # Revo® Brass Nozzles
 
-[## Revo® Brass Nozzles](HOME.md)
+[## Revo® Brass Nozzles](README.md)
 
 ## Product Features
 
@@ -85,7 +85,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo® Brass Nozzles](../../cdn/shop/files/0400_SF_Brass.50.png)
 ![Image of Revo Brass Nozzles](../../cdn/shop/files/0150_SF_Brass.48.png)

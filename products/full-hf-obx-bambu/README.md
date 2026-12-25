@@ -15,7 +15,7 @@ of
 
 # High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1
 
-[## High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](HOME.md)
+[## High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](README.md)
 
 ## Product Features
 
@@ -71,7 +71,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/Bambu_Lab_HotEnd_For_X1C.jpg)
 ![Image of High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/0.6_Bambu_Lab_HotEnd_for_P1P_P1S.jpg)

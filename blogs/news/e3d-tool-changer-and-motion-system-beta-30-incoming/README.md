@@ -96,4 +96,4 @@ Other parts which are yet to have their design and price finalised:
 
 While we’ve tried to answer as much as we can, we are sure that you guys will still have many more questions. We have created another [Google Form](https://docs.google.com/forms/d/e/1FAIpQLScIw9Rj3a-iSyh_C118LDKL1Mr7CYpE9w8ZyWl9H_amiLU8ww/viewform?usp=sf_link) for you to fill out and ask your questions, these will then be answered during a live Q & A session at 5pm UK time 31st August 2018.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

@@ -14,7 +14,7 @@ of
 
 # DiamondBack Volcano Nozzles
 
-[## DiamondBack Volcano Nozzles](HOME.md)
+[## DiamondBack Volcano Nozzles](README.md)
 
 ## Product Features
 
@@ -67,7 +67,7 @@ US
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of DiamondBack Volcano Nozzles](../../cdn/shop/files/Untitled_design_36_5fbef8d2-f660-48c8-a415-daae440709b6.png)
 

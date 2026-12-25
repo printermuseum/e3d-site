@@ -109,4 +109,4 @@ Revo Micro, Six and Hemera are already available for pre-order and are schedu
 
 [Discover the Revo range](../../../collections/revo-hotends/index.html "The Revo range")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

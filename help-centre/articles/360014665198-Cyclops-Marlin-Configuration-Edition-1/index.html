@@ -80,10 +80,10 @@ If you are upgrading an existing 3D printer to use Cyclops, you should try to ge
 <p class="wysiwyg-indent2">If you're building a new printer, or simply want to upgrade to the latest version of Marlin, download it at:</p>
 <pre class="wysiwyg-text-align-center"><a href="http://marlinfw.org/meta/download/" rel="nofollow noopener noreferrer">http://marlinfw.org/meta/download/</a></pre>
 <p class="wysiwyg-indent2">If you download a fresh version of Marlin you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.</p>
-<p><img alt="Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/3ajUlIk3IibDxY34.medium"/></p>
+<p><img alt="Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software" src="../../guide-pictures/3ajUlIk3IibDxY34.jpg"/></p>
 <p class="wysiwyg-text-align-left"><span>2. Almost all printers use Arduino IDE to upload fresh firmware, so download it at:</span></p>
 <pre class="wysiwyg-text-align-center"><span> </span><a href="https://www.arduino.cc/en/Main/Software" rel="nofollow noopener noreferrer">https://www.arduino.cc/en/Main/Software</a></pre>
-<p><img alt="Unzip Marlin from the zip file you downloaded and put the resulting folder anywhere on your computer for safe keeping." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ffuVfVuKoGMSjgpE.medium"/></p>
+<p><img alt="Unzip Marlin from the zip file you downloaded and put the resulting folder anywhere on your computer for safe keeping." src="../../guide-pictures/ffuVfVuKoGMSjgpE.jpg"/></p>
 <p class="wysiwyg-indent1"> </p>
 <p>3. Unzip Marlin from the zip file you downloaded and put the resulting folder anywhere on your                    computer for safekeeping.</p>
 <p class="wysiwyg-indent2">Inside this folder, navigate to the Marlin sub-folder, and open the file:</p>
@@ -92,20 +92,20 @@ If you are upgrading an existing 3D printer to use Cyclops, you should try to ge
 <p class="wysiwyg-indent2">Find the tab:</p>
 <pre class="wysiwyg-indent1"><tt>Configuration.h</tt></pre>
 <p class="wysiwyg-indent1"> </p>
-<p><img alt="To set up  the Cyclops+ in non mixing mode (reccomended) set extruders to 2" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vPHAVYeMUTUJlwOj.medium"/></p>
-<p><img alt="Next you need to enable a single nozzle ." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/1UZHEjHH2JBjg65L.medium"/></p>
+<p><img alt="To set up  the Cyclops+ in non mixing mode (reccomended) set extruders to 2" src="../../guide-pictures/vPHAVYeMUTUJlwOj.jpg"/></p>
+<p><img alt="Next you need to enable a single nozzle ." src="../../guide-pictures/1UZHEjHH2JBjg65L.jpg"/></p>
 <p>4. To set up the Cyclops+ in non-mixing mode (recommended) set extruders to:</p>
 <pre>#define EXTRUDERS 2</pre>
 <p class="wysiwyg-indent1">Next, you need to enable a single nozzle:</p>
 <pre class="wysiwyg-indent1">#define SINGLENOZZLE</pre>
-<p><img alt="Change TEMP_SENSOR_0 to type 5." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/olaLGIfEw6fi6lek.medium"/></p>
+<p><img alt="Change TEMP_SENSOR_0 to type 5." src="../../guide-pictures/olaLGIfEw6fi6lek.jpg"/></p>
 <p> </p>
 <p><span>5. Change:</span></p>
 <pre><span> TEMP_SENSOR_0 </span></pre>
 <p><span>to </span></p>
 <pre><span>TEMP_SENSOR_5</span></pre>
 <p> </p>
-<p><span><img alt="Set  HEATER_0_MAXTEMP to 285" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/BvUpYAsdoNr6aQDE.medium"/></span></p>
+<p><span><img alt="Set  HEATER_0_MAXTEMP to 285" src="../../guide-pictures/BvUpYAsdoNr6aQDE.jpg"/></span></p>
 <p>6. Set:</p>
 <pre> HEATER_0_MAXTEMP 285</pre>
 <p class="wysiwyg-indent2">The max settable temperature on the LCD is <strong>15°C</strong> less than the firmware max temperature, therefore you will need to set the max temperature to <strong>300°C</strong> in the firmware in order to hot tighten at <strong>285°C</strong>.</p>

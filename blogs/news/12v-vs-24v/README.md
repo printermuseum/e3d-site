@@ -82,4 +82,4 @@ P.S. If you’re poking about inside your 3D printer, don’t forget to unplug i
 
 # [**Explore E3D Help Center**](../../../help-centre/index.html "E3D Help Center")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

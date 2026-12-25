@@ -95,4 +95,4 @@ Want more cool 3D printing content? You can follow E3D on our [blog](../index.ht
 
 1 <https://www.iabuk.com/opinions/rise-short-form-video-gen-z-social-revolution>
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

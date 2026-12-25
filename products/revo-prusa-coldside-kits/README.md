@@ -15,7 +15,7 @@ of
 
 # Revo Prusa Coldside Kits
 
-[## Revo Prusa Coldside Kits](HOME.md)
+[## Revo Prusa Coldside Kits](README.md)
 
 ## Product Features
 
@@ -71,7 +71,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Prusa Coldside Kits](../../cdn/shop/files/REVO-SIX-PRUSA-COLD.jpg)
 ![Image of Revo Prusa Coldside Kits](../../cdn/shop/files/REVO-MICRO-PMINI-COLD.jpg)

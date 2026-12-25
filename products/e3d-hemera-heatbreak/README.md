@@ -14,7 +14,7 @@ of
 
 # Hemera HeatBreak
 
-[## Hemera HeatBreak](HOME.md)
+[## Hemera HeatBreak](README.md)
 
 ## Product Features
 
@@ -58,7 +58,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Hemera Heatbreak](../../cdn/shop/products/Heatbreak2.jpg)
 

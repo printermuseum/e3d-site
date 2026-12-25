@@ -14,7 +14,7 @@ of
 
 # Volcano Plated Copper HeaterBlock
 
-[## Volcano Plated Copper HeaterBlock](HOME.md)
+[## Volcano Plated Copper HeaterBlock](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of  Plated Copper Volcano Block](../../cdn/shop/products/heaterblock-volcano-PC_a08ca50c-f957-4259-9216-004a8ffc9b88.jpg)
 

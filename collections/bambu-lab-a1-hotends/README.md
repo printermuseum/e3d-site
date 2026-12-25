@@ -15,7 +15,7 @@ Upgrade your Bambu Lab A1/A1 Mini with a range of Bambu Lab-approved premium Ho
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Printer Compatibility
 (0)
@@ -66,7 +66,7 @@ Printer Compatibility
 * Bambu Lab A2L (2)
   Bambu Lab A2L (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -80,13 +80,13 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 2 products
 

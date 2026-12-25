@@ -69,4 +69,4 @@ Paying a little extra for a hardened, wear-resistant nozzle makes both practical
 
 ### [**Get them here.**](https://e3d-online.com/hardened-steel-nozzles-v6)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

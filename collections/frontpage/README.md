@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Printer Brand
 (0)
@@ -101,7 +101,7 @@ Printer Brand
 * Bambu Lab (1)
   Bambu Lab (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Printer Compatibility
 
@@ -128,7 +128,7 @@ Printer Compatibility
 * Bambu Lab P1S (2)
   Bambu Lab P1S (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -142,13 +142,13 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 4 products
 

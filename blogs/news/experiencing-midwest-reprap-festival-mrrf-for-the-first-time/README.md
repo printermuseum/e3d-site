@@ -105,4 +105,4 @@ The sheer amount of 3D printing around the museum truly portrays how well 3D pri
 
 Not satisfied your craving for E3D Shenanigans? Feel free to follow E3D on [Twitter](https://twitter.com/E3DOnline), [Facebook](https://www.facebook.com/e3donline/) or [Instagram](https://www.instagram.com/e3donline/?hl=en).
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

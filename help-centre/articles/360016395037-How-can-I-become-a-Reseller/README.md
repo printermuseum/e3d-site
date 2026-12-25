@@ -15,4 +15,4 @@ Once this is calculated and you are ready to proceed. E3D will review your app
 
 *We are also pleased to announce that we have our new reseller starter packs which offer some product bundles to sell with extra discounted prices and are available in Gold, Silver, and Bronze packs. - In which more information will be provided open being granted access.*
 
-Along with this, we pride ourselves on offering top-level support to our customers and ask that our resellers do the same. We encourage resellers to point their customers to our documentation page where they can find assembly guides, technical drawings, FAQs and other [useful information.](../../HOME.md)
+Along with this, we pride ourselves on offering top-level support to our customers and ask that our resellers do the same. We encourage resellers to point their customers to our documentation page where they can find assembly guides, technical drawings, FAQs and other [useful information.](../../README.md)

@@ -17,7 +17,7 @@ of
 
 # V6 Nozzle Fun Pack 1.75mm
 
-[## V6 Nozzle Fun Pack 1.75mm](HOME.md)
+[## V6 Nozzle Fun Pack 1.75mm](README.md)
 
 ## Product Features
 
@@ -63,7 +63,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of V6 Nozzle Fun Pack 1.75mm](../../cdn/shop/products/funpack-Hero.jpg)
 ![Image of V6 Nozzle Fun Pack 1.75mm](../../cdn/shop/products/funpack-Detail.jpg)

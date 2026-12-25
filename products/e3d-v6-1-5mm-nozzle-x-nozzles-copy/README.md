@@ -15,7 +15,7 @@ of
 
 # E3D V6 Nozzle X Nozzles 1.75mm
 
-[## E3D V6 Nozzle X Nozzles 1.75mm](HOME.md)
+[## E3D V6 Nozzle X Nozzles 1.75mm](README.md)
 
 ## Product Features
 
@@ -72,7 +72,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of E3D V6 Nozzle X Nozzles 1.75mm](../../cdn/shop/files/Nozzlecollection.114.png)
 ![Image of E3D V6 Nozzle X Nozzles 1.75mm](../../cdn/shop/files/V6-NozzleX-Hero.webp)

@@ -14,7 +14,7 @@ of
 
 # Revo™ Spring Triple Pack
 
-[## Revo™ Spring Triple Pack](HOME.md)
+[## Revo™ Spring Triple Pack](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Spring Triple Pack](../../cdn/shop/products/springtriplepack.jpg)
 

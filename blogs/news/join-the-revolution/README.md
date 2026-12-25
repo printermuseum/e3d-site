@@ -59,10 +59,10 @@ Revo production lines are running, but we are still spooling up to full capacity
 
 We’ve been overwhelmed with the outpouring of supportive messages from the 3D printing community and beyond following the [sad news about Sanjay](../sanjaymortimer/README.md). Our most heartfelt thanks go out to everyone for being such wonderful humans during such a challenging time.
 
-Lots of you on our [Discord](https://discord.com/invite/Y3YEe5j) have expressed your ideas and desire to donate to Sanjay’s foundation. Rest assured we're working hard to get this organised. Bringing it together in a way that honours him properly will take time, so please bear with us. We’ll be sure to update you on [our blog](../HOME.md), on [our socials](https://linktr.ee/e3donline), and on [Discord](https://discord.com/invite/Y3YEe5j) when we have more news.
+Lots of you on our [Discord](https://discord.com/invite/Y3YEe5j) have expressed your ideas and desire to donate to Sanjay’s foundation. Rest assured we're working hard to get this organised. Bringing it together in a way that honours him properly will take time, so please bear with us. We’ll be sure to update you on [our blog](../README.md), on [our socials](https://linktr.ee/e3donline), and on [Discord](https://discord.com/invite/Y3YEe5j) when we have more news.
 
 Merry Christmas from everyone at E3D! Ho-ho-HotEnds.
 
 [Shop Revo products](../../../collections/revo/README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

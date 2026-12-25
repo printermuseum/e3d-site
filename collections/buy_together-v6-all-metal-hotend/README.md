@@ -13,7 +13,7 @@ Buy-together-and-save products for the V6 All-Metal Hotend.
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Price
 
@@ -48,13 +48,13 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 2 products
 

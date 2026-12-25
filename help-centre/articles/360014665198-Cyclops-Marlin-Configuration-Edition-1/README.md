@@ -15,7 +15,7 @@ http://marlinfw.org/meta/download/
 
 If you download a fresh version of Marlin you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.
 
-![Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/3ajUlIk3IibDxY34.medium)
+![Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software](../../guide-pictures/3ajUlIk3IibDxY34.jpg)
 
 2. Almost all printers use Arduino IDE to upload fresh firmware, so download it at:
 
@@ -23,7 +23,7 @@ If you download a fresh version of Marlin you'll have to configure more settings
  https://www.arduino.cc/en/Main/Software
 ```
 
-![Unzip Marlin from the zip file you downloaded and put the resulting folder anywhere on your computer for safe keeping.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ffuVfVuKoGMSjgpE.medium)
+![Unzip Marlin from the zip file you downloaded and put the resulting folder anywhere on your computer for safe keeping.](../../guide-pictures/ffuVfVuKoGMSjgpE.jpg)
 
 3. Unzip Marlin from the zip file you downloaded and put the resulting folder anywhere on your                    computer for safekeeping.
 
@@ -41,9 +41,9 @@ Find the tab:
 Configuration.h
 ```
 
-![To set up  the Cyclops+ in non mixing mode (reccomended) set extruders to 2](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vPHAVYeMUTUJlwOj.medium)
+![To set up  the Cyclops+ in non mixing mode (reccomended) set extruders to 2](../../guide-pictures/vPHAVYeMUTUJlwOj.jpg)
 
-![Next you need to enable a single nozzle .](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/1UZHEjHH2JBjg65L.medium)
+![Next you need to enable a single nozzle .](../../guide-pictures/1UZHEjHH2JBjg65L.jpg)
 
 4. To set up the Cyclops+ in non-mixing mode (recommended) set extruders to:
 
@@ -57,7 +57,7 @@ Next, you need to enable a single nozzle:
 #define SINGLENOZZLE
 ```
 
-![Change TEMP_SENSOR_0 to type 5.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/olaLGIfEw6fi6lek.medium)
+![Change TEMP_SENSOR_0 to type 5.](../../guide-pictures/olaLGIfEw6fi6lek.jpg)
 
 5. Change:
 
@@ -71,7 +71,7 @@ to 
 TEMP_SENSOR_5
 ```
 
-![Set  HEATER_0_MAXTEMP to 285](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/BvUpYAsdoNr6aQDE.medium)
+![Set  HEATER_0_MAXTEMP to 285](../../guide-pictures/BvUpYAsdoNr6aQDE.jpg)
 
 6. Set:
 

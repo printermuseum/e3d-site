@@ -77,4 +77,4 @@ E3D are here to help! We supply high-quality 3D printing extrusion systems and 
 
 # [**Partner with E**](../../../help-centre/categories/360002673037-Sales-Enquiry/README.md)3D
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

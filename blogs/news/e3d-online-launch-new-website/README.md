@@ -85,4 +85,4 @@ Over the next few weeks, we plan to switch off the old website for good, migrat
 
 So, without further ado, please start using the new site!
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

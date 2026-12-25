@@ -35,4 +35,4 @@ For more information on customs and import please speak to your local authority.
 
 **Please note:** Information on taxes and pre-payments are the same regardless of shipping method (FedEx and Royal Mail).
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

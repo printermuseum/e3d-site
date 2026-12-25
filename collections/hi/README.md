@@ -9,7 +9,7 @@
 
 ## 0 products
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## Sort by:
 
@@ -24,10 +24,10 @@ Filter
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 0 products
 
-## No products found Use fewer filters or [remove all](HOME.md)
+## No products found Use fewer filters or [remove all](README.md)

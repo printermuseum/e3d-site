@@ -14,7 +14,7 @@ of
 
 # External Thermocouple Board v1.0
 
-[## External Thermocouple Board v1.0](HOME.md)
+[## External Thermocouple Board v1.0](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of External Thermocouple Board](../../cdn/shop/products/thermocouple-boards-hero_b42695b2-5251-4597-b87d-b6b1514ddbee.jpg)
 

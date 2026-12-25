@@ -7,4 +7,4 @@ At E3D we do try to help the 3D Printing community and the development of educat
 
 Sometimes we are able to offer sponsorship on projects.
 
-For us to look into all the fantastic work that our community does please send us all the details you have regarding your project and what you are looking for to aid your project and our Marketing team will be in touch.  You can do this by using the contact us form - [https://e3d-online.zendesk.com/hc/en-us](../../HOME.md)
+For us to look into all the fantastic work that our community does please send us all the details you have regarding your project and what you are looking for to aid your project and our Marketing team will be in touch.  You can do this by using the contact us form - [https://e3d-online.zendesk.com/hc/en-us](../../README.md)

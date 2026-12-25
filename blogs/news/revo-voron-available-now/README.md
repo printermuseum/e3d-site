@@ -139,8 +139,8 @@ Revo Voron ships today. Buying outside the UK? Avoid additional charges and lead
 
 Want to research before buying? Technical documentation for Revo Voron is already available on the [E3D Help Centre](../../../help-centre/categories/4417190456209-Revo-Voron/README.md).
 
-If you have further questions, we’re available to chat on [Discord](https://discord.com/invite/Y3YEe5j) or [social media](https://linktr.ee/e3donline). Don’t forget to [follow our blog](../HOME.md) for the latest E3D news and updates!
+If you have further questions, we’re available to chat on [Discord](https://discord.com/invite/Y3YEe5j) or [social media](https://linktr.ee/e3donline). Don’t forget to [follow our blog](../README.md) for the latest E3D news and updates!
 
 [**Buy Revo Voron**](../../../products/revo-voron/README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

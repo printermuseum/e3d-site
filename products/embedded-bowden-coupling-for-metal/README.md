@@ -14,7 +14,7 @@ of
 
 # Embedded Bowden Coupling Clip for Metal
 
-[## Embedded Bowden Coupling Clip for Metal](HOME.md)
+[## Embedded Bowden Coupling Clip for Metal](README.md)
 
 ## Product Features
 
@@ -56,7 +56,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Embedded Bowden Coupling for Metal](../../cdn/shop/products/Embedded-Bowden-ColletHero.jpg)
 

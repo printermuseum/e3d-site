@@ -47,4 +47,4 @@ We also love working with the fun, engaging, and highly technical team at Diamon
 
 E3D's vision is to "Change the way humanity manufactures goods"; bringing this additional capability to the customers of the world's fastest growing printer manufacturer brings us a huge amount of pride. We are already tackling other challenges to make your printer better. Watch this space
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

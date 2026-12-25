@@ -74,4 +74,4 @@ Great Examples of Multi-Material Prints
 
 Good luck and feel free to drop any questions or concerns you may have in the comments below!
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

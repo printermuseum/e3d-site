@@ -11,7 +11,7 @@ If you're building a new printer, or simply want to upgrade to the latest versio
 
 If you download a fresh version of Repetier you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.
 
-![Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ghVRYfdpxmocLtPZ.medium)
+![Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software](../../guide-pictures/ghVRYfdpxmocLtPZ.jpg)
 
 Almost all printers use Arduino IDE to upload fresh firmware, it can be downloaded at:
 
@@ -37,9 +37,9 @@ Configuration.h
 
 Rather than manually editing the configuration file, you can also upload it to the [online configurator](https://www.repetier.com/firmware/v092/).
 
-![If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards!](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/MQd3cZpLFuat2EMF.medium)
+![If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards!](../../guide-pictures/MQd3cZpLFuat2EMF.jpg)
 
-![Flip the folowing line in the Configuration.h file from 0 to 1, or vice versa: EXT0_INVERSE](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/emuZxia5dbVtZVDM.medium)
+![Flip the folowing line in the Configuration.h file from 0 to 1, or vice versa: EXT0_INVERSE](../../guide-pictures/emuZxia5dbVtZVDM.jpg)
 
 If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards.
 
@@ -73,7 +73,7 @@ tab and toggle the box labelled 
 Invert Motor Direction.
 ```
 
-![The next thing we'll have to update is your printer's E-steps-per-mm.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/AVNXVpiwHNXwqpvG.medium)
+![The next thing we'll have to update is your printer's E-steps-per-mm.](../../guide-pictures/AVNXVpiwHNXwqpvG.jpg)
 
 5. The next thing we'll have to update is your printer's E-steps-per-mm.
 
@@ -91,11 +91,11 @@ To set your new E-steps-per-mm you need to edit your firmware and EEPROM. EEPROM
 
 Not all printers have EEPROM settings, so if you can't update them, just update your firmware instead.
 
-![With Repetier Host:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/6ggPr4yKOELqOjUb.medium)
+![With Repetier Host:](../../guide-pictures/6ggPr4yKOELqOjUb.jpg)
 
-![Connect to your printer and go to Config → Firmware EEPROM Configuration  and edit the E-steps setting. Make sure to save afterwards.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/n5ZxebyWXgF1ci4d.medium)
+![Connect to your printer and go to Config → Firmware EEPROM Configuration  and edit the E-steps setting. Make sure to save afterwards.](../../guide-pictures/n5ZxebyWXgF1ci4d.jpg)
 
-![Over USB Connection without Repetier Host:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/tb5vImaLHamlDJeq.medium)
+![Over USB Connection without Repetier Host:](../../guide-pictures/tb5vImaLHamlDJeq.jpg)
 
 6. With Repetier Host:
 
@@ -167,11 +167,11 @@ Update the following line with your new value: 
 
 Upload your firmware as normal.
 
-![To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/F5rTEVcf3IgDqGHV.medium)
+![To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.](../../guide-pictures/F5rTEVcf3IgDqGHV.jpg)
 
-![Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cpEYV1xf5Mmern1b.medium)
+![Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)](../../guide-pictures/cpEYV1xf5Mmern1b.jpg)
 
-![Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker .](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/hIERPrIiWpLb5EGH.medium)
+![Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker .](../../guide-pictures/hIERPrIiWpLb5EGH.jpg)
 
 7. To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.
 
@@ -193,11 +193,11 @@ You may need to heat your HotEnd before your printer allows you to extrude filam
 
 12. Eject your filament.
 
-![With a ruler or calipers, measure the distance between the two marks on your filament.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/XvIyAxALoAy4U6xW.medium)
+![With a ruler or calipers, measure the distance between the two marks on your filament.](../../guide-pictures/XvIyAxALoAy4U6xW.jpg)
 
-![If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/uOWpYYxKE4n1gVNb.medium)
+![If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value.](../../guide-pictures/uOWpYYxKE4n1gVNb.jpg)
 
-![Enter that new value into your firmware or EEPROM as you did before.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vwZaGwnNllOv3hMY.medium)
+![Enter that new value into your firmware or EEPROM as you did before.](../../guide-pictures/vwZaGwnNllOv3hMY.jpg)
 
 13. With a ruler or callipers, measure the distance between the two marks on your filament.
 
@@ -205,9 +205,9 @@ If the distance wasn't exactly 100mm, use a proportion to calculate a more preci
 
 14. Enter that new value into your firmware or EEPROM as you did before.
 
-![Manual Editing:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/kfDIhfhs1RF5uxQf.medium)
+![Manual Editing:](../../guide-pictures/kfDIhfhs1RF5uxQf.jpg)
 
-![In the configuration.h file, find the highlighted line and update it to: #define EXT0_TEMPSENSOR_TYPE 8.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/tHux4UYriSgcTMAJ.medium)
+![In the configuration.h file, find the highlighted line and update it to: #define EXT0_TEMPSENSOR_TYPE 8.](../../guide-pictures/tHux4UYriSgcTMAJ.jpg)
 
 15.1 Manual Editing:
 
@@ -245,9 +245,9 @@ ATC Semitec 104-GT2 
 
 from the list of temperature sensors.
 
-![Manual editing:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/GTBCuGnc5F3rURLQ.medium)
+![Manual editing:](../../guide-pictures/GTBCuGnc5F3rURLQ.jpg)
 
-![Change: #define MIN_DEFECT_TEMPERATURE 5 To detect a detached thermistor](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ljar26mZeRYgLvGZ.medium)
+![Change: #define MIN_DEFECT_TEMPERATURE 5 To detect a detached thermistor](../../guide-pictures/ljar26mZeRYgLvGZ.jpg)
 
 16.1 Manual editing:
 

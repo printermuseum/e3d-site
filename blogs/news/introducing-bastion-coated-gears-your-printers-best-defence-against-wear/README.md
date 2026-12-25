@@ -89,4 +89,4 @@ We're launching Bastion gears for the Bambu Lab X1C, X1E, P1P, and P1S - and if 
 
 Ready to give your printer the upgrade it deserves? [Shop Bastion Coated Gears](../../../products/bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/index.html "Bastion Gears").
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

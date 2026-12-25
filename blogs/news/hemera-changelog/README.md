@@ -114,4 +114,4 @@ To ensure visibility of the mounting advice, all Hemera units now ship with clea
 
 We hope this has clarified things for you, but if you have any further questions then please leave them in the comments below. You can now purchase Hemera, spares and merchandise [here](../../../collections/hemera-1/README.md) - please note there is limited stock available so do take this opportunity to avoid disappointment.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

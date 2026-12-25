@@ -111,4 +111,4 @@ Secondly, if you were to get thermal runaway with an 80W heater in an aluminium 
 
 # Get a [SuperVolcano](../../../the-e3d-supervolcano/README.md) today
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

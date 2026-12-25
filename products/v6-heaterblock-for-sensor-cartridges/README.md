@@ -14,7 +14,7 @@ of
 
 # V6 Aluminium HeaterBlock
 
-[## V6 Aluminium HeaterBlock](HOME.md)
+[## V6 Aluminium HeaterBlock](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of V6 Aluminium HeaterBlock for Sensor Cartridges](../../cdn/shop/products/heaterblock-v6_86ae9b2b-d3dd-47f1-a0aa-273d3118d8e9.jpg)
 

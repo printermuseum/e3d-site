@@ -89,6 +89,6 @@ You can find plenty more HotEnd-related help in the [E3D Help Centre](../../../h
 
 Don’t forget to follow us on [Twitter](https://twitter.com/E3DOnline), [Instagram](https://www.instagram.com/e3donline/), [TikTok](https://www.tiktok.com/@e3dofficial), [Facebook](https://www.facebook.com/e3donline/), and the E3D blog for more quality content about your favourite community champions.
 
-[**Explore E3D Blog**](../HOME.md)
+[**Explore E3D Blog**](../README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

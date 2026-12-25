@@ -42,4 +42,4 @@ Unlike some other entities which have made wishy washy promises of maybe-probabl
 • Those selling derivative or cloned products may not use our trademarks anywhere on their products, listings, descriptions etc. This includes “E3D” as well as the names of our products (e.g ‘Titan’). Our source does not include the occasional embossed version of our trademark or logos (such as the E3D logo on the Titan casing). Derivatives and clones must not replicate our trademarks on their products.
 • The same goes for copyrighted material such as product images and descriptions. These are not acceptable to duplicate without authorisation.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

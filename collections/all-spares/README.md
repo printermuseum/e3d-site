@@ -13,7 +13,7 @@ A collection of All E3D Spares
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Parent Product
 (0)
@@ -162,7 +162,7 @@ Parent Product
 * Revo Voron (2)
   Revo Voron (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -176,14 +176,14 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Filament Diameter
 
 * 1.75mm (2)
   1.75mm (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Voltage
 
@@ -192,13 +192,13 @@ Voltage
 * 24V (3)
   24V (3 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 41 products
 

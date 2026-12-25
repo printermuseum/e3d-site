@@ -15,7 +15,7 @@ of
 
 # V6 Clear Fan Duct
 
-[## V6 Clear Fan Duct](HOME.md)
+[## V6 Clear Fan Duct](README.md)
 
 ## Product Features
 
@@ -57,7 +57,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of V6 Fan Duct](../../cdn/shop/products/fan-shroud-hero.jpg)
 ![Image of V6 Fan Duct](../../cdn/shop/products/fan-shroud-context.jpg)

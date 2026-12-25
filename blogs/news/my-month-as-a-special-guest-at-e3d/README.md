@@ -126,4 +126,4 @@ Follow my journey on [Twitter](https://twitter.com/tobbelobb) @tobbelobb
 
 More information about the Hangprinter can be found [here](https://en.wikipedia.org/wiki/Hangprinter)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

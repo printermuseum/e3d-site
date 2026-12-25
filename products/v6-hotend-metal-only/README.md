@@ -14,7 +14,7 @@ of
 
 # V6 HotEnd - Metal Only
 
-[## V6 HotEnd - Metal Only](HOME.md)
+[## V6 HotEnd - Metal Only](README.md)
 
 ## Product Features
 
@@ -59,7 +59,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of V6 Metal Only HotEnd](../../cdn/shop/products/v6-metal-parts-only.jpg)
 

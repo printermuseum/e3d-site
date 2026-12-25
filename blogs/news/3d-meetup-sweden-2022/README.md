@@ -113,4 +113,4 @@ Couldn’t make it? Don’t worry, we plan to attend plenty more events this yea
 
 [Explore E3D events](https://e3d-online.com/pages/events)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

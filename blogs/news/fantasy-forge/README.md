@@ -104,4 +104,4 @@ Do you have an impressive 3D printing project you’d like us to highlight? [Get
 
 [**Explore E3D community**](https://e3d-online.com/pages/events "E3D community")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

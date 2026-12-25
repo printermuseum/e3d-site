@@ -318,4 +318,4 @@ We assembled the motion system of our second iteration of this machine in about 
 
 ToolChanger is available to [buy now!](../../../tc-ms/README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

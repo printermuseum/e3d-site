@@ -67,4 +67,4 @@ E3D develop advanced, cost-effective, user-focused extrusion system hardware for
 
 # [Explore partnership options](../../../help-centre/categories/360002673037-Sales-Enquiry/index.html "E3D partnership options")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

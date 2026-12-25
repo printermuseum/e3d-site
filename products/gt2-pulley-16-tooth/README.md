@@ -14,7 +14,7 @@ of
 
 # GT2 Pulley (16 Tooth)
 
-[## GT2 Pulley (16 Tooth)](HOME.md)
+[## GT2 Pulley (16 Tooth)](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of GT2 Pulley (16 Tooth)](../../cdn/shop/products/16tooth-pulley_10_1_1_f636d25b-7e5a-4505-8d0a-f0a3128f1fa9.jpg)
 

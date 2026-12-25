@@ -79,4 +79,4 @@ Our Unicorn Nozzles are here to take your Creality prints to the next level! Thi
 
 [Check Out Our Unicorn Nozzle Range](../../../collections/creality-unicorn-nozzles/README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

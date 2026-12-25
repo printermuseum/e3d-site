@@ -59,4 +59,4 @@ The competition will close at Midnight (GMT) on the 14th of February and we will
 
 [Get involved!](https://www.prusaprinters.org/prints/127854 "PrusaPrinters Valentine's")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

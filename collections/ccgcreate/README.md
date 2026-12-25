@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Price
 
@@ -46,12 +46,12 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 1 product

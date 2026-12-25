@@ -59,4 +59,4 @@ At E3D, we’re happy to help 3D printer OEMs of all sizes. We offer off-the-she
 
 # [Explore partnership options](../../../help-centre/categories/360002673037-Sales-Enquiry/index.html "Explore partnership options")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

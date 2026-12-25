@@ -17,7 +17,7 @@ of
 
 # Prusa V6 24V HotEnd For Prusa MK3
 
-[## Prusa V6 24V HotEnd For Prusa MK3](HOME.md)
+[## Prusa V6 24V HotEnd For Prusa MK3](README.md)
 
 ## Product Features
 
@@ -69,7 +69,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Prusa V6 24V HotEnd For Prusa MK3](../../cdn/shop/products/prusa-hotend-Hero-noptfe-noflush_22fe7719-b0bf-432c-a23f-ab3033412287.jpg)
 ![Image of Prusa V6 24V HotEnd For Prusa MK3](../../cdn/shop/products/prusa-hotend-Context_b75d3ba3-28c5-4aee-9a03-5b6c44296855.jpg)

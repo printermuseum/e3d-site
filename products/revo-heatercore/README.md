@@ -20,7 +20,7 @@ of
 
 # Revo™ HeaterCores
 
-[## Revo™ HeaterCores](HOME.md)
+[## Revo™ HeaterCores](README.md)
 
 ## Product Features
 
@@ -81,7 +81,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo HeaterCores](../../cdn/shop/products/P1630421.jpg)
 ![Image of Revo HeaterCores](../../cdn/shop/files/allheatercores.jpg)

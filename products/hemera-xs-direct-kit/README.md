@@ -16,7 +16,7 @@ of
 
 # V6 Hemera XS Direct Kit
 
-[## V6 Hemera XS Direct Kit](HOME.md)
+[## V6 Hemera XS Direct Kit](README.md)
 
 ## Product Features
 
@@ -71,7 +71,7 @@ Country of Origin:
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of V6 Hemera XS Direct Kit](../../cdn/shop/products/V6HemeraXS2.0.png)
 ![Image of V6 Hemera XS Direct Kit](../../cdn/shop/products/V6HemeraXS3.0.png)

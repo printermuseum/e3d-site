@@ -53,4 +53,4 @@ When your print is complete, consider cutting or breaking the suspension strings
 
 ![](../../../pictures/2x_1.png)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

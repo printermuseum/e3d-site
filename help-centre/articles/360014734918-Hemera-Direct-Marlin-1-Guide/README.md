@@ -5,13 +5,13 @@
 
 1. Download the Marlin firmware Source files for your specific printer.
 
-![Look for the Marlin.ino file inside the folder.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/DTPbQlDdYhWPtEi3.medium)
+![Look for the Marlin.ino file inside the folder.](../../guide-pictures/DTPbQlDdYhWPtEi3.jpg)
 
 2. Unzip the folder and open the Marlin.ino file
 
 Check to make sure you have selected the correct board. If you are unsure which to select you may need to contact your printer manufacturer.
 
-![Select the configuration.h tab.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/FrhbIqPyI22P5ETn.medium)
+![Select the configuration.h tab.](../../guide-pictures/FrhbIqPyI22P5ETn.jpg)
 
 4. Select the tab 
 
@@ -19,9 +19,9 @@ Check to make sure you have selected the correct board. If you are unsure which 
 configuration.h
 ```
 
-![Scroll down until you find the Thermal settings.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/i62EIcsXjvfXfYHb.medium)
+![Scroll down until you find the Thermal settings.](../../guide-pictures/i62EIcsXjvfXfYHb.jpg)
 
-![You should see #define TEMP_SENSOR_0 X](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/JbcIxNGenJuZjJs4.medium)
+![You should see #define TEMP_SENSOR_0 X](../../guide-pictures/JbcIxNGenJuZjJs4.jpg)
 
 5. Scroll down until you find the Thermal settings.
 
@@ -43,7 +43,7 @@ In this case X refers to whatever parameter you may have set.
 
 If you skip this step the temperature will not be read correctly.
 
-![Scroll down a bit further and you will find. the minimum and maximum temperate settings.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/UZTwPx4GY5tapcxh.medium)
+![Scroll down a bit further and you will find. the minimum and maximum temperate settings.](../../guide-pictures/UZTwPx4GY5tapcxh.jpg)
 
 6. Scroll down a bit further and you will find. the minimum and maximum temperate settings.
 
@@ -51,7 +51,7 @@ Marlin has a -15°C restriction on the maximum temperature able to be set on the
 
 Never exceed 285°C when using the thermistor with Hemera.
 
-![Make sure thermal runaway protection is enabled.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/chFuQkeBiDxcsHXV.medium)
+![Make sure thermal runaway protection is enabled.](../../guide-pictures/chFuQkeBiDxcsHXV.jpg)
 
 7. Make sure thermal runaway protection is enabled.
 
@@ -69,9 +69,9 @@ in front of the
 
 remove them to enable.
 
-![Scroll down to the movement settings.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/BUZeQiMooSEmDaeL.medium)
+![Scroll down to the movement settings.](../../guide-pictures/BUZeQiMooSEmDaeL.jpg)
 
-![You will need to change the esteps per mm value from X to 409.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vXQZ1Zmo5nRbxQrT.medium)
+![You will need to change the esteps per mm value from X to 409.](../../guide-pictures/vXQZ1Zmo5nRbxQrT.jpg)
 
 8. Scroll down to the movement settings.
 
@@ -95,7 +95,7 @@ Repetier Host can be downloaded here: <https://www.repetier.com/>
 
 Only run a PID tune after you have uploaded the new thermal settings to your printer.
 
-![Once you have downloaded Repetier Host open it up and click printer settings](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/2hASqYUBAy6GW2LC.medium)
+![Once you have downloaded Repetier Host open it up and click printer settings](../../guide-pictures/2hASqYUBAy6GW2LC.jpg)
 
 11. Once you have downloaded Repetier Host open it up and click printer settings
 
@@ -103,9 +103,9 @@ Make sure the COM port you have the printer plugged into is selected.
 
 Make sure the Baudrate is **115200**
 
-![Select connect.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/4ZFVOnM4DQGDQUeK.medium)
+![Select connect.](../../guide-pictures/4ZFVOnM4DQGDQUeK.jpg)
 
-![Select manual control.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/dc5yI2aDHMonOCfk.medium)
+![Select manual control.](../../guide-pictures/dc5yI2aDHMonOCfk.jpg)
 
 12. Select connect.
 
@@ -113,7 +113,7 @@ Make sure the Baudrate is **115200**
 
 This will then allow the entry of Gcode.
 
-![M303 C5 [E0] S200](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/WyAmWUMEwxbtrWMH.medium)
+![M303 C5 [E0] S200](../../guide-pictures/WyAmWUMEwxbtrWMH.jpg)
 
 14. Enter the following into the terminal:
 
@@ -123,15 +123,15 @@ M303 C5 [E0] S200
 
 Then press enter.
 
-![After it has run through the 5 cycles that were set it will show the Kp,Ki, and Kd values in the dialog box.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/WHFWTm1XRlUsDgd1.medium)
+![After it has run through the 5 cycles that were set it will show the Kp,Ki, and Kd values in the dialog box.](../../guide-pictures/WHFWTm1XRlUsDgd1.jpg)
 
 15. After it has run through the 5 cycles that were set it will show the **Kp, Ki**, and **Kd** values in the dialogue box.
 
 16. Make a note of these values.
 
-![Open the Arduino IDE again and find the PID settings in configuration.h](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/LAZvXGnkDmSFCnXe.medium)
+![Open the Arduino IDE again and find the PID settings in configuration.h](../../guide-pictures/LAZvXGnkDmSFCnXe.jpg)
 
-![Replace the old values with the ones you just gained from the PID tune.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cSMTyAHhoLTBkRl5.medium)
+![Replace the old values with the ones you just gained from the PID tune.](../../guide-pictures/cSMTyAHhoLTBkRl5.jpg)
 
 17. Open the Arduino IDE again and find the PID settings in
 
@@ -145,6 +145,6 @@ The values entered here will not necessarily be the same as yours.
 
 Select upload to load the new settings.
 
-![If you get an error saying can't connect to board you will need to disconnect your printer from repetier host and then try again.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/1HmtJmmFabQrwbqn.medium)
+![If you get an error saying can't connect to board you will need to disconnect your printer from repetier host and then try again.](../../guide-pictures/1HmtJmmFabQrwbqn.jpg)
 
 19. If you get an error saying can't connect to board you will need to disconnect your printer from                    repetier host and then try again.

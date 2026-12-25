@@ -161,4 +161,4 @@ E3D Forum | <https://forum.e3d-online.com/>
 
 ### Design Lock Reached - [April 2019](../toolchanger-the-update-youve-all-been-waiting-for/README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

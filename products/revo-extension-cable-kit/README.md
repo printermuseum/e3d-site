@@ -15,7 +15,7 @@ of
 
 # Revo Extension Cable Kits
 
-[## Revo Extension Cable Kits](HOME.md)
+[## Revo Extension Cable Kits](README.md)
 
 ## Product Features
 
@@ -61,7 +61,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Extension Cable Kits](../../cdn/shop/products/ExtensionKitW1.png)
 ![Image of Revo Extension Cable Kits](../../cdn/shop/products/ExtensionKitW2.png)

@@ -94,4 +94,4 @@ MatX, with its excellent inter-layer adhesion and flow properties, prints like a
 
 [![](../../../other-hosts/i.imgur.com/PIl3A4A.gif "E3D: Make It Your Own")](../../../HOME.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

@@ -16,7 +16,7 @@ of
 
 # PZ Probe™
 
-[## PZ Probe™](HOME.md)
+[## PZ Probe™](README.md)
 
 ## Product Features
 
@@ -54,7 +54,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of PZ Probe](../../cdn/shop/files/bedcloseup.189.png)
 ![Image of PZ Probe](../../cdn/shop/files/PZWasherKit_V2.png)

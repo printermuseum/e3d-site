@@ -14,7 +14,7 @@ of
 
 # Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L
 
-[## Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](HOME.md)
+[## Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](README.md)
 
 ## Product Features
 
@@ -56,7 +56,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../cdn/shop/files/PrusaV6Adaptor.png)
 

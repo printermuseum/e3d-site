@@ -12,7 +12,7 @@ of
 
 # MS-XY-AS
 
-[## MS-XY-AS](HOME.md)
+[## MS-XY-AS](README.md)
 
 ## Product Features
 
@@ -50,7 +50,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ### Quick Navigation
 

@@ -17,7 +17,7 @@ of
 
 # High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L
 
-[## High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](HOME.md)
+[## High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](README.md)
 
 ## Product Features
 
@@ -67,7 +67,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.668.png)
 ![Image of High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.678.png)

@@ -16,7 +16,7 @@ of
 
 # Collet Clips 1.75mm
 
-[## Collet Clips 1.75mm](HOME.md)
+[## Collet Clips 1.75mm](README.md)
 
 ## Product Features
 
@@ -58,7 +58,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Collet Clips 1.75mm](../../cdn/shop/products/collet-clip-175-hero_1.jpg)
 ![Image of Collet Clips 1.75mm](../../cdn/shop/products/collet-clip-Context.jpg)

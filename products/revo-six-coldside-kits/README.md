@@ -14,7 +14,7 @@ of
 
 # Revo Six Coldside Kits
 
-[## Revo Six Coldside Kits](HOME.md)
+[## Revo Six Coldside Kits](README.md)
 
 ## Product Features
 
@@ -58,7 +58,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Six Coldside Kits](../../cdn/shop/files/REVO-SIX-12V24V-COLD.jpg)
 

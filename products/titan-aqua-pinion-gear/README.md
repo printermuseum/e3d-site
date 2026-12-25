@@ -14,7 +14,7 @@ of
 
 # Titan Aqua Pinion Gear
 
-[## Titan Aqua Pinion Gear](HOME.md)
+[## Titan Aqua Pinion Gear](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Titan Aqua Pinon Gear](../../cdn/shop/products/aqua-pinion-gear.jpg)
 

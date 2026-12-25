@@ -13,7 +13,7 @@ A collection of all E3D Heater Cartridges.
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Parent Product
 (0)
@@ -103,7 +103,7 @@ Parent Product
 * Revo Voron (1)
   Revo Voron (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -117,7 +117,7 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Voltage
 
@@ -126,13 +126,13 @@ Voltage
 * 24V (1)
   24V (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 3 products
 

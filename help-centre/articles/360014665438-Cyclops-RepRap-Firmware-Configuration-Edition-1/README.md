@@ -11,11 +11,11 @@ You can edit your existing firmware either through the online [configuration to
 
 If you download a fresh version of firmware you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.
 
-![Manual Editing:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vshH6MpiPRrYQW5H.medium)
+![Manual Editing:](../../guide-pictures/vshH6MpiPRrYQW5H.jpg)
 
-![Use M563](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/qvgtlLRLyjvhbbip.medium)
+![Use M563](../../guide-pictures/qvgtlLRLyjvhbbip.jpg)
 
-![Online Editing:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/n5vtCZAHhJsX4N5r.medium)
+![Online Editing:](../../guide-pictures/n5vtCZAHhJsX4N5r.jpg)
 
 2. Manual Editing:
 
@@ -55,11 +55,11 @@ Tools tab
 
 and assign your tools so that each tool has one extruder (motor) and shares a heater.
 
-![Manual Editing:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/I6obaNjMQuUJxIK4.medium)
+![Manual Editing:](../../guide-pictures/I6obaNjMQuUJxIK4.jpg)
 
-![For firmware versions 1.16 and earlier, send the folowing G-Code commands to your printer: M305 P1 B4388 and M305 P2 B4388](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/uSZIIdtAa62Ji2ME.medium)
+![For firmware versions 1.16 and earlier, send the folowing G-Code commands to your printer: M305 P1 B4388 and M305 P2 B4388](../../guide-pictures/uSZIIdtAa62Ji2ME.jpg)
 
-![For firmware versions 1.17 and later, send the following command instead: M305 P1 B4725 C7.060000e-8 and M305 P2 B4725 C7.060000e-8](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/deDheTHljP4wQoT6.medium)
+![For firmware versions 1.17 and later, send the following command instead: M305 P1 B4725 C7.060000e-8 and M305 P2 B4725 C7.060000e-8](../../guide-pictures/deDheTHljP4wQoT6.jpg)
 
 4. Manual Editing:
 
@@ -85,7 +85,7 @@ Semitec 104-GT2 (used by E3D) 
 from the drop-down menu. Do this for both HotEnds (E0 and E1)
 ```
 
-![Manual editing:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/YOCPPgSE6MN6G15T.medium)
+![Manual editing:](../../guide-pictures/YOCPPgSE6MN6G15T.jpg)
 
 6. Manual editing:
 

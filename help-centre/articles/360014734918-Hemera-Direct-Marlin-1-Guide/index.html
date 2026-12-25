@@ -111,18 +111,18 @@ Check to make sure you have selected the correct board. If you are un..." proper
 <div class="article-content">
 <div class="article-body"><p>1. <span>Download the Marlin firmware Source files for your specific printer.</span></p>
 <p> </p>
-<p><img alt="Look for the Marlin.ino file inside the folder." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/DTPbQlDdYhWPtEi3.medium"/></p>
+<p><img alt="Look for the Marlin.ino file inside the folder." src="../../guide-pictures/DTPbQlDdYhWPtEi3.jpg"/></p>
 <p> </p>
 <p>2. Unzip the folder and open<span> the Marlin.ino file</span></p>
 <p> </p>
 <p><span class="wysiwyg-color-pink130">Check to make sure you have selected the correct board. If you are unsure which to select you may need to contact your printer manufacturer.</span></p>
 <p> </p>
-<p><img alt="Select the configuration.h tab." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/FrhbIqPyI22P5ETn.medium"/></p>
+<p><img alt="Select the configuration.h tab." src="../../guide-pictures/FrhbIqPyI22P5ETn.jpg"/></p>
 <p><span>4. Select the tab </span></p>
 <pre><span>configuration.h</span></pre>
 <p> </p>
-<p><span><img alt="Scroll down until you find the Thermal settings." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/i62EIcsXjvfXfYHb.medium"/></span></p>
-<p><span><img alt="You should see #define TEMP_SENSOR_0 X" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/JbcIxNGenJuZjJs4.medium"/></span></p>
+<p><span><img alt="Scroll down until you find the Thermal settings." src="../../guide-pictures/i62EIcsXjvfXfYHb.jpg"/></span></p>
+<p><span><img alt="You should see #define TEMP_SENSOR_0 X" src="../../guide-pictures/JbcIxNGenJuZjJs4.jpg"/></span></p>
 <p>5. Scroll down until you find the Thermal settings.</p>
 <p class="wysiwyg-indent2">You should see</p>
 <pre> #define TEMP_SENSOR_0 X</pre>
@@ -132,12 +132,12 @@ Check to make sure you have selected the correct board. If you are un..." proper
 <p class="wysiwyg-indent2"><span class="wysiwyg-color-pink130">In this case X refers to whatever parameter you may have set.</span></p>
 <p class="wysiwyg-indent2"><span class="wysiwyg-color-pink120">If you skip this step the temperature will not be read correctly.</span></p>
 <p class="wysiwyg-indent2"> </p>
-<p><img alt="Scroll down a bit further and you will find. the minimum and maximum temperate settings." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/UZTwPx4GY5tapcxh.medium"/></p>
+<p><img alt="Scroll down a bit further and you will find. the minimum and maximum temperate settings." src="../../guide-pictures/UZTwPx4GY5tapcxh.jpg"/></p>
 <p>6. Scroll down a bit further and you will find. the minimum and maximum temperate settings.</p>
 <p class="wysiwyg-indent2">Marlin has a -15°C restriction on the maximum temperature able to be set on the LCD, so in order to hot tighten at 285°C you will need to set the max temperature in the firmware to 300°C.</p>
 <p class="wysiwyg-indent2">Never exceed 285°C when using the thermistor with Hemera.</p>
 <p class="wysiwyg-indent2"> </p>
-<p><img alt="Make sure thermal runaway protection is enabled." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/chFuQkeBiDxcsHXV.medium"/></p>
+<p><img alt="Make sure thermal runaway protection is enabled." src="../../guide-pictures/chFuQkeBiDxcsHXV.jpg"/></p>
 <p>7. Make sure thermal runaway protection is enabled.</p>
 <p class="wysiwyg-indent2">If you see</p>
 <pre class="wysiwyg-indent2">// </pre>
@@ -145,8 +145,8 @@ Check to make sure you have selected the correct board. If you are un..." proper
 <pre class="wysiwyg-indent2">#define </pre>
 <p class="wysiwyg-indent2">remove them to enable.</p>
 <p class="wysiwyg-indent2"> </p>
-<p><img alt="Scroll down to the movement settings." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/BUZeQiMooSEmDaeL.medium"/></p>
-<p><img alt="You will need to change the esteps per mm value from X to 409." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vXQZ1Zmo5nRbxQrT.medium"/></p>
+<p><img alt="Scroll down to the movement settings." src="../../guide-pictures/BUZeQiMooSEmDaeL.jpg"/></p>
+<p><img alt="You will need to change the esteps per mm value from X to 409." src="../../guide-pictures/vXQZ1Zmo5nRbxQrT.jpg"/></p>
 <p>8. Scroll down to the movement settings.</p>
 <p class="wysiwyg-indent2">You will need to change the last figure in the </p>
 <pre>#define DEFAULT_AXIS_STEPS_PER_UNIT</pre>
@@ -160,30 +160,30 @@ Check to make sure you have selected the correct board. If you are un..." proper
 <p class="wysiwyg-indent3">Repetier Host can be downloaded here:<span> </span><a href="https://www.repetier.com/" rel="nofollow noopener noreferrer">https://www.repetier.com/</a></p>
 <p class="wysiwyg-indent1"><span class="wysiwyg-color-pink120">Only run a PID tune after you have uploaded the new thermal settings to your printer.</span></p>
 <p class="wysiwyg-indent3"> </p>
-<p><img alt="Once you have downloaded Repetier Host open it up and click printer settings" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/2hASqYUBAy6GW2LC.medium"/></p>
+<p><img alt="Once you have downloaded Repetier Host open it up and click printer settings" src="../../guide-pictures/2hASqYUBAy6GW2LC.jpg"/></p>
 <p> </p>
 <p>11. Once you have downloaded Repetier Host open it up and click printer settings</p>
 <p class="wysiwyg-indent2">Make sure the COM port you have the printer plugged into is selected.</p>
 <p class="wysiwyg-indent2">Make sure the Baudrate is <strong>115200</strong></p>
 <p> </p>
-<p><img alt="Select connect." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/4ZFVOnM4DQGDQUeK.medium"/></p>
-<p><img alt="Select manual control." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/dc5yI2aDHMonOCfk.medium"/></p>
+<p><img alt="Select connect." src="../../guide-pictures/4ZFVOnM4DQGDQUeK.jpg"/></p>
+<p><img alt="Select manual control." src="../../guide-pictures/dc5yI2aDHMonOCfk.jpg"/></p>
 <p>12. Select connect.</p>
 <p> </p>
 <p>13. Select manual control.</p>
 <p class="wysiwyg-indent2">This will then allow the entry of Gcode.</p>
-<p><img alt="M303 C5 [E0] S200" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/WyAmWUMEwxbtrWMH.medium"/></p>
+<p><img alt="M303 C5 [E0] S200" src="../../guide-pictures/WyAmWUMEwxbtrWMH.jpg"/></p>
 <p> </p>
 <p>14. Enter the following into the terminal: </p>
 <pre>M303 C5 [E0] S200</pre>
 <p class="wysiwyg-indent2">Then press enter.</p>
 <p class="wysiwyg-indent2"> </p>
-<p><img alt="After it has run through the 5 cycles that were set it will show the Kp,Ki, and Kd values in the dialog box." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/WHFWTm1XRlUsDgd1.medium"/></p>
+<p><img alt="After it has run through the 5 cycles that were set it will show the Kp,Ki, and Kd values in the dialog box." src="../../guide-pictures/WHFWTm1XRlUsDgd1.jpg"/></p>
 <p>15. After it has run through the 5 cycles that were set it will show the <strong>Kp, Ki</strong>, and <strong>Kd</strong> values in the dialogue box.</p>
 <p> </p>
 <p>16. Make a note of these values.</p>
-<p><img alt="Open the Arduino IDE again and find the PID settings in configuration.h" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/LAZvXGnkDmSFCnXe.medium"/></p>
-<p><img alt="Replace the old values with the ones you just gained from the PID tune." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cSMTyAHhoLTBkRl5.medium"/></p>
+<p><img alt="Open the Arduino IDE again and find the PID settings in configuration.h" src="../../guide-pictures/LAZvXGnkDmSFCnXe.jpg"/></p>
+<p><img alt="Replace the old values with the ones you just gained from the PID tune." src="../../guide-pictures/cSMTyAHhoLTBkRl5.jpg"/></p>
 <p> </p>
 <p>17. Open the Arduino IDE again and find the PID settings in</p>
 <pre>configuration.h</pre>
@@ -192,7 +192,7 @@ Check to make sure you have selected the correct board. If you are un..." proper
 <p class="wysiwyg-indent2"><span class="wysiwyg-color-pink130">The values entered here will not necessarily be the same as yours.</span></p>
 <p class="wysiwyg-indent2">Select upload to load the new settings.</p>
 <p> </p>
-<p><img alt="If you get an error saying can't connect to board you will need to disconnect your printer from repetier host and then try again." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/1HmtJmmFabQrwbqn.medium"/></p>
+<p><img alt="If you get an error saying can't connect to board you will need to disconnect your printer from repetier host and then try again." src="../../guide-pictures/1HmtJmmFabQrwbqn.jpg"/></p>
 <p><span>19. If you get an error saying can't connect to board you will need to disconnect your printer from                    repetier host and then try again.</span></p>
 <p> </p></div>
 </div>

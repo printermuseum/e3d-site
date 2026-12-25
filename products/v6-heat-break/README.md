@@ -16,7 +16,7 @@ of
 
 # V6 HeatBreak
 
-[## V6 HeatBreak](HOME.md)
+[## V6 HeatBreak](README.md)
 
 ## Product Features
 
@@ -63,7 +63,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of V6 Heatbreak](../../cdn/shop/products/heatbreak-Prusa-Hero_d4ce1eef-7566-4583-8868-182de6db0b4f.jpg)
 ![Image of V6 Heatbreak](../../cdn/shop/products/Heatbreak-SS-Hero2.jpg)

@@ -67,4 +67,4 @@ Become an OEM partner and benefit from our unique service offering:
 
 **[Discover more](../../../pages/case-studies/README.md)**
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

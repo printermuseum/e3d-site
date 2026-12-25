@@ -17,7 +17,7 @@ of
 
 # High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1
 
-[## High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](HOME.md)
+[## High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](README.md)
 
 ## Product Features
 
@@ -65,7 +65,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../cdn/shop/files/Untitleddesign_1_ecfc3964-c209-48c2-80ef-820b5f3215ab.jpg)
 ![Image of High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../cdn/shop/files/bambu_hotend_hero.jpg)

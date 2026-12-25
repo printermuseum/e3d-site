@@ -224,4 +224,4 @@ You can find support for E3D products on the E3D help centre. Or, if you’re re
 
 [**Explore E3D Help Centre**](../../../help-centre/README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

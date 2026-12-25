@@ -77,4 +77,4 @@ We are very grateful for Bambu Lab's support and are proud that we have been abl
 
 Josh
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

@@ -18,7 +18,7 @@ of
 
 # DiamondBack Nozzles For Creality K1
 
-[## DiamondBack Nozzles For Creality K1](HOME.md)
+[## DiamondBack Nozzles For Creality K1](README.md)
 
 ## Product Features
 
@@ -68,7 +68,7 @@ US
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of DiamondBack Nozzles For Creality K1](../../cdn/shop/files/DB_25_K1.png)
 ![Image of DiamondBack Nozzles For Creality K1](../../cdn/shop/files/DB_04_K1.png)

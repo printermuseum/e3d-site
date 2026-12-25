@@ -45,4 +45,4 @@ Post your entries on [Twitter](https://twitter.com/E3DOnline),  [Instagram](
 
 [Enter [#ShamrockE3D](https://www.prusaprinters.org/prints/143280-shamrocke3d-st-patricks-day-competition "PrusaPrinters link")]
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

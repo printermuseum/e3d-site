@@ -61,4 +61,4 @@ Appearances can be very deceiving, the shiny surface that also possesses a dark 
 
 None of this is to say that we don’t make errors, that our parts are 100% perfect every time or that nothing ever slips through QC. We’re always happy to take back parts that don’t seem right, and if you’re having a problem printing please let us know. We just feel that a lot of what is being reported may be false alarms resulting from over-analysis combined with the difficulty and ambiguity of inspecting these parts.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

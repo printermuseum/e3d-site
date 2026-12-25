@@ -65,4 +65,4 @@ Are you a 3D printer OEM? E3D are here to help. We supply premium components an
 
 # [Explore partnership options](../../../help-centre/categories/360002673037-Sales-Enquiry/index.html "Explore partnership options")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

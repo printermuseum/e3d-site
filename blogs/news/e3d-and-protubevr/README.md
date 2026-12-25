@@ -113,4 +113,4 @@ We’re proud to support growing businesses with their 3D printing needs. Visit 
 
 # [**Visit store**](https://e3d-online.com/pages/prusa-spares)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

@@ -15,7 +15,7 @@ Unlock the full potential of your Voron with these premium upgrades that are
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Printer Compatibility
 (0)
@@ -60,7 +60,7 @@ Printer Compatibility
 * Voron 2.4 (3)
   Voron 2.4 (3 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -74,13 +74,13 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 4 products
 

@@ -56,4 +56,4 @@ Learn more at: [www.batch.works](http://www.batch.works)
 E3D is a global leader in 3D printing extrusion systems, headquartered in the UK. E3D is known for pushing the boundaries of additive manufacturing through innovative design and engineering excellence.
 Learn more at: [www.e3d-online.com](../../../HOME.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

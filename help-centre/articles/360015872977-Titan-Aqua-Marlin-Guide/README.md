@@ -15,7 +15,7 @@ http://marlinfw.org/meta/download/
 
 If you download a fresh version of Marlin you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.
 
-![Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ghVRYfdpxmocLtPZ.medium)
+![Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software](../../guide-pictures/ghVRYfdpxmocLtPZ.jpg)
 
 Almost all printers use Arduino IDE to upload fresh firmware, so download it at <https://www.arduino.cc/en/Main/Software>
 
@@ -35,7 +35,7 @@ Find the file :
 Configuration.h
 ```
 
-![If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards!](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/3dLffpOwxSKFHQFm.medium)
+![If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards!](../../guide-pictures/3dLffpOwxSKFHQFm.jpg)
 
 If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards!
 
@@ -57,7 +57,7 @@ or vice versa: 
 INVERT_E0_DIR
 ```
 
-![The next thing we'll have to update is your printer's E-steps-per-mm.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/AVNXVpiwHNXwqpvG.medium)
+![The next thing we'll have to update is your printer's E-steps-per-mm.](../../guide-pictures/AVNXVpiwHNXwqpvG.jpg)
 
 4. The next thing we'll have to update is your printer's E-steps-per-mm.
 
@@ -75,7 +75,7 @@ To set your new E-steps-per-mm you need to edit your firmware and EEPROM. EEPROM
 
 Not all printers have EEPROM settings, so if you can't update them, just update your firmware instead.
 
-![If you have an LCD Screen:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/6vDoSVIkBRMUqNCr.medium)
+![If you have an LCD Screen:](../../guide-pictures/6vDoSVIkBRMUqNCr.jpg)
 
 6.1 If you have an LCD Screen:
 
@@ -127,11 +127,11 @@ Update the following line with your new value in the E-steps spot: 
 
 Upload your firmware as normal.
 
-![To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/F5rTEVcf3IgDqGHV.medium)
+![To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.](../../guide-pictures/F5rTEVcf3IgDqGHV.jpg)
 
-![Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cpEYV1xf5Mmern1b.medium)
+![Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)](../../guide-pictures/cpEYV1xf5Mmern1b.jpg)
 
-![Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker .](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/hIERPrIiWpLb5EGH.medium)
+![Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker .](../../guide-pictures/hIERPrIiWpLb5EGH.jpg)
 
 7. To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.
 
@@ -153,11 +153,11 @@ via your printer control software.
 
 10. Eject your filament.
 
-![With a ruler or calipers, measure the distance between the two marks on your filament.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/XvIyAxALoAy4U6xW.medium)
+![With a ruler or calipers, measure the distance between the two marks on your filament.](../../guide-pictures/XvIyAxALoAy4U6xW.jpg)
 
-![If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/uOWpYYxKE4n1gVNb.medium)
+![If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value.](../../guide-pictures/uOWpYYxKE4n1gVNb.jpg)
 
-![Enter that new value into your firmware or EEPROM as you did before.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vwZaGwnNllOv3hMY.medium)
+![Enter that new value into your firmware or EEPROM as you did before.](../../guide-pictures/vwZaGwnNllOv3hMY.jpg)
 
 11. With a ruler or callipers, measure the distance between the two marks on your filament.
 
@@ -165,9 +165,9 @@ If the distance wasn't exactly 100mm, use a proportion to calculate a more preci
 
 Enter that new value into your firmware or EEPROM as you did before.
 
-![In the configuration.h file, find the Thermal Settings section. Below the comments you'll find the settings for the types of thermistors your printer uses. (Typically there will be one per hotend and one more if you have a heated bed.)](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/WGBLHrygR2IxLgQs.medium)
+![In the configuration.h file, find the Thermal Settings section. Below the comments you'll find the settings for the types of thermistors your printer uses. (Typically there will be one per hotend and one more if you have a heated bed.)](../../guide-pictures/WGBLHrygR2IxLgQs.jpg)
 
-![If you're installing your V6 as your only hotend, change the first highlighted line to: #define TEMP_SENSOR_0 5](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/aedWE5Ei4GcdbaBW.medium)
+![If you're installing your V6 as your only hotend, change the first highlighted line to: #define TEMP_SENSOR_0 5](../../guide-pictures/aedWE5Ei4GcdbaBW.jpg)
 
 12. In the file:
 
@@ -187,7 +187,7 @@ If you're installing your V6 as your only hotend, change the first highlighted l
 
 If you're replacing an existing hotend or have multiple hotends, adjust whichever line corresponds to the tool number that you're changing (they start counting from 0)
 
-![While the metal of your new V6 hotend can withstand very high temperatures, your thermistor can only go up to around 285°C for extended periods.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/AJmGRr1ZZVtFqNCf.medium)
+![While the metal of your new V6 hotend can withstand very high temperatures, your thermistor can only go up to around 285°C for extended periods.](../../guide-pictures/AJmGRr1ZZVtFqNCf.jpg)
 
 While the metal of your new V6 hotend can withstand very high temperatures, your thermistor can only go up to around 285°C for extended periods.
 
@@ -203,7 +203,7 @@ The Max settable temperature on the LCD is 15 less than the max temperature, you
 
 Remember to change the max temperature back to 285°C after you have hot tightened.
 
-![For safety it is strongly recommended to make sure that your printer detects if the thermistor stops sending correct temperatures for any reason.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/eVskHXoNAOyqWFAr.medium)
+![For safety it is strongly recommended to make sure that your printer detects if the thermistor stops sending correct temperatures for any reason.](../../guide-pictures/eVskHXoNAOyqWFAr.jpg)
 
 For safety, it is strongly recommended to make sure that your printer detects if the thermistor stops sending correct temperatures for any reason.
 

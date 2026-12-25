@@ -15,7 +15,7 @@ of
 
 # Roto Heatsink
 
-[## Roto Heatsink](HOME.md)
+[## Roto Heatsink](README.md)
 
 ## Product Features
 
@@ -53,7 +53,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Roto Heatsink](../../cdn/shop/files/3_8cf84db9-8518-413b-8671-5bab0867d70f.png)
 ![Image of Roto Heatsink](../../cdn/shop/files/4_4f0ed673-f37f-4bc3-99c8-2ebad864f497.png)

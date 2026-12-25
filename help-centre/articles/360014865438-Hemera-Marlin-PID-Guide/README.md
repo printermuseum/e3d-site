@@ -11,7 +11,7 @@ Repetier Host can be downloaded here: <https://www.repetier.com/>
 
 Only run a PID tune after you have uploaded the new thermal settings to the Ender 3.
 
-![Once you have downloaded Repetier Host open it up and click printer settings.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/xvILFNoGNfbTJrVh.medium)
+![Once you have downloaded Repetier Host open it up and click printer settings.](../../guide-pictures/xvILFNoGNfbTJrVh.jpg)
 
 3. Once you have downloaded Repetier Host open it up and click printer settings.
 
@@ -19,9 +19,9 @@ Make sure the COM port you have the printer plugged into is selected.
 
 Make sure the Baudrate is **115200**
 
-![Select connect.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/a2s2gBl4Bab2kTIC.medium)
+![Select connect.](../../guide-pictures/a2s2gBl4Bab2kTIC.jpg)
 
-![Select manual control.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/Nt3QCZudSZkAKRoo.medium)
+![Select manual control.](../../guide-pictures/Nt3QCZudSZkAKRoo.jpg)
 
 4. Select connect.
 
@@ -29,7 +29,7 @@ Make sure the Baudrate is **115200**
 
 This will then allow the entry of Gcode.
 
-![M303 C5 [E0] S200](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ejwGYUtsj1K5xUIW.medium)
+![M303 C5 [E0] S200](../../guide-pictures/ejwGYUtsj1K5xUIW.jpg)
 
 6. Enter the following command into the terminal:
 
@@ -39,15 +39,15 @@ M303 C5 [E0] S200
 
 Then press enter.
 
-![After it has run through the 5 cycles that were set it will show the Kp,Ki, and Kd values in the dialog box.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/FKw5XCJeF1XKfxPS.medium)
+![After it has run through the 5 cycles that were set it will show the Kp,Ki, and Kd values in the dialog box.](../../guide-pictures/FKw5XCJeF1XKfxPS.jpg)
 
 7. After it has run through the set 5 cycles Kp, Ki, and Kd values will be displayed in the dialogue box.
 
 8. Make a note of these values.
 
-![Open the Arduino IDE and find the PID settings in configuration.h](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/D1Dlf3hf2K3TllAy.medium)
+![Open the Arduino IDE and find the PID settings in configuration.h](../../guide-pictures/D1Dlf3hf2K3TllAy.jpg)
 
-![Replace the old values with the ones you just gained from the PID tune.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/X6dVX5aiUiQeEeXH.medium)
+![Replace the old values with the ones you just gained from the PID tune.](../../guide-pictures/X6dVX5aiUiQeEeXH.jpg)
 
 9. Open the Arduino IDE and find the PID settings in:
 
@@ -61,6 +61,6 @@ The values entered here will not necessarily be the same as yours.
 
 11. Select upload to upload the new settings.
 
-![If you get an error saying can't connect to board you will need to disconnect the Ender 3 from repetier host and then try again.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/bUYWNAcPpAa3RwOF.medium)
+![If you get an error saying can't connect to board you will need to disconnect the Ender 3 from repetier host and then try again.](../../guide-pictures/bUYWNAcPpAa3RwOF.jpg)
 
 12. If you get an error saying can't connect to board you will need to disconnect the Ender 3 from                   repetier host and then try again.

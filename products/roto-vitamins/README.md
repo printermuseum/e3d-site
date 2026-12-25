@@ -17,7 +17,7 @@ of
 
 # Roto Vitamins
 
-[## Roto Vitamins](HOME.md)
+[## Roto Vitamins](README.md)
 
 ## Product Features
 
@@ -63,7 +63,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Roto Vitamins](../../cdn/shop/files/rotovitaminssetup.244.png)
 ![Image of Roto Vitamins](../../cdn/shop/files/rotovitaminssetup.241.png)

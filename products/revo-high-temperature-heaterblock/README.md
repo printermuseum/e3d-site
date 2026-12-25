@@ -15,7 +15,7 @@ of
 
 # Revo™ High-Temperature HeaterBlock
 
-[## Revo™ High-Temperature HeaterBlock](HOME.md)
+[## Revo™ High-Temperature HeaterBlock](README.md)
 
 ## Product Features
 
@@ -53,7 +53,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo High Temperature HeaterBlock](../../cdn/shop/files/HTHeaterBlock2.png)
 ![Image of Revo High Temperature HeaterBlock](../../cdn/shop/files/HTHeaterBlock1.png)

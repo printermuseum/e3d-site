@@ -78,4 +78,4 @@ If you have any questions, get in touch on the competition channels and we’ll 
 
 **Enter****on**[**Discord**](https://discord.com/invite/MeGCf4fAa5)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

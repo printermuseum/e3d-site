@@ -14,7 +14,7 @@ of
 
 # Revo™ Micro Fan Duct
 
-[## Revo™ Micro Fan Duct](HOME.md)
+[## Revo™ Micro Fan Duct](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image oF Revo Micro Fan Duct](../../cdn/shop/products/MicroFanDuct.jpg)
 

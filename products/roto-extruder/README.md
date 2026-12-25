@@ -20,7 +20,7 @@ of
 
 # Roto Extruder
 
-[## Roto Extruder](HOME.md)
+[## Roto Extruder](README.md)
 
 ## Product Features
 
@@ -73,7 +73,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Roto Extruder](../../cdn/shop/files/REVO-ROTO-COLDSIDE-SENSOR-AS.png)
 ![Image of Roto Extruder](../../cdn/shop/files/rotoforborochure.522.png)

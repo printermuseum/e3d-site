@@ -15,7 +15,7 @@ of
 
 # 2 Wire Roto Fan Kit
 
-[## 2 Wire Roto Fan Kit](HOME.md)
+[## 2 Wire Roto Fan Kit](README.md)
 
 ## Product Features
 
@@ -53,7 +53,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of 2 Wire Roto Fan Kit](../../cdn/shop/files/Untitled-1_4fae39c4-2316-4229-a63e-45b4d1c43cab.jpg)
 ![Image of 2 Wire Roto Fan Kit](../../cdn/shop/files/12_366a1885-ee90-4838-b3ea-c8ab992b7a64.png)

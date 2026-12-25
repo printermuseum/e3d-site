@@ -16,7 +16,7 @@ of
 
 # Revo ObXiDian® 500 Nozzles
 
-[## Revo ObXiDian® 500 Nozzles](HOME.md)
+[## Revo ObXiDian® 500 Nozzles](README.md)
 
 ## Product Features
 
@@ -67,7 +67,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0400OBD_f5ac936a-e916-47d2-a710-edcc4700b8a7.png)
 ![Image of Revo ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0800OBD_d57e1287-45f2-41bc-8fe2-6c36c94a1e34.png)

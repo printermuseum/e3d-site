@@ -100,4 +100,4 @@ As E3D grow, the number of products that we have to get out the door has dramati
 
 We are satisfied that we have fully rectified the two issues discussed above, and as soon as our supply chain is back in full swing we are looking forward to having Hemera back on the shelves and in plentiful supply.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

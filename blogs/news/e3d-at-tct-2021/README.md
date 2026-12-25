@@ -87,8 +87,8 @@ See the full video from [Linus Tech Tips](https://youtu.be/C3xeBlEuufw?t=75 "E3D
 
 In other news, we recently made the shortlist for the 3D Printing Industry Awards. Shortlists are now open for voting until the 20th of October. Cast your votes [here](https://3dprintingindustry.com/news/2021-3d-printing-industry-awards-vote-now-196425/ "Vote for E3D in the 3D Printing Industry Awards").
 
-Follow [our blog](../HOME.md) or chat with us on [Discord](https://discord.com/invite/Y3YEe5j) for up-to-the minute E3D updates. And don’t forget to reserve your place in the queue for RapidChange when it goes on sale later in the year!
+Follow [our blog](../README.md) or chat with us on [Discord](https://discord.com/invite/Y3YEe5j) for up-to-the minute E3D updates. And don’t forget to reserve your place in the queue for RapidChange when it goes on sale later in the year!
 
 [RapidChange: Be the first to know more](https://mailchi.mp/e1bed6f4740e/rapidchange-interest)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

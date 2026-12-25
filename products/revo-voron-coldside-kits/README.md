@@ -14,7 +14,7 @@ of
 
 # Revo Voron Coldside Kit
 
-[## Revo Voron Coldside Kit](HOME.md)
+[## Revo Voron Coldside Kit](README.md)
 
 ## Product Features
 
@@ -58,7 +58,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Voron Coldside Kit](../../cdn/shop/files/REVO-VORON-COLD.jpg)
 

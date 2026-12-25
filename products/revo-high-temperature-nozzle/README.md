@@ -19,7 +19,7 @@ of
 
 # Revo® High-Temperature Nozzles
 
-[## Revo® High-Temperature Nozzles](HOME.md)
+[## Revo® High-Temperature Nozzles](README.md)
 
 ## Product Features
 
@@ -72,7 +72,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo High-Temperature Nozzles](../../cdn/shop/files/0400_HT.78_27bfba01-9092-4457-9636-c947bb55d9e9.png)
 ![Image of Revo High-Temperature Nozzles](../../cdn/shop/files/0800_HT.80_1ebd872f-e9b2-4cd5-8587-111eb4109e02.png)

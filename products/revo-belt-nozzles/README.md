@@ -20,7 +20,7 @@ of
 
 # Revo® Belt & Non Planar Nozzles
 
-[## Revo® Belt & Non Planar Nozzles](HOME.md)
+[## Revo® Belt & Non Planar Nozzles](README.md)
 
 ## Product Features
 
@@ -71,7 +71,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo® Belt & Non Planar Nozzles](../../cdn/shop/files/0400_SF_Brass_Belt.53.png)
 ![Image of Revo® Belt & Non Planar Nozzles](../../cdn/shop/files/0600_SF_Brass_Belt.54.png)

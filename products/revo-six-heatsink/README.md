@@ -15,7 +15,7 @@ of
 
 # Revo™ Six Heatsink
 
-[## Revo™ Six Heatsink](HOME.md)
+[## Revo™ Six Heatsink](README.md)
 
 ## Product Features
 
@@ -53,7 +53,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Six Heatsink](../../cdn/shop/products/Sixsink.jpg)
 ![Image of Revo Six Heatsink](../../cdn/shop/products/Sixsink2.jpg)

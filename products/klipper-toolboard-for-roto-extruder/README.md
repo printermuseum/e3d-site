@@ -15,7 +15,7 @@ of
 
 # Klipper ToolBoard for Roto Extruder
 
-[## Klipper ToolBoard for Roto Extruder](HOME.md)
+[## Klipper ToolBoard for Roto Extruder](README.md)
 
 ## Product Features
 
@@ -66,7 +66,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Klipper ToolBoard for Roto Extruder](../../cdn/shop/files/Roto_Klipper_ToolBoard_Context.jpg)
 ![Image of Klipper ToolBoard for Roto Extruder](../../cdn/shop/files/Roto_Klipper_ToolBoard.jpg)

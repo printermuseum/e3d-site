@@ -17,7 +17,7 @@ Whether you're creating detailed miniatures or need robust, speedy prints, these
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Printer Compatibility
 (0)
@@ -106,7 +106,7 @@ Printer Compatibility
 * Prusa Mini (4)
   Prusa Mini (4 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Parent Product
 
@@ -121,7 +121,7 @@ Parent Product
 * Chimera (1)
   Chimera (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -135,20 +135,20 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Filament Diameter
 
 * 1.75mm (4)
   1.75mm (4 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 4 products
 

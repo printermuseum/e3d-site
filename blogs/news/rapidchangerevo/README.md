@@ -152,4 +152,4 @@ We’re just as excited as you are about this new ecosystem of 3D printing produ
 
 # [Be the first to know more](https://mailchi.mp/e1bed6f4740e/rapidchange-interest "RapidChange register interest")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

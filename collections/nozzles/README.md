@@ -15,7 +15,7 @@ The full range of nozzles from E3D. V6, Volcano, SuperVolcano, Cyclops, Revo, Zo
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Printer Brand
 (0)
@@ -345,7 +345,7 @@ Printer Brand
 * Bambu Lab (1)
   Bambu Lab (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Printer Compatibility
 
@@ -428,7 +428,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Parent Product
 
@@ -461,7 +461,7 @@ Parent Product
 * Revo Voron (7)
   Revo Voron (7 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -475,14 +475,14 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Filament Diameter
 
 * 1.75mm (8)
   1.75mm (8 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Compatible filament
 
@@ -503,7 +503,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Maximum Temperature
 
@@ -512,13 +512,13 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 45 products
 

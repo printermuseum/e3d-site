@@ -3,7 +3,7 @@
 
 # Power Supply Information – E3D Help Centre
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/iEdOOFMNaNKkXHdQ.standard)
+![Block Image](../../guide-pictures/iEdOOFMNaNKkXHdQ.jpg)
 
 IMPORTANT
 
@@ -13,7 +13,7 @@ Friendly advice
 
 This part is aimed at experienced users. If you are not comfortable wiring in your own mains, then please consider an alternative supply. All terminals must be insulated to avoid short-circuit and risk of electrocution to anyone that may be exposed to your printer. Please play safe!
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/1QA5P1rgQUJwxtgq.standard)
+![Block Image](../../guide-pictures/1QA5P1rgQUJwxtgq.jpg)
 
 IMPORTANT
 

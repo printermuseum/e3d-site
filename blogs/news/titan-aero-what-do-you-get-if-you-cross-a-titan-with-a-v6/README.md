@@ -75,4 +75,4 @@ We have Titan Aero on the shelves, ready to go both as an upgrade for those who 
 
 **ALSO INTRODUCING** the Mirrored Titan Extruder. Get the most out of dual extruding with Titan and V6 with the [Mirrored Titan](../../../Titan-Extruder-Mirrored/README.md).
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

@@ -17,7 +17,7 @@ of
 
 # Revo Genius Hotside Packs
 
-[## Revo Genius Hotside Packs](HOME.md)
+[## Revo Genius Hotside Packs](README.md)
 
 ## Product Features
 
@@ -66,7 +66,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Genius Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-GEN-PT100-24V.png)
 ![Image of Revo Genius Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-GEN-PT1K-24V.png)

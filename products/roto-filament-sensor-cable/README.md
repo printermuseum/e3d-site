@@ -14,7 +14,7 @@ of
 
 # Roto Filament Sensor Cable
 
-[## Roto Filament Sensor Cable](HOME.md)
+[## Roto Filament Sensor Cable](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Roto Filament Sensor Cable](../../cdn/shop/files/rotofilamentsensorcable.jpg)
 

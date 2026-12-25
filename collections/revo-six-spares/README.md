@@ -15,7 +15,7 @@ A collection of spares for RapidChange Revo Prusa MK3.
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Parent Product
 (0)
@@ -167,7 +167,7 @@ Parent Product
 * Revo Voron (3)
   Revo Voron (3 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -181,14 +181,14 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Filament Diameter
 
 * 1.75mm (1)
   1.75mm (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Voltage
 
@@ -197,7 +197,7 @@ Voltage
 * 24V (1)
   24V (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Compatible filament
 
@@ -218,13 +218,13 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 9 products
 

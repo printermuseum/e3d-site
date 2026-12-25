@@ -98,4 +98,4 @@ Romain Grangier Blog - <https://www.facebook.com/additmtl/>
 
 ToolChanging 3D printers - <https://www.facebook.com/groups/237615240416855/?ref=br_rs>
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

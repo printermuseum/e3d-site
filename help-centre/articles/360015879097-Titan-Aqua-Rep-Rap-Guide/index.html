@@ -85,7 +85,7 @@ You can edit your existing firmware either through t..." property="og:descriptio
 <p class="wysiwyg-indent2">You can edit your existing firmware either through the<span> </span><a href="https://configurator.reprapfirmware.org/" rel="nofollow noopener noreferrer" target="_blank">online configuration tool</a>, or through G-Code.</p>
 <p><span class="wysiwyg-color-pink130">If you download a fresh version of RepRap Firmware you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.</span></p>
 <p> </p>
-<p><span class="wysiwyg-color-black"><img alt="Flip the corresponding line in your config.g file from S1 to S0 or vice versa: M569" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/N24pMP3CCA4bdw5U.medium"/></span></p>
+<p><span class="wysiwyg-color-black"><img alt="Flip the corresponding line in your config.g file from S1 to S0 or vice versa: M569" src="../../guide-pictures/N24pMP3CCA4bdw5U.jpg"/></span></p>
 <p> </p>
 <p>2. Flip the corresponding line in your:<tt><span> </span></tt></p>
 <pre><tt>config.g<span> </span></tt></pre>
@@ -97,7 +97,7 @@ You can edit your existing firmware either through t..." property="og:descriptio
 <pre><tt>M569<span> </span></tt></pre>
 <p class="wysiwyg-indent2">command through your favourite printer control software.</p>
 <p> </p>
-<p><img alt="The next thing we'll have to update is your printer's E-steps-per-mm." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/AVNXVpiwHNXwqpvG.medium"/></p>
+<p><img alt="The next thing we'll have to update is your printer's E-steps-per-mm." src="../../guide-pictures/AVNXVpiwHNXwqpvG.jpg"/></p>
 <p>3. The next thing we'll have to update is your printer's E-steps-per-mm.</p>
 <p><span class="wysiwyg-color-pink130">Your slicer will generate G-Code for your printer, which will tell it to extrude a certain length (in millimetres) of filament. Your printer takes those lengths of filament and calculates how much it should rotate your Titan's stepper motor to push out the expected amount filament. This number is used to make that conversion</span></p>
 <div class="clearer"></div>
@@ -105,7 +105,7 @@ You can edit your existing firmware either through t..." property="og:descriptio
 <p>4. Start with a ball-park estimate of your E-steps-per-mm, and then fine-tune it. If you're using the standard Titan motor, start with:</p>
 <pre><tt>837 Steps-per-mm</tt></pre>
 <p> </p>
-<p><img alt="Over USB Connection" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/QWCM4XOZmDKvfxXf.medium"/></p>
+<p><img alt="Over USB Connection" src="../../guide-pictures/QWCM4XOZmDKvfxXf.jpg"/></p>
 <p> </p>
 <p>5.1 Over USB Connection</p>
 <p class="wysiwyg-indent2">Use a printer control software to connect to your printer. Send the command:</p>
@@ -120,9 +120,9 @@ You can edit your existing firmware either through t..." property="og:descriptio
 <p class="wysiwyg-indent2">file manually, update the following line with your new number:</p>
 <pre><tt>M92</tt></pre>
 <p> </p>
-<p><img alt="To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/F5rTEVcf3IgDqGHV.medium"/></p>
-<p><img alt="Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cpEYV1xf5Mmern1b.medium"/></p>
-<p><img alt="Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker ." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/hIERPrIiWpLb5EGH.medium"/></p>
+<p><img alt="To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder." src="../../guide-pictures/F5rTEVcf3IgDqGHV.jpg"/></p>
+<p><img alt="Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)" src="../../guide-pictures/cpEYV1xf5Mmern1b.jpg"/></p>
+<p><img alt="Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker ." src="../../guide-pictures/hIERPrIiWpLb5EGH.jpg"/></p>
 <p> </p>
 <p><span class="wysiwyg-color-pink130">To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.</span></p>
 <p> </p>
@@ -145,16 +145,16 @@ You can edit your existing firmware either through t..." property="og:descriptio
 <div class="fa fa-circle bullet bullet_black"></div>
 <p>10. Eject your filament.</p>
 <p> </p>
-<p><img alt="With a ruler or calipers, measure the distance between the two marks on your filament." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/XvIyAxALoAy4U6xW.medium"/></p>
-<p><img alt="If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/uOWpYYxKE4n1gVNb.medium"/></p>
-<p><img alt="Enter that new value into your firmware or EEPROM as you did before." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vwZaGwnNllOv3hMY.medium"/></p>
+<p><img alt="With a ruler or calipers, measure the distance between the two marks on your filament." src="../../guide-pictures/XvIyAxALoAy4U6xW.jpg"/></p>
+<p><img alt="If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value." src="../../guide-pictures/uOWpYYxKE4n1gVNb.jpg"/></p>
+<p><img alt="Enter that new value into your firmware or EEPROM as you did before." src="../../guide-pictures/vwZaGwnNllOv3hMY.jpg"/></p>
 <p>11. With a ruler or callipers, measure the distance between the two marks on your filament.</p>
 <p class="wysiwyg-indent2">If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value.</p>
 <p> </p>
 <p>12. Enter that new value into your firmware or EEPROM as you did before.</p>
 <p> </p>
-<p><img alt="Manual Editing:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/1kBAbXrVFO6pWqEr.medium"/></p>
-<p><img alt="For firmware versions 1.16 and earlier, send the folowing G-Code command to your printer: M305 P1 B4388" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ByGNanAjPJjH1D6k.medium"/></p>
+<p><img alt="Manual Editing:" src="../../guide-pictures/1kBAbXrVFO6pWqEr.jpg"/></p>
+<p><img alt="For firmware versions 1.16 and earlier, send the folowing G-Code command to your printer: M305 P1 B4388" src="../../guide-pictures/ByGNanAjPJjH1D6k.jpg"/></p>
 <p> </p>
 <p>13.1 Manual Editing:</p>
 <p class="wysiwyg-indent2">For firmware versions 1.16 and earlier, send the following G-Code command to your printer:<span> </span></p>
@@ -171,7 +171,7 @@ You can edit your existing firmware either through t..." property="og:descriptio
 <p>Update, For the most recent version of the reap rap firmware you should be using the following parameters for the thermistors.</p>
 <pre>T parameter: 100 000<br/><br/>B parameter: 4725<br/><br/>C parameter: 7.06e-8</pre>
 <p> </p>
-<p><img alt="Manual editing:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/mxL5LTQuoRGlGjyn.medium"/></p>
+<p><img alt="Manual editing:" src="../../guide-pictures/mxL5LTQuoRGlGjyn.jpg"/></p>
 <p> </p>
 <p>14.1. Manual editing:</p>
 <p class="wysiwyg-indent2">Update your maximum temperature by sending the following G-Code command to your printer:<tt><span> </span></tt></p>

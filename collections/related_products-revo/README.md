@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Printer Compatibility
 (0)
@@ -215,7 +215,7 @@ Printer Compatibility
 * Voron 2.4 (2)
   Voron 2.4 (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Parent Product
 
@@ -238,7 +238,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -252,14 +252,14 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Filament Diameter
 
 * 1.75mm (1)
   1.75mm (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Voltage
 
@@ -268,7 +268,7 @@ Voltage
 * 24V (4)
   24V (4 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Compatible filament
 
@@ -289,7 +289,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Maximum Temperature
 
@@ -298,13 +298,13 @@ Maximum Temperature
 * 500°C (5)
   500°C (5 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 34 products
 

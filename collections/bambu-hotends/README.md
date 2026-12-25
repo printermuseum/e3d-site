@@ -15,7 +15,7 @@ Featuring products from our popular [ObXidian](../obx-nozzles/index.html "ObXi
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Printer Brand
 (0)
@@ -120,7 +120,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Printer Compatibility
 
@@ -149,7 +149,7 @@ Printer Compatibility
 * Bambu Lab X2D (3)
   Bambu Lab X2D (3 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -163,20 +163,20 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Maximum Temperature
 
 * 500°C (1)
   500°C (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 10 products
 

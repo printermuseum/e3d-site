@@ -182,4 +182,4 @@ A high flow nozzle can be distinguished from a standard nozzle in two ways:
 1. The circle where the high flow geometry in inserted, located on the bottom of the nozzle (only visible when clean).
 2. When the sock is removed the nozzle diameter followed by ‘HF’ is engraved for easy identification.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

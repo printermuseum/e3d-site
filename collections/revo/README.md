@@ -15,7 +15,7 @@ This unique ecosystem makes 3D printing easier, more reliable, and more accessib
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Printer Compatibility
 (0)
@@ -214,7 +214,7 @@ Printer Compatibility
 * Voron 2.4 (2)
   Voron 2.4 (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Parent Product
 
@@ -237,7 +237,7 @@ Parent Product
 * Revo Voron (7)
   Revo Voron (7 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -251,7 +251,7 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Voltage
 
@@ -260,7 +260,7 @@ Voltage
 * 24V (4)
   24V (4 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Compatible filament
 
@@ -281,7 +281,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Maximum Temperature
 
@@ -290,13 +290,13 @@ Maximum Temperature
 * 500°C (2)
   500°C (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 30 products
 

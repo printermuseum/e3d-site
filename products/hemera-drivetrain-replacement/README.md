@@ -14,7 +14,7 @@ of
 
 # Hemera Replacement Drivetrain
 
-[## Hemera Replacement Drivetrain](HOME.md)
+[## Hemera Replacement Drivetrain](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Hemera Replacement Drivetrain](../../cdn/shop/products/20210119_155609.jpg)
 

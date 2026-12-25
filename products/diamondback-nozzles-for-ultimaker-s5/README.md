@@ -18,7 +18,7 @@ of
 
 # DiamondBack Nozzles For UltiMaker S5
 
-[## DiamondBack Nozzles For UltiMaker S5](HOME.md)
+[## DiamondBack Nozzles For UltiMaker S5](README.md)
 
 ## Product Features
 
@@ -74,7 +74,7 @@ US
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of DiamondBack Nozzles For UltiMaker S5](../../cdn/shop/files/UM_S5_0.4mm.jpg)
 ![Image of DiamondBack Nozzles For UltiMaker S5](../../cdn/shop/files/UM_S5_0.25mm.jpg)

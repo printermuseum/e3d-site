@@ -57,4 +57,4 @@ They are designed to fit most optimally when using the most popular 0.40mm nozzl
 
 And yes, we’re nearly there on the Volcano version - some tweaks needed, but expect these to land in the next few weeks and be included in Volcano packs by default, and for separate purchase too.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

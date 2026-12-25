@@ -12,7 +12,7 @@ of
 
 # E-FAN-30-30-10-24V-BK
 
-[## E-FAN-30-30-10-24V-BK](HOME.md)
+[## E-FAN-30-30-10-24V-BK](README.md)
 
 ## Product Features
 
@@ -50,7 +50,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ### Quick Navigation
 

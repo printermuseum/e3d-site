@@ -20,7 +20,7 @@ of
 
 # Revo ObXidian® Nozzles
 
-[## Revo ObXidian® Nozzles](HOME.md)
+[## Revo ObXidian® Nozzles](README.md)
 
 ## Product Features
 
@@ -73,7 +73,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo ObXidian® Nozzles](../../cdn/shop/files/0250_SF_OBX.67.png)
 ![Image of Revo ObXidian® Nozzles](../../cdn/shop/files/0400_SF_OBX.68.png)

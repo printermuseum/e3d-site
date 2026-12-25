@@ -18,7 +18,7 @@ of
 
 # High Flow ObXidian® Creality K2 Plus Nozzles
 
-[## High Flow ObXidian® Creality K2 Plus Nozzles](HOME.md)
+[## High Flow ObXidian® Creality K2 Plus Nozzles](README.md)
 
 ## Product Features
 
@@ -69,7 +69,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of High Flow ObXidian® Creality K2 Plus Nozzles](../../cdn/shop/files/0.4mm.png)
 ![Image of High Flow ObXidian® Creality K2 Plus Nozzles](../../cdn/shop/files/HeroImage.png)

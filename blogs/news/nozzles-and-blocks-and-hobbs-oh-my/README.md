@@ -60,4 +60,4 @@ The unhardened hobb had a similar amount of wear to the hobb we took out of the 
 
 By contrast the hardened hobb was essentially untouched apart from slight cosmetic wear of the black oxide coating, and it would appear that you are good to crack on indefinitely.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

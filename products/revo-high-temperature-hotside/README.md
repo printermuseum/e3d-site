@@ -25,7 +25,7 @@ of
 
 # Revo® High-Temperature Hotside
 
-[## Revo® High-Temperature Hotside](HOME.md)
+[## Revo® High-Temperature Hotside](README.md)
 
 ## Product Features
 
@@ -92,7 +92,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo High-Temperatre Hotside](../../cdn/shop/files/PT1000HT.png)
 ![Image of Revo High-Temperatre Hotside](../../cdn/shop/files/PT100HT.png)

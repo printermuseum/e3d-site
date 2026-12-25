@@ -21,7 +21,7 @@ of
 
 # MK8 Nozzle Packs
 
-[## MK8 Nozzle Packs](HOME.md)
+[## MK8 Nozzle Packs](README.md)
 
 ## Product Features
 
@@ -59,7 +59,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Triple Pack of MK8 Nozzles](../../cdn/shop/products/4_-_Copy.jpg)
 ![Image of Triple Pack of MK8 Nozzles](../../cdn/shop/products/MK8.4_-_Copy.jpg)

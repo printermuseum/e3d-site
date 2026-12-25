@@ -16,7 +16,7 @@ of
 
 # Butt Splice Connectors - 5 Pack
 
-[## Butt Splice Connectors - 5 Pack](HOME.md)
+[## Butt Splice Connectors - 5 Pack](README.md)
 
 ## Product Features
 
@@ -54,7 +54,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Butt Splice Connectors](../../cdn/shop/products/MicrosoftTeams-image_225.png)
 ![Image of Butt Splice Connectors](../../cdn/shop/products/MicrosoftTeams-image_224.png)

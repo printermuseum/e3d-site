@@ -165,8 +165,8 @@ Guess what? More secret Revo cold sides beyond these are in the works for some o
 
 ## **Learn all about Revo**
 
-You can already review Revo documentation in the [E3D Help Centre](../../../help-centre/index.html "E3D Help Centre"). Follow our [blog](../HOME.md), join the conversation on [Discord](https://discord.com/invite/Y3YEe5j), or [follow our socials](https://linktr.ee/e3donline) to be the first to know about Revo announcements!
+You can already review Revo documentation in the [E3D Help Centre](../../../help-centre/index.html "E3D Help Centre"). Follow our [blog](../README.md), join the conversation on [Discord](https://discord.com/invite/Y3YEe5j), or [follow our socials](https://linktr.ee/e3donline) to be the first to know about Revo announcements!
 
 [Explore Revo](https://e3d-online.com/search?q=revo)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

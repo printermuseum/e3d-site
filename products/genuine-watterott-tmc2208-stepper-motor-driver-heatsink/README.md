@@ -14,7 +14,7 @@ of
 
 # Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.
 
-[## Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](HOME.md)
+[## Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ DE
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink](../../cdn/shop/products/TMC2208-hero.jpg)
 

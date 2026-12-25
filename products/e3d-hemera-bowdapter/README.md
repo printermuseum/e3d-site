@@ -14,7 +14,7 @@ of
 
 # E3D Hemera Bowdapter
 
-[## E3D Hemera Bowdapter](HOME.md)
+[## E3D Hemera Bowdapter](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Hemera Bowden Adapter](../../cdn/shop/products/Bowdaptor.jpg)
 

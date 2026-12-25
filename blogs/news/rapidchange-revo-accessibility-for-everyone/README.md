@@ -58,4 +58,4 @@ We love to hear stories like this from our community and we wish Marc all the be
 
 # [**Discover RapidChange Revo**](../rapidchangerevo/index.html "RapidChange Revo")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

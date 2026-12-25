@@ -16,7 +16,7 @@ of
 
 # Hemera XS Extruder
 
-[## Hemera XS Extruder](HOME.md)
+[## Hemera XS Extruder](README.md)
 
 ## Product Features
 
@@ -76,7 +76,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Hemera XS Extruder](../../cdn/shop/files/HEMERA-XS-175-COLD-D-12V24V_V2.png)
 ![Image of Hemera XS Extruder](../../cdn/shop/files/HEMERA-XS-175-COLD-B.png)

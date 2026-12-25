@@ -16,7 +16,7 @@ of
 
 # Silicone Socks for Volcano (3Pack)
 
-[## Silicone Socks for Volcano (3Pack)](HOME.md)
+[## Silicone Socks for Volcano (3Pack)](README.md)
 
 ## Product Features
 
@@ -54,7 +54,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of 3 pack of Silicone Socks for Volcano](../../cdn/shop/products/Volcano-Sock-Hero.jpg)
 ![Image of 3 pack of Silicone Socks for Volcano](../../cdn/shop/products/Volcano-Sock-Detail.jpg)

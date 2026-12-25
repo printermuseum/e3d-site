@@ -3,7 +3,7 @@
 
 # Motor Descriptions – E3D Help Centre
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vVDuMEwWMk2MsUlA.standard)
+![Block Image](../../guide-pictures/vVDuMEwWMk2MsUlA.jpg)
 
 MT-1703HSM168RE
 
@@ -13,7 +13,7 @@ This motor is lighter and shorter than a typical NEMA17 motor, however it produc
 
 [Motor Cable Datasheet](../360017151477-Motor-Drawings/README.md)
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/IxIDvBHEWjxynRA5.standard)
+![Block Image](../../guide-pictures/IxIDvBHEWjxynRA5.jpg)
 
 MT-1701HSM140AE
 
@@ -23,7 +23,7 @@ This ultralight motor produces just enough torque to drive a geared extruder, it
 
 [Motor Cable Datasheet](../360017151477-Motor-Drawings/README.md)
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/f2QwgXQEwg1OKZe2.standard)
+![Block Image](../../guide-pictures/f2QwgXQEwg1OKZe2.jpg)
 
 MT-1704HSM168RE
 
@@ -33,7 +33,7 @@ This is motor is a good all round work horse, primarily used for driving printer
 
 [Motor Cable Datasheet](../360017151477-Motor-Drawings/README.md)
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/DwJHH3YibIAdUEwO.standard)
+![Block Image](../../guide-pictures/DwJHH3YibIAdUEwO.jpg)
 
 MT-1705HS200AE
 
@@ -47,7 +47,7 @@ Also, note that the step angle for this motor is 1.8 degrees instead of 0.9 degr
 
 [Motor Cable Datasheet](../360017151477-Motor-Drawings/README.md)
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/hh5omKvmAMvhRCQL.standard)
+![Block Image](../../guide-pictures/hh5omKvmAMvhRCQL.jpg)
 
 MT-1703HS120AGE
 
@@ -57,7 +57,7 @@ This motor uses a planetary gearbox with a 5.18:1 reduction. This gives you up t
 
 [Motor Cable Datasheet](../360017151477-Motor-Drawings/README.md)
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/LZBgkuwaUcLlHcW1.standard)
+![Block Image](../../guide-pictures/LZBgkuwaUcLlHcW1.jpg)
 
 MT-1702E133G6-365T
 

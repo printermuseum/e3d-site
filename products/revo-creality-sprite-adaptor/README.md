@@ -14,7 +14,7 @@ of
 
 # Revo Creality Sprite Adaptor
 
-[## Revo Creality Sprite Adaptor](HOME.md)
+[## Revo Creality Sprite Adaptor](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Creality Sprite Adaptor](../../cdn/shop/files/RevoCrealitySpriteAdaptor.png)
 

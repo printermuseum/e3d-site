@@ -71,4 +71,4 @@ One unique addition is that of slim, flexible nylon tubing which attaches to the
 
 ![](https://web.archive.org/web/20201109032959im_/https://i.imgur.com/JDuTsfL.gif)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

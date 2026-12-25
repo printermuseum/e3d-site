@@ -105,4 +105,4 @@ So, to be absolutely explicit: 
 
 If you are building cool things, learning, teaching, or exploring – we are on your side. If you are an OEM or commercial operator who wants to work with our technology respectfully and collaboratively – we are ready to talk. If you are looking to exploit our innovations at scale without contributing back – then you should take this Patent Pledge and our IP posture seriously.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

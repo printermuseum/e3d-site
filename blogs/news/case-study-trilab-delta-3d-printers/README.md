@@ -105,4 +105,4 @@ E3D are here to help, we’re always looking for opportunities to collaborate. W
 
 Special thanks to the TRILAB team for answering all our questions, it’s always a pleasure to talk 3D printing with such an exciting and forward-thinking company! If you want to find out more about TRILAB printers, you should [check out their website](https://web.archive.org/web/20250614043549/https://trilab3d.com/solution/?gclid=Cj0KCQiA0oagBhDHARIsAI-BbgeyCY9vORrkJvwCNrcVxmhdouC6H1Rq8oz6u6JiisofD9Tct_-q_KkaAtoAEALw_wcB).
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

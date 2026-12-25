@@ -14,7 +14,7 @@ of
 
 # Revo™ Hemera Upgrade Kit
 
-[## Revo™ Hemera Upgrade Kit](HOME.md)
+[## Revo™ Hemera Upgrade Kit](README.md)
 
 ## Product Features
 
@@ -64,7 +64,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Hemera Upgrade Kit](../../cdn/shop/products/hemeraupgradekit.jpg)
 

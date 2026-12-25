@@ -14,7 +14,7 @@ of
 
 # E3D Hemera Hot Side
 
-[## E3D Hemera Hot Side](HOME.md)
+[## E3D Hemera Hot Side](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Hemera Hot Side](../../cdn/shop/products/HermesHotside2.jpg)
 

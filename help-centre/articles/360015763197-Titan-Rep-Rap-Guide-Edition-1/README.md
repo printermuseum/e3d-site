@@ -5,7 +5,7 @@
 
 This guide assumes you have a printer already running RepRapFirmware. It will talk through the steps for adjusting the firmware settings for the Titan Extruder.
 
-![This guide assumes you have a printer already running RepRapFirmware. It will talk through the steps for adjusting the firmware settings for the Titan Extruder.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ZmhYoKitNnAwBEQ6.medium)
+![This guide assumes you have a printer already running RepRapFirmware. It will talk through the steps for adjusting the firmware settings for the Titan Extruder.](../../guide-pictures/ZmhYoKitNnAwBEQ6.jpg)
 
 If you do not yet have RepRapFirmware installed on your Duet then see the Duet3d wiki: <https://duet3d.com/wiki/Duet_Wiki>
 
@@ -13,7 +13,7 @@ You can edit your existing firmware either through the [online configuration to
 
 If you download a fresh version of RepRap Firmware you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.
 
-![Flip the corresponding line in your config.g file from S1 to S0 or vice versa: M569](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/N24pMP3CCA4bdw5U.medium)
+![Flip the corresponding line in your config.g file from S1 to S0 or vice versa: M569](../../guide-pictures/N24pMP3CCA4bdw5U.jpg)
 
 1. Flip the corresponding line in the file:
 
@@ -41,7 +41,7 @@ M569 
 
 command through your favourite printer control software or through Duet Web Control.
 
-![The next thing we'll have to update is your printer's E-steps-per-mm.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/AVNXVpiwHNXwqpvG.medium)
+![The next thing we'll have to update is your printer's E-steps-per-mm.](../../guide-pictures/AVNXVpiwHNXwqpvG.jpg)
 
 2. The next thing we'll have to update is your printer's E-steps-per-mm.
 
@@ -55,7 +55,7 @@ If you're using the standard Titan Slimline motor, start with:
 837 Steps-per-mm
 ```
 
-![Over USB Connection or Duet Web Control](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/QWCM4XOZmDKvfxXf.medium)
+![Over USB Connection or Duet Web Control](../../guide-pictures/QWCM4XOZmDKvfxXf.jpg)
 
 3. Over USB Connection or Duet Web Control
 
@@ -89,11 +89,11 @@ Update the following line with your new number: 
 M92
 ```
 
-![To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/F5rTEVcf3IgDqGHV.medium)
+![To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.](../../guide-pictures/F5rTEVcf3IgDqGHV.jpg)
 
-![Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cpEYV1xf5Mmern1b.medium)
+![Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)](../../guide-pictures/cpEYV1xf5Mmern1b.jpg)
 
-![Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker .](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/hIERPrIiWpLb5EGH.medium)
+![Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker .](../../guide-pictures/hIERPrIiWpLb5EGH.jpg)
 
 4. To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.
 
@@ -121,11 +121,11 @@ You may need to heat your HotEnd before your printer allows you to extrude filam
 
 9. Eject your filament.
 
-![With a ruler or calipers, measure the distance between the two marks on your filament.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/XvIyAxALoAy4U6xW.medium)
+![With a ruler or calipers, measure the distance between the two marks on your filament.](../../guide-pictures/XvIyAxALoAy4U6xW.jpg)
 
-![If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/uOWpYYxKE4n1gVNb.medium)
+![If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value.](../../guide-pictures/uOWpYYxKE4n1gVNb.jpg)
 
-![Enter that new value into your firmware or EEPROM as you did before.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vwZaGwnNllOv3hMY.medium)
+![Enter that new value into your firmware or EEPROM as you did before.](../../guide-pictures/vwZaGwnNllOv3hMY.jpg)
 
 10. With a ruler or callipers, measure the distance between the two marks on your filament.
 

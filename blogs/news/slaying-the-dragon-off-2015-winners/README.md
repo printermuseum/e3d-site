@@ -87,4 +87,4 @@ A big thank you to ColorFabb for donating some fantastic filament, to Richard Ho
 
 Congratulations to our winners, and thanks again to everyone who entered [#DragonOff](https://twitter.com/search?q=%23dragonoff&src=typd) this year! You really did slay it.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

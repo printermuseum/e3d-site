@@ -207,4 +207,4 @@ Repeat for each of the three parts of the model.
 
 [**E3D Discord**](https://discord.gg/xepHGYXUWX)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

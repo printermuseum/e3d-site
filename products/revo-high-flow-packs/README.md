@@ -15,7 +15,7 @@ of
 
 # Revo High Flow Hotside Packs
 
-[## Revo High Flow Hotside Packs](HOME.md)
+[## Revo High Flow Hotside Packs](README.md)
 
 ## Product Features
 
@@ -76,7 +76,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo High Flow Hotside Packs](../../cdn/shop/files/Revo_HotSide_Pack_Bags.165.png)
 ![Image of Revo High Flow Hotside Packs](../../cdn/shop/files/Revo_HotSide_Pack_Bags.164.png)

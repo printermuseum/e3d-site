@@ -13,7 +13,7 @@ Compatible with K1C, K1 Max and Ender 3 V3/Plus 3D printers.
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Printer Compatibility
 (0)
@@ -70,7 +70,7 @@ Printer Compatibility
 * Creality Ender 3 V3 Plus (3)
   Creality Ender 3 V3 Plus (3 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -84,13 +84,13 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 3 products
 

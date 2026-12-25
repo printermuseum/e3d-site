@@ -105,19 +105,19 @@ If you are upgrading an existing 3D printer to use a V6 HotEnd, you should try t
 </header>
 <section class="article-info">
 <div class="article-content">
-<div class="article-body"><p><a href="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/g1Ow5jxEBPWUWBKL.medium" rel="noopener" target="_blank"><img alt="First things first: you're going to need a copy of Marlin." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/g1Ow5jxEBPWUWBKL.medium"/></a></p>
+<div class="article-body"><p><a href="../../guide-pictures/g1Ow5jxEBPWUWBKL.jpg" rel="noopener" target="_blank"><img alt="First things first: you're going to need a copy of Marlin." src="../../guide-pictures/g1Ow5jxEBPWUWBKL.jpg"/></a></p>
 <p> </p>
 <p>1. First things first: you're going to need a copy of Marlin.</p>
 <p><span class="wysiwyg-color-pink130">If you are upgrading an existing 3D printer to use a V6 HotEnd, you should try to get a copy of your current firmware from your printer's manufacturer.</span></p>
 <p class="wysiwyg-indent2">If you're building a new printer, or simply want to upgrade to the latest version of Marlin, download it at<span> </span><a href="http://marlinfw.org/meta/download/" rel="nofollow noopener noreferrer">http://marlinfw.org/meta/download/</a></p>
 <p><span class="wysiwyg-color-pink130">If you download a fresh version of Marlin you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.</span></p>
 <p> </p>
-<p><span class="wysiwyg-color-black"><img alt="You'll need Arduino IDE to make changes to the firmware, and you can also upload the firmware from it https://www.arduino.cc/en/Main/Software" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ghVRYfdpxmocLtPZ.medium"/></span></p>
+<p><span class="wysiwyg-color-black"><img alt="You'll need Arduino IDE to make changes to the firmware, and you can also upload the firmware from it https://www.arduino.cc/en/Main/Software" src="../../guide-pictures/ghVRYfdpxmocLtPZ.jpg"/></span></p>
 <p><span class="wysiwyg-color-black"><span>You'll need Arduino IDE to make changes to the firmware, and you can also upload the firmware from:</span></span></p>
 <p><span class="wysiwyg-color-black"><a href="https://www.arduino.cc/en/Main/Software">https://www.arduino.cc/en/Main/Software</a> <br/><br/><br/><br/></span></p>
 <p> </p>
-<p><span class="wysiwyg-color-black"><img alt="Unzip Marlin from the zip file you downloaded and put the resulting folder anywhere on your computer for safe keeping." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/UWKdIsePDoRKCDHB.medium"/></span></p>
-<p><a href="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/CTnw6Fw1gxjH6xxi.medium" rel="noopener" target="_blank"><span class="wysiwyg-color-black"><img alt="Inside this folder, navigate to the Marlin sub-folder, and open the Marlin.ino file. This should open every file in Marlin." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/CTnw6Fw1gxjH6xxi.medium"/></span></a></p>
+<p><span class="wysiwyg-color-black"><img alt="Unzip Marlin from the zip file you downloaded and put the resulting folder anywhere on your computer for safe keeping." src="../../guide-pictures/UWKdIsePDoRKCDHB.jpg"/></span></p>
+<p><a href="../../guide-pictures/CTnw6Fw1gxjH6xxi.jpg" rel="noopener" target="_blank"><span class="wysiwyg-color-black"><img alt="Inside this folder, navigate to the Marlin sub-folder, and open the Marlin.ino file. This should open every file in Marlin." src="../../guide-pictures/CTnw6Fw1gxjH6xxi.jpg"/></span></a></p>
 <p>2. Unzip Marlin from the zip file you downloaded and put the resulting folder anywhere on your computer for safekeeping.</p>
 <p class="wysiwyg-indent2">Inside this folder, navigate to the Marlin sub-folder, and open the<span> file:</span></p>
 <pre><tt>Marlin.ino</tt><span> </span></pre>
@@ -126,8 +126,8 @@ If you are upgrading an existing 3D printer to use a V6 HotEnd, you should try t
 <pre><tt>Configuration.h</tt></pre>
 <p class="wysiwyg-indent2"> from the tabs on the top of the screen</p>
 <p class="wysiwyg-indent2"> </p>
-<p><img alt="In the configuration.h file, find the Thermal Settings section. Below the comments you'll find the settings for the types of thermistors your printer uses. (Typically there will be one per hotend and one more if you have a heated bed.)" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/bnZUjGyhnipQM1Wt.medium"/></p>
-<p><img alt="If you're installing your V6 as your only hotend, change the first highlighted line to: #define TEMP_SENSOR_0 5" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/oh3kSuRBiV2NZTND.medium"/></p>
+<p><img alt="In the configuration.h file, find the Thermal Settings section. Below the comments you'll find the settings for the types of thermistors your printer uses. (Typically there will be one per hotend and one more if you have a heated bed.)" src="../../guide-pictures/bnZUjGyhnipQM1Wt.jpg"/></p>
+<p><img alt="If you're installing your V6 as your only hotend, change the first highlighted line to: #define TEMP_SENSOR_0 5" src="../../guide-pictures/oh3kSuRBiV2NZTND.jpg"/></p>
 <p> </p>
 <p>3. In the<span> file</span></p>
 <pre><tt>configuration.h</tt></pre>
@@ -136,7 +136,7 @@ If you are upgrading an existing 3D printer to use a V6 HotEnd, you should try t
 <pre><tt>#define TEMP_SENSOR_0 5</tt></pre>
 <p class="wysiwyg-indent2">If you're replacing an existing hotend or have multiple hotends, adjust whichever line corresponds to the tool number that you're changing (they start counting from 0)</p>
 <p class="wysiwyg-indent2"> </p>
-<p class="wysiwyg-indent2"><img alt="While the metal of your new V6 hotend can withstand very high temperatures, your thermistor can only go up to around 285°C for extended periods." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/HGhRwHnriiDyRCwC.medium"/></p>
+<p class="wysiwyg-indent2"><img alt="While the metal of your new V6 hotend can withstand very high temperatures, your thermistor can only go up to around 285°C for extended periods." src="../../guide-pictures/HGhRwHnriiDyRCwC.jpg"/></p>
 <p class="wysiwyg-indent2"> </p>
 <p><span class="wysiwyg-color-pink120">While the metal of your new V6 hotend can withstand very high temperatures, your thermistor can only go up to around 285°C for extended periods.</span></p>
 <div class="clearer"></div>
@@ -147,7 +147,7 @@ If you are upgrading an existing 3D printer to use a V6 HotEnd, you should try t
 <p><span class="wysiwyg-color-pink130">The Max settable temperature on the LCD is 15 less than the max temperature, you will need to set the max temperature to 300°C in the firmware in order to hot tighten at 285°C.</span></p>
 <p><span class="wysiwyg-color-pink120">Remember to change the max temperature back to 285°C after you have hot tightened.</span></p>
 <p> </p>
-<p><span class="wysiwyg-color-black"><img alt="For safety it is strongly recommended to make sure that your printer detects if the thermistor stops sending correct temperatures for any reason." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ZjHXTuHjVAoPhgZa.medium"/></span></p>
+<p><span class="wysiwyg-color-black"><img alt="For safety it is strongly recommended to make sure that your printer detects if the thermistor stops sending correct temperatures for any reason." src="../../guide-pictures/ZjHXTuHjVAoPhgZa.jpg"/></span></p>
 <p> </p>
 <p><span class="wysiwyg-color-pink120">For safety, it is strongly recommended to make sure that your printer detects if the thermistor stops sending correct temperatures for any reason.</span></p>
 <p> </p>

@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Printer Compatibility
 (0)
@@ -151,7 +151,7 @@ Printer Compatibility
 * Bambu Lab X2D (2)
   Bambu Lab X2D (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -165,20 +165,20 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Maximum Temperature
 
 * 500°C (1)
   500°C (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 4 products
 

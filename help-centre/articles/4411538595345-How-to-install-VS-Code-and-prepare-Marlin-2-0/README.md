@@ -183,4 +183,4 @@ Make sure to hit File -> Save once you are done.
 
 If you do not save, it will cause compiling errors later on.
 
-At this point, you are ready to make your own changes to configuration.h. We have specific guides in [Zendesk](../../HOME.md) which will explain which settings to change for your new E3D HotEnd or Extruder.
+At this point, you are ready to make your own changes to configuration.h. We have specific guides in [Zendesk](../../README.md) which will explain which settings to change for your new E3D HotEnd or Extruder.

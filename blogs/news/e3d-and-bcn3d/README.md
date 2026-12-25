@@ -86,4 +86,4 @@ We can assist with extrusion system design, validation, quality assurance, marke
 
 [Explore partnership options](../../../help-centre/articles/5439246975133-How-can-I-become-a-reseller/README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

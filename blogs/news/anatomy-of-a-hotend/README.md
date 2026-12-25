@@ -185,4 +185,4 @@ So in short, HotEnds are complicated - more complicated than they’re given cre
 
 Check out our range of [HotEnds](../../../collections/hotends/README.md).
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

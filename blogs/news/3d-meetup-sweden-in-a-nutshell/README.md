@@ -95,4 +95,4 @@ Thanks again to the event [3D Meetup Sweden](https://3dmeetup.se/). We'll be ba
 
 If you're Stateside and sad to have missed out, we'll be at [Rapid, Detroit](https://rapid3devent.com/), from 21-23 May. See you there!
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

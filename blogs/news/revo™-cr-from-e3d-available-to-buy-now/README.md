@@ -75,4 +75,4 @@ If you have further questions, we’re available to chat on [Discord](https://di
 
 [Buy Revo CR today](../../../products/revo-creality/index.html "Revo CR purchase link")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

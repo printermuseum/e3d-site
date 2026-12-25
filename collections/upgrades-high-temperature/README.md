@@ -13,7 +13,7 @@ Upgrade your HotEnd for high-temperature printing.
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Parent Product
 (0)
@@ -94,7 +94,7 @@ Parent Product
 * Volcano (1)
   Volcano (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -108,13 +108,13 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 3 products
 

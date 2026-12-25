@@ -11,7 +11,7 @@ You can edit your existing firmware either through the online configuration tool
 
 If you download a fresh version of RepRap Firmware you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.
 
-![Flip the corresponding line in your config.g file from S1 to S0 or vice versa: M569](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/RDuh5uVNCHTVebTj.medium)
+![Flip the corresponding line in your config.g file from S1 to S0 or vice versa: M569](../../guide-pictures/RDuh5uVNCHTVebTj.jpg)
 
 2. Flip the corresponding line in your
 
@@ -51,7 +51,7 @@ Your slicer will generate G-Code for your printer, which will tell it to extrude
 
 For a **x16** microstepping setting you should be using a value of **409**.
 
-![Over USB Connection](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ree3VSCUAPJSrlLX.medium)
+![Over USB Connection](../../guide-pictures/ree3VSCUAPJSrlLX.jpg)
 
 4. Over USB Connection
 
@@ -79,9 +79,9 @@ Update the following line with your new number:
 M92
 ```
 
-![Manual Editing:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/CahrSYUut4kJiKQ1.medium)
+![Manual Editing:](../../guide-pictures/CahrSYUut4kJiKQ1.jpg)
 
-![For firmware versions 1.16 and earlier, send the folowing G-Code command to your printer: M305 P1 B4388](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/xteL1KvMIAITWLdy.medium)
+![For firmware versions 1.16 and earlier, send the folowing G-Code command to your printer: M305 P1 B4388](../../guide-pictures/xteL1KvMIAITWLdy.jpg)
 
 6. Manual Editing:
 
@@ -111,7 +111,7 @@ B parameter: 4725
 C parameter: 7.06e-8
 ```
 
-![Manual editing:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ZXUleYbStK4nvqWU.medium)
+![Manual editing:](../../guide-pictures/ZXUleYbStK4nvqWU.jpg)
 
 8. Manual editing:
 

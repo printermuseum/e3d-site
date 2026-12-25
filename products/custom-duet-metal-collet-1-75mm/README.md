@@ -12,7 +12,7 @@ of
 
 # Metal Collet Clip 1.75mm
 
-[## Metal Collet Clip 1.75mm](HOME.md)
+[## Metal Collet Clip 1.75mm](README.md)
 
 ## Product Features
 
@@ -50,6 +50,6 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ### Quick Navigation

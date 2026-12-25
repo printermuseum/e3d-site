@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Printer Compatibility
 (0)
@@ -61,14 +61,14 @@ Printer Compatibility
 * Prusa MK3 (1)
   Prusa MK3 (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Parent Product
 
 * Roto (2)
   Roto (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -82,13 +82,13 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 14 products
 

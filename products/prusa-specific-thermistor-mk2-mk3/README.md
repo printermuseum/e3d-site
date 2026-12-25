@@ -14,7 +14,7 @@ of
 
 # Prusa Specific Thermistor (MK2, MK3)
 
-[## Prusa Specific Thermistor (MK2, MK3)](HOME.md)
+[## Prusa Specific Thermistor (MK2, MK3)](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/files/Prusa-Thermsitor.jpg)
 

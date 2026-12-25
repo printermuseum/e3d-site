@@ -112,4 +112,4 @@ A huge thank you to Johan for spending the time to walk us through his very impr
 
 [Get featured](https://e3d-online.zendesk.com/hc/en-us/requests/new "Get featured")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

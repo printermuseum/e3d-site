@@ -16,7 +16,7 @@ of
 
 # PT1000 Temperature Sensor
 
-[## PT1000 Temperature Sensor](HOME.md)
+[## PT1000 Temperature Sensor](README.md)
 
 ## Product Features
 
@@ -58,7 +58,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Heatsink with Coupling](../../cdn/shop/products/pt1000-Hero.jpg)
 ![Image ept1000-temperatu PT1000 Temperature Sensor pt1000](../../cdn/shop/products/pt1000-Detail.jpg)

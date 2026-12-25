@@ -17,7 +17,7 @@ Search
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Printer Compatibility
 (0)
@@ -97,9 +97,9 @@ Sort by:
 * Price, low to high
 * Price, high to low
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 3 results
 

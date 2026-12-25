@@ -143,10 +143,10 @@ You can follow Nero on his [YouTube channel](https://www.youtube.com/channel/UCm
 
 We love to get to know our community better. Are you a 3D printing community champion like Nero who wants to get featured on our blog? Let us know! Chat to us directly on [Discord](https://discord.com/invite/Y3YEe5j) or get in touch with our [customer service team](https://e3d-online.zendesk.com/hc/en-us/requests/new) to get featured.
 
-Don’t forget to read about other 3D printing community champions on [the E3D blog](../HOME.md).
+Don’t forget to read about other 3D printing community champions on [the E3D blog](../README.md).
 
 Did you know our new [Revo ecosystem](https://e3d-online.com/pages/revo "Revo by E3D") is shipping RIGHT NOW?! This includes spare parts like [separate HeaterCores](../../../products/revo-heatercore/index.html "Revo HeaterCore"), and lots of other things. You can order everything direct from us, or grab what you need from our [global reseller network](https://e3d-online.com/pages/resellers)!
 
 [**Buy Revo today**](https://e3d-online.com/search?q=revo "E3D Revo products")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

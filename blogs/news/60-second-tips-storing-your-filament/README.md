@@ -77,4 +77,4 @@ These appliances are more reliable than simply using an oven and are designed to
 
 If you enjoyed this post or have any feedback on our new series please feel free to comment below or follow our 60 Second Tips playlist on [Youtube](https://www.youtube.com/playlist?list=PLFzp67K2qiUsmxbRJgBNnrJjjl_ENglcj).
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

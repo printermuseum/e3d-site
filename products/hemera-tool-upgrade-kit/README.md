@@ -14,7 +14,7 @@ of
 
 # Hemera Tool Upgrade Kit
 
-[## Hemera Tool Upgrade Kit](HOME.md)
+[## Hemera Tool Upgrade Kit](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Heatsink with Coupling](../../cdn/shop/products/MicrosoftTeams-image_335.png)
 

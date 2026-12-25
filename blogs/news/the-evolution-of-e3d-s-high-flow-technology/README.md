@@ -108,4 +108,4 @@ Unlike previous solutions we’re keeping one, standard length filament path but
 
 Engineered for performance, FUGE enables consistent extrusion at extreme volumetric flow rates - without sacrificing precision, print quality, or system stability. Whether pushing the limits of rapid prototyping or maximising throughput in production, FUGE delivers the flow you need to go faster, print stronger, and build bigger and we can’t wait to unleash it’s full potential onto the 3D printing world over the coming months! Watch this space...
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

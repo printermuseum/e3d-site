@@ -16,7 +16,7 @@ of
 
 # V6 1.75mm All-Metal HotEnd
 
-[## V6 1.75mm All-Metal HotEnd](HOME.md)
+[## V6 1.75mm All-Metal HotEnd](README.md)
 
 ## Product Features
 
@@ -72,7 +72,7 @@ Country of Origin:
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of V6 1.75mm All-Metal HotEnd](../../cdn/shop/products/v6-hero.jpg)
 ![Image of V6 1.75mm All-Metal HotEnd](../../cdn/shop/products/v6-Context.jpg)

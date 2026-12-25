@@ -134,4 +134,4 @@ For our smaller nozzle this means you can get even greater resolution and print 
 
 These nozzles are also backward compatible with v5 and v4 so you can use them on existing HotEnds if you want to get some proportional orifice-tip-flat relationship goodness in your life without swapping out the whole HotEnd.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

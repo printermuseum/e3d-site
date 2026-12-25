@@ -71,4 +71,4 @@ The Biqu H2 V2S Revo is available to buy right now, check out [Biqu’s webshop
 
 If you’re looking to integrate E3D products into your system, or are perhaps looking for something custom, [don’t hesitate to reach out.](https://web.archive.org/web/20250309111447/https://e3d-online.com/pages/contact-us) We’re always looking for opportunities to collaborate!
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

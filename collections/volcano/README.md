@@ -13,7 +13,7 @@ Volcano brings a huge boost in the speed that the HotEnd can melt and extrude fi
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Parent Product
 (0)
@@ -70,7 +70,7 @@ Parent Product
 * Volcano (1)
   Volcano (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -84,13 +84,13 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 2 products
 

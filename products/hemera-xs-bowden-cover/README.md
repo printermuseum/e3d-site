@@ -14,7 +14,7 @@ of
 
 # Hemera XS Bowden Cover
 
-[## Hemera XS Bowden Cover](HOME.md)
+[## Hemera XS Bowden Cover](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Hemera XS Bowden Cover](../../cdn/shop/files/HemeraXSCover-spare.jpg)
 

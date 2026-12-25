@@ -14,7 +14,7 @@ of
 
 # Prusa Specific Heater Cartridge 24V 40W (MK3)
 
-[## Prusa Specific Heater Cartridge 24V 40W (MK3)](HOME.md)
+[## Prusa Specific Heater Cartridge 24V 40W (MK3)](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Prusa Specific Heater Cartridge 24V](../../cdn/shop/products/e3d-prusa-heating-cartridge-24v-40w-290309-en.jpg)
 

@@ -16,7 +16,7 @@ of
 
 # ObXidian® High Flow Prusa Nextruder Nozzles
 
-[## ObXidian® High Flow Prusa Nextruder Nozzles](HOME.md)
+[## ObXidian® High Flow Prusa Nextruder Nozzles](README.md)
 
 ## Product Features
 
@@ -67,7 +67,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of ObXidian® High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/OBX-0400.319_18bc6d94-2db2-419a-8d19-b7b290e33ef9.png)
 ![Image of ObXidian® High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/OBX-0800.321.png)

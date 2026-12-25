@@ -34,7 +34,7 @@ of
 
 # Revo® High Flow Nozzles
 
-[## Revo® High Flow Nozzles](HOME.md)
+[## Revo® High Flow Nozzles](README.md)
 
 ## Product Features
 
@@ -94,7 +94,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo High Flow Nozzles](../../cdn/shop/files/0400_HF_Brass.56.png)
 ![Image of Revo High Flow Nozzles](../../cdn/shop/files/0600_HF_Brass.57.png)

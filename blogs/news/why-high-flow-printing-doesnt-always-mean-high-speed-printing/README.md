@@ -78,4 +78,4 @@ Ready to up your printing game? Try one of our high flow upgrades, tune your max
 
 [**Explore the High Flow Range >>**](../../../collections/e3d-high-flow/index.html "E3D High Flow Products")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

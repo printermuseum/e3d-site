@@ -14,7 +14,7 @@ of
 
 # Fully Loaded Sock Pack
 
-[## Fully Loaded Sock Pack](HOME.md)
+[## Fully Loaded Sock Pack](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Fully Loaded Sock Pack](../../cdn/shop/products/sockpackwhitespace.jpg)
 

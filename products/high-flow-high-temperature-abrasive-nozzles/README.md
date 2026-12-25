@@ -25,7 +25,7 @@ of
 
 # Revo® High Flow HTA Nozzles
 
-[## Revo® High Flow HTA Nozzles](HOME.md)
+[## Revo® High Flow HTA Nozzles](README.md)
 
 ## Product Features
 
@@ -81,7 +81,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo® High Flow HTA Nozzles](../../cdn/shop/files/0400_HFHTX.84.png)
 ![Image of Revo® High Flow HTA Nozzles](../../cdn/shop/files/1400_HFHTX.89.png)

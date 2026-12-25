@@ -17,7 +17,7 @@ of
 
 # DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L
 
-[## DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](HOME.md)
+[## DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](README.md)
 
 ## Product Features
 
@@ -67,7 +67,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.682.png)
 ![Image of DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.675.png)

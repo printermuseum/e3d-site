@@ -50,4 +50,4 @@ Now that the restrictions have been lifted, you can experiment with increased pr
 
 [Buy Revo High Flow today!](https://web.archive.org/web/20240418210823/https://e3d-online.com/products/revo-high-flow-hotside)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

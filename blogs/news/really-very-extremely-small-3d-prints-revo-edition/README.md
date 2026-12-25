@@ -77,4 +77,4 @@ If you have further questions, we’re available for your questions on [Discord]
 
 [Buy 0.15mm Revo Nozzle](../../../products/revo-nozzles/index.html "Revo Nozzle product page")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

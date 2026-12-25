@@ -48,7 +48,7 @@
 
 4. Nozzle material availability:
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/bLHdGlp2XIRcVwEn.standard)
+![Block Image](../../guide-pictures/bLHdGlp2XIRcVwEn.png)
 
 # Brass
 
@@ -56,19 +56,19 @@ General purpose, low cost, great for printing materials that don't have anything
 
 Vulnerable to abrasive erosion by more exotic filaments like carbon-fibre filled materials, metal powder filled materials and glow in the dark. Can be damaged by nasty head crashes with things like bulldog clips and glass. Using a wire brush on a brass nozzle will cause wear over time.
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cktZLIkvDaalmbvn.standard)
+![Block Image](../../guide-pictures/cktZLIkvDaalmbvn.png)
 
 # Stainless Steel
 
 These are for specific applications by popular request of certain customers, usually where there is a food or medical need and the other two alloys are not acceptable for regulatory reasons. We don't certify or make promises that these nozzles are suitable for these applications, as this is down to each user's individual machine and process. Stainless is somewhat more abrasion and abuse-resistant than brass, but not better than hardened. Stainless steel can be useful for some very odd chemically corrosive materials.
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cktZLIkvDaalmbvn.standard)
+![Block Image](../../guide-pictures/cktZLIkvDaalmbvn.png)
 
 # Plated Copper
 
 Plated copper provides increased thermal conductivity. The nickel coating used has low surface energy which reduces plastic adhesion and has the potential to increase the flow rate. The copper alloy also performs better at higher temperatures than other nozzles. Great for sticky materials like TPUs and PET-Gs as well as extreme temperature polymers like Ultem.
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/GHSvR1dMqCLUcZU6.standard)
+![Block Image](../../guide-pictures/GHSvR1dMqCLUcZU6.png)
 
 # Hardened Steel
 
@@ -76,7 +76,7 @@ Designed to resist the abrasion of materials filled with abrasive particles whic
 
 Hardened steel is somewhat less thermally conductive than brass, however, in our testing, this does not seem to have a noticeable impact on actual performance and print speed. Probably because the limiting factor is the conductivity of the filament, not the nozzle. If you are experiencing under-extrusion when switching over from brass or copper, we recommend that you increase your print temperature slightly until the results are deemed acceptable. Hardened nozzles are brittle, it is extremely hard to break one but if you do manage, they tend to crack rather than deform. Hardened steel nozzles are so hard that they can score and damage even glass print surfaces if dragged across the surface with force.
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ZVkXIfYErmMBD1lU.standard)
+![Block Image](../../guide-pictures/ZVkXIfYErmMBD1lU.jpg)
 
 # Nozzle X
 

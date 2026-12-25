@@ -15,7 +15,7 @@ of
 
 # DiamondBack Creality Unicorn Nozzles
 
-[## DiamondBack Creality Unicorn Nozzles](HOME.md)
+[## DiamondBack Creality Unicorn Nozzles](README.md)
 
 ## Product Features
 
@@ -73,7 +73,7 @@ US
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of DiamondBack Creality Unicorn Nozzles](../../cdn/shop/files/OBXHFCUTAWAYACCURATE.351.png)
 ![Image of DiamondBack Creality Unicorn Nozzles](../../cdn/shop/files/untitled.421_69d35ca7-f57f-4175-a17e-2641ae6f19ea.png)

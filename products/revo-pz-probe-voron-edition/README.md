@@ -17,7 +17,7 @@ of
 
 # Revo Voron PZ Probe™ Coldside
 
-[## Revo Voron PZ Probe™ Coldside](HOME.md)
+[## Revo Voron PZ Probe™ Coldside](README.md)
 
 ## Product Features
 
@@ -62,7 +62,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Voron PZ Probe™ Coldside](../../cdn/shop/files/bedcloseup.161.png)
 ![Image of Revo Voron PZ Probe™ Coldside](../../cdn/shop/files/RevoPZProbeVoronColdsideKit.webp)

@@ -60,4 +60,4 @@ Yes, we do. There are some unique features we are told are patentable, and an ap
 
 Thanks for reading this latest update of E3D’s journey through the IP landscape. Revo High Flow is now available, so you can try out the result of all this IP navigation for yourself.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

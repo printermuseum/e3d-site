@@ -11,7 +11,7 @@ If you're building a new printer, or simply want to upgrade to the latest versio
 
 If you download a fresh version of Repetier you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.
 
-![Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/5AApeLPIctOXEXnk.medium)
+![Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software](../../guide-pictures/5AApeLPIctOXEXnk.jpg)
 
 2.  Almost all printers use Arduino IDE to upload fresh firmware, so download it at:
 
@@ -37,9 +37,9 @@ Configuration.h 
 
 Rather than manually editing the configuration file, you can also upload it to the [online configurator](https://www.repetier.com/firmware/v092/).
 
-![Manual Editing:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/JE3SEuhJ26c4o2JF.medium)
+![Manual Editing:](../../guide-pictures/JE3SEuhJ26c4o2JF.jpg)
 
-![In the configuration.h file, find the highlighted line and update it to: #define EXT0_TEMPSENSOR_TYPE 8.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/1wHJbQyIcXXQK2ZC.medium)
+![In the configuration.h file, find the highlighted line and update it to: #define EXT0_TEMPSENSOR_TYPE 8.](../../guide-pictures/1wHJbQyIcXXQK2ZC.jpg)
 
 6. Manual Editing:
 
@@ -69,9 +69,9 @@ ATC Semitec 104-GT2 
 
 from the list of temperature sensors.
 
-![Manual editing:](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/24nZXfRBCGfG5HUC.medium)
+![Manual editing:](../../guide-pictures/24nZXfRBCGfG5HUC.jpg)
 
-![Change: #define MIN_DEFECT_TEMPERATURE 5 To detect a detached thermistor](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/mmNFZfPsxJdmhY3e.medium)
+![Change: #define MIN_DEFECT_TEMPERATURE 5 To detect a detached thermistor](../../guide-pictures/mmNFZfPsxJdmhY3e.jpg)
 
 8.  Manual editing:
 

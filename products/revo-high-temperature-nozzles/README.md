@@ -20,7 +20,7 @@ of
 
 # Revo® HTA Nozzles
 
-[## Revo® HTA Nozzles](HOME.md)
+[## Revo® HTA Nozzles](README.md)
 
 ## Product Features
 
@@ -73,7 +73,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo® HTA Nozzles](../../cdn/shop/files/0400_HT.78.png)
 ![Image of Revo® HTA Nozzles](../../cdn/shop/files/0800_HT.80.png)

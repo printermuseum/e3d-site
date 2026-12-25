@@ -57,4 +57,4 @@ At E3D, we pride ourselves on making reliable, high-performance extrusion system
 
 # [**Partnership options**](../../../help-centre/sections/6157821271325-Sales-Enquiry/README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

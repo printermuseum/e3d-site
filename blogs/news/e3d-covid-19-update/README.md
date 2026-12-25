@@ -159,4 +159,4 @@ E3D
 
 ![](https://e3d-online.com/wp/wp-content/uploads/2020/04/Gondor-1024x964.jpg)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

@@ -15,7 +15,7 @@ Featuring products from our popular [ObXidian](../obx-nozzles/index.html "ObXi
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Printer Compatibility
 (0)
@@ -190,7 +190,7 @@ Printer Compatibility
 * Creality Hi (2)
   Creality Hi (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Parent Product
 
@@ -213,7 +213,7 @@ Parent Product
 * Revo Voron (1)
   Revo Voron (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -227,7 +227,7 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Voltage
 
@@ -236,13 +236,13 @@ Voltage
 * 24V (2)
   24V (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 14 products
 

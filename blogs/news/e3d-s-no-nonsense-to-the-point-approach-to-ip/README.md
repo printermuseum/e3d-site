@@ -63,4 +63,4 @@ Open source is not dead at E3D. We just have to make sure we’re able to hold o
 
 [About Team E3D](https://e3d-online.com/pages/about "About Team E3D")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

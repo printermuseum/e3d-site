@@ -13,7 +13,7 @@ A collection of spare parts to keep your Revo Creality Sprite upgrade running at
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Parent Product
 (0)
@@ -165,7 +165,7 @@ Parent Product
 * Revo Voron (3)
   Revo Voron (3 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -179,7 +179,7 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Voltage
 
@@ -188,7 +188,7 @@ Voltage
 * 24V (1)
   24V (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Compatible filament
 
@@ -209,20 +209,20 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Maximum Temperature
 
 * 300°C (1)
   300°C (1 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 8 products
 

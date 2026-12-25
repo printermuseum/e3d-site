@@ -115,4 +115,4 @@ As you can see we tried several different things, for those ambitious souls thin
 * If using a Scaffold model, coat the it with a light layer of PVA glue before use to prevent the resin seeping into any cracks between layers.
 * Scaffold will usually dissolve away from the finished part easily, however if there are large internal volumes with little means for the Scaffold egress, then clean up can become a bit time consuming. You can use a [Kraken water cooling pump](http://e3d-online.com/Submersible-Water-Cooling-Pump), [tubing](http://e3d-online.com/Kraken-Silicone-Tubing-per-100mm) and [this printed part](https://www.thingiverse.com/thing:2150614), to agitate the water and increase the rate of dissolution.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

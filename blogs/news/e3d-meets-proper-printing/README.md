@@ -131,6 +131,6 @@ Follow Jón‘s [Proper Printing YouTube channel](https://www.youtube.com/c/Prop
 
 We’re always on the look out for community champions to talk to on our blog! If you’re one of them, contact us and we can feature you, your workshop, and your passion projects!!
 
-[Explore E3D blog](../HOME.md)
+[Explore E3D blog](../README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

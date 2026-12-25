@@ -15,7 +15,7 @@ of
 
 # PT100 Temperature Sensor
 
-[## PT100 Temperature Sensor](HOME.md)
+[## PT100 Temperature Sensor](README.md)
 
 ## Product Features
 
@@ -56,7 +56,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of a PT100 Temperature Sensor](../../cdn/shop/products/pt-100-Hero.jpg)
 ![Image of a PT100 Temperature Sensor](../../cdn/shop/products/pt-100-Context.jpg)

@@ -44,4 +44,4 @@ Of course, the E3D team is still working on the next steps towards not just chan
 
 ![](../../../pictures/Image_21.jpg)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

@@ -15,7 +15,7 @@ of
 
 # HotEnd Cleaning Filament - 1.75mm - 0.1kg
 
-[## HotEnd Cleaning Filament - 1.75mm - 0.1kg](HOME.md)
+[## HotEnd Cleaning Filament - 1.75mm - 0.1kg](README.md)
 
 ## Product Features
 
@@ -53,7 +53,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of HotEnd Cleaning Filament](../../cdn/shop/products/cleaning-filament-hero.jpg)
 ![Image of HotEnd Cleaning Filament](../../cdn/shop/files/61l2l1w4jJL._SL1500.jpg)

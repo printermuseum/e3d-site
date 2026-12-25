@@ -93,4 +93,4 @@ We also get a lot of feedback from people who want a range of more sedate monoto
 
 We really think that the material properties - strong, stiff, and tough combined with the process improvements in areas like layer adhesion, bridging and melt stability make Edge a real candidate for replacing both ABS and PLA. Certainly here at E3D it’s now our primary material we reach for when we want to ‘just make a thing’.
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

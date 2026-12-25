@@ -14,7 +14,7 @@ of
 
 # Motion System Z-Axis Motor
 
-[## Motion System Z-Axis Motor](HOME.md)
+[## Motion System Z-Axis Motor](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Motion System Z-Axis Motor](../../cdn/shop/files/Untitled-1_6ea6fe9a-129a-4a38-92a3-d992f9687998.png)
 

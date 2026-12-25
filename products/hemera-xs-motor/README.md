@@ -16,7 +16,7 @@ of
 
 # Hemera XS Motor
 
-[## Hemera XS Motor](HOME.md)
+[## Hemera XS Motor](README.md)
 
 ## Product Features
 
@@ -54,7 +54,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Hemera XS Motor](../../cdn/shop/products/XSMotor1.png)
 ![Image of Hemera XS Motor](../../cdn/shop/products/XSMotor2.png)

@@ -15,7 +15,7 @@ of
 
 # Heat Shrink Wrap Assortment (127 pcs)
 
-[## Heat Shrink Wrap Assortment (127 pcs)](HOME.md)
+[## Heat Shrink Wrap Assortment (127 pcs)](README.md)
 
 ## Product Features
 
@@ -53,7 +53,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Heat Heatshrink Wrap Assortment](../../cdn/shop/products/heatshrink-hero.jpg)
 ![Image of Heat Heatshrink Wrap Assortment](../../cdn/shop/products/61299_6_999535e5-6f4b-422f-93fb-f9708e4e9e7f.jpg)

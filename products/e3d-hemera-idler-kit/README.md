@@ -14,7 +14,7 @@ of
 
 # E3D Hemera Idler Kit
 
-[## E3D Hemera Idler Kit](HOME.md)
+[## E3D Hemera Idler Kit](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Hemera Idler Kit](../../cdn/shop/products/IdlerKit.jpg)
 

@@ -96,4 +96,4 @@ We hope all your questions have been answered here. If you have more, join the c
 
 # [**Buy Hemera**](https://e3d-online.com/collections/hotends/products/e3d-hemera-direct-kit-1-75mm)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

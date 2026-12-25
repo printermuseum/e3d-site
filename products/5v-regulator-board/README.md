@@ -12,7 +12,7 @@ of
 
 # 5V Regulator Board
 
-[## 5V Regulator Board](HOME.md)
+[## 5V Regulator Board](README.md)
 
 ## Product Features
 
@@ -50,7 +50,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ### Quick Navigation
 

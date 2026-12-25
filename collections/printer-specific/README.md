@@ -13,7 +13,7 @@ Over the years E3D has partnered with key players in the industry, Here you can 
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Price
 
@@ -48,13 +48,13 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 4 products
 

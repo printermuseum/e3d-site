@@ -14,7 +14,7 @@ of
 
 # E3D V6 ObXidian Nozzles
 
-[## E3D V6 ObXidian Nozzles](HOME.md)
+[## E3D V6 ObXidian Nozzles](README.md)
 
 ## Product Features
 
@@ -65,7 +65,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of E3D V6 ObXidian Nozzles](../../cdn/shop/files/Nozzlecollection.113.png)
 

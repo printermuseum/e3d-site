@@ -15,7 +15,7 @@ of
 
 # Roto Motor
 
-[## Roto Motor](HOME.md)
+[## Roto Motor](README.md)
 
 ## Product Features
 
@@ -59,7 +59,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Roto Motor](../../cdn/shop/files/5_68a9e8fb-aaad-4f2b-bb4c-64e9f2f0a5a8.png)
 ![Image of Roto Motor](../../cdn/shop/files/6_54456ec1-089c-4c29-bdb1-23cea0fa363a.png)

@@ -144,6 +144,6 @@ Maybe you’re a 3D printing community champion who wants to get featured on our
 
 Don’t forget to read about other 3D printing community champions on the E3D blog!
 
-[Explore E3D blog](../HOME.md)
+[Explore E3D blog](../README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

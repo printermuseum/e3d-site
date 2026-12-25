@@ -31,7 +31,7 @@
 
 4. Nozzle material availability:
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/bLHdGlp2XIRcVwEn.standard)
+![Block Image](../../guide-pictures/bLHdGlp2XIRcVwEn.png)
 
 # Brass
 
@@ -39,13 +39,13 @@ General purpose, low cost, great for printing materials that don't have anything
 
 Vulnerable to abrasive erosion by more exotic filaments like carbon-fibre filled materials, metal powder filled materials and glow in the dark. Can be damaged by nasty head crashes with things like bulldog clips and glass. Using a wire brush on a brass nozzle will cause wear over time.
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cktZLIkvDaalmbvn.standard)
+![Block Image](../../guide-pictures/cktZLIkvDaalmbvn.png)
 
 # Plated Copper
 
 Plated copper provides increased thermal conductivity. The nickel coating used has low surface energy which reduces plastic adhesion and has the potential to increase the flow rate. The copper alloy also performs better at higher temperatures than other nozzles. Great for sticky materials like TPUs and PET-Gs as well as extreme temperature polymers like Ultem.
 
-![Block Image](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/GHSvR1dMqCLUcZU6.standard)
+![Block Image](../../guide-pictures/GHSvR1dMqCLUcZU6.png)
 
 # Hardened Steel
 

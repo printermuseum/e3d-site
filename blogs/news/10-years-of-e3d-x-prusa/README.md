@@ -92,4 +92,4 @@ The key to maintaining a healthy relationship is good communication and that’s
 
 ### [Browse all of our Prusa upgrades >>](../../../collections/prusa-upgrades/index.html "E3D's Prusa Upgrades")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

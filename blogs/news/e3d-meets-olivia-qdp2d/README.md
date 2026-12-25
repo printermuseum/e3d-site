@@ -89,6 +89,6 @@ For some reason, I have heard a lot of new printing enthusiasts shunning the glu
 
 We'd like to thank Olivia for taking the time out to share her work and so much more with us. If you want to stay up to date with her latest designs make sure to follow all her socials, you can find me @QDP2D on [Twitter](https://twitter.com/QDP2D), [Instagram](https://www.instagram.com/qdp2d/), and [YouTube](https://www.youtube.com/@qdp2d). Don't forget to check out her Etsy store [here](https://www.etsy.com/shop/karmakeyboards)! 
 
-Find lots of other hints and tips from other 3D printing enthusiasts to make your 3D prints better! Join the conversation on [Discord](https://discord.com/invite/Y3YEe5j), follow our [blog](../HOME.md), and keep in touch on our [socials](https://linktr.ee/e3donline). Do you have an impressive 3D printing project you’d like us to highlight? [Get in touch](../../../pages/contact-us/README.md) and we can feature you!
+Find lots of other hints and tips from other 3D printing enthusiasts to make your 3D prints better! Join the conversation on [Discord](https://discord.com/invite/Y3YEe5j), follow our [blog](../README.md), and keep in touch on our [socials](https://linktr.ee/e3donline). Do you have an impressive 3D printing project you’d like us to highlight? [Get in touch](../../../pages/contact-us/README.md) and we can feature you!
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

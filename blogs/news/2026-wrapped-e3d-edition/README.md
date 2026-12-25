@@ -119,4 +119,4 @@ In the meantime, here's what you can look forward to:
 
 Thank you for choosing E3D and for being part of our community this year. Here's to an even bigger, faster, and more creative 2027! 💙
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

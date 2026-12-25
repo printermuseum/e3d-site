@@ -181,4 +181,4 @@ Hemera is available for sale in over 50 countries via on our [online shop](../..
 
 # [**Buy Hemera**](../../../products/revo-hemera/README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

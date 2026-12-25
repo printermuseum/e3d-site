@@ -15,7 +15,7 @@ of
 
 # 3 Wire Roto Fan Kit
 
-[## 3 Wire Roto Fan Kit](HOME.md)
+[## 3 Wire Roto Fan Kit](README.md)
 
 ## Product Features
 
@@ -53,7 +53,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of 3 Wire Roto Fan Kit](../../cdn/shop/files/Untitled-1_fcee98b2-a9ad-4b6f-8f42-b0257090dd10.jpg)
 ![Image of 3 Wire Roto Fan Kit](../../cdn/shop/files/14_3fc2dfa5-1a4a-4300-8990-b0e882b66623.png)

@@ -22,7 +22,7 @@ of
 
 # Revo® DiamondBack Nozzles
 
-[## Revo® DiamondBack Nozzles](HOME.md)
+[## Revo® DiamondBack Nozzles](README.md)
 
 ## Product Features
 
@@ -78,7 +78,7 @@ Country of Origin:
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo DiamondBack Nozzles](../../cdn/shop/files/0250_Diamond.90.png)
 ![Image of Revo DiamondBack Nozzles](../../cdn/shop/files/0400_Diamond.91.png)

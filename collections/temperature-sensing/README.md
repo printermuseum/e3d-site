@@ -15,7 +15,7 @@ A selection of different temperature sensors by E3D.
 
 ## Filter:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 Parent Product
 (0)
@@ -96,7 +96,7 @@ Parent Product
 * SuperVolcano (2)
   SuperVolcano (2 products)
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Price
 
@@ -110,13 +110,13 @@ From
 
 To
 
-[Clear](HOME.md)
+[Clear](README.md)
 
 Sort by:
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
-[Remove all](HOME.md)
+[Remove all](README.md)
 
 ## 4 products
 

@@ -14,7 +14,7 @@ of
 
 # PTFE Bowden Tubing (100mm) (1.75mm Filament)
 
-[## PTFE Bowden Tubing (100mm) (1.75mm Filament)](HOME.md)
+[## PTFE Bowden Tubing (100mm) (1.75mm Filament)](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of PTFE Bowden Tubing](../../cdn/shop/products/PTFE-Tubing_28_71898b12-f8d1-4f47-bf16-01fb84aea13b.jpg)
 

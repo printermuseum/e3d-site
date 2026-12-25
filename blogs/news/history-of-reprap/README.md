@@ -37,4 +37,4 @@ If this journey has taught us anything, it’s that great things can happen when
 
 *If you like discussing RepRap things, why not join our**Official**[Discord](https://discord.gg/Y3YEe5j) community**, where we talk about 3D printing**all the time.*
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

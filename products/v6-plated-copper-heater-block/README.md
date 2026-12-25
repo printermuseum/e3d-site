@@ -14,7 +14,7 @@ of
 
 # V6 Plated Copper HeaterBlock
 
-[## V6 Plated Copper HeaterBlock](HOME.md)
+[## V6 Plated Copper HeaterBlock](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of V6 Plated Copper HeaterBlock](../../cdn/shop/products/heaterblock-v6-PC.jpg)
 

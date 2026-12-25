@@ -80,7 +80,7 @@ If you are upgrading an existing 3D printer to use a Titan, you should try to ge
 <p class="wysiwyg-indent2">If you're building a new printer, or simply want to upgrade to the latest version of Repetier, download it at<span> </span><a href="https://www.repetier.com/download-now/" rel="nofollow noopener noreferrer" target="_blank">https://www.repetier.com/download-now/</a></p>
 <p><span class="wysiwyg-color-pink130">If you download a fresh version of Repetier you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.</span></p>
 <p> </p>
-<p><span class="wysiwyg-color-black"><img alt="Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ghVRYfdpxmocLtPZ.medium"/></span></p>
+<p><span class="wysiwyg-color-black"><img alt="Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software" src="../../guide-pictures/ghVRYfdpxmocLtPZ.jpg"/></span></p>
 <p class="wysiwyg-text-align-center"><span class="wysiwyg-color-black"><span>Almost all printers use Arduino IDE to upload fresh firmware, it can be downloaded at: </span></span><br/><span class="wysiwyg-color-black"></span></p>
 <p class="wysiwyg-text-align-left"> </p>
 <pre class="wysiwyg-text-align-center"><span class="wysiwyg-color-black"><a href="https://www.arduino.cc/en/Main/Software" rel="nofollow noopener noreferrer">https://www.arduino.cc/en/Main/Software</a></span></pre>
@@ -96,8 +96,8 @@ If you are upgrading an existing 3D printer to use a Titan, you should try to ge
 <pre><tt>Configuration.h</tt></pre>
 <p> </p>
 <p><span class="wysiwyg-color-pink130">Rather than manually editing the configuration file, you can also upload it to the <a href="https://www.repetier.com/firmware/v092/" rel="nofollow noopener noreferrer">online configurator</a>.</span></p>
-<p><span class="wysiwyg-color-black"><img alt="If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards!" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/MQd3cZpLFuat2EMF.medium"/></span></p>
-<p><span class="wysiwyg-color-black"><img alt="Flip the folowing line in the Configuration.h file from 0 to 1, or vice versa: EXT0_INVERSE" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/emuZxia5dbVtZVDM.medium"/></span></p>
+<p><span class="wysiwyg-color-black"><img alt="If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards!" src="../../guide-pictures/MQd3cZpLFuat2EMF.jpg"/></span></p>
+<p><span class="wysiwyg-color-black"><img alt="Flip the folowing line in the Configuration.h file from 0 to 1, or vice versa: EXT0_INVERSE" src="../../guide-pictures/emuZxia5dbVtZVDM.jpg"/></span></p>
 <p> </p>
 <p><span class="wysiwyg-color-pink130">If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards.</span></p>
 <p> </p>
@@ -113,7 +113,7 @@ If you are upgrading an existing 3D printer to use a Titan, you should try to ge
 <p class="wysiwyg-indent2">tab and toggle the box labelled<tt><span> </span></tt></p>
 <pre><tt>Invert Motor Direction</tt>.</pre>
 <p> </p>
-<p><img alt="The next thing we'll have to update is your printer's E-steps-per-mm." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/AVNXVpiwHNXwqpvG.medium"/></p>
+<p><img alt="The next thing we'll have to update is your printer's E-steps-per-mm." src="../../guide-pictures/AVNXVpiwHNXwqpvG.jpg"/></p>
 <p>5. The next thing we'll have to update is your printer's E-steps-per-mm.</p>
 <p><span class="wysiwyg-color-pink130">Your slicer will generate G-Code for your printer, which will tell it to extrude a certain length (in millimetres) of filament. Your printer takes those lengths of filament and calculates how much it should rotate your Titan's stepper motor to push out the expected amount filament. This number is used to make that conversion</span></p>
 <p class="wysiwyg-indent2">Start with a ball-park estimate of your E-steps-per-mm, and then fine-tune it.</p>
@@ -123,9 +123,9 @@ If you are upgrading an existing 3D printer to use a Titan, you should try to ge
 <p><span class="wysiwyg-color-pink130">To set your new E-steps-per-mm you need to edit your firmware and EEPROM. EEPROM are special settings that can be changed without re-uploading new firmware to your printer. Steps-per-mm settings for each axis are included in the EEPROM. If you update your firmware, your EEPROM will overwrite any changes your firmware might have tried to make.</span></p>
 <p><span class="wysiwyg-color-pink130">Not all printers have EEPROM settings, so if you can't update them, just update your firmware instead.</span></p>
 <p> </p>
-<p><span class="wysiwyg-color-black"><img alt="With Repetier Host:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/6ggPr4yKOELqOjUb.medium"/></span></p>
-<p><span class="wysiwyg-color-black"><img alt="Connect to your printer and go to Config → Firmware EEPROM Configuration  and edit the E-steps setting. Make sure to save afterwards." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/n5ZxebyWXgF1ci4d.medium"/></span></p>
-<p><span class="wysiwyg-color-black"><img alt="Over USB Connection without Repetier Host:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/tb5vImaLHamlDJeq.medium"/></span></p>
+<p><span class="wysiwyg-color-black"><img alt="With Repetier Host:" src="../../guide-pictures/6ggPr4yKOELqOjUb.jpg"/></span></p>
+<p><span class="wysiwyg-color-black"><img alt="Connect to your printer and go to Config → Firmware EEPROM Configuration  and edit the E-steps setting. Make sure to save afterwards." src="../../guide-pictures/n5ZxebyWXgF1ci4d.jpg"/></span></p>
+<p><span class="wysiwyg-color-black"><img alt="Over USB Connection without Repetier Host:" src="../../guide-pictures/tb5vImaLHamlDJeq.jpg"/></span></p>
 <p> </p>
 <p>6. With Repetier Host:</p>
 <p class="wysiwyg-indent2">Connect to your printer and go to:</p>
@@ -160,9 +160,9 @@ If you are upgrading an existing 3D printer to use a Titan, you should try to ge
 <pre><tt>#define EXT0_STEPS_PER_MM &lt;your number here&gt;</tt></pre>
 <p class="wysiwyg-indent2">Upload your firmware as normal.</p>
 <p class="wysiwyg-indent2"> </p>
-<p class="wysiwyg-indent2"><span class="wysiwyg-color-black"><img alt="To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/F5rTEVcf3IgDqGHV.medium"/></span></p>
-<p class="wysiwyg-indent2"><span class="wysiwyg-color-black"><img alt="Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cpEYV1xf5Mmern1b.medium"/></span></p>
-<p class="wysiwyg-indent2"><span class="wysiwyg-color-black"><img alt="Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker ." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/hIERPrIiWpLb5EGH.medium"/></span></p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-black"><img alt="To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder." src="../../guide-pictures/F5rTEVcf3IgDqGHV.jpg"/></span></p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-black"><img alt="Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)" src="../../guide-pictures/cpEYV1xf5Mmern1b.jpg"/></span></p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-black"><img alt="Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker ." src="../../guide-pictures/hIERPrIiWpLb5EGH.jpg"/></span></p>
 <p> </p>
 <p>7. To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.</p>
 <p> </p>
@@ -180,16 +180,16 @@ If you are upgrading an existing 3D printer to use a Titan, you should try to ge
 <p> </p>
 <p>12. Eject your filament.</p>
 <p> </p>
-<p><img alt="With a ruler or calipers, measure the distance between the two marks on your filament." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/XvIyAxALoAy4U6xW.medium"/></p>
-<p><img alt="If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/uOWpYYxKE4n1gVNb.medium"/></p>
-<p><img alt="Enter that new value into your firmware or EEPROM as you did before." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vwZaGwnNllOv3hMY.medium"/></p>
+<p><img alt="With a ruler or calipers, measure the distance between the two marks on your filament." src="../../guide-pictures/XvIyAxALoAy4U6xW.jpg"/></p>
+<p><img alt="If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value." src="../../guide-pictures/uOWpYYxKE4n1gVNb.jpg"/></p>
+<p><img alt="Enter that new value into your firmware or EEPROM as you did before." src="../../guide-pictures/vwZaGwnNllOv3hMY.jpg"/></p>
 <p>13. With a ruler or callipers, measure the distance between the two marks on your filament.</p>
 <p class="wysiwyg-indent2">If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value.</p>
 <p> </p>
 <p>14. Enter that new value into your firmware or EEPROM as you did before.</p>
 <p> </p>
-<p><img alt="Manual Editing:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/kfDIhfhs1RF5uxQf.medium"/></p>
-<p><img alt="In the configuration.h file, find the highlighted line and update it to: #define EXT0_TEMPSENSOR_TYPE 8." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/tHux4UYriSgcTMAJ.medium"/></p>
+<p><img alt="Manual Editing:" src="../../guide-pictures/kfDIhfhs1RF5uxQf.jpg"/></p>
+<p><img alt="In the configuration.h file, find the highlighted line and update it to: #define EXT0_TEMPSENSOR_TYPE 8." src="../../guide-pictures/tHux4UYriSgcTMAJ.jpg"/></p>
 <p> </p>
 <p>15.1 Manual Editing:</p>
 <p class="wysiwyg-indent2">In the<span> file:</span></p>
@@ -207,8 +207,8 @@ If you are upgrading an existing 3D printer to use a Titan, you should try to ge
 <pre><tt>ATC Semitec 104-GT2</tt><span> </span></pre>
 <p class="wysiwyg-indent2">from the list of temperature sensors.</p>
 <p class="wysiwyg-indent2"> </p>
-<p class="wysiwyg-indent2"><img alt="Manual editing:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/GTBCuGnc5F3rURLQ.medium"/></p>
-<p class="wysiwyg-indent2"><img alt="Change: #define MIN_DEFECT_TEMPERATURE 5 To detect a detached thermistor" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ljar26mZeRYgLvGZ.medium"/></p>
+<p class="wysiwyg-indent2"><img alt="Manual editing:" src="../../guide-pictures/GTBCuGnc5F3rURLQ.jpg"/></p>
+<p class="wysiwyg-indent2"><img alt="Change: #define MIN_DEFECT_TEMPERATURE 5 To detect a detached thermistor" src="../../guide-pictures/ljar26mZeRYgLvGZ.jpg"/></p>
 <p> </p>
 <p>16.1 Manual editing:</p>
 <p>Change:<span> </span></p>

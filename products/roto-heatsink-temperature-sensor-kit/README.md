@@ -14,7 +14,7 @@ of
 
 # Roto Heatsink Temperature Sensor Kit
 
-[## Roto Heatsink Temperature Sensor Kit](HOME.md)
+[## Roto Heatsink Temperature Sensor Kit](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Roto Heatsink Temperature Sensor Kit](../../cdn/shop/files/2_ca71dfe7-c716-44a7-a268-4c31a14b1a02.png)
 

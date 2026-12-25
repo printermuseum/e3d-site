@@ -14,7 +14,7 @@ of
 
 # Roto Hobb & Idler Kit
 
-[## Roto Hobb & Idler Kit](HOME.md)
+[## Roto Hobb & Idler Kit](README.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Roto Hobb & Idler Kit](../../cdn/shop/files/11.png)
 

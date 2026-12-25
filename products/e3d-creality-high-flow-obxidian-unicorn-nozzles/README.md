@@ -16,7 +16,7 @@ of
 
 # Creality High Flow ObXidian® Unicorn Nozzles
 
-[## Creality High Flow ObXidian® Unicorn Nozzles](HOME.md)
+[## Creality High Flow ObXidian® Unicorn Nozzles](README.md)
 
 ## Product Features
 
@@ -74,7 +74,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Creality High Flow ObXidian®  Unicorn Nozzles](../../cdn/shop/files/Creality_K1_Nozzle.299.png)
 ![Image of Creality High Flow ObXidian®  Unicorn Nozzles](../../cdn/shop/files/HFObXCutaway.png)

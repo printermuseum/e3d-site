@@ -18,7 +18,7 @@ of
 
 # Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P & P1S
 
-[## Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P & P1S](HOME.md)
+[## Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P & P1S](README.md)
 
 ## Product Features
 
@@ -62,7 +62,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P](../../cdn/shop/files/untitled.922_1.png)
 ![Image of Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P](../../cdn/shop/files/Bambu_Gear_Setup.1110.png)

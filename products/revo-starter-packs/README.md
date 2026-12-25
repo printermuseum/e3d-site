@@ -16,7 +16,7 @@ of
 
 # Revo Starter Hotside Packs
 
-[## Revo Starter Hotside Packs](HOME.md)
+[## Revo Starter Hotside Packs](README.md)
 
 ## Product Features
 
@@ -73,7 +73,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Starter Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-12V24V.png)
 ![Image of Revo Starter Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-CR-12V24V.png)

@@ -3,7 +3,7 @@
 
 # V6 Marlin Guide – E3D Help Centre
 
-[![First things first: you're going to need a copy of Marlin.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/g1Ow5jxEBPWUWBKL.medium)](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/g1Ow5jxEBPWUWBKL.medium)
+[![First things first: you're going to need a copy of Marlin.](../../guide-pictures/g1Ow5jxEBPWUWBKL.jpg)](../../guide-pictures/g1Ow5jxEBPWUWBKL.jpg)
 
 1. First things first: you're going to need a copy of Marlin.
 
@@ -13,15 +13,15 @@ If you're building a new printer, or simply want to upgrade to the latest versio
 
 If you download a fresh version of Marlin you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.
 
-![You'll need Arduino IDE to make changes to the firmware, and you can also upload the firmware from it https://www.arduino.cc/en/Main/Software](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ghVRYfdpxmocLtPZ.medium)
+![You'll need Arduino IDE to make changes to the firmware, and you can also upload the firmware from it https://www.arduino.cc/en/Main/Software](../../guide-pictures/ghVRYfdpxmocLtPZ.jpg)
 
 You'll need Arduino IDE to make changes to the firmware, and you can also upload the firmware from:
 
 <https://www.arduino.cc/en/Main/Software>
 
-![Unzip Marlin from the zip file you downloaded and put the resulting folder anywhere on your computer for safe keeping.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/UWKdIsePDoRKCDHB.medium)
+![Unzip Marlin from the zip file you downloaded and put the resulting folder anywhere on your computer for safe keeping.](../../guide-pictures/UWKdIsePDoRKCDHB.jpg)
 
-[![Inside this folder, navigate to the Marlin sub-folder, and open the Marlin.ino file. This should open every file in Marlin.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/CTnw6Fw1gxjH6xxi.medium)](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/CTnw6Fw1gxjH6xxi.medium)
+[![Inside this folder, navigate to the Marlin sub-folder, and open the Marlin.ino file. This should open every file in Marlin.](../../guide-pictures/CTnw6Fw1gxjH6xxi.jpg)](../../guide-pictures/CTnw6Fw1gxjH6xxi.jpg)
 
 2. Unzip Marlin from the zip file you downloaded and put the resulting folder anywhere on your computer for safekeeping.
 
@@ -41,9 +41,9 @@ Configuration.h
 
  from the tabs on the top of the screen
 
-![In the configuration.h file, find the Thermal Settings section. Below the comments you'll find the settings for the types of thermistors your printer uses. (Typically there will be one per hotend and one more if you have a heated bed.)](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/bnZUjGyhnipQM1Wt.medium)
+![In the configuration.h file, find the Thermal Settings section. Below the comments you'll find the settings for the types of thermistors your printer uses. (Typically there will be one per hotend and one more if you have a heated bed.)](../../guide-pictures/bnZUjGyhnipQM1Wt.jpg)
 
-![If you're installing your V6 as your only hotend, change the first highlighted line to: #define TEMP_SENSOR_0 5](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/oh3kSuRBiV2NZTND.medium)
+![If you're installing your V6 as your only hotend, change the first highlighted line to: #define TEMP_SENSOR_0 5](../../guide-pictures/oh3kSuRBiV2NZTND.jpg)
 
 3. In the file
 
@@ -61,7 +61,7 @@ If you're installing your V6 as your only hotend, change the first highlighted l
 
 If you're replacing an existing hotend or have multiple hotends, adjust whichever line corresponds to the tool number that you're changing (they start counting from 0)
 
-![While the metal of your new V6 hotend can withstand very high temperatures, your thermistor can only go up to around 285°C for extended periods.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/HGhRwHnriiDyRCwC.medium)
+![While the metal of your new V6 hotend can withstand very high temperatures, your thermistor can only go up to around 285°C for extended periods.](../../guide-pictures/HGhRwHnriiDyRCwC.jpg)
 
 While the metal of your new V6 hotend can withstand very high temperatures, your thermistor can only go up to around 285°C for extended periods.
 
@@ -77,7 +77,7 @@ The Max settable temperature on the LCD is 15 less than the max temperature, you
 
 Remember to change the max temperature back to 285°C after you have hot tightened.
 
-![For safety it is strongly recommended to make sure that your printer detects if the thermistor stops sending correct temperatures for any reason.](https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ZjHXTuHjVAoPhgZa.medium)
+![For safety it is strongly recommended to make sure that your printer detects if the thermistor stops sending correct temperatures for any reason.](../../guide-pictures/ZjHXTuHjVAoPhgZa.jpg)
 
 For safety, it is strongly recommended to make sure that your printer detects if the thermistor stops sending correct temperatures for any reason.
 

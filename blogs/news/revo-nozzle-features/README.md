@@ -67,4 +67,4 @@ Brass Revo Nozzles will be available at launch (soon!) and our new [ObXidian Noz
 
 [Explore E3D Blog](../index.html "E3D blog")
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

@@ -16,7 +16,7 @@ of
 
 # Creality High Flow Brass Unicorn Nozzles
 
-[## Creality High Flow Brass Unicorn Nozzles](HOME.md)
+[## Creality High Flow Brass Unicorn Nozzles](README.md)
 
 ## Product Features
 
@@ -75,7 +75,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Creality High Flow Brass Unicorn Nozzles](../../cdn/shop/files/HF_Brass_0.6mm_1.png)
 ![Image of Creality High Flow Brass Unicorn Nozzles](../../cdn/shop/files/HFBrassCutaway.png)

@@ -18,7 +18,7 @@ of
 
 # E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers
 
-[## E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](HOME.md)
+[## E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](README.md)
 
 ## Product Features
 
@@ -72,7 +72,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of MK8 Nozzles](../../cdn/shop/products/MK81.png)
 ![Image of MK8 Nozzles](../../cdn/shop/products/MK8.6.png)

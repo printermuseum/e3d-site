@@ -22,7 +22,7 @@ of
 
 # Revo® Nozzle Triple Sock Packs
 
-[## Revo® Nozzle Triple Sock Packs](HOME.md)
+[## Revo® Nozzle Triple Sock Packs](README.md)
 
 ## Product Features
 
@@ -80,7 +80,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](HOME.md)
+[View full details](README.md)
 
 ![Image of Revo Nozzle Triple Pack Socks](../../cdn/shop/files/PurpleSock.jpg)
 ![Image of Revo Nozzle Triple Pack Socks](../../cdn/shop/files/RedSock.jpg)

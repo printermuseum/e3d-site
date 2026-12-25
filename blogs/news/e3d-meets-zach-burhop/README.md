@@ -99,6 +99,6 @@ You can see what else Zach is up to on [his YouTube channel](https://www.youtube
 
 We love workshops! Show and tell yours by getting in touch with us on [social media](https://linktr.ee/e3donline "E3D social media") and [Discord](https://discord.com/invite/Y3YEe5j "E3D Discord")! And don’t forget to follow our blog for the next ‘E3D meets’!
 
-[Follow E3D Blog](../HOME.md)
+[Follow E3D Blog](../README.md)
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)

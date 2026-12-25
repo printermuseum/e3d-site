@@ -109,4 +109,4 @@ Do you have 3D printing questions? We have all the knowledge, experience, and pa
 
 *Have E3D products helped your business in some way?* **[*Get in touch with us*](https://e3d-online.zendesk.com/hc/en-us/requests/new)** *and get featured in a case study like this!*
 
-[Back to blog](../HOME.md)
+[Back to blog](../README.md)
