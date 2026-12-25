@@ -23,7 +23,7 @@ Lids have now fully switched over to Tritan polymer. We've run really destructiv
 
 To test the proposed bearing lubricant we've been running an extrusion rig for hundred of hours: comparing old bearings to new by running the setups continuously. As we expected from customer reports, the old bearings did indeed fail within approximately 24 hours of continual and accelerated stress-testing. The new, improved bearings are still spinning away happily.
 
-##
+## ![](../../../pictures/bearing-breaker_large.png)
 
 ![](../../../pictures/bearing-testing_large.png)![](https://e3d-online.com/wp/wp-content/uploads/2018/02/bearing-breaker.png)The bearings have had around 500 hours of testing under the most adverse conditions possible, running constant ram purges to apply maximum stress on the bearings, repeatedly. This approximates many more printing hours than just standard extrusion speeds.
 

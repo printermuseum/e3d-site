@@ -31,7 +31,7 @@ You also voted with your wallets and showed us exactly which product you loved m
 
 And a big hello to our new friends in Austria! Sales there were up a whopping 16% year on year. Prost!
 
-##
+## [![](../../../pictures/Blog_Images_30.png)](../asmbl/index.html "E3D Toolchanger")
 
 *E3D's ToolChanger, 2018*
 

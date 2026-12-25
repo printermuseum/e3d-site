@@ -48,7 +48,7 @@ Another key consideration is the required extrusion force. If you can get double
 
 When you 3D print, your HotEnd is converting a solid into a non-Newtonian, multi-phase fluid. If this sounds complicated, that’s because it is. Perhaps unsurprisingly, it’s difficult to accurately capture this process in computational simulations, which can make working out optimal geometry a real challenge. This resulted in A LOT of prototypes. When all was said and done we’d tested 28 different geometries to find the very best match for Revo, including the CHT geometry from Bondtech. You can read all about how the Revo High Flow project navigated Bondtech’s intellectual property in [this blog by Clare](../rapidchange-revo%E2%84%A2-high-flow-intellectual-property/index.html "Revo High Flow and Intellectual Property Blog").
 
-## The chosen geometry
+## The chosen geometry ![](../../../pictures/Blog_Images_8.png)
 
 *📷 Part of a Revo High Flow Nozzle that has been sectioned to show the internals*
 

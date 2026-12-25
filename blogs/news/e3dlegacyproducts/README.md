@@ -61,7 +61,7 @@ We've discounted hundreds of products by 25% so it's time to have a browse and g
 
 Lets start with our beloved Titan collection which has recently celebrated its 5th birthday. The initial aim was to create an easy to use, lightweight extruder that could be easily mounted and compatible with as many printers as possible. Next logical step? Integrate it with the V6 HotEnd, or as we know and love it Titan Aero. Final splash? Watercooling! It’s important to note that we’re not discontinuing our Titan ranges entirely, we’re just having a tidy up and reducing the number of variants that we offer, namely those that come with brackets and motors. 
 
-# **Fun fact: It took a grand total of 2 weeks for a clone of Titan to be released…** Titan
+# **Fun fact: It took a grand total of 2 weeks for a clone of Titan to be released…** ![Titan](../../../pictures/Titan.jpg)
 
 Without further ado, we welcome you to go and have a browse through our #E3DLegacyProducts sale and hopefully find that something tickles your fancy.
 

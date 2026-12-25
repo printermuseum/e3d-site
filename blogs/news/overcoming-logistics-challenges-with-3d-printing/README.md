@@ -17,7 +17,7 @@ Where the traditional supply chain failed, 3D printing was there to pick up the 
 
 |  |  |
 | --- | --- |
-|  |  |
+| ![](../../../pictures/prusa-shield.jpg) | ![](../../../pictures/stacked-prusa-shield.jpg) |
 
 |  |
 | --- |
@@ -35,7 +35,7 @@ The British Army were impressed with the potential of 3D printing technology. Th
 
 |  |
 | --- |
-| Demonstrating a 3D printed part |
+| ![Demonstrating a 3D printed part](../../../pictures/Demonstrating_3D_printed_part.jpg) |
 | *Alex with Major General Bill O’Leary at the REME Shrivenham Defence Academy* |
 
 # **Parts on demand**

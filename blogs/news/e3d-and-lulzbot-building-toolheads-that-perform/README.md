@@ -17,17 +17,17 @@ LulzBot’s Universal Mounting System Tool Head provides a durable base for fila
 
 |  |
 | --- |
-|  |
+| ![](../../../pictures/Aerostruder_V2_45Right_1_1.jpg) |
 | LulzBot's Aerostruder Tool Head features an E3D Titan Aero HotEnd |
 
 |  |
 | --- |
-|  |
+| ![](../../../pictures/LulzBot_HS_0-8_Front_1_1.jpg) |
 | LulzBot's HS Tool Head features a Titan Aero HotEnd and a hardened steel nozzle |
 
 |  |
 | --- |
-|  |
+| ![](../../../pictures/TAZ_Pro_Front.jpg) |
 | Two Titan Aeros are mounted together for dual extrusion on the LulzBot TAZ Pro |
 
 # **The benefits of partnering with E3D**
@@ -46,7 +46,7 @@ LulzBot’s Universal Mounting System Tool Head provides a durable base for fila
 
 |  |
 | --- |
-|  |
+| ![](../../../pictures/TAZ_Workhorse_StraitOn_1000x750_deb556f3-b33e-4e6e-8ffb-5ecd9cdecfd9.jpg) |
 
 > ### *“Working with E3D has been a really good relationship – it’s also one that the customers really appreciate. Thanks to E3D, we’ve been able to offer a wider variety of purpose-built Tool Heads to our customers. We enjoy being a part of the innovation happening at E3D and look forward to our continued partnership. Whatever happens at LulzBot, we know we have E3D backing us up.”*
 

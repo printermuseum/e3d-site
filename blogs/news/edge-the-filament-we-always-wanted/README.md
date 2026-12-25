@@ -71,7 +71,7 @@ A really critical feature of Edge is that we’ve worked hard with adhesion modi
 
 There are two aspects of Edge that one should be aware of when printing it. The first is a side effect of Edge being such a strongly adhesive material, it does really like to stick! This means that with some of the more aggressive bed adhesive sprays Edge can stick so well that it will actually pull off flakes of glass from beds, easily avoided, just use glue stick instead. Edge also likes to stick to nozzles a bit more than ABS or PLA, and you can get some build-up on the nozzle, this doesn’t really cause much of a problem but it’s something to be aware of. We’ve got a pretty neat solution for stopping material building up on nozzles that we’ll be releasing shortly which stops gunk building up and makes printing nicer with any material. More on that soon.
 
-## Bridging and overhangs
+## Bridging and overhangs![](../../../pictures/edge5_large.jpg)
 
 There are a bunch of other important, yet almost intangible and not well understood properties of polymers that make them “nice to print”. ABS has a fantastic ability to be extruded into place and stay put, this gives great ability to form nice overhangs in situations where PLA would curl up or droop down. This seems deeply related to the viscosity and fluid behaviour of the materials in free space. Edge manages to distinctly exceed PLA in this regard, with great overhangs and accurate formation of small features.
 
@@ -81,7 +81,7 @@ The largest benefit here is getting really cracking overhangs that form predicta
 
 Another really important factor is something called melt-strength which is the ability of the molten polymer to resist being stretched, this is absolutely crucial in 3D printing as when we form bridges, or transition from sparse infill to top solid layers we rely on melt strength to stop the liquid melt just sagging down. Conveniently it just so happens that Polyesters like Edge can be made to have great melt strength and form some really fantastic, tight bridges. The moisture thing comes into play here again too, moisture means shorter chains, shorter chains mean lower melt strength, and lower melt strength means worse bridging. So keep your filament dry!
 
-## Appearance
+## Appearance ![](../../../pictures/edge4_large.png)
 
 Because the base-resin for Edge is clear, this gives us a fantastic blank canvas upon which to create fantastic true vibrant colours. Whereas PLA and ABS are the colour of gone-off milk when not pigmented Edge being totally clear allows for a nearly unrestricted range of colours. Edge is inherently a very glossy shiny material, and really shows details well.
 

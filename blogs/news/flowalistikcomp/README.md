@@ -21,7 +21,7 @@ Flowalistik is a well-known face in the 3D printing community. His unique,�
 
 |  |  |
 | --- | --- |
-|  |  |
+| ![](../../../pictures/54277698_2265856823674625_1709242847712544965_n.jpg) | ![](../../../pictures/120844062_194508042071914_6304760335698110294_n.jpg) |
 
 # **#E3DFlexibles2021**
 
