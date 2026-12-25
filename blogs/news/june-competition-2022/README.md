@@ -30,11 +30,11 @@ Do you think your 3D Printer can handle it?
 
 *or*
 
-[a Revo Voron, Micro or Six fully loaded kit](https://e3d-online.com/collections/revo-hotends "Revo Hotends Collection")
+[a Revo Voron, Micro or Six fully loaded kit](../../../collections/revo-hotends/index.html "Revo Hotends Collection")
 
 **We'll also be looking out for those extra special entries. Get creative! If your entry is our favourite, you can choose from:**
 
-[a Revo Voron, Micro or Six single nozzle kit](https://e3d-online.com/collections/revo-hotends "revo hotends")
+[a Revo Voron, Micro or Six single nozzle kit](../../../collections/revo-hotends/index.html "revo hotends")
 
 # Rules
 

@@ -107,6 +107,6 @@ Yes, using Revo Micro is possible, but you would need to print new extruder par
 
 Revo Micro, Six and Hemera are already available for pre-order and are scheduled to ship March 2022. Follow our [Facebook](https://www.facebook.com/e3donline/ "E3D's Facebook"), [Twitter](https://twitter.com/E3DOnline "E3D's Twitter account"), [Instagram](https://www.instagram.com/e3donline/ "E3D's Instagram") or [Discord](https://discord.gg/AfBvwrvN "Discord invite link") for updates.
 
-[Discover the Revo range](https://e3d-online.com/collections/revo-hotends "The Revo range")
+[Discover the Revo range](../../../collections/revo-hotends/index.html "The Revo range")
 
 [Back to blog](../index.html)

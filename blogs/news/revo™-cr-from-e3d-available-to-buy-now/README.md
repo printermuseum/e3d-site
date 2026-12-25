@@ -13,7 +13,7 @@ Link
 
 # Meet Revo CR
 
-[Revo CR](../../../products/revo-creality/index.html "Revo CR purchase link") is the latest addition to our RapidChange Revo ecosystem. Whilst [Revo Six, Micro, and Hemera](https://e3d-online.com/collections/revo-hotends "HotEnd selection") can be made to work with a variety of 3D printers, Revo CR is a drop-in replacement for some of the most common Creality machines, making the upgrade process super-efficient.
+[Revo CR](../../../products/revo-creality/index.html "Revo CR purchase link") is the latest addition to our RapidChange Revo ecosystem. Whilst [Revo Six, Micro, and Hemera](../../../collections/revo-hotends/index.html "HotEnd selection") can be made to work with a variety of 3D printers, Revo CR is a drop-in replacement for some of the most common Creality machines, making the upgrade process super-efficient.
 
 ![Side on Revo CR showing yellow wires](../../../pictures/Creality-W2_4461fefc-b7e9-4eff-af63-e006a24b5789.jpg)
 Revo CR features a yellow thermistor wire for easy identification. This is to denote that it uses an identical sensor element to stock Creality printers. Thanks to this Creality-specific Heatercore and the inclusion of butt splice connectors, to install Revo CR you don’t need to touch any firmware or even open your wiring loom. In fact, the upgrade can be done in as little as 5 to 10 minutes.

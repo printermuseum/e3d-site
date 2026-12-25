@@ -43,9 +43,9 @@ I’d never touched a 3D printer before, so I learned everything I know through 
 
 I’ve come to realise like any machine, a 3D printer needs to be treated with respect and regularly maintained. Without maintenance inevitably you will have breakdowns and downtime, which is frustrating.
 
-To anyone getting started, I’d say: get to know your machine before adding the myriad of [mods](https://discord.gg/AZgBbhyQMd) and [upgrades](https://e3d-online.com/collections/revo-hotends) that are available. Look after your machine and it will continue to perform for many years.
+To anyone getting started, I’d say: get to know your machine before adding the myriad of [mods](https://discord.gg/AZgBbhyQMd) and [upgrades](../../../collections/revo-hotends/index.html) that are available. Look after your machine and it will continue to perform for many years.
 
-I like to use 5kg spools, and I’ve swapped out all the [HotEnd](https://e3d-online.com/collections/revo-hotends) and bed wiring for silicon covered wires as these are way more flexible. I’ve also added some Z supports and taken the spool holder off the frame.
+I like to use 5kg spools, and I’ve swapped out all the [HotEnd](../../../collections/revo-hotends/index.html) and bed wiring for silicon covered wires as these are way more flexible. I’ve also added some Z supports and taken the spool holder off the frame.
 
 ### **So what project would you like to tell us about today?**
 

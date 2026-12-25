@@ -152,7 +152,7 @@ A capping layer of ceramic material is added to protect the printed traces, whic
 
 **Assembly and testing**
 
-We produce all the main subassemblies for the Revo product family at our HQ near Oxford, UK. Thanks to all your [pre-orders](https://e3d-online.com/collections/revo-hotends), our team are busy working overtime to ensure we get them shipped to you ASAP.
+We produce all the main subassemblies for the Revo product family at our HQ near Oxford, UK. Thanks to all your [pre-orders](../../../collections/revo-hotends/index.html), our team are busy working overtime to ensure we get them shipped to you ASAP.
 
 ![Crimping machine](../../../pictures/Crimping-terminals.jpg)
 
