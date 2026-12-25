@@ -16,7 +16,7 @@ of
 
 # Collet Clips 1.75mm
 
-[## Collet Clips 1.75mm](index.html)
+[## Collet Clips 1.75mm](HOME.md)
 
 ## Product Features
 
@@ -43,7 +43,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -58,7 +58,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Collet Clips 1.75mm](../../cdn/shop/products/collet-clip-175-hero_1.jpg)
 ![Image of Collet Clips 1.75mm](../../cdn/shop/products/collet-clip-Context.jpg)
@@ -74,4 +74,4 @@ Filament diameter
 
 ## Description
 
-Collet clips compatible with the [E3D Embedded Bowden Coupling Clip for Metal](../embedded-bowden-coupling-for-metal/index.html)
+Collet clips compatible with the [E3D Embedded Bowden Coupling Clip for Metal](../embedded-bowden-coupling-for-metal/README.md)

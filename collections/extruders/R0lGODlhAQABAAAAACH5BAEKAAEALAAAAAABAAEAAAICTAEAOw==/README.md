@@ -15,7 +15,7 @@ E3D offers a variety of Extruders to pair with your HotEnd. Ensure reliability a
 
 ## Filter:
 
-[Remove all](../index.html)
+[Remove all](../HOME.md)
 
 Price
 
@@ -65,7 +65,7 @@ From
 
 To
 
-[Clear](../index.html)
+[Clear](../HOME.md)
 
 Voltage
 
@@ -74,24 +74,24 @@ Voltage
 * 24V (1)
   24V (1 products)
 
-[Clear](../index.html)
+[Clear](../HOME.md)
 
 Sort by:
 
-[Remove all](../index.html)
+[Remove all](../HOME.md)
 
-[Remove all](../index.html)
+[Remove all](../HOME.md)
 
 ## 1 product
 
 * ![Image of V6 Hemera XS Direct Kit](../../../cdn/shop/products/V6HemeraXS2.0.png)
   ![](../../../cdn/shop/products/V6HemeraXS3.0.png)
 
-  ### [V6 Hemera XS Direct Kit](../../../products/hemera-xs-direct-kit/index.html)
+  ### [V6 Hemera XS Direct Kit](../../../products/hemera-xs-direct-kit/README.md)
 
   Sold out
 
-  ### [V6 Hemera XS Direct Kit](../../../products/hemera-xs-direct-kit/index.html)
+  ### [V6 Hemera XS Direct Kit](../../../products/hemera-xs-direct-kit/README.md)
 
   Regular price
 

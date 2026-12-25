@@ -15,7 +15,7 @@ Unlock **next-level extrusion performanc**e and **impressive flow rate boosts** 
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -90,7 +90,7 @@ Printer Compatibility
 * Prusa CORE One L (2)
   Prusa CORE One L (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -104,22 +104,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 2 products
 
 * ![Image of ObXidian® High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/OBX-0400.319_18bc6d94-2db2-419a-8d19-b7b290e33ef9.png)
   ![](../../cdn/shop/files/OBX-0800.321.png)
 
-  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/index.html)
+  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/README.md)
 
-  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/index.html)
+  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/README.md)
 
   Regular price
 
@@ -138,9 +138,9 @@ Sort by:
 * ![Image of Brass High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/BRA-0600.323.png)
   ![](../../cdn/shop/files/BRA-0800.325.png)
 
-  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/index.html)
+  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/README.md)
 
-  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/index.html)
+  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/README.md)
 
   Regular price
 

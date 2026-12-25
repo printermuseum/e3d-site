@@ -16,7 +16,7 @@ of
 
 # Brass High Flow Prusa Nextruder Nozzles
 
-[## Brass High Flow Prusa Nextruder Nozzles](index.html)
+[## Brass High Flow Prusa Nextruder Nozzles](HOME.md)
 
 ## Product Features
 
@@ -50,7 +50,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -65,7 +65,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Brass High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/BRA-0400.324.png)
 ![Image of Brass High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/BRA-0600.323.png)

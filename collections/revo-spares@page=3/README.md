@@ -15,7 +15,7 @@ A Collection of all RapidChange Revo Spares.
 
 ## Filter:
 
-[Remove all](../revo-spares/index.html)
+[Remove all](../revo-spares/README.md)
 
 Parent Product
 (0)
@@ -182,7 +182,7 @@ Parent Product
 * Revo Voron (9)
   Revo Voron (9 products)
 
-[Clear](../revo-spares/index.html)
+[Clear](../revo-spares/README.md)
 
 Price
 
@@ -196,14 +196,14 @@ From
 
 To
 
-[Clear](../revo-spares/index.html)
+[Clear](../revo-spares/README.md)
 
 Filament Diameter
 
 * 1.75mm (1)
   1.75mm (1 products)
 
-[Clear](../revo-spares/index.html)
+[Clear](../revo-spares/README.md)
 
 Voltage
 
@@ -212,7 +212,7 @@ Voltage
 * 24V (2)
   24V (2 products)
 
-[Clear](../revo-spares/index.html)
+[Clear](../revo-spares/README.md)
 
 Compatible filament
 
@@ -233,7 +233,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../revo-spares/index.html)
+[Clear](../revo-spares/README.md)
 
 Maximum Temperature
 
@@ -242,21 +242,21 @@ Maximum Temperature
 * 500°C (3)
   500°C (3 products)
 
-[Clear](../revo-spares/index.html)
+[Clear](../revo-spares/README.md)
 
 Sort by:
 
-[Remove all](../revo-spares/index.html)
+[Remove all](../revo-spares/README.md)
 
-[Remove all](../revo-spares/index.html)
+[Remove all](../revo-spares/README.md)
 
 ## 36 products
 
 * ![Image of Roto Filament Sensor Cable](../../cdn/shop/files/rotofilamentsensorcable.jpg)
 
-  ### [Roto Filament Sensor Cable](../../products/roto-filament-sensor-cable/index.html)
+  ### [Roto Filament Sensor Cable](../../products/roto-filament-sensor-cable/README.md)
 
-  ### [Roto Filament Sensor Cable](../../products/roto-filament-sensor-cable/index.html)
+  ### [Roto Filament Sensor Cable](../../products/roto-filament-sensor-cable/README.md)
 
   Regular price
 
@@ -274,9 +274,9 @@ Sort by:
    per
 * ![Image of Roto Hobb & Idler Kit](../../cdn/shop/files/11.png)
 
-  ### [Roto Hobb & Idler Kit](../../products/roto-hobb-idler-kit/index.html)
+  ### [Roto Hobb & Idler Kit](../../products/roto-hobb-idler-kit/README.md)
 
-  ### [Roto Hobb & Idler Kit](../../products/roto-hobb-idler-kit/index.html)
+  ### [Roto Hobb & Idler Kit](../../products/roto-hobb-idler-kit/README.md)
 
   Regular price
 
@@ -294,9 +294,9 @@ Sort by:
    per
 * ![Image of Roto Heatsink Temperature Sensor Kit](../../cdn/shop/files/2_ca71dfe7-c716-44a7-a268-4c31a14b1a02.png)
 
-  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/index.html)
+  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/README.md)
 
-  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/index.html)
+  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/README.md)
 
   Regular price
 
@@ -315,9 +315,9 @@ Sort by:
 * ![Image of Roto Heatsink](../../cdn/shop/files/3_8cf84db9-8518-413b-8671-5bab0867d70f.png)
   ![](../../cdn/shop/files/4_4f0ed673-f37f-4bc3-99c8-2ebad864f497.png)
 
-  ### [Roto Heatsink](../../products/roto-heatsink/index.html)
+  ### [Roto Heatsink](../../products/roto-heatsink/README.md)
 
-  ### [Roto Heatsink](../../products/roto-heatsink/index.html)
+  ### [Roto Heatsink](../../products/roto-heatsink/README.md)
 
   Regular price
 

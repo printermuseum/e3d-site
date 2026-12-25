@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -67,7 +67,7 @@ Printer Compatibility
 * Prusa MK3.5 (1)
   Prusa MK3.5 (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -81,29 +81,29 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Voltage
 
 * 24V (1)
   24V (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 4 products
 
 * ![Image of Prusa V6 24V HotEnd For Prusa MK3](../../cdn/shop/products/prusa-hotend-Hero-noptfe-noflush_22fe7719-b0bf-432c-a23f-ab3033412287.jpg)
   ![](../../cdn/shop/products/prusa-hotend-Context_b75d3ba3-28c5-4aee-9a03-5b6c44296855.jpg)
 
-  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/index.html)
+  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/README.md)
 
-  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/index.html)
+  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/README.md)
 
   Regular price
 
@@ -121,9 +121,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/files/Prusa-Thermsitor.jpg)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
   Regular price
 
@@ -141,9 +141,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Heater Cartridge 24V](../../cdn/shop/products/e3d-prusa-heating-cartridge-24v-40w-290309-en.jpg)
 
-  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/index.html)
+  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/README.md)
 
-  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/index.html)
+  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/README.md)
 
   Regular price
 
@@ -161,9 +161,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/products/heatbreak-Prusa-Hero.jpg)
 
-  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/index.html)
+  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/README.md)
 
-  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/index.html)
+  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/README.md)
 
   Regular price
 

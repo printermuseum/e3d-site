@@ -17,7 +17,7 @@ Link
 
 **E3D community shoutouts are your chance to get your best 3D printing projects in front of a global audience.**
 
-**[Contact us](../../../pages/contact-us/index.html) for your chance to get featured!**
+**[Contact us](../../../pages/contact-us/README.md) for your chance to get featured!**
 
 Phil Warren runs his own industrial design and model workshop, ‘Fantasy Forge’ based in Maine, USA. He got in touch to tell us about what he’s been 3D printing recently!
 
@@ -43,9 +43,9 @@ I’d never touched a 3D printer before, so I learned everything I know through 
 
 I’ve come to realise like any machine, a 3D printer needs to be treated with respect and regularly maintained. Without maintenance inevitably you will have breakdowns and downtime, which is frustrating.
 
-To anyone getting started, I’d say: get to know your machine before adding the myriad of [mods](https://discord.gg/AZgBbhyQMd) and [upgrades](../../../collections/revo-hotends/index.html) that are available. Look after your machine and it will continue to perform for many years.
+To anyone getting started, I’d say: get to know your machine before adding the myriad of [mods](https://discord.gg/AZgBbhyQMd) and [upgrades](../../../collections/revo-hotends/README.md) that are available. Look after your machine and it will continue to perform for many years.
 
-I like to use 5kg spools, and I’ve swapped out all the [HotEnd](../../../collections/revo-hotends/index.html) and bed wiring for silicon covered wires as these are way more flexible. I’ve also added some Z supports and taken the spool holder off the frame.
+I like to use 5kg spools, and I’ve swapped out all the [HotEnd](../../../collections/revo-hotends/README.md) and bed wiring for silicon covered wires as these are way more flexible. I’ve also added some Z supports and taken the spool holder off the frame.
 
 ### **So what project would you like to tell us about today?**
 
@@ -100,8 +100,8 @@ A huge thanks to Phil for sharing his huge project.
 
 Find lots of other hints and tips from other 3D printing enthusiasts to make your 3D prints better! Join the conversation on [Discord](https://discord.com/invite/Y3YEe5j), follow our [blog](../index.html "E3D blog"), and keep in touch on our [socials](https://linktr.ee/e3donline).
 
-Do you have an impressive 3D printing project you’d like us to highlight? [Get in touch](../../../pages/contact-us/index.html) and we can feature you!
+Do you have an impressive 3D printing project you’d like us to highlight? [Get in touch](../../../pages/contact-us/README.md) and we can feature you!
 
 [**Explore E3D community**](https://e3d-online.com/pages/events "E3D community")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

@@ -18,7 +18,7 @@ of
 
 # DiamondBack MK8 Nozzles
 
-[## DiamondBack MK8 Nozzles](index.html)
+[## DiamondBack MK8 Nozzles](HOME.md)
 
 ## Product Features
 
@@ -53,7 +53,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -68,7 +68,7 @@ US
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of DiamondBack MK8 Nozzles](../../cdn/shop/files/1_d06dffc2-353c-45ab-b76a-03daa6abf1b8.png)
 ![Image of DiamondBack MK8 Nozzles](../../cdn/shop/files/2_d77815a2-b426-486f-9b49-dbd3d6b0fe7d.png)

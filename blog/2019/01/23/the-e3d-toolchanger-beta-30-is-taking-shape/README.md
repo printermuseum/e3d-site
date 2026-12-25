@@ -9,7 +9,7 @@ Share
 
 Link
 
-# [Available To Buy Now!](../../../../../tc-ms/index.html)
+# [Available To Buy Now!](../../../../../tc-ms/README.md)
 
 ### **“Beta30’s are taking over the US”**
 
@@ -98,4 +98,4 @@ Romain Grangier Blog - <https://www.facebook.com/additmtl/>
 
 ToolChanging 3D printers - <https://www.facebook.com/groups/237615240416855/?ref=br_rs>
 
-[Back to blog](../../../../../blogs/news/index.html)
+[Back to blog](../../../../../blogs/news/README.md)

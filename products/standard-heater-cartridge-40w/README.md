@@ -19,7 +19,7 @@ of
 
 # Standard Heater Cartridge 40W
 
-[## Standard Heater Cartridge 40W](index.html)
+[## Standard Heater Cartridge 40W](HOME.md)
 
 ## Product Features
 
@@ -51,7 +51,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -66,7 +66,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Standard Heater Cartridge 40W](../../cdn/shop/files/Red_Heater.jpg)
 ![Image of Standard Heater Cartridge 40W](../../cdn/shop/files/Yellow_Heater.jpg)

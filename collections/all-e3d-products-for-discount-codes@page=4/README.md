@@ -13,7 +13,7 @@ All E3D products that are discountable. This excludes resold products such as Du
 
 ## Filter:
 
-[Remove all](../all-e3d-products-for-discount-codes/index.html)
+[Remove all](../all-e3d-products-for-discount-codes/README.md)
 
 Printer Compatibility
 (0)
@@ -210,7 +210,7 @@ Printer Compatibility
 * Prusa MK3.5 (1)
   Prusa MK3.5 (1 products)
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Parent Product
 
@@ -249,7 +249,7 @@ Parent Product
 * Revo Voron (3)
   Revo Voron (3 products)
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Price
 
@@ -263,14 +263,14 @@ From
 
 To
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Filament Diameter
 
 * 1.75mm (4)
   1.75mm (4 products)
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Voltage
 
@@ -279,7 +279,7 @@ Voltage
 * 24V (4)
   24V (4 products)
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Compatible filament
 
@@ -300,22 +300,22 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Sort by:
 
-[Remove all](../all-e3d-products-for-discount-codes/index.html)
+[Remove all](../all-e3d-products-for-discount-codes/README.md)
 
-[Remove all](../all-e3d-products-for-discount-codes/index.html)
+[Remove all](../all-e3d-products-for-discount-codes/README.md)
 
 ## 60 products
 
 * ![Image of Revo Hemera Heatsink](../../cdn/shop/products/HemeraSpring1_1.png)
   ![](../../cdn/shop/products/HemeraSpring2_1.png)
 
-  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/README.md)
 
-  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/README.md)
 
   Regular price
 
@@ -333,11 +333,11 @@ Sort by:
    per
 * ![Image of Heatsink with Coupling](../../cdn/shop/products/MicrosoftTeams-image_335.png)
 
-  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/index.html)
+  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/README.md)
 
   Sold out
 
-  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/index.html)
+  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/README.md)
 
   Regular price
 
@@ -357,9 +357,9 @@ Sort by:
   Sold out
 * ![Image of Revo Micro Fan](../../cdn/shop/products/microfan_63dc1ef4-734a-4bb1-b829-639a6c5687d8.jpg)
 
-  ### [Revo™ Micro Fan](../../products/revo-micro-fan/index.html)
+  ### [Revo™ Micro Fan](../../products/revo-micro-fan/README.md)
 
-  ### [Revo™ Micro Fan](../../products/revo-micro-fan/index.html)
+  ### [Revo™ Micro Fan](../../products/revo-micro-fan/README.md)
 
   Regular price
 
@@ -377,9 +377,9 @@ Sort by:
    per
 * ![Image oF Revo Micro Fan Duct](../../cdn/shop/products/MicroFanDuct.jpg)
 
-  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/index.html)
+  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/README.md)
 
-  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/index.html)
+  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/README.md)
 
   Regular price
 
@@ -397,9 +397,9 @@ Sort by:
    per
 * ![Image of Revo High Temperature HeaterBlock](../../cdn/shop/files/RevoHTHeaterCartridge.png)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
   Regular price
 
@@ -417,11 +417,11 @@ Sort by:
    per
 * ![Image of Titan Aqua Pinon Gear](../../cdn/shop/products/aqua-pinion-gear.jpg)
 
-  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/index.html)
+  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/README.md)
 
   Sold out
 
-  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/index.html)
+  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/README.md)
 
   Regular price
 
@@ -441,11 +441,11 @@ Sort by:
   Sold out
 * ![Image of Hemera Extension Cable for Toolchanging](../../cdn/shop/products/HemeraMotorExtCable.jpg)
 
-  ### [Hemera Extension Cable for ToolChanger](../../products/hemera-extension-cable-for-toolchanger/index.html)
+  ### [Hemera Extension Cable for ToolChanger](../../products/hemera-extension-cable-for-toolchanger/README.md)
 
   Sold out
 
-  ### [Hemera Extension Cable for ToolChanger](../../products/hemera-extension-cable-for-toolchanger/index.html)
+  ### [Hemera Extension Cable for ToolChanger](../../products/hemera-extension-cable-for-toolchanger/README.md)
 
   Regular price
 

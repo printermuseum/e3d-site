@@ -15,7 +15,7 @@ Unlock the full potential of your Voron with our curated range of premium upgrad
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -60,7 +60,7 @@ Printer Compatibility
 * Voron 2.4 (3)
   Voron 2.4 (3 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -74,22 +74,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 3 products
 
 * ![Image of Revo Voron PZ Probe™ Coldside](../../cdn/shop/files/bedcloseup.161.png)
   ![](../../cdn/shop/files/RevoPZProbeVoronColdsideKit.webp)
 
-  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/index.html)
+  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/README.md)
 
-  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/index.html)
+  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/README.md)
 
   Regular price
 
@@ -107,9 +107,9 @@ Sort by:
    per
 * ![Image of Revo Voron Coldside Kit](../../cdn/shop/files/REVO-VORON-COLD.jpg)
 
-  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/index.html)
+  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/README.md)
 
-  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/index.html)
+  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/README.md)
 
   Regular price
 
@@ -128,9 +128,9 @@ Sort by:
 * ![Image of Roto Vitamins](../../cdn/shop/files/rotovitaminssetup.244.png)
   ![](../../cdn/shop/files/rotovitaminssetup.241.png)
 
-  ### [Roto Vitamins](../../products/roto-vitamins/index.html)
+  ### [Roto Vitamins](../../products/roto-vitamins/README.md)
 
-  ### [Roto Vitamins](../../products/roto-vitamins/index.html)
+  ### [Roto Vitamins](../../products/roto-vitamins/README.md)
 
   Regular price
 

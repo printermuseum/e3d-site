@@ -15,7 +15,7 @@ The innovative ultra-hard coating in the ObXiDian 500 range**delivers massiv
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -90,7 +90,7 @@ Printer Compatibility
 * Prusa CORE One L (1)
   Prusa CORE One L (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -104,22 +104,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 1 product
 
 * ![Image of ObXiDian® 500 Prusa Nextruder Nozzles](../../cdn/shop/files/0600_OBD_PRUSA_SF.851.png)
   ![](../../cdn/shop/files/0400_OBD_PRUSA_SF.850.png)
 
-  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/index.html)
+  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/README.md)
 
-  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/index.html)
+  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/README.md)
 
   Regular price
 

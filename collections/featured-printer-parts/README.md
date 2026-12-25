@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Price
 
@@ -46,21 +46,21 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 3 products
 
 * ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/files/Prusa-Thermsitor.jpg)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
   Regular price
 
@@ -78,9 +78,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/products/heatbreak-Prusa-Hero.jpg)
 
-  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/index.html)
+  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/README.md)
 
-  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/index.html)
+  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/README.md)
 
   Regular price
 
@@ -98,9 +98,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Heater Cartridge 24V](../../cdn/shop/products/e3d-prusa-heating-cartridge-24v-40w-290309-en.jpg)
 
-  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/index.html)
+  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/README.md)
 
-  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/index.html)
+  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/README.md)
 
   Regular price
 

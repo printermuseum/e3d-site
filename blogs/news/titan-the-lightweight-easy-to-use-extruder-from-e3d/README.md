@@ -115,4 +115,4 @@ We’re exceptionally happy with Titan, we’ve run the product for thousands of
 
 In summary, we’re quite sure that Titan gives you the best performance to weight ratio, performance to size ratio, performance to cost ratio, and ease of use of any commercial extruder out there.
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

@@ -18,7 +18,7 @@ of
 
 # DiamondBack Nozzles For Creality Spider
 
-[## DiamondBack Nozzles For Creality Spider](index.html)
+[## DiamondBack Nozzles For Creality Spider](HOME.md)
 
 ## Product Features
 
@@ -62,7 +62,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -77,7 +77,7 @@ US
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of DiamondBack Nozzles For Creality Spider](../../cdn/shop/files/Spider_0.25mm_542aecaf-23c7-4fa2-8448-fdad45c0e0fa.jpg)
 ![Image of DiamondBack Nozzles For Creality Spider](../../cdn/shop/files/Spider_0.4mm_1baa8347-1f71-44b7-8a3c-916721a29a9c.jpg)

@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Price
 
@@ -46,22 +46,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 1 product
 
 * ![Image of Revo Prusa Coldside Kits](../../cdn/shop/files/REVO-SIX-PRUSA-COLD.jpg)
   ![](../../cdn/shop/files/REVO-MICRO-PMINI-COLD.jpg)
 
-  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/index.html)
+  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/README.md)
 
-  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/index.html)
+  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/README.md)
 
   Regular price
 

@@ -13,19 +13,19 @@ We're always evolving our product offerings to deliver better performance, relia
 
 If you have any questions or require legacy support, please don't hesitate to contact us.
 
-[Contact Us](../contact-us/index.html)[Help Centre](../e3d-help-centre/index.html)
+[Contact Us](../contact-us/README.md)[Help Centre](../e3d-help-centre/README.md)
 
 ## Popular collections
 
 * [![Prusa Upgrades](../../cdn/shop/collections/6.png)
 
-  ### Prusa Upgrades](../../collections/prusa-upgrades/index.html)
+  ### Prusa Upgrades](../../collections/prusa-upgrades/README.md)
 * [![Bambu Lab Upgrades](../../cdn/shop/collections/Untitled_design_86.png)
 
-  ### Bambu Lab Upgrades](../../collections/bambu-hotends/index.html)
+  ### Bambu Lab Upgrades](../../collections/bambu-hotends/README.md)
 * [![Voron Upgrades](../../cdn/shop/collections/1584980215_VoronDesignLogoThumb.png.a5b44d3544eb6fec2f913cc5ec1425c7_2.png)
 
-  ### Voron Upgrades](../../collections/voron-upgrades-1/index.html)
+  ### Voron Upgrades](../../collections/voron-upgrades-1/README.md)
 * [![Creality Upgrades](../../cdn/shop/collections/Untitled_design_13_bcb7b1fb-2846-4c87-80c6-77b6f1436bc4.png)
 
-  ### Creality Upgrades](../../collections/creality-upgrades/index.html)
+  ### Creality Upgrades](../../collections/creality-upgrades/README.md)

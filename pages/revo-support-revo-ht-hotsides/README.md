@@ -7,7 +7,7 @@
 
 Enter a keyword and press search
 
-[### Revo Support: HT PT100 Hotside](../revo-support-high-temperature-pt100-hotside/index.html)
-[### Revo Support: HT PT1000 Hotside](../revo-support-ht-pt1000-hotside/index.html)
-[### Revo Support: UHT PT100 Hotside](../revo-support-uht-pt100-hotside/index.html)
-[### Revo Support: UHT PT1000 Hotside](../revo-support-uht-pt1000-hotside/index.html)
+[### Revo Support: HT PT100 Hotside](../revo-support-high-temperature-pt100-hotside/README.md)
+[### Revo Support: HT PT1000 Hotside](../revo-support-ht-pt1000-hotside/README.md)
+[### Revo Support: UHT PT100 Hotside](../revo-support-uht-pt100-hotside/README.md)
+[### Revo Support: UHT PT1000 Hotside](../revo-support-uht-pt1000-hotside/README.md)

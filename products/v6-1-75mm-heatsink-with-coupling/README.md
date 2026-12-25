@@ -14,7 +14,7 @@ of
 
 # Universal V6 1.75mm HeatSink with Coupling
 
-[## Universal V6 1.75mm HeatSink with Coupling](index.html)
+[## Universal V6 1.75mm HeatSink with Coupling](HOME.md)
 
 ## Product Features
 
@@ -37,7 +37,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Universal V6 Heatsink with Coupling](../../cdn/shop/products/heatsink-v6-1.75mm-Hero_824aa86b-5d58-4553-854f-8bf72445b9eb.jpg)
 

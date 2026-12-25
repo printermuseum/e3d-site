@@ -95,7 +95,7 @@ Tag **@E3Donline** and use the hashtag **#E3DPumpkin** with a picture of your fi
 
 ***“E3D multi-material pumpkin***
 
-*I remixed the E3D mini pumpkin model to include the E3D Logo, and modified it specifically for Multimaterial printing so I could print it on my [E3D Hemera Toolchanger](../../../products/toolchanger-hemera-bundle/index.html).”*
+*I remixed the E3D mini pumpkin model to include the E3D Logo, and modified it specifically for Multimaterial printing so I could print it on my [E3D Hemera Toolchanger](../../../products/toolchanger-hemera-bundle/README.md).”*
 
 *![E3DPumpkin example entry](../../../pictures/Example-entry.jpg)*
 
@@ -207,4 +207,4 @@ Repeat for each of the three parts of the model.
 
 [**E3D Discord**](https://discord.gg/xepHGYXUWX)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

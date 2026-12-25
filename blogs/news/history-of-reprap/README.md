@@ -27,7 +27,7 @@ Early  such as the Mendel90 and Huxley gave Design and Technology teacher
 
 Today, TeamE3D is 60 strong, and growing. We maintain a secure position in the 3D printing industry by producing expert-engineered high quality HotEnds and extrusion systems for FDM 3D printing. 3D printers have evolved since the early RepRap machines, but the engineering complexity of HotEnds and extrusion systems remains. Today, some of the biggest OEMs in the industry, including Prusa Research, BCN3D, and Creality, depend on E3D-developed systems to make their machines extrude industrial-grade polymers reliably and effectively. 
 
-Some of our most successful consumer products include the [V6 All-Metal HotEnd](../../../products/v6-all-metal-hotend/index.html), [Volcano](../../../products/volcano-hotend/index.html), and [Titan](https://e3d-online.com/collections/extruders/products/titan-extruder), which have been fitted into countless 3D printers throughout the world. We consider our [ToolChanger & Motion System](https://e3d-online.com/products/e3d-toolchanger-motion-system-bundle) and [ASMBL](../asmbl/index.html) technology to be one of the biggest innovations in FDM technology in the last decade, and in the spirit of RepRap, we’ve made the designs for this [completely open source](https://github.com/e3donline/ToolChanger) so people can use them as a reference to create a new standard.
+Some of our most successful consumer products include the [V6 All-Metal HotEnd](../../../products/v6-all-metal-hotend/README.md), [Volcano](../../../products/volcano-hotend/README.md), and [Titan](https://e3d-online.com/collections/extruders/products/titan-extruder), which have been fitted into countless 3D printers throughout the world. We consider our [ToolChanger & Motion System](https://e3d-online.com/products/e3d-toolchanger-motion-system-bundle) and [ASMBL](../asmbl/README.md) technology to be one of the biggest innovations in FDM technology in the last decade, and in the spirit of RepRap, we’ve made the designs for this [completely open source](https://github.com/e3donline/ToolChanger) so people can use them as a reference to create a new standard.
 
 # **What’s next****for E3D****?**
 
@@ -37,4 +37,4 @@ If this journey has taught us anything, it’s that great things can happen when
 
 *If you like discussing RepRap things, why not join our**Official**[Discord](https://discord.gg/Y3YEe5j) community**, where we talk about 3D printing**all the time.*
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

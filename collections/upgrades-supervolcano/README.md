@@ -13,7 +13,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Parent Product
 (0)
@@ -94,7 +94,7 @@ Parent Product
 * SuperVolcano (1)
   SuperVolcano (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -108,22 +108,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 2 products
 
 * ![Image of Heatsink with Coupling](../../cdn/shop/products/pt1000-Hero.jpg)
   ![](../../cdn/shop/products/pt1000-Detail.jpg)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
   Regular price
 
@@ -141,11 +141,11 @@ Sort by:
    per
 * ![Image of External Thermocouple Board](../../cdn/shop/products/thermocouple-boards-hero_b42695b2-5251-4597-b87d-b6b1514ddbee.jpg)
 
-  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/index.html)
+  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/README.md)
 
   Sold out
 
-  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/index.html)
+  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/README.md)
 
   Regular price
 

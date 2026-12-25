@@ -13,7 +13,7 @@ Buy-together-and-save products for the V6 All-Metal Hotend.
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Price
 
@@ -48,22 +48,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 2 products
 
 * ![Image of Pack of 3 V6 Silicone Socks](../../cdn/shop/products/silicone-sock-standard-hero.jpg)
   ![](../../cdn/shop/products/silicone-sock-standard-detail.jpg)
 
-  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/index.html)
+  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/README.md)
 
-  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/index.html)
+  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/README.md)
 
   Regular price
 
@@ -82,9 +82,9 @@ Sort by:
 * ![Image of Pack of 3 V6 Socks Pro](../../cdn/shop/products/Pro-Socks-hero.jpg)
   ![](../../cdn/shop/products/Pro-Socks-detail.jpg)
 
-  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/index.html)
+  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/README.md)
 
-  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/index.html)
+  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/README.md)
 
   Regular price
 

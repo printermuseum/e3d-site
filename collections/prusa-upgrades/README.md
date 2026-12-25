@@ -15,7 +15,7 @@ Featuring products from our popular [ObXidian](../obx-nozzles/index.html "ObXi
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -113,7 +113,7 @@ Printer Compatibility
 * Prusa CORE One L (7)
   Prusa CORE One L (7 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -127,29 +127,29 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Voltage
 
 * 24V (1)
   24V (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 10 products
 
 * ![Image of ObXiDian® 500 Prusa Nextruder Nozzles](../../cdn/shop/files/0600_OBD_PRUSA_SF.851.png)
   ![](../../cdn/shop/files/0400_OBD_PRUSA_SF.850.png)
 
-  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/index.html)
+  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/README.md)
 
-  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/index.html)
+  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/README.md)
 
   Regular price
 
@@ -168,9 +168,9 @@ Sort by:
 * ![Image of DiamondBack Prusa Nextruder Nozzles](../../cdn/shop/files/Prusa_Nozzle_0400.png)
   ![](../../cdn/shop/files/Prusa_Nozzle_0600.png)
 
-  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/index.html)
+  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/README.md)
 
-  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/index.html)
+  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/README.md)
 
   Regular price
 
@@ -189,9 +189,9 @@ Sort by:
 * ![Image of Brass High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/BRA-0600.323.png)
   ![](../../cdn/shop/files/BRA-0800.325.png)
 
-  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/index.html)
+  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/README.md)
 
-  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/index.html)
+  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/README.md)
 
   Regular price
 
@@ -210,9 +210,9 @@ Sort by:
 * ![Image of ObXidian® High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/OBX-0400.319_18bc6d94-2db2-419a-8d19-b7b290e33ef9.png)
   ![](../../cdn/shop/files/OBX-0800.321.png)
 
-  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/index.html)
+  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/README.md)
 
-  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/index.html)
+  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/README.md)
 
   Regular price
 
@@ -231,11 +231,11 @@ Sort by:
 * ![Image pf Roto Extruder Prusa MK3 Edition](../../cdn/shop/files/RotoMK3.327.png)
   ![](../../cdn/shop/files/RotoMK3Coldside.323.png)
 
-  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/index.html)
+  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/README.md)
 
   Sold out
 
-  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/index.html)
+  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/README.md)
 
   Regular price
 
@@ -256,9 +256,9 @@ Sort by:
 * ![Image of Revo Prusa Coldside Kits](../../cdn/shop/files/REVO-SIX-PRUSA-COLD.jpg)
   ![](../../cdn/shop/files/REVO-MICRO-PMINI-COLD.jpg)
 
-  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/index.html)
+  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/README.md)
 
-  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/index.html)
+  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/README.md)
 
   Regular price
 
@@ -277,9 +277,9 @@ Sort by:
 * ![Image of ObXidian® Prusa Nextruder Nozzles](../../cdn/shop/files/Prusa_MK4_XL_OBX_0600_2.jpg)
   ![](../../cdn/shop/files/Prusa_MK4_XL_OBX_0400.jpg)
 
-  ### [ObXidian® Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-prusa-nozzles-for-mk4-xl/index.html)
+  ### [ObXidian® Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-prusa-nozzles-for-mk4-xl/README.md)
 
-  ### [ObXidian® Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-prusa-nozzles-for-mk4-xl/index.html)
+  ### [ObXidian® Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-prusa-nozzles-for-mk4-xl/README.md)
 
   Regular price
 
@@ -297,9 +297,9 @@ Sort by:
    per
 * ![Image of Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../cdn/shop/files/PrusaV6Adaptor.png)
 
-  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/index.html)
+  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/README.md)
 
-  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/index.html)
+  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/README.md)
 
   Regular price
 
@@ -318,9 +318,9 @@ Sort by:
 * ![Image of Brass Prusa Nextruder Nozzles](../../cdn/shop/products/MK4Website_1.png)
   ![](../../cdn/shop/products/MK4Website_2.png)
 
-  ### [Brass Prusa Nextruder Nozzles](../../products/genuine-e3d-prusa-nozzles/index.html)
+  ### [Brass Prusa Nextruder Nozzles](../../products/genuine-e3d-prusa-nozzles/README.md)
 
-  ### [Brass Prusa Nextruder Nozzles](../../products/genuine-e3d-prusa-nozzles/index.html)
+  ### [Brass Prusa Nextruder Nozzles](../../products/genuine-e3d-prusa-nozzles/README.md)
 
   Regular price
 
@@ -339,9 +339,9 @@ Sort by:
 * ![Image of Prusa V6 24V HotEnd For Prusa MK3](../../cdn/shop/products/prusa-hotend-Hero-noptfe-noflush_22fe7719-b0bf-432c-a23f-ab3033412287.jpg)
   ![](../../cdn/shop/products/prusa-hotend-Context_b75d3ba3-28c5-4aee-9a03-5b6c44296855.jpg)
 
-  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/index.html)
+  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/README.md)
 
-  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/index.html)
+  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/README.md)
 
   Regular price
 

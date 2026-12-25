@@ -15,7 +15,7 @@ The innovative ultra-hard coating in the ObXiDian 500 range**delivers massiv
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -119,7 +119,7 @@ Printer Compatibility
 * Bambu Lab X2D (1)
   Bambu Lab X2D (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -133,29 +133,29 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Maximum Temperature
 
 * 500°C (1)
   500°C (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 2 products
 
 * ![Image of High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../cdn/shop/files/ObXiDian_500_H2P2X2A2_Black_0.6mm_1.png)
   ![](../../cdn/shop/files/ObXiDian_500_H2P2X2A2_Black_0.6mm_2.png)
 
-  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/index.html)
+  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/README.md)
 
-  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/index.html)
+  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/README.md)
 
   Regular price
 
@@ -174,9 +174,9 @@ Sort by:
 * ![Image of High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/Allinone.808.png)
   ![](../../cdn/shop/files/Allinone.802.png)
 
-  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/index.html)
+  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/README.md)
 
-  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/index.html)
+  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/README.md)
 
   Regular price
 

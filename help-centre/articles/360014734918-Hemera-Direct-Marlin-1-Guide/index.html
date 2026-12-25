@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>Hemera (Direct) Marlin 1 Guide – E3D Help Centre</title>
+<meta content="1. Download the Marlin firmware Source files for your specific printer.      2. Unzip the folder and open the Marlin.ino file   Check to..." name="description"/><meta content="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="Hemera (Direct) Marlin 1 Guide" property="og:title"/>
+<meta content="1. Download the Marlin firmware Source files for your specific printer.
+ 
+
+ 
+2. Unzip the folder and open the Marlin.ino file
+ 
+Check to make sure you have selected the correct board. If you are un..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/360014734918-Hemera-Direct-Marlin-1-Guide" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/360014734918-Hemera-Direct-Marlin-1-Guide" rel="canonical"/>
+
+
+
+
+
+
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+
+
+
+</head>
+<body class="">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div class="logo">
+<a href="../../index.html" title="Home">
+<img alt="E3D Help Centre Help Center home page" src="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB"/>
+</a>
+</div>
+<div class="nav-wrapper-desktop">
+<nav aria-label="User navigation" class="user-nav" id="user-nav">
+<ul class="user-nav-list">
+<li></li>
+<li><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a></li>
+<li>
+<a class="sign-in" href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F360014734918-Hemera-Direct-Marlin-1-Guide" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+</ul>
+</nav>
+</div>
+<div class="nav-wrapper-mobile">
+
+<nav aria-expanded="false" class="menu-list-mobile" id="user-nav-mobile">
+<ul class="menu-list-mobile-items">
+<li class="item">
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F360014734918-Hemera-Direct-Marlin-1-Guide" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+<li class="nav-divider"></li>
+<li class="item"></li>
+<li class="item"><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new" role="menuitem">Submit a request</a></li>
+<li class="nav-divider"></li>
+
+</ul>
+</nav>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<div class="sub-nav">
+<nav aria-label="Current location">
+<ol class="breadcrumbs">
+<li>
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li>
+<a href="../../categories/6051540453917-E3D-Classics-Support/index.html">E3D Classics Support</a>
+</li>
+<li>
+<a href="../../sections/6157569994909-Hemera-Hemera-XS/index.html">Hemera/Hemera XS</a>
+</li>
+</ol>
+</nav>
+<div class="search-container">
+<svg aria-hidden="true" class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+
+</div>
+</div>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="Hemera (Direct) Marlin 1 Guide">
+          Hemera (Direct) Marlin 1 Guide
+          
+        </h1>
+
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><p>1. <span>Download the Marlin firmware Source files for your specific printer.</span></p>
+<p> </p>
+<p><img alt="Look for the Marlin.ino file inside the folder." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/DTPbQlDdYhWPtEi3.medium"/></p>
+<p> </p>
+<p>2. Unzip the folder and open<span> the Marlin.ino file</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-pink130">Check to make sure you have selected the correct board. If you are unsure which to select you may need to contact your printer manufacturer.</span></p>
+<p> </p>
+<p><img alt="Select the configuration.h tab." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/FrhbIqPyI22P5ETn.medium"/></p>
+<p><span>4. Select the tab </span></p>
+<pre><span>configuration.h</span></pre>
+<p> </p>
+<p><span><img alt="Scroll down until you find the Thermal settings." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/i62EIcsXjvfXfYHb.medium"/></span></p>
+<p><span><img alt="You should see #define TEMP_SENSOR_0 X" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/JbcIxNGenJuZjJs4.medium"/></span></p>
+<p>5. Scroll down until you find the Thermal settings.</p>
+<p class="wysiwyg-indent2">You should see</p>
+<pre> #define TEMP_SENSOR_0 X</pre>
+<p class="wysiwyg-indent2">This needs to be changed to</p>
+<pre> #define TEMP_SENSOR_0 5</pre>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-pink130">This means you are changing the temperature sensor type to a 100K thermistor - ATC Semitec 104GT-2 (Used in ParCan &amp; J-Head) (4.7k pullup).</span></p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-pink130">In this case X refers to whatever parameter you may have set.</span></p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-pink120">If you skip this step the temperature will not be read correctly.</span></p>
+<p class="wysiwyg-indent2"> </p>
+<p><img alt="Scroll down a bit further and you will find. the minimum and maximum temperate settings." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/UZTwPx4GY5tapcxh.medium"/></p>
+<p>6. Scroll down a bit further and you will find. the minimum and maximum temperate settings.</p>
+<p class="wysiwyg-indent2">Marlin has a -15°C restriction on the maximum temperature able to be set on the LCD, so in order to hot tighten at 285°C you will need to set the max temperature in the firmware to 300°C.</p>
+<p class="wysiwyg-indent2">Never exceed 285°C when using the thermistor with Hemera.</p>
+<p class="wysiwyg-indent2"> </p>
+<p><img alt="Make sure thermal runaway protection is enabled." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/chFuQkeBiDxcsHXV.medium"/></p>
+<p>7. Make sure thermal runaway protection is enabled.</p>
+<p class="wysiwyg-indent2">If you see</p>
+<pre class="wysiwyg-indent2">// </pre>
+<p class="wysiwyg-indent2">in front of the</p>
+<pre class="wysiwyg-indent2">#define </pre>
+<p class="wysiwyg-indent2">remove them to enable.</p>
+<p class="wysiwyg-indent2"> </p>
+<p><img alt="Scroll down to the movement settings." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/BUZeQiMooSEmDaeL.medium"/></p>
+<p><img alt="You will need to change the esteps per mm value from X to 409." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vXQZ1Zmo5nRbxQrT.medium"/></p>
+<p>8. Scroll down to the movement settings.</p>
+<p class="wysiwyg-indent2">You will need to change the last figure in the </p>
+<pre>#define DEFAULT_AXIS_STEPS_PER_UNIT</pre>
+<p class="wysiwyg-indent2">to <strong>409</strong></p>
+<p><span class="wysiwyg-color-pink130">You can further calibrate the esteps per mm later if need be. This figure is based on a typical  <strong>x16</strong> microstepping value.</span></p>
+<p> </p>
+<p><span>9. You can now select upload to load the modified firmware.</span></p>
+<p> </p>
+<p>10. In order to make sure the temperature reading is as stable as possible it is important to PID tune the setup.</p>
+<p class="wysiwyg-indent3">The easiest way to do this is to use Repetier Host.</p>
+<p class="wysiwyg-indent3">Repetier Host can be downloaded here:<span> </span><a href="https://www.repetier.com/" rel="nofollow noopener noreferrer">https://www.repetier.com/</a></p>
+<p class="wysiwyg-indent1"><span class="wysiwyg-color-pink120">Only run a PID tune after you have uploaded the new thermal settings to your printer.</span></p>
+<p class="wysiwyg-indent3"> </p>
+<p><img alt="Once you have downloaded Repetier Host open it up and click printer settings" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/2hASqYUBAy6GW2LC.medium"/></p>
+<p> </p>
+<p>11. Once you have downloaded Repetier Host open it up and click printer settings</p>
+<p class="wysiwyg-indent2">Make sure the COM port you have the printer plugged into is selected.</p>
+<p class="wysiwyg-indent2">Make sure the Baudrate is <strong>115200</strong></p>
+<p> </p>
+<p><img alt="Select connect." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/4ZFVOnM4DQGDQUeK.medium"/></p>
+<p><img alt="Select manual control." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/dc5yI2aDHMonOCfk.medium"/></p>
+<p>12. Select connect.</p>
+<p> </p>
+<p>13. Select manual control.</p>
+<p class="wysiwyg-indent2">This will then allow the entry of Gcode.</p>
+<p><img alt="M303 C5 [E0] S200" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/WyAmWUMEwxbtrWMH.medium"/></p>
+<p> </p>
+<p>14. Enter the following into the terminal: </p>
+<pre>M303 C5 [E0] S200</pre>
+<p class="wysiwyg-indent2">Then press enter.</p>
+<p class="wysiwyg-indent2"> </p>
+<p><img alt="After it has run through the 5 cycles that were set it will show the Kp,Ki, and Kd values in the dialog box." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/WHFWTm1XRlUsDgd1.medium"/></p>
+<p>15. After it has run through the 5 cycles that were set it will show the <strong>Kp, Ki</strong>, and <strong>Kd</strong> values in the dialogue box.</p>
+<p> </p>
+<p>16. Make a note of these values.</p>
+<p><img alt="Open the Arduino IDE again and find the PID settings in configuration.h" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/LAZvXGnkDmSFCnXe.medium"/></p>
+<p><img alt="Replace the old values with the ones you just gained from the PID tune." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cSMTyAHhoLTBkRl5.medium"/></p>
+<p> </p>
+<p>17. Open the Arduino IDE again and find the PID settings in</p>
+<pre>configuration.h</pre>
+<p> </p>
+<p>18. Replace the old values with the ones you just gained from the PID tune.</p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-pink130">The values entered here will not necessarily be the same as yours.</span></p>
+<p class="wysiwyg-indent2">Select upload to load the new settings.</p>
+<p> </p>
+<p><img alt="If you get an error saying can't connect to board you will need to disconnect your printer from repetier host and then try again." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/1HmtJmmFabQrwbqn.medium"/></p>
+<p><span>19. If you get an error saying can't connect to board you will need to disconnect your printer from                    repetier host and then try again.</span></p>
+<p> </p></div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+</div>
+
+
+
+</footer>
+
+</article>
+</div>
+</div>
+</main>
+<footer class="footer">
+<div class="footer-inner">
+<a href="../../index.html" title="Home">E3D Help Centre</a>
+<div class="footer-language-selector">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

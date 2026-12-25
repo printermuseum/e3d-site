@@ -9,16 +9,16 @@ Help Centre
 
 [![Revo Support](../../cdn/shop/files/RapidChange_Revo_1.webp)
 
-### Revo Support](../revo-support/index.html)[![Bambu Lab Support](../../cdn/shop/files/bambulablogo.webp)
+### Revo Support](../revo-support/README.md)[![Bambu Lab Support](../../cdn/shop/files/bambulablogo.webp)
 
-### Bambu Lab Support](../bambu-lab-support/index.html)[![Prusa Support](../../cdn/shop/files/images.png)
+### Bambu Lab Support](../bambu-lab-support/README.md)[![Prusa Support](../../cdn/shop/files/images.png)
 
-### Prusa Support](../prusa-support/index.html)[![Creality Support](../../cdn/shop/files/images_1.png)
+### Prusa Support](../prusa-support/README.md)[![Creality Support](../../cdn/shop/files/images_1.png)
 
-### Creality Support](../creality-support/index.html)[![PZ Probe Standalone](../../cdn/shop/files/bedcloseup.189.png)
+### Creality Support](../creality-support/README.md)[![PZ Probe Standalone](../../cdn/shop/files/bedcloseup.189.png)
 
-### PZ Probe Standalone](../pz-probe-standalone/index.html)[![E3D Classics Support](../../cdn/shop/files/v6-hero.jpg)
+### PZ Probe Standalone](../pz-probe-standalone/README.md)[![E3D Classics Support](../../cdn/shop/files/v6-hero.jpg)
 
-### E3D Classics Support](../e3d-classics-support/index.html)[![Useful Tools](../../cdn/shop/files/untitled.836.png)
+### E3D Classics Support](../e3d-classics-support/README.md)[![Useful Tools](../../cdn/shop/files/untitled.836.png)
 
-### Useful Tools](../useful-tools/index.html)[### ToolChanger](../toolchanger-support/index.html)
+### Useful Tools](../useful-tools/README.md)[### ToolChanger](../toolchanger-support/README.md)

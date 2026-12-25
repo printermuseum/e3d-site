@@ -11,7 +11,7 @@ Case study
 
 How E3D’s Bastion Gears and ObXiDian 500 HotEnds supported Yorkshire3D’s goal of reduced downtime and consistently reliable production
 
-[Get in touch](../contact-us/index.html)
+[Get in touch](../contact-us/README.md)
 
 ![](../../cdn/shop/files/Untitled_design_78_7a1d93da-d7fe-496b-8df3-ad0363c534c5.png)
 
@@ -71,4 +71,4 @@ A standout moment during the trial was when one upgraded P1S developed a loose b
 
 Partner with E3D for extrusion systems that unlock printing with new materials, reduce downtime, and amplify productivity.
 
-[Get in touch](../contact-us/index.html)
+[Get in touch](../contact-us/README.md)

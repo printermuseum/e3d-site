@@ -13,7 +13,7 @@ All E3D Hemera related products.
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Price
 
@@ -48,21 +48,21 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 7 products
 
 * ![Image of Hemera Heatbreak](../../cdn/shop/products/Heatbreak2.jpg)
 
-  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/index.html)
+  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/README.md)
 
-  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/index.html)
+  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/README.md)
 
   Regular price
 
@@ -80,9 +80,9 @@ Sort by:
    per
 * ![Image of Hemera Hot Side](../../cdn/shop/products/HermesHotside2.jpg)
 
-  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/index.html)
+  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/README.md)
 
-  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/index.html)
+  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/README.md)
 
   Regular price
 
@@ -100,9 +100,9 @@ Sort by:
    per
 * ![Image of Hemera Fixings Kit](../../cdn/shop/products/HermesFixings2.jpg)
 
-  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/index.html)
+  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/README.md)
 
-  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/index.html)
+  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/README.md)
 
   Regular price
 
@@ -120,9 +120,9 @@ Sort by:
    per
 * ![Image of Hemera Bowden Adapter](../../cdn/shop/products/Bowdaptor.jpg)
 
-  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/index.html)
+  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/README.md)
 
-  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/index.html)
+  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/README.md)
 
   Regular price
 
@@ -140,9 +140,9 @@ Sort by:
    per
 * ![Image of Hemera Idler Kit](../../cdn/shop/products/IdlerKit.jpg)
 
-  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/index.html)
+  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/README.md)
 
-  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/index.html)
+  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/README.md)
 
   Regular price
 
@@ -160,9 +160,9 @@ Sort by:
    per
 * ![Image of Hemera Replacement Drivetrain](../../cdn/shop/products/20210119_155609.jpg)
 
-  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/index.html)
+  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/README.md)
 
-  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/index.html)
+  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/README.md)
 
   Regular price
 
@@ -180,11 +180,11 @@ Sort by:
    per
 * ![Image of Heatsink with Coupling](../../cdn/shop/products/MicrosoftTeams-image_335.png)
 
-  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/index.html)
+  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/README.md)
 
   Sold out
 
-  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/index.html)
+  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/README.md)
 
   Regular price
 

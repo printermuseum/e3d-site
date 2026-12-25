@@ -106,4 +106,4 @@ E3D and Lulzbot have now collaborated on **five different toolheads**, The MOAR
 
 **ToolHeads Assemble!**
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

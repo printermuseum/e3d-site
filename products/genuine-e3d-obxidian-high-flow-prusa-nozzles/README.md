@@ -16,7 +16,7 @@ of
 
 # ObXidian® High Flow Prusa Nextruder Nozzles
 
-[## ObXidian® High Flow Prusa Nextruder Nozzles](index.html)
+[## ObXidian® High Flow Prusa Nextruder Nozzles](HOME.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -67,7 +67,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of ObXidian® High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/OBX-0400.319_18bc6d94-2db2-419a-8d19-b7b290e33ef9.png)
 ![Image of ObXidian® High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/OBX-0800.321.png)
@@ -122,7 +122,7 @@ Avoid additional charges and lead time by ordering from [your local E3D Reseller
 
 [Nozzle Changing Guide](https://help.prusa3d.com/guide/how-to-replace-the-prusa-nozzle-xl_405846?_gl=1*8i9xhu*_ga*MTk0MTI3NDc2Mi4xNjg5Njg1MzMz*_ga_3HK7B7RT5V*MTY5NTAzNjE3Mi4yOC4xLjE2OTUwMzYxNzUuMC4wLjA. "Prusa MK4 Nozzle Changing Guide")
 
-[Datasheet](../../pages/prusa-mk4-support-high-flow-obxidian/index.html)
+[Datasheet](../../pages/prusa-mk4-support-high-flow-obxidian/README.md)
 
 ## What's In The Box
 

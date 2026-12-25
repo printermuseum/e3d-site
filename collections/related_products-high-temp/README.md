@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Parent Product
 (0)
@@ -134,7 +134,7 @@ Parent Product
 * Revo Voron (1)
   Revo Voron (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -148,21 +148,21 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 4 products
 
 * ![Image of V6 Plated Copper HeaterBlock](../../cdn/shop/products/heaterblock-v6-PC.jpg)
 
-  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/index.html)
+  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/README.md)
 
-  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/index.html)
+  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/README.md)
 
   Regular price
 
@@ -181,9 +181,9 @@ Sort by:
 * ![Image of a PT100 Temperature Sensor](../../cdn/shop/products/pt-100-Hero.jpg)
   ![](../../cdn/shop/products/pt-100-Context.jpg)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
   Regular price
 
@@ -201,9 +201,9 @@ Sort by:
    per
 * ![Image of  Plated Copper Volcano Block](../../cdn/shop/products/heaterblock-volcano-PC_a08ca50c-f957-4259-9216-004a8ffc9b88.jpg)
 
-  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/index.html)
+  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/README.md)
 
-  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/index.html)
+  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/README.md)
 
   Regular price
 
@@ -221,9 +221,9 @@ Sort by:
    per
 * ![Image of Revo High Temperature HeaterBlock](../../cdn/shop/files/RevoHTHeaterCartridge.png)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
   Regular price
 

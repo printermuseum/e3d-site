@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Brand
 (0)
@@ -101,7 +101,7 @@ Printer Brand
 * Bambu Lab (1)
   Bambu Lab (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Printer Compatibility
 
@@ -128,7 +128,7 @@ Printer Compatibility
 * Bambu Lab P1S (2)
   Bambu Lab P1S (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -142,22 +142,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 4 products
 
 * ![Image of High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/Bambu_Lab_HotEnd_For_X1C.jpg)
   ![](../../cdn/shop/files/0.6_Bambu_Lab_HotEnd_for_P1P_P1S.jpg)
 
-  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/README.md)
 
-  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/README.md)
 
   Regular price
 
@@ -176,9 +176,9 @@ Sort by:
 * ![Image of DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../cdn/shop/files/Untitled_design_19_bde1979e-d93b-4ad8-82e5-1d8f553f384d.png)
   ![](../../cdn/shop/files/BambuDiamondBack.311.png)
 
-  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/README.md)
 
-  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/README.md)
 
   Regular price
 
@@ -197,9 +197,9 @@ Sort by:
 * ![Image of ObXidian® High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/OBX-0400.319_18bc6d94-2db2-419a-8d19-b7b290e33ef9.png)
   ![](../../cdn/shop/files/OBX-0800.321.png)
 
-  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/index.html)
+  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/README.md)
 
-  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/index.html)
+  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/README.md)
 
   Regular price
 
@@ -218,9 +218,9 @@ Sort by:
 * ![Image of DiamondBack Prusa Nextruder Nozzles](../../cdn/shop/files/Prusa_Nozzle_0400.png)
   ![](../../cdn/shop/files/Prusa_Nozzle_0600.png)
 
-  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/index.html)
+  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/README.md)
 
-  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/index.html)
+  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/README.md)
 
   Regular price
 

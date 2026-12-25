@@ -13,7 +13,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Parent Product
 (0)
@@ -162,7 +162,7 @@ Parent Product
 * Revo Voron (1)
   Revo Voron (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -176,14 +176,14 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Filament Diameter
 
 * 1.75mm (1)
   1.75mm (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Voltage
 
@@ -192,22 +192,22 @@ Voltage
 * 24V (1)
   24V (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 6 products
 
 * ![Image of Thermistor Cartridge](../../cdn/shop/products/thermistor-Hero.jpg)
   ![](../../cdn/shop/products/thermistor-Detail.jpg)
 
-  ### [Thermistor Cartridge](../../products/thermistor-cartridge/index.html)
+  ### [Thermistor Cartridge](../../products/thermistor-cartridge/README.md)
 
-  ### [Thermistor Cartridge](../../products/thermistor-cartridge/index.html)
+  ### [Thermistor Cartridge](../../products/thermistor-cartridge/README.md)
 
   Regular price
 
@@ -226,9 +226,9 @@ Sort by:
 * ![Image of a PT100 Temperature Sensor](../../cdn/shop/products/pt-100-Hero.jpg)
   ![](../../cdn/shop/products/pt-100-Context.jpg)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
   Regular price
 
@@ -247,9 +247,9 @@ Sort by:
 * ![Image of Heatsink with Coupling](../../cdn/shop/products/pt1000-Hero.jpg)
   ![](../../cdn/shop/products/pt1000-Detail.jpg)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
   Regular price
 
@@ -267,11 +267,11 @@ Sort by:
    per
 * ![Image of ColorFabb Carbon Fibre XT-CF20 Filament](../../cdn/shop/products/xt-cf20-300_16_1_3ec8611a-d65e-460c-8d65-c09d8f0b894e.jpg)
 
-  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/index.html)
+  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/README.md)
 
   Sold out
 
-  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/index.html)
+  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/README.md)
 
   Regular price
 
@@ -292,9 +292,9 @@ Sort by:
 * ![Image of Standard Heater Cartridge 40W](../../cdn/shop/files/Red_Heater.jpg)
   ![](../../cdn/shop/files/Yellow_Heater.jpg)
 
-  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/README.md)
 
-  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/README.md)
 
   Regular price
 
@@ -312,9 +312,9 @@ Sort by:
    per
 * ![Image of Revo High Temperature HeaterBlock](../../cdn/shop/files/RevoHTHeaterCartridge.png)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
   Regular price
 

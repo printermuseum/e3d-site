@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Maximum Temperature
 
@@ -592,22 +592,22 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Sort by:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 ## 172 products
 
 * ![Image of ObXidian® High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/OBX-0400.319_18bc6d94-2db2-419a-8d19-b7b290e33ef9.png)
   ![](../../cdn/shop/files/OBX-0800.321.png)
 
-  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/index.html)
+  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/README.md)
 
-  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/index.html)
+  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/README.md)
 
   Regular price
 
@@ -625,9 +625,9 @@ Sort by:
    per
 * ![Image of Roto Filament Sensor Prusa MK3S Edition](../../cdn/shop/files/7_cdcf12dc-c70a-4460-97f1-65030777e5c5.png)
 
-  ### [Roto Filament Sensor Prusa MK3S Edition](../../products/roto-sensor-prusa/index.html)
+  ### [Roto Filament Sensor Prusa MK3S Edition](../../products/roto-sensor-prusa/README.md)
 
-  ### [Roto Filament Sensor Prusa MK3S Edition](../../products/roto-sensor-prusa/index.html)
+  ### [Roto Filament Sensor Prusa MK3S Edition](../../products/roto-sensor-prusa/README.md)
 
   Regular price
 
@@ -646,11 +646,11 @@ Sort by:
 * ![Image pf Roto Extruder Prusa MK3 Edition](../../cdn/shop/files/RotoMK3.327.png)
   ![](../../cdn/shop/files/RotoMK3Coldside.323.png)
 
-  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/index.html)
+  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/README.md)
 
   Sold out
 
-  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/index.html)
+  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/README.md)
 
   Regular price
 
@@ -670,9 +670,9 @@ Sort by:
   Sold out
 * ![Image of DiamondBack Volcano Nozzles](../../cdn/shop/files/Untitled_design_36_5fbef8d2-f660-48c8-a415-daae440709b6.png)
 
-  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/index.html)
+  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/README.md)
 
-  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/index.html)
+  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/README.md)
 
   Regular price
 
@@ -691,9 +691,9 @@ Sort by:
 * ![Image of Hemera XS Extruder](../../cdn/shop/files/HEMERA-XS-175-COLD-D-12V24V_V2.png)
   ![](../../cdn/shop/files/HEMERA-XS-175-COLD-B.png)
 
-  ### [Hemera XS Extruder](../../products/revo-hemera-xs-coldside-kits/index.html)
+  ### [Hemera XS Extruder](../../products/revo-hemera-xs-coldside-kits/README.md)
 
-  ### [Hemera XS Extruder](../../products/revo-hemera-xs-coldside-kits/index.html)
+  ### [Hemera XS Extruder](../../products/revo-hemera-xs-coldside-kits/README.md)
 
   Regular price
 
@@ -711,9 +711,9 @@ Sort by:
    per
 * ![Image of Revo Voron Coldside Kit](../../cdn/shop/files/REVO-VORON-COLD.jpg)
 
-  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/index.html)
+  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/README.md)
 
-  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/index.html)
+  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/README.md)
 
   Regular price
 
@@ -732,9 +732,9 @@ Sort by:
 * ![Image of Revo Creality Coldside Kits](../../cdn/shop/files/REVO-CR-COLD.png)
   ![](../../cdn/shop/files/REVO-CR-SPR-COLD_dc378b66-4f8b-410f-a5aa-d72045e4a032.png)
 
-  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/index.html)
+  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/README.md)
 
-  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/index.html)
+  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/README.md)
 
   Regular price
 
@@ -753,9 +753,9 @@ Sort by:
 * ![Image of Revo Prusa Coldside Kits](../../cdn/shop/files/REVO-SIX-PRUSA-COLD.jpg)
   ![](../../cdn/shop/files/REVO-MICRO-PMINI-COLD.jpg)
 
-  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/index.html)
+  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/README.md)
 
-  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/index.html)
+  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/README.md)
 
   Regular price
 
@@ -773,9 +773,9 @@ Sort by:
    per
 * ![Image of Revo Six Coldside Kits](../../cdn/shop/files/REVO-SIX-12V24V-COLD.jpg)
 
-  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/index.html)
+  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/README.md)
 
-  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/index.html)
+  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/README.md)
 
   Regular price
 
@@ -793,9 +793,9 @@ Sort by:
    per
 * ![Image of E3D Volcano ObXidian](../../cdn/shop/files/nozzle-Volcano-HS_73b38b55-1a83-4a54-8ce7-601a10627752.webp)
 
-  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/index.html)
+  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/README.md)
 
-  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/index.html)
+  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/README.md)
 
   Regular price
 
@@ -813,9 +813,9 @@ Sort by:
    per
 * ![Image of E3D Volcano Hardened Steel Nozzles 1.75mm](../../cdn/shop/files/nozzle-Volcano-HS.webp)
 
-  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/index.html)
+  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/README.md)
 
-  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/index.html)
+  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/README.md)
 
   Regular price
 
@@ -833,9 +833,9 @@ Sort by:
    per
 * ![Image of E3D Volcano Nozzle X 1.75mm Nozzle](../../cdn/shop/files/nozzle-Volcano-NozX.webp)
 
-  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/index.html)
+  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/README.md)
 
-  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/index.html)
+  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/README.md)
 
   Regular price
 
@@ -853,9 +853,9 @@ Sort by:
    per
 * ![Image of E3D V6 ObXidian Nozzles](../../cdn/shop/files/Nozzlecollection.113.png)
 
-  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/index.html)
+  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/README.md)
 
-  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/index.html)
+  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/README.md)
 
   Regular price
 
@@ -874,9 +874,9 @@ Sort by:
 * ![Image of E3D V6 Hardened Steel 1.75mm Nozzle](../../cdn/shop/files/Nozzlecollection.116.png)
   ![](../../cdn/shop/files/V6-HS-hero.webp)
 
-  ### [E3D V6 Hardened Steel 1.75mm Nozzle](../../products/e3d-v6-hardened-steel-nozzle/index.html)
+  ### [E3D V6 Hardened Steel 1.75mm Nozzle](../../products/e3d-v6-hardened-steel-nozzle/README.md)
 
-  ### [E3D V6 Hardened Steel 1.75mm Nozzle](../../products/e3d-v6-hardened-steel-nozzle/index.html)
+  ### [E3D V6 Hardened Steel 1.75mm Nozzle](../../products/e3d-v6-hardened-steel-nozzle/README.md)
 
   Regular price
 
@@ -895,9 +895,9 @@ Sort by:
 * ![Image of E3D V6 1.75mm Brass Nozzles](../../cdn/shop/files/V6_Brass.png)
   ![](../../cdn/shop/files/untitled.533.png)
 
-  ### [E3D V6 1.75mm Brass Nozzles](../../products/e3d-v6-brass-nozzles/index.html)
+  ### [E3D V6 1.75mm Brass Nozzles](../../products/e3d-v6-brass-nozzles/README.md)
 
-  ### [E3D V6 1.75mm Brass Nozzles](../../products/e3d-v6-brass-nozzles/index.html)
+  ### [E3D V6 1.75mm Brass Nozzles](../../products/e3d-v6-brass-nozzles/README.md)
 
   Regular price
 
@@ -916,9 +916,9 @@ Sort by:
 * ![Image of Revo Genius Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-GEN-PT1K-24V.png)
   ![](../../cdn/shop/files/REVO-HOT-KIT-GEN-PT100-24V.png)
 
-  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/index.html)
+  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/README.md)
 
-  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/index.html)
+  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/README.md)
 
   Regular price
 

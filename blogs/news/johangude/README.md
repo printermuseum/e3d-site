@@ -51,7 +51,7 @@ When I was browsing on MyMiniFactory I came across this velociraptor modelled by
 
 I was commissioned to make a big cosplay rifle by cosplayer [Vokunzul](https://www.instagram.com/p/B-H32AXD-MI/) to make a pool party Caitlyn rifle. The [3D model](https://www.etsy.com/nl/listing/1048992207/pool-party-caitlyn-geweer-3d-model?ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=pool+party+caitlyn+rifle&ref=sr_gallery-1-1&organic_search_click=1) was acquired on Etsy this time from [CosplayRefashioned](https://www.etsy.com/uk/shop/CosplayRefashioned "Cosplay Refashioned Etsy").
 
-For this project a [V6 HotEnd](../../../products/v6-all-metal-hotend/index.html) was used with a 0.8mm [nozzle](../../../products/v6-nozzles/index.html "V6 nozzles"), making 0.96m perimeters and I used a layer height of 0.3mm to keep printing times down. This was a really big printing project as it took **4KG** of PETG and is almost 1.5m long. I used PETG so it would not break easily, knowing that it was going to be used at conventions. To save on material and weight the parts were printed (almost) hollow. After all parts were printed, I assembled them and filled the gaps with polyester filler because it can be sanded down easily. The final smoothing and painting will be done by Vokunzul.
+For this project a [V6 HotEnd](../../../products/v6-all-metal-hotend/README.md) was used with a 0.8mm [nozzle](../../../products/v6-nozzles/index.html "V6 nozzles"), making 0.96m perimeters and I used a layer height of 0.3mm to keep printing times down. This was a really big printing project as it took **4KG** of PETG and is almost 1.5m long. I used PETG so it would not break easily, knowing that it was going to be used at conventions. To save on material and weight the parts were printed (almost) hollow. After all parts were printed, I assembled them and filled the gaps with polyester filler because it can be sanded down easily. The final smoothing and painting will be done by Vokunzul.
 
 **3) Topographic coffee table**
 
@@ -75,7 +75,7 @@ This project involved several things that I hadn't done before, for example usin
 
 **BIG 4kg cosplay rifle**
 
-To keep the print time down and to make a firm prop I used an 0.8mm [nozzle](../../../products/v6-nozzles/index.html).  To save on material usage while keep the parts strong I used multiple wall perimeters but tried to minimize infill and supports. For this I experimented with using multiple processes within a single part.
+To keep the print time down and to make a firm prop I used an 0.8mm [nozzle](../../../products/v6-nozzles/README.md).  To save on material usage while keep the parts strong I used multiple wall perimeters but tried to minimize infill and supports. For this I experimented with using multiple processes within a single part.
 
 **Topographic coffee table**
 
@@ -112,4 +112,4 @@ A huge thank you to Johan for spending the time to walk us through his very impr
 
 [Get featured](https://e3d-online.zendesk.com/hc/en-us/requests/new "Get featured")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

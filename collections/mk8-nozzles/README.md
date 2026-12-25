@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -80,7 +80,7 @@ Printer Compatibility
 * Creality CR10 S (1)
   Creality CR10 S (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -94,22 +94,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 3 products
 
 * ![Image of MK8 Nozzles](../../cdn/shop/products/MK81.png)
   ![](../../cdn/shop/products/MK8.6.png)
 
-  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/index.html)
+  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/README.md)
 
-  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/index.html)
+  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/README.md)
 
   Regular price
 
@@ -128,9 +128,9 @@ Sort by:
 * ![Image of DiamondBack MK8 Nozzles](../../cdn/shop/files/1_d06dffc2-353c-45ab-b76a-03daa6abf1b8.png)
   ![](../../cdn/shop/files/2_d77815a2-b426-486f-9b49-dbd3d6b0fe7d.png)
 
-  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/index.html)
+  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/README.md)
 
-  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/index.html)
+  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/README.md)
 
   Regular price
 
@@ -149,9 +149,9 @@ Sort by:
 * ![Image of Triple Pack of MK8 Nozzles](../../cdn/shop/products/4_-_Copy.jpg)
   ![](../../cdn/shop/products/MK8.4_-_Copy.jpg)
 
-  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/index.html)
+  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/README.md)
 
-  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/index.html)
+  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/README.md)
 
   Regular price
 

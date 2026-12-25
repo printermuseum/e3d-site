@@ -20,7 +20,7 @@ of
 
 # Roto Extruder
 
-[## Roto Extruder](index.html)
+[## Roto Extruder](HOME.md)
 
 ## Product Features
 
@@ -58,7 +58,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -73,7 +73,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Roto Extruder](../../cdn/shop/files/REVO-ROTO-COLDSIDE-SENSOR-AS.png)
 ![Image of Roto Extruder](../../cdn/shop/files/rotoforborochure.522.png)

@@ -33,4 +33,4 @@ The growth-focused insight will help us accelerate product development, continue
 
 So watch this space for great things to come from E3D! We’ve had 13 years of innovations thus far and we’re so ready to use our expertise to push boundaries in extrusion technology, additive manufacturing, and user experience even further to ensure a better 3D printing experience for all. We’re very glad to have you along for the ride 😊
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

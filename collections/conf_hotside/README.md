@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Price
 
@@ -61,7 +61,7 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Voltage
 
@@ -70,22 +70,22 @@ Voltage
 * 24V (1)
   24V (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 3 products
 
 * ![Image of Revo Starter Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-12V24V.png)
   ![](../../cdn/shop/files/REVO-HOT-KIT-CR-12V24V.png)
 
-  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/index.html)
+  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/README.md)
 
-  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/index.html)
+  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/README.md)
 
   Regular price
 
@@ -104,9 +104,9 @@ Sort by:
 * ![Image of Revo High Flow Hotside Packs](../../cdn/shop/files/Revo_HotSide_Pack_Bags.165.png)
   ![](../../cdn/shop/files/Revo_HotSide_Pack_Bags.164.png)
 
-  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/index.html)
+  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/README.md)
 
-  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/index.html)
+  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/README.md)
 
   Regular price
 
@@ -125,9 +125,9 @@ Sort by:
 * ![Image of Revo Genius Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-GEN-PT1K-24V.png)
   ![](../../cdn/shop/files/REVO-HOT-KIT-GEN-PT100-24V.png)
 
-  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/index.html)
+  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/README.md)
 
-  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/index.html)
+  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/README.md)
 
   Regular price
 

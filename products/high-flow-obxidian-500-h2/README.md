@@ -17,7 +17,7 @@ of
 
 # High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2
 
-[## High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](index.html)
+[## High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](HOME.md)
 
 ## Product Features
 
@@ -53,7 +53,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -68,7 +68,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../cdn/shop/files/ObXiDian_500_H2P2X2A2_Black_0.6mm.png)
 ![Image of High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../cdn/shop/files/ObXiDian_500_H2P2X2A2_Black_0.6mm_1.png)

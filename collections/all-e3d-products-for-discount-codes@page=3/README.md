@@ -13,7 +13,7 @@ All E3D products that are discountable. This excludes resold products such as Du
 
 ## Filter:
 
-[Remove all](../all-e3d-products-for-discount-codes/index.html)
+[Remove all](../all-e3d-products-for-discount-codes/README.md)
 
 Printer Compatibility
 (0)
@@ -210,7 +210,7 @@ Printer Compatibility
 * Prusa MK3.5 (1)
   Prusa MK3.5 (1 products)
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Parent Product
 
@@ -249,7 +249,7 @@ Parent Product
 * Revo Voron (3)
   Revo Voron (3 products)
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Price
 
@@ -263,14 +263,14 @@ From
 
 To
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Filament Diameter
 
 * 1.75mm (4)
   1.75mm (4 products)
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Voltage
 
@@ -279,7 +279,7 @@ Voltage
 * 24V (4)
   24V (4 products)
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Compatible filament
 
@@ -300,21 +300,21 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Sort by:
 
-[Remove all](../all-e3d-products-for-discount-codes/index.html)
+[Remove all](../all-e3d-products-for-discount-codes/README.md)
 
-[Remove all](../all-e3d-products-for-discount-codes/index.html)
+[Remove all](../all-e3d-products-for-discount-codes/README.md)
 
 ## 60 products
 
 * ![Image of Hemera Hot Side](../../cdn/shop/products/HermesHotside2.jpg)
 
-  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/index.html)
+  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/README.md)
 
-  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/index.html)
+  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/README.md)
 
   Regular price
 
@@ -332,9 +332,9 @@ Sort by:
    per
 * ![Image of Hemera Fixings Kit](../../cdn/shop/products/HermesFixings2.jpg)
 
-  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/index.html)
+  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/README.md)
 
-  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/index.html)
+  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/README.md)
 
   Regular price
 
@@ -353,9 +353,9 @@ Sort by:
 * ![Image of Revo Extension Cable Kits](../../cdn/shop/products/ExtensionKitW1.png)
   ![](../../cdn/shop/products/ExtensionKitW2.png)
 
-  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/index.html)
+  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/README.md)
 
-  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/index.html)
+  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/README.md)
 
   Regular price
 
@@ -373,9 +373,9 @@ Sort by:
    per
 * ![Image of Hemera Bowden Adapter](../../cdn/shop/products/Bowdaptor.jpg)
 
-  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/index.html)
+  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/README.md)
 
-  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/index.html)
+  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/README.md)
 
   Regular price
 
@@ -393,9 +393,9 @@ Sort by:
    per
 * ![Image of Revo Voron HeatSink](../../cdn/shop/products/TopDownView_1.jpg)
 
-  ### [Revo™ Voron HeatSink](../../products/revo-voron-heatsink/index.html)
+  ### [Revo™ Voron HeatSink](../../products/revo-voron-heatsink/README.md)
 
-  ### [Revo™ Voron HeatSink](../../products/revo-voron-heatsink/index.html)
+  ### [Revo™ Voron HeatSink](../../products/revo-voron-heatsink/README.md)
 
   Regular price
 
@@ -413,9 +413,9 @@ Sort by:
    per
 * ![Image of Hemera Idler Kit](../../cdn/shop/products/IdlerKit.jpg)
 
-  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/index.html)
+  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/README.md)
 
-  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/index.html)
+  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/README.md)
 
   Regular price
 
@@ -434,11 +434,11 @@ Sort by:
 * ![Image of Heat Heatshrink Wrap Assortment](../../cdn/shop/products/heatshrink-hero.jpg)
   ![](../../cdn/shop/products/61299_6_999535e5-6f4b-422f-93fb-f9708e4e9e7f.jpg)
 
-  ### [Heat Shrink Wrap Assortment (127 pcs)](../../products/heat-shrink-wrap-assortment-127-pcs/index.html)
+  ### [Heat Shrink Wrap Assortment (127 pcs)](../../products/heat-shrink-wrap-assortment-127-pcs/README.md)
 
   Sold out
 
-  ### [Heat Shrink Wrap Assortment (127 pcs)](../../products/heat-shrink-wrap-assortment-127-pcs/index.html)
+  ### [Heat Shrink Wrap Assortment (127 pcs)](../../products/heat-shrink-wrap-assortment-127-pcs/README.md)
 
   Regular price
 
@@ -459,9 +459,9 @@ Sort by:
 * ![Image of Revo Six Heatsink](../../cdn/shop/products/Sixsink.jpg)
   ![](../../cdn/shop/products/Sixsink2.jpg)
 
-  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/index.html)
+  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/README.md)
 
-  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/index.html)
+  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/README.md)
 
   Regular price
 
@@ -479,9 +479,9 @@ Sort by:
    per
 * ![Image of Hemera Replacement Drivetrain](../../cdn/shop/products/20210119_155609.jpg)
 
-  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/index.html)
+  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/README.md)
 
-  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/index.html)
+  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/README.md)
 
   Regular price
 
@@ -499,11 +499,11 @@ Sort by:
    per
 * ![Image of Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink](../../cdn/shop/products/TMC2208-hero.jpg)
 
-  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/index.html)
+  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/README.md)
 
   Sold out
 
-  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/index.html)
+  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/README.md)
 
   Regular price
 
@@ -523,11 +523,11 @@ Sort by:
   Sold out
 * ![Image of External Thermocouple Board](../../cdn/shop/products/thermocouple-boards-hero_b42695b2-5251-4597-b87d-b6b1514ddbee.jpg)
 
-  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/index.html)
+  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/README.md)
 
   Sold out
 
-  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/index.html)
+  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/README.md)
 
   Regular price
 
@@ -547,11 +547,11 @@ Sort by:
   Sold out
 * ![Image of GT2 Pulley (16 Tooth)](../../cdn/shop/products/16tooth-pulley_10_1_1_f636d25b-7e5a-4505-8d0a-f0a3128f1fa9.jpg)
 
-  ### [GT2 Pulley (16 Tooth)](../../products/gt2-pulley-16-tooth/index.html)
+  ### [GT2 Pulley (16 Tooth)](../../products/gt2-pulley-16-tooth/README.md)
 
   Sold out
 
-  ### [GT2 Pulley (16 Tooth)](../../products/gt2-pulley-16-tooth/index.html)
+  ### [GT2 Pulley (16 Tooth)](../../products/gt2-pulley-16-tooth/README.md)
 
   Regular price
 
@@ -571,11 +571,11 @@ Sort by:
   Sold out
 * ![Image of ColorFabb Carbon Fibre XT-CF20 Filament](../../cdn/shop/products/xt-cf20-300_16_1_3ec8611a-d65e-460c-8d65-c09d8f0b894e.jpg)
 
-  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/index.html)
+  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/README.md)
 
   Sold out
 
-  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/index.html)
+  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/README.md)
 
   Regular price
 
@@ -596,9 +596,9 @@ Sort by:
 * ![Image of Standard Heater Cartridge 40W](../../cdn/shop/files/Red_Heater.jpg)
   ![](../../cdn/shop/files/Yellow_Heater.jpg)
 
-  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/README.md)
 
-  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/README.md)
 
   Regular price
 
@@ -617,9 +617,9 @@ Sort by:
 * ![Image of Revo Micro HeatSink](../../cdn/shop/products/Microsink.jpg)
   ![](../../cdn/shop/products/microsink2.jpg)
 
-  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/index.html)
+  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/README.md)
 
-  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/index.html)
+  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/README.md)
 
   Regular price
 

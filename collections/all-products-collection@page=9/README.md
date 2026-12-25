@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../all-products-collection/index.html)
+[Remove all](../all-products-collection/README.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Maximum Temperature
 
@@ -592,22 +592,22 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Sort by:
 
-[Remove all](../all-products-collection/index.html)
+[Remove all](../all-products-collection/README.md)
 
-[Remove all](../all-products-collection/index.html)
+[Remove all](../all-products-collection/README.md)
 
 ## 170 products
 
 * ![Image of DiamondBack Nozzles For Creality K1](../../cdn/shop/files/DB_25_K1.png)
   ![](../../cdn/shop/files/DB_04_K1.png)
 
-  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/README.md)
 
-  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/README.md)
 
   Regular price
 
@@ -626,9 +626,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For UltiMaker S5](../../cdn/shop/files/UM_S5_0.25mm.jpg)
   ![](../../cdn/shop/files/UM_S5_0.4mm.jpg)
 
-  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/index.html)
+  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/README.md)
 
-  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/index.html)
+  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/README.md)
 
   Regular price
 
@@ -647,9 +647,9 @@ Sort by:
 * ![Image of 2 Wire Roto Fan Kit](../../cdn/shop/files/Untitled-1_4fae39c4-2316-4229-a63e-45b4d1c43cab.jpg)
   ![](../../cdn/shop/files/12_366a1885-ee90-4838-b3ea-c8ab992b7a64.png)
 
-  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/index.html)
+  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/README.md)
 
-  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/index.html)
+  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/README.md)
 
   Regular price
 
@@ -668,9 +668,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For Creality Spider](../../cdn/shop/files/Spider_0.25mm_542aecaf-23c7-4fa2-8448-fdad45c0e0fa.jpg)
   ![](../../cdn/shop/files/Spider_0.4mm_1baa8347-1f71-44b7-8a3c-916721a29a9c.jpg)
 
-  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/README.md)
 
-  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/README.md)
 
   Regular price
 
@@ -689,9 +689,9 @@ Sort by:
 * ![Image of DiamondBack AnkerMake M5/M5C Nozzles](../../cdn/shop/files/AnkerMake_0.25mm_f5ca67f5-9b90-4704-bd1f-508f03d322bb.jpg)
   ![](../../cdn/shop/files/AnkerMake_0.4mm_5f5d80f3-ee19-4455-b5bb-72ca617700a7.jpg)
 
-  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/index.html)
+  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/README.md)
 
-  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/index.html)
+  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/README.md)
 
   Regular price
 
@@ -710,11 +710,11 @@ Sort by:
 * ![Image of Duet3D Roto Filament Monitor](../../cdn/shop/files/Duet_3_RFM_01.png)
   ![](../../cdn/shop/files/Duet_3_RFM_02.png)
 
-  ### [Duet3D Roto Filament Monitor](../../products/duet3d-roto-filament-monitor/index.html)
+  ### [Duet3D Roto Filament Monitor](../../products/duet3d-roto-filament-monitor/README.md)
 
   Sold out
 
-  ### [Duet3D Roto Filament Monitor](../../products/duet3d-roto-filament-monitor/index.html)
+  ### [Duet3D Roto Filament Monitor](../../products/duet3d-roto-filament-monitor/README.md)
 
   Regular price
 
@@ -732,9 +732,9 @@ Sort by:
    per
 
   Sold out
-* ### [5V Regulator Board](../../products/5v-regulator-board/index.html)
+* ### [5V Regulator Board](../../products/5v-regulator-board/README.md)
 
-  ### [5V Regulator Board](../../products/5v-regulator-board/index.html)
+  ### [5V Regulator Board](../../products/5v-regulator-board/README.md)
 
   Regular price
 
@@ -750,9 +750,9 @@ Sort by:
 
   /
    per
-* ### [Roto Fixings Kit](../../products/roto-fixings-kit/index.html)
+* ### [Roto Fixings Kit](../../products/roto-fixings-kit/README.md)
 
-  ### [Roto Fixings Kit](../../products/roto-fixings-kit/index.html)
+  ### [Roto Fixings Kit](../../products/roto-fixings-kit/README.md)
 
   Regular price
 
@@ -770,9 +770,9 @@ Sort by:
    per
 * ![Image of Roto Filament Sensor Cable](../../cdn/shop/files/rotofilamentsensorcable.jpg)
 
-  ### [Roto Filament Sensor Cable](../../products/roto-filament-sensor-cable/index.html)
+  ### [Roto Filament Sensor Cable](../../products/roto-filament-sensor-cable/README.md)
 
-  ### [Roto Filament Sensor Cable](../../products/roto-filament-sensor-cable/index.html)
+  ### [Roto Filament Sensor Cable](../../products/roto-filament-sensor-cable/README.md)
 
   Regular price
 
@@ -790,9 +790,9 @@ Sort by:
    per
 * ![Image of Roto Heatsink Temperature Sensor Kit](../../cdn/shop/files/2_ca71dfe7-c716-44a7-a268-4c31a14b1a02.png)
 
-  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/index.html)
+  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/README.md)
 
-  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/index.html)
+  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/README.md)
 
   Regular price
 
@@ -810,9 +810,9 @@ Sort by:
    per
 * ![Image of Roto Hobb & Idler Kit](../../cdn/shop/files/11.png)
 
-  ### [Roto Hobb & Idler Kit](../../products/roto-hobb-idler-kit/index.html)
+  ### [Roto Hobb & Idler Kit](../../products/roto-hobb-idler-kit/README.md)
 
-  ### [Roto Hobb & Idler Kit](../../products/roto-hobb-idler-kit/index.html)
+  ### [Roto Hobb & Idler Kit](../../products/roto-hobb-idler-kit/README.md)
 
   Regular price
 

@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Parent Product
 (0)
@@ -108,7 +108,7 @@ Parent Product
 * Revo Voron (2)
   Revo Voron (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -122,36 +122,36 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Filament Diameter
 
 * 1.75mm (1)
   1.75mm (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Maximum Temperature
 
 * 300°C (2)
   300°C (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 7 products
 
 * ![Image of Revo ObXidian® Nozzles](../../cdn/shop/files/0400_SF_OBX.68.png)
   ![](../../cdn/shop/files/Untitled_design_87.png)
 
-  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/index.html)
+  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/README.md)
 
-  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/index.html)
+  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/README.md)
 
   Regular price
 
@@ -170,9 +170,9 @@ Sort by:
 * ![Image of High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../cdn/shop/files/bambu_hotend_hero.jpg)
   ![](../../cdn/shop/files/E3D_Bambu_hero2.jpg)
 
-  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/README.md)
 
-  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/README.md)
 
   Regular price
 
@@ -191,9 +191,9 @@ Sort by:
 * ![Image of Revo High Flow Nozzles](../../cdn/shop/files/0400_HF_Brass.56.png)
   ![](../../cdn/shop/files/0600_HF_Brass.57.png)
 
-  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/index.html)
+  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/README.md)
 
-  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/index.html)
+  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/README.md)
 
   Regular price
 
@@ -212,9 +212,9 @@ Sort by:
 * ![Image of Revo High Flow ObXidian® Nozzles](../../cdn/shop/files/0400_HF_OBX.71.png)
   ![](../../cdn/shop/files/0600_HF_OBX.72.png)
 
-  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/index.html)
+  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/README.md)
 
-  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/index.html)
+  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/README.md)
 
   Regular price
 
@@ -233,9 +233,9 @@ Sort by:
 * ![Image of HotEnd Cleaning Filament](../../cdn/shop/products/cleaning-filament-hero.jpg)
   ![](../../cdn/shop/files/61l2l1w4jJL._SL1500.jpg)
 
-  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html)
+  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md)
 
-  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html)
+  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md)
 
   Regular price
 
@@ -253,9 +253,9 @@ Sort by:
    per
 * ![Image of Fully Loaded Sock Pack](../../cdn/shop/products/sockpackwhitespace.jpg)
 
-  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/index.html)
+  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/README.md)
 
-  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/index.html)
+  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/README.md)
 
   Regular price
 
@@ -274,9 +274,9 @@ Sort by:
 * ![Image of Revo DiamondBack Nozzles](../../cdn/shop/files/0250_Diamond.90.png)
   ![](../../cdn/shop/files/0400_Diamond.91.png)
 
-  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/index.html)
+  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/README.md)
 
-  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/index.html)
+  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/README.md)
 
   Regular price
 

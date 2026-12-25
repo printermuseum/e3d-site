@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -86,7 +86,7 @@ Printer Compatibility
 * Creality Hi (2)
   Creality Hi (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -100,22 +100,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 3 products
 
 * ![Image of High Flow ObXidian® Creality K2 Plus Nozzles](../../cdn/shop/files/0.4mm.png)
   ![](../../cdn/shop/files/HeroImage.png)
 
-  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/index.html)
+  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/README.md)
 
-  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/index.html)
+  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/README.md)
 
   Regular price
 
@@ -134,9 +134,9 @@ Sort by:
 * ![Image of Creality High Flow ObXidian®  Unicorn Nozzles](../../cdn/shop/files/Creality_K1_Nozzle.299.png)
   ![](../../cdn/shop/files/HFObXCutaway.png)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -155,9 +155,9 @@ Sort by:
 * ![Image of DiamondBack Creality K2 Plus Nozzles](../../cdn/shop/files/DB_K2_04_Front.1139.png)
   ![](../../cdn/shop/files/Untitled_design_42.png)
 
-  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/index.html)
+  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/README.md)
 
-  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/index.html)
+  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/README.md)
 
   Regular price
 

@@ -20,7 +20,7 @@ of
 
 # Revo ObXidian® Nozzles
 
-[## Revo ObXidian® Nozzles](index.html)
+[## Revo ObXidian® Nozzles](HOME.md)
 
 ## Product Features
 
@@ -58,7 +58,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -73,7 +73,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo ObXidian® Nozzles](../../cdn/shop/files/0250_SF_OBX.67.png)
 ![Image of Revo ObXidian® Nozzles](../../cdn/shop/files/0400_SF_OBX.68.png)
@@ -129,7 +129,7 @@ Avoid additional charges and lead time by ordering from [your local E3D Reseller
 ## Documentation
 
 * [Revo Nozzle Datasheet](../../blogs/help-centre/revo-nozzle-datasheet/index.html "E3D Revo Nozzle Datasheet")
-* [Revo Nozzle Starter Slicer Settings](https://e3d-online.zendesk.com/hc/en-us/articles/4777443097757-Filament-Starter-Settings)
+* [Revo Nozzle Starter Slicer Settings](../../help-centre/articles/4777443097757-Filament-Starter-Settings/README.md)
 
 ## What's In The Box
 

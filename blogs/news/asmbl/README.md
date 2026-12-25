@@ -17,9 +17,9 @@ Link
 
 #
 
-# Buy your ToolChanger [today](../../../pages/toolchanger/index.html)
+# Buy your ToolChanger [today](../../../pages/toolchanger/README.md)
 
-Throwing back to our first [ToolChanger & Motion System Blog Post](../research-and-development-motion-system-and-tool-changer/index.html) in March 2018, it is fair to say the last few years has seen The ToolChanger & Motion System go through some lengthy research & development, culminating in an invaluable Beta testing program. Production began in 2019 and we have since delivered on the pre-order queue of over six hundred ToolChanger & Motion Systems.
+Throwing back to our first [ToolChanger & Motion System Blog Post](../research-and-development-motion-system-and-tool-changer/README.md) in March 2018, it is fair to say the last few years has seen The ToolChanger & Motion System go through some lengthy research & development, culminating in an invaluable Beta testing program. Production began in 2019 and we have since delivered on the pre-order queue of over six hundred ToolChanger & Motion Systems.
 
 With the production iteration of The ToolChanger & Motion System shipping for just over a year now, we’re seeing thriving communities ([E3D’s Forum](https://forum.e3d-online.com) & [Facebook Group](https://www.facebook.com/groups/237615240416855)) building around the Open Source ToolChanger ethos, plus a wide range of interesting tools developing alongside. Let us show you what some ToolChanger users have been upto - you won’t be disappointed!
 
@@ -145,20 +145,20 @@ ASMBL Subtractive Tool | <https://www.thingiverse.com/thing:4206827>
 
 Fusion 360 Plug-In | <https://github.com/AndyEveritt/ASMBL>
 
-ToolChanger & Motion System | [https://e3d-online.com/pages/toolchanger](../../../pages/toolchanger/index.html)
+ToolChanger & Motion System | [https://e3d-online.com/pages/toolchanger](../../../pages/toolchanger/README.md)
 
 E3D Forum | <https://forum.e3d-online.com/>
 
 # Previous blogs
 
-### Research and Development: Motion System and ToolChanger - [March 2018](../research-and-development-motion-system-and-tool-changer/index.html)
+### Research and Development: Motion System and ToolChanger - [March 2018](../research-and-development-motion-system-and-tool-changer/README.md)
 
-### Beta Testing Begins - [August 2018](../e3d-tool-changer-and-motion-system-beta-30-incoming/index.html)
+### Beta Testing Begins - [August 2018](../e3d-tool-changer-and-motion-system-beta-30-incoming/README.md)
 
-### Beta Testing Update - [January 2019](../the-e3d-toolchanger-beta-30-is-taking-shape/index.html)
+### Beta Testing Update - [January 2019](../the-e3d-toolchanger-beta-30-is-taking-shape/README.md)
 
-### Pricing Breakdown - [February 2019](../the-e3d-toolchanger-pricing-breakdown/index.html)
+### Pricing Breakdown - [February 2019](../the-e3d-toolchanger-pricing-breakdown/README.md)
 
-### Design Lock Reached - [April 2019](../toolchanger-the-update-youve-all-been-waiting-for/index.html)
+### Design Lock Reached - [April 2019](../toolchanger-the-update-youve-all-been-waiting-for/README.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

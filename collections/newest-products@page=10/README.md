@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Maximum Temperature
 
@@ -592,23 +592,23 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Sort by:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 ## 172 products
 
 * ![Image of GT2 Pulley (16 Tooth)](../../cdn/shop/products/16tooth-pulley_10_1_1_f636d25b-7e5a-4505-8d0a-f0a3128f1fa9.jpg)
 
-  ### [GT2 Pulley (16 Tooth)](../../products/gt2-pulley-16-tooth/index.html)
+  ### [GT2 Pulley (16 Tooth)](../../products/gt2-pulley-16-tooth/README.md)
 
   Sold out
 
-  ### [GT2 Pulley (16 Tooth)](../../products/gt2-pulley-16-tooth/index.html)
+  ### [GT2 Pulley (16 Tooth)](../../products/gt2-pulley-16-tooth/README.md)
 
   Regular price
 
@@ -629,9 +629,9 @@ Sort by:
 * ![Image of V6 Fan Duct](../../cdn/shop/products/fan-shroud-hero.jpg)
   ![](../../cdn/shop/products/fan-shroud-context.jpg)
 
-  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/index.html)
+  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/README.md)
 
-  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/index.html)
+  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/README.md)
 
   Regular price
 
@@ -650,9 +650,9 @@ Sort by:
 * ![Image of HotEnd Cleaning Filament](../../cdn/shop/products/cleaning-filament-hero.jpg)
   ![](../../cdn/shop/files/61l2l1w4jJL._SL1500.jpg)
 
-  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html)
+  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md)
 
-  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html)
+  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md)
 
   Regular price
 
@@ -671,9 +671,9 @@ Sort by:
 * ![Image of a PT100 Temperature Sensor](../../cdn/shop/products/pt-100-Hero.jpg)
   ![](../../cdn/shop/products/pt-100-Context.jpg)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
   Regular price
 
@@ -691,9 +691,9 @@ Sort by:
    per
 * ![Image of Vocano Block for Sensor Cartridges](../../cdn/shop/products/heaterblock-volcano_a657d1bf-1f24-40ee-b60f-7b36a2b362a2.jpg)
 
-  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/index.html)
+  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/README.md)
 
-  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/index.html)
+  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/README.md)
 
   Regular price
 
@@ -712,9 +712,9 @@ Sort by:
 * ![Image of Thermistor Cartridge](../../cdn/shop/products/thermistor-Hero.jpg)
   ![](../../cdn/shop/products/thermistor-Detail.jpg)
 
-  ### [Thermistor Cartridge](../../products/thermistor-cartridge/index.html)
+  ### [Thermistor Cartridge](../../products/thermistor-cartridge/README.md)
 
-  ### [Thermistor Cartridge](../../products/thermistor-cartridge/index.html)
+  ### [Thermistor Cartridge](../../products/thermistor-cartridge/README.md)
 
   Regular price
 
@@ -733,9 +733,9 @@ Sort by:
 * ![Image of 3 pack of Silicone Socks for Volcano](../../cdn/shop/products/Volcano-Sock-Hero.jpg)
   ![](../../cdn/shop/products/Volcano-Sock-Detail.jpg)
 
-  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/index.html)
+  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/README.md)
 
-  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/index.html)
+  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/README.md)
 
   Regular price
 
@@ -754,9 +754,9 @@ Sort by:
 * ![Image of Pack of 3 V6 Silicone Socks](../../cdn/shop/products/silicone-sock-standard-hero.jpg)
   ![](../../cdn/shop/products/silicone-sock-standard-detail.jpg)
 
-  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/index.html)
+  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/README.md)
 
-  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/index.html)
+  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/README.md)
 
   Regular price
 
@@ -774,9 +774,9 @@ Sort by:
    per
 * ![Image of V6 Plated Copper HeaterBlock](../../cdn/shop/products/heaterblock-v6-PC.jpg)
 
-  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/index.html)
+  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/README.md)
 
-  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/index.html)
+  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/README.md)
 
   Regular price
 
@@ -795,9 +795,9 @@ Sort by:
 * ![Image of Pack of 3 V6 Socks Pro](../../cdn/shop/products/Pro-Socks-hero.jpg)
   ![](../../cdn/shop/products/Pro-Socks-detail.jpg)
 
-  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/index.html)
+  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/README.md)
 
-  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/index.html)
+  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/README.md)
 
   Regular price
 
@@ -815,11 +815,11 @@ Sort by:
    per
 * ![Image of Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink](../../cdn/shop/products/TMC2208-hero.jpg)
 
-  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/index.html)
+  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/README.md)
 
   Sold out
 
-  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/index.html)
+  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/README.md)
 
   Regular price
 
@@ -840,11 +840,11 @@ Sort by:
 * ![Image of Heat Heatshrink Wrap Assortment](../../cdn/shop/products/heatshrink-hero.jpg)
   ![](../../cdn/shop/products/61299_6_999535e5-6f4b-422f-93fb-f9708e4e9e7f.jpg)
 
-  ### [Heat Shrink Wrap Assortment (127 pcs)](../../products/heat-shrink-wrap-assortment-127-pcs/index.html)
+  ### [Heat Shrink Wrap Assortment (127 pcs)](../../products/heat-shrink-wrap-assortment-127-pcs/README.md)
 
   Sold out
 
-  ### [Heat Shrink Wrap Assortment (127 pcs)](../../products/heat-shrink-wrap-assortment-127-pcs/index.html)
+  ### [Heat Shrink Wrap Assortment (127 pcs)](../../products/heat-shrink-wrap-assortment-127-pcs/README.md)
 
   Regular price
 
@@ -864,9 +864,9 @@ Sort by:
   Sold out
 * ![Image of  Plated Copper Volcano Block](../../cdn/shop/products/heaterblock-volcano-PC_a08ca50c-f957-4259-9216-004a8ffc9b88.jpg)
 
-  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/index.html)
+  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/README.md)
 
-  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/index.html)
+  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/README.md)
 
   Regular price
 

@@ -37,7 +37,7 @@ Ideal for everyday prints where a flow rate boost would be beneficial to get you
 
 > E3D recommended filament pairing: Ender Fast PLA & Hyper PLA 
 
-[Buy Now](../../../products/e3d-creality-high-flow-brass-unicorn-nozzles/index.html)
+[Buy Now](../../../products/e3d-creality-high-flow-brass-unicorn-nozzles/README.md)
 
 ## ObXidian High Flow
 
@@ -49,7 +49,7 @@ This nozzle not only comes with unicorns but rainbows too 😉. ObXidian’s rai
 
 ![](../../../pictures/Email_header_images_-_2025-02-03T101436.682.png)
 
-[Buy Now](../../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+[Buy Now](../../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
 ## Speed Printing: Boost Your Flow Rates By Up To 85%
 
@@ -69,7 +69,7 @@ The most extreme nozzle solution on the market. The rapid development of fibre, 
 
 ### North Pi Case: Printed In Prusament PC-CF & Protopasta Matt Fibre with a 0.6mm DiamondBack Nozzle
 
-[Buy Now](../../../products/diamondback-creality-unicorn-nozzles/index.html)
+[Buy Now](../../../products/diamondback-creality-unicorn-nozzles/README.md)
 
 ## Choose The Right Nozzle For You
 
@@ -77,6 +77,6 @@ The most extreme nozzle solution on the market. The rapid development of fibre, 
 
 Our Unicorn Nozzles are here to take your Creality prints to the next level! This new range encompasses speed, durability, and precision. Upgrade your nozzle and enjoy faster, stronger, and more reliable prints than ever before. Plus, who doesn’t want to treat their printer to unicorns, rainbows and diamonds occasionally? 😉🦄🌈
 
-[Check Out Our Unicorn Nozzle Range](../../../collections/creality-unicorn-nozzles/index.html)
+[Check Out Our Unicorn Nozzle Range](../../../collections/creality-unicorn-nozzles/README.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

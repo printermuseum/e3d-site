@@ -14,7 +14,7 @@ of
 
 # Hemera Extension Cable for ToolChanger
 
-[## Hemera Extension Cable for ToolChanger](index.html)
+[## Hemera Extension Cable for ToolChanger](HOME.md)
 
 ## Product Features
 
@@ -37,7 +37,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Hemera Extension Cable for Toolchanging](../../cdn/shop/products/HemeraMotorExtCable.jpg)
 

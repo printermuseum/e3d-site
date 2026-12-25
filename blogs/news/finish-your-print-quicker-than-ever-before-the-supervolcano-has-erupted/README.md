@@ -9,7 +9,7 @@ Share
 
 Link
 
-TLDR: The [SuperVolcano](../../../the-e3d-supervolcano/index.html) has up to 11x the volumetric throughput of the V6, boasts a very long heatzone, extra powerful heater, and is now available in our full range of nozzles.
+TLDR: The [SuperVolcano](../../../the-e3d-supervolcano/README.md) has up to 11x the volumetric throughput of the V6, boasts a very long heatzone, extra powerful heater, and is now available in our full range of nozzles.
 
 Let's rewind back to 2014, almost a lifetime ago in 3D printing years, back to when we introduced the Volcano to the E3D ecosystem.
 
@@ -27,7 +27,7 @@ On top of increased prints speeds, the SuperVolcano’s high flow rate gives yo
 
 These wide tracks also help with bed adhesion, reducing the chance of prints warping and breaking off the bed mid print. Available in Brass, Nickel Plated Copper and Hardened Steel we have SuperVolcano nozzles in the following sizes: 0.6, 0.8, 1.0, 1.2, and 1.4 (for when your motion system is high speed and your build volume is large enough).
 
-As a result of our extensive testing we have found that a 1.0mm nozzle is the optimum nozzle size and has a great speed to detail ratio. For more product information please see our SuperVolcano [Datasheet.](https://e3d-online.zendesk.com/hc/en-us/categories/360002693217-SuperVolcano)
+As a result of our extensive testing we have found that a 1.0mm nozzle is the optimum nozzle size and has a great speed to detail ratio. For more product information please see our SuperVolcano [Datasheet.](../../../help-centre/categories/360002693217-SuperVolcano/README.md)
 
 To aid the thermal performance of the SuperVolcano a piece of high temperature fibreglass sleeving replaces our normal sock, insulating the block and keeping the heat in. This sleeving can withstand continuous operating temperatures of 260°C with the ability to go even higher, however bear in mind that this will reduce the life. 
 
@@ -69,7 +69,7 @@ Well our SuperVolcano managed to print a benchy 11.92 times the volume (225% sca
 
 \*These figures are from our internal testing, please note yours may vary.
 
-Taken aback by all the numbers? All you really need to know is that the [SuperVolcano](../../../the-e3d-supervolcano/index.html) has upto 11x the volumetric throughput of the market leading V6 HotEnd.
+Taken aback by all the numbers? All you really need to know is that the [SuperVolcano](../../../the-e3d-supervolcano/README.md) has upto 11x the volumetric throughput of the market leading V6 HotEnd.
 
 To finish the speed tests we went big, REALLY BIG. We printed a 925% benchy which stands at 44cm tall. This was printed with a 1.4mm nozzle on a SuperVolcano with 1.65mm track widths and 1.00mm layer heights and took only 19hrs 45mins. For perspective, a standard 0.4mm V6 took 27hrs 6mins to print a 500% benchy.
 
@@ -107,8 +107,8 @@ In order to keep up with the printing speeds we had to beef up the heaters to 80
 
 First off, the 12V version draws current to a point where a high percentage of printer boards would melt their connectors if you tried to power it. We’ve negated this by supplying all 12V heaters with a mosfet switch.
 
-Secondly, if you were to get thermal runaway with an 80W heater in an aluminium block, the aluminium would get dangerously soft. To overcome this, the SuperVolcano comes as standard with a nickel plated copper block. This has been thoroughly tested and even when glowing red hot due to the heater being plugged directly into an overclocked PSU, the block remains solid. Full health and safety information can be found in the product [Datasheet.](https://e3d-online.zendesk.com/hc/en-us/categories/360002693217-SuperVolcano)
+Secondly, if you were to get thermal runaway with an 80W heater in an aluminium block, the aluminium would get dangerously soft. To overcome this, the SuperVolcano comes as standard with a nickel plated copper block. This has been thoroughly tested and even when glowing red hot due to the heater being plugged directly into an overclocked PSU, the block remains solid. Full health and safety information can be found in the product [Datasheet.](../../../help-centre/categories/360002693217-SuperVolcano/README.md)
 
-# Get a [SuperVolcano](../../../the-e3d-supervolcano/index.html) today
+# Get a [SuperVolcano](../../../the-e3d-supervolcano/README.md) today
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

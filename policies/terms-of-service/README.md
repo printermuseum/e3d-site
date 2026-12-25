@@ -161,7 +161,7 @@ If the product meets the terms of the warranty cover we will:
 
 Replacement products will be covered under warranty from 6 months from the date the replacement has been issued.
 
-[Click here](../refund-policy/index.html) to view our Returns Policy.
+[Click here](../refund-policy/README.md) to view our Returns Policy.
 
 ## External Links
 

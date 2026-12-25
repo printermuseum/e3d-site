@@ -11,7 +11,7 @@ Link
 
 This is the first episode in the 60 Second Tips series.
 
-Wondering what 60 Second Tips is? Follow this link [here](../../../blog/2019/01/21/introducing-e3ds-60-second-tips/index.html).
+Wondering what 60 Second Tips is? Follow this link [here](../../../blog/2019/01/21/introducing-e3ds-60-second-tips/README.md).
 
 This episode is about the storing of filament, and what you should do if your filament get's damp
 
@@ -77,4 +77,4 @@ These appliances are more reliable than simply using an oven and are designed to
 
 If you enjoyed this post or have any feedback on our new series please feel free to comment below or follow our 60 Second Tips playlist on [Youtube](https://www.youtube.com/playlist?list=PLFzp67K2qiUsmxbRJgBNnrJjjl_ENglcj).
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

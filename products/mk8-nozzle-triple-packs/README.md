@@ -21,7 +21,7 @@ of
 
 # MK8 Nozzle Packs
 
-[## MK8 Nozzle Packs](index.html)
+[## MK8 Nozzle Packs](HOME.md)
 
 ## Product Features
 
@@ -44,7 +44,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -59,7 +59,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Triple Pack of MK8 Nozzles](../../cdn/shop/products/4_-_Copy.jpg)
 ![Image of Triple Pack of MK8 Nozzles](../../cdn/shop/products/MK8.4_-_Copy.jpg)
@@ -84,7 +84,7 @@ E3D's brass MK8 nozzles have optimal thermal properties for everyday printing, p
 
 ### Compatibility
 
-A full list of compatible printers can be [found here](https://e3d-online.zendesk.com/hc/en-us/articles/6001996167197-MK8-Nozzle-compatibility-list "MK8 compatibility")
+A full list of compatible printers can be [found here](../../help-centre/articles/6001996167197-MK8-Nozzle-compatibility-list/index.html "MK8 compatibility")
 
 ### Buying Outside the UK?
 

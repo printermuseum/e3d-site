@@ -20,7 +20,7 @@ of
 
 # Revo® HTA Nozzles
 
-[## Revo® HTA Nozzles](index.html)
+[## Revo® HTA Nozzles](HOME.md)
 
 ## Product Features
 
@@ -58,7 +58,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -73,7 +73,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo® HTA Nozzles](../../cdn/shop/files/0400_HT.78.png)
 ![Image of Revo® HTA Nozzles](../../cdn/shop/files/0800_HT.80.png)
@@ -113,7 +113,7 @@ HT-Abrasive resistant nozzles are grey in colour and have their sizes engraved i
 
 **Please note:**
 
-* Whilst HT-Abrasive resistant nozzles can be used with 40W & 60W [HeaterCores](../revo-heatercore/index.html), they will be temperature limited to 300°C. To print up to 500°C, we advise that you upgrade to one of our Revo High Temperature Hotside kits.
+* Whilst HT-Abrasive resistant nozzles can be used with 40W & 60W [HeaterCores](../revo-heatercore/README.md), they will be temperature limited to 300°C. To print up to 500°C, we advise that you upgrade to one of our Revo High Temperature Hotside kits.
 * Some filled materials contain particles that are close to, if not larger than, some of the smaller industry standard nozzle sizes, including up to 0.4mm. Attempting to print such materials through these nozzle sizes significantly increases the risk a jam. Please check your filament manufacturer's datasheet for recommended minimum nozzle orifice diameter to ensure that the nozzle/hotend you choose is suitable for your use case.
 * HTA coated nozzles are exceptionally wear resistant compared to other products on the market and significantly outperform other hardened nozzles. Improvements in 'exotic' engineering filaments mean that some new materials which include aggressive fillers, including but not limited to Polymaker's PolyMide range (PA612-CF, PA6-CF, PA6-GF and PA12-CF), can cause significant wear on even HTA nozzles. E3D is actively developing even more specialist solutions for these materials. In the meantime please be aware that your HTA nozzle is not everlasting under extreme material conditions.
 

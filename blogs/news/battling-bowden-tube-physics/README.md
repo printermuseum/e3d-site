@@ -9,11 +9,11 @@ Share
 
 Link
 
-Those of you who've seen our new Gold V6 will have seen the swanky new [Capricorn PTFE tubing](https://e3d-online.com/capricorn-bowden-tubing) and [collet clips](../../../collet-clips/index.html) that it comes with. This blog post goes into more detail on the need for these upgrades, and how they work.
+Those of you who've seen our new Gold V6 will have seen the swanky new [Capricorn PTFE tubing](https://e3d-online.com/capricorn-bowden-tubing) and [collet clips](../../../collet-clips/README.md) that it comes with. This blog post goes into more detail on the need for these upgrades, and how they work.
 
 ##### TL;DR:
 
-We have a new high-performance [**bowden tube**](https://e3d-online.com/capricorn-bowden-tubing), and ways of making our tube couplings grip the tube more securely using a [**pre-tensioning clip**](../../../collet-clips/index.html). These will make your bowden system more responsive and reliable. Read on to find out how.
+We have a new high-performance [**bowden tube**](https://e3d-online.com/capricorn-bowden-tubing), and ways of making our tube couplings grip the tube more securely using a [**pre-tensioning clip**](../../../collet-clips/README.md). These will make your bowden system more responsive and reliable. Read on to find out how.
 
 ## What is a bowden system?
 
@@ -61,11 +61,11 @@ So this takes us back to improving the physical bowden system. We want to increa
 
 ## Making it better
 
-Lash is easy to deal with. If you have a geared extruder you want to ensure your gears are well meshed and with no slop. With a modern extruder like [Titan](https://e3d-online.com/titan-extruder) this is pretty easy. For the bowden couplings (which can have some wiggle room in them) we are introducing [collet clips](../../../collet-clips/index.html), which slide under the toothed [collet](https://e3d-online.com/embedded-bowden-collets-for-metal-1-75mm-filament)part of the coupling that physically holds the tube and locks it into place with a little pre-tension to boot. This reduces coupling lash to near zero as the collet and tube it is holding are locked into place.
+Lash is easy to deal with. If you have a geared extruder you want to ensure your gears are well meshed and with no slop. With a modern extruder like [Titan](https://e3d-online.com/titan-extruder) this is pretty easy. For the bowden couplings (which can have some wiggle room in them) we are introducing [collet clips](../../../collet-clips/README.md), which slide under the toothed [collet](https://e3d-online.com/embedded-bowden-collets-for-metal-1-75mm-filament)part of the coupling that physically holds the tube and locks it into place with a little pre-tension to boot. This reduces coupling lash to near zero as the collet and tube it is holding are locked into place.
 
 ![](../../../pictures/Collet-Clips-600x424_large.png)
 
-To increase the stiffness of the filament spring we are introducing [Capricorn PTFE Tubing](https://e3d-online.com/capricorn-bowden-tubing); a new, higher tolerance tube, with a tighter 1.9mm internal diameter and added internal lubricant. This has a twofold benefit - it reduces sliding friction of the filament in the tube, but most importantly it makes the filament 'spring' stiffer, by quite a lot. The tighter internal diameter permits the filament to have far less flexion than in our standard 2mm ID tubing, meaning that it can't bunch or coil up. This really firms up the response of the whole bowden system. Because the filament has no space in which to bend within the tube, movement produced by the extruder is much more efficiently translated down the tube, into the [HotEnd,](../../../hotends/index.html#information) and out the other side.
+To increase the stiffness of the filament spring we are introducing [Capricorn PTFE Tubing](https://e3d-online.com/capricorn-bowden-tubing); a new, higher tolerance tube, with a tighter 1.9mm internal diameter and added internal lubricant. This has a twofold benefit - it reduces sliding friction of the filament in the tube, but most importantly it makes the filament 'spring' stiffer, by quite a lot. The tighter internal diameter permits the filament to have far less flexion than in our standard 2mm ID tubing, meaning that it can't bunch or coil up. This really firms up the response of the whole bowden system. Because the filament has no space in which to bend within the tube, movement produced by the extruder is much more efficiently translated down the tube, into the [HotEnd,](../../../hotends/README.md#information) and out the other side.
 
 ![](../../../pictures/Spring-Coil-600x408_large.png)
 
@@ -77,12 +77,12 @@ You just have to make sure that you don’t use poor-quality filament with an un
 
 Other things you can do to improve performance include having the shortest bowden tube possible, while keeping bend radius no less than around 150mm.
 
-Don’t forget that bowden tubes can and do wear over time. [Abrasive filament](../../../colorfabb-300-xt-cf20/index.html)will gradually eat away at the inside of the tubing, and just the passage of filament with drive-wheel toothmarks on it will have an impact. Additionally, the ends where the couplings grip can get chewed up over time, but this is much reduced if you use our new [collet clips](../../../collet-clips/index.html).
+Don’t forget that bowden tubes can and do wear over time. [Abrasive filament](../../../colorfabb-300-xt-cf20/README.md)will gradually eat away at the inside of the tubing, and just the passage of filament with drive-wheel toothmarks on it will have an impact. Additionally, the ends where the couplings grip can get chewed up over time, but this is much reduced if you use our new [collet clips](../../../collet-clips/README.md).
 
 The spool weight myth is countered because you get the same no-drag effect with a direct extruder by running a guide tube from the spool holder to the extruder in the normal way, thus keeping a constant filament length between extruder and spool independent of carriage position.
 
-When all is said and done, what this really means is that you are going to get better prints with our new bowden tubing and [collet clips](../../../collet-clips/index.html). Particularly a much reduced extrusion start/stop ‘dimple’, along with reduced oozing during travel, all achieved with lower retraction distances. This is going to be extra-noticeable with somewhat more flexible materials like [nylons](../../../grivory-gv2/index.html) and [semi-flexible materials](../../../all-products/index.html) where the buckling has a more significant effect in the extrusion system, but even with stiff [PLA](../../../all-products/index.html) we’re still impressed at the very noticeable difference that switching to this stuff makes.
+When all is said and done, what this really means is that you are going to get better prints with our new bowden tubing and [collet clips](../../../collet-clips/README.md). Particularly a much reduced extrusion start/stop ‘dimple’, along with reduced oozing during travel, all achieved with lower retraction distances. This is going to be extra-noticeable with somewhat more flexible materials like [nylons](../../../grivory-gv2/README.md) and [semi-flexible materials](../../../all-products/README.md) where the buckling has a more significant effect in the extrusion system, but even with stiff [PLA](../../../all-products/README.md) we’re still impressed at the very noticeable difference that switching to this stuff makes.
 
 [Upgrade your Bowden system now with Capricorn tubing from E3D.](http://e3d-online.com/capricorn-bowden-tubing)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

@@ -11,13 +11,13 @@ Link
 
 ## **Flexible options for OEMs of all sizes**
 
-Hydra Research is a small 3D printer manufacturer based in Portland, Oregon, USA. They offer open-source 3D printers, on-demand 3D printing services, and are currently ramping up to launch the Minnow, a brand-new 3D printer product line featuring an [E3D Hemera](../../../products/revo-hemera-xs/index.html) extrusion system.
+Hydra Research is a small 3D printer manufacturer based in Portland, Oregon, USA. They offer open-source 3D printers, on-demand 3D printing services, and are currently ramping up to launch the Minnow, a brand-new 3D printer product line featuring an [E3D Hemera](../../../products/revo-hemera-xs/README.md) extrusion system.
 
 **![The Minnow by Hydra Research](../../../pictures/Minnow_Main_White1_3-2_2000.jpg)**
 
 *The Minnow by Hydra Research, designed for great results without tinkering*
 
-Hydra Research’s design goals for the Minnow were to produce a reliable, easy-to-use 3D printer that can print flexible filaments with precision out of the box. It’s intended as a workhorse for print farms, a desk companion for engineers and designers, or a powerful educational tool. Open-source [Duet electronics](../../../collections/printer-parts-duet-3d/index.html) enable users to easily modify the firmware to adapt it to individual use cases.
+Hydra Research’s design goals for the Minnow were to produce a reliable, easy-to-use 3D printer that can print flexible filaments with precision out of the box. It’s intended as a workhorse for print farms, a desk companion for engineers and designers, or a powerful educational tool. Open-source [Duet electronics](../../../collections/printer-parts-duet-3d/README.md) enable users to easily modify the firmware to adapt it to individual use cases.
 
 ## **3D printing flexible filaments with precision**
 
@@ -57,6 +57,6 @@ Read more about the Minnow on [Hydra Research’s product page](https://www.hydr
 
 At E3D, we’re happy to help 3D printer OEMs of all sizes. We offer off-the-shelf systems, modified systems, or completely custom systems to fit your machine. Get in touch to find out how we can help with all your extrusion system needs.
 
-# [Explore partnership options](https://e3d-online.zendesk.com/hc/en-us/categories/360002673037-Sales-Enquiry "Explore partnership options")
+# [Explore partnership options](../../../help-centre/categories/360002673037-Sales-Enquiry/index.html "Explore partnership options")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

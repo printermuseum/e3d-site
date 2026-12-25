@@ -69,4 +69,4 @@ More details to follow but if you’re interested in partnering with us, or want
 
 ## [Buy fundraiser tickets](https://ticketlab.co.uk/event/id/11258?mc_cid=1e0f171002&mc_eid=UNIQID#/ "SMF Fundraiser")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

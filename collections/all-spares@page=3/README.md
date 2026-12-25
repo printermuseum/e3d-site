@@ -13,7 +13,7 @@ A collection of All E3D Spares
 
 ## Filter:
 
-[Remove all](../all-spares/index.html)
+[Remove all](../all-spares/README.md)
 
 Parent Product
 (0)
@@ -162,7 +162,7 @@ Parent Product
 * Revo Voron (2)
   Revo Voron (2 products)
 
-[Clear](../all-spares/index.html)
+[Clear](../all-spares/README.md)
 
 Price
 
@@ -176,14 +176,14 @@ From
 
 To
 
-[Clear](../all-spares/index.html)
+[Clear](../all-spares/README.md)
 
 Filament Diameter
 
 * 1.75mm (2)
   1.75mm (2 products)
 
-[Clear](../all-spares/index.html)
+[Clear](../all-spares/README.md)
 
 Voltage
 
@@ -192,22 +192,22 @@ Voltage
 * 24V (3)
   24V (3 products)
 
-[Clear](../all-spares/index.html)
+[Clear](../all-spares/README.md)
 
 Sort by:
 
-[Remove all](../all-spares/index.html)
+[Remove all](../all-spares/README.md)
 
-[Remove all](../all-spares/index.html)
+[Remove all](../all-spares/README.md)
 
 ## 41 products
 
 * ![Image of Standard Heater Cartridge 40W](../../cdn/shop/files/Red_Heater.jpg)
   ![](../../cdn/shop/files/Yellow_Heater.jpg)
 
-  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/README.md)
 
-  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/README.md)
 
   Regular price
 
@@ -226,9 +226,9 @@ Sort by:
 * ![Image of Revo Micro HeatSink](../../cdn/shop/products/Microsink.jpg)
   ![](../../cdn/shop/products/microsink2.jpg)
 
-  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/index.html)
+  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/README.md)
 
-  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/index.html)
+  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/README.md)
 
   Regular price
 
@@ -247,9 +247,9 @@ Sort by:
 * ![Image of Revo Hemera Heatsink](../../cdn/shop/products/HemeraSpring1_1.png)
   ![](../../cdn/shop/products/HemeraSpring2_1.png)
 
-  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/README.md)
 
-  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/README.md)
 
   Regular price
 
@@ -267,9 +267,9 @@ Sort by:
    per
 * ![Image of Revo Micro Fan](../../cdn/shop/products/microfan_63dc1ef4-734a-4bb1-b829-639a6c5687d8.jpg)
 
-  ### [Revo™ Micro Fan](../../products/revo-micro-fan/index.html)
+  ### [Revo™ Micro Fan](../../products/revo-micro-fan/README.md)
 
-  ### [Revo™ Micro Fan](../../products/revo-micro-fan/index.html)
+  ### [Revo™ Micro Fan](../../products/revo-micro-fan/README.md)
 
   Regular price
 
@@ -287,9 +287,9 @@ Sort by:
    per
 * ![Image oF Revo Micro Fan Duct](../../cdn/shop/products/MicroFanDuct.jpg)
 
-  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/index.html)
+  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/README.md)
 
-  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/index.html)
+  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/README.md)
 
   Regular price
 
@@ -307,9 +307,9 @@ Sort by:
    per
 * ![Image of Motion System Z-Axis Motor](../../cdn/shop/files/Untitled-1_6ea6fe9a-129a-4a38-92a3-d992f9687998.png)
 
-  ### [Motion System Z-Axis Motor](../../products/motion-system-z-axis-motor/index.html)
+  ### [Motion System Z-Axis Motor](../../products/motion-system-z-axis-motor/README.md)
 
-  ### [Motion System Z-Axis Motor](../../products/motion-system-z-axis-motor/index.html)
+  ### [Motion System Z-Axis Motor](../../products/motion-system-z-axis-motor/README.md)
 
   Regular price
 
@@ -327,9 +327,9 @@ Sort by:
    per
 * ![Image of Revo High Temperature HeaterBlock](../../cdn/shop/files/RevoHTHeaterCartridge.png)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
   Regular price
 
@@ -348,9 +348,9 @@ Sort by:
 * ![Image of Butt Splice Connectors](../../cdn/shop/products/MicrosoftTeams-image_225.png)
   ![](../../cdn/shop/products/MicrosoftTeams-image_224.png)
 
-  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/index.html)
+  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/README.md)
 
-  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/index.html)
+  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/README.md)
 
   Regular price
 
@@ -368,11 +368,11 @@ Sort by:
    per
 * ![Image of Titan Aqua Pinon Gear](../../cdn/shop/products/aqua-pinion-gear.jpg)
 
-  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/index.html)
+  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/README.md)
 
   Sold out
 
-  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/index.html)
+  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/README.md)
 
   Regular price
 

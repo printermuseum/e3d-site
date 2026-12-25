@@ -15,7 +15,7 @@ of
 
 # Revo Prusa Coldside Kits
 
-[## Revo Prusa Coldside Kits](index.html)
+[## Revo Prusa Coldside Kits](HOME.md)
 
 ## Product Features
 
@@ -56,7 +56,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -71,7 +71,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo Prusa Coldside Kits](../../cdn/shop/files/REVO-SIX-PRUSA-COLD.jpg)
 ![Image of Revo Prusa Coldside Kits](../../cdn/shop/files/REVO-MICRO-PMINI-COLD.jpg)
@@ -150,4 +150,4 @@ No, you can continue to use your regular Prusa Slicer settings, no changes neede
 The standard Prusa V6 firmware is incompatible with the Revo upgrade. Download the correct firmware from [here](https://github.com/prusa3d/Prusa-Firmware/releases).
 
 **Do I need a 12V or 24V Revo Six?**
-This will depend on your printer’s power supply. Check out [our blog on this topic](../../blogs/news/12v-vs-24v/index.html) for more information.
+This will depend on your printer’s power supply. Check out [our blog on this topic](../../blogs/news/12v-vs-24v/README.md) for more information.

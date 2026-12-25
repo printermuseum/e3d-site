@@ -13,7 +13,7 @@ A collection of all 3D Printer Upgrades for our partners.
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -186,7 +186,7 @@ Printer Compatibility
 * Prusa MK3.5 (1)
   Prusa MK3.5 (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Parent Product
 
@@ -215,7 +215,7 @@ Parent Product
 * Revo Voron (1)
   Revo Voron (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -229,21 +229,21 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Filament Diameter
 
 * 1.75mm (1)
   1.75mm (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Voltage
 
 * 24V (1)
   24V (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Compatible filament
 
@@ -264,22 +264,22 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 9 products
 
 * ![Image of Revo Brass Nozzles](../../cdn/shop/files/0150_SF_Brass.48.png)
   ![](../../cdn/shop/files/0250_SF_Brass.49.png)
 
-  ### [Revo® Brass Nozzles](../../products/revo-nozzles/index.html)
+  ### [Revo® Brass Nozzles](../../products/revo-nozzles/README.md)
 
-  ### [Revo® Brass Nozzles](../../products/revo-nozzles/index.html)
+  ### [Revo® Brass Nozzles](../../products/revo-nozzles/README.md)
 
   Regular price
 
@@ -298,9 +298,9 @@ Sort by:
 * ![Image of V6 Nozzle Fun Pack 1.75mm](../../cdn/shop/products/funpack-Hero.jpg)
   ![](../../cdn/shop/products/funpack-Detail.jpg)
 
-  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/index.html)
+  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/README.md)
 
-  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/index.html)
+  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/README.md)
 
   Regular price
 
@@ -319,9 +319,9 @@ Sort by:
 * ![Image of Prusa V6 24V HotEnd For Prusa MK3](../../cdn/shop/products/prusa-hotend-Hero-noptfe-noflush_22fe7719-b0bf-432c-a23f-ab3033412287.jpg)
   ![](../../cdn/shop/products/prusa-hotend-Context_b75d3ba3-28c5-4aee-9a03-5b6c44296855.jpg)
 
-  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/index.html)
+  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/README.md)
 
-  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/index.html)
+  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/README.md)
 
   Regular price
 
@@ -339,9 +339,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/files/Prusa-Thermsitor.jpg)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
   Regular price
 
@@ -359,9 +359,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Heater Cartridge 24V](../../cdn/shop/products/e3d-prusa-heating-cartridge-24v-40w-290309-en.jpg)
 
-  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/index.html)
+  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/README.md)
 
-  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/index.html)
+  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/README.md)
 
   Regular price
 
@@ -379,9 +379,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/products/heatbreak-Prusa-Hero.jpg)
 
-  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/index.html)
+  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/README.md)
 
-  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/index.html)
+  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/README.md)
 
   Regular price
 
@@ -400,9 +400,9 @@ Sort by:
 * ![Image of MK8 Nozzles](../../cdn/shop/products/MK81.png)
   ![](../../cdn/shop/products/MK8.6.png)
 
-  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/index.html)
+  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/README.md)
 
-  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/index.html)
+  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/README.md)
 
   Regular price
 
@@ -421,9 +421,9 @@ Sort by:
 * ![Image of Butt Splice Connectors](../../cdn/shop/products/MicrosoftTeams-image_225.png)
   ![](../../cdn/shop/products/MicrosoftTeams-image_224.png)
 
-  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/index.html)
+  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/README.md)
 
-  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/index.html)
+  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/README.md)
 
   Regular price
 
@@ -442,9 +442,9 @@ Sort by:
 * ![Image of Triple Pack of MK8 Nozzles](../../cdn/shop/products/4_-_Copy.jpg)
   ![](../../cdn/shop/products/MK8.4_-_Copy.jpg)
 
-  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/index.html)
+  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/README.md)
 
-  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/index.html)
+  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/README.md)
 
   Regular price
 

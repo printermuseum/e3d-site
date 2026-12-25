@@ -5,7 +5,7 @@
 
 ## READY. SET. CREATE.
 
-[![](../../cdn/shop/files/E3D_ObXiDian_500_rainbow.png)](../../collections/obxidian-500/index.html)
+[![](../../cdn/shop/files/E3D_ObXiDian_500_rainbow.png)](../../collections/obxidian-500/README.md)
 
 [![](../../cdn/shop/files/e9e5aef6-4688-4a10-b9eb-094b67d976f7.png)](https://kaizen3dprints.com/)
 
@@ -39,17 +39,17 @@ Sheet](https://kaizen3dprints.com/products/holographic-magnetic-p-flat-sheets-vi
 
 ## YOUR NEW TOOLBOX
 
-[![](../../cdn/shop/files/Home_Page_Banner_1.png)](../../collections/obxidian-500/index.html)
+[![](../../cdn/shop/files/Home_Page_Banner_1.png)](../../collections/obxidian-500/README.md)
 
 The innovative ultra-hard coating in our [ObXiDian 500 range](../../collections/obxidian-500/index.html "ObXiDian® 500") delivers significant gains in abrasion resistance, performance, and durability, while also improving print quality thanks to its non-stick properties. These rainbow-finished, long-lasting, premium upgrades minimise maintenance and nozzle wear, allowing you to confidently produce cleaner, more reliable, high-quality prints with ANY filament.
 
-[Discover more in our blog](../../blogs/news/obxidian500/index.html)
+[Discover more in our blog](../../blogs/news/obxidian500/README.md)
 
-[![](../../cdn/shop/files/3D_Printopia_Landing_Page_Pucks_1.png)](../../collections/obxidian-500-prusa-nextruder/index.html)
+[![](../../cdn/shop/files/3D_Printopia_Landing_Page_Pucks_1.png)](../../collections/obxidian-500-prusa-nextruder/README.md)
 
-[![](../../cdn/shop/files/3D_Printopia_Landing_Page_Pucks_2.png)](../../collections/obxidian-500-for-bambu-lab/index.html)
+[![](../../cdn/shop/files/3D_Printopia_Landing_Page_Pucks_2.png)](../../collections/obxidian-500-for-bambu-lab/README.md)
 
-[![](../../cdn/shop/files/3D_Printopia_Landing_Page_Pucks.png)](../../collections/obxidian-500-revo-nozzles/index.html)
+[![](../../cdn/shop/files/3D_Printopia_Landing_Page_Pucks.png)](../../collections/obxidian-500-revo-nozzles/README.md)
 
 [![](../../cdn/shop/files/Home_Page_Banner_2.png)](https://proto-pasta.com/)
 

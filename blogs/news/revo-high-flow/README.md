@@ -69,7 +69,7 @@ Another key consideration is the required extrusion force. If you can get double
 
 When you 3D print, your HotEnd is converting a solid into a non-Newtonian, multi-phase fluid. If this sounds complicated, that’s because it is. Perhaps unsurprisingly, it’s difficult to accurately capture this process in computational simulations, which can make working out optimal geometry a real challenge. This resulted in A LOT of prototypes. We tested 28 different geometries to find the very best match for Revo, including the CHT geometry from Bondtech.
 
-You can read all about how the Revo High Flow project has navigated Bondtech’s intellectual property [in this blog by Clare](../rapidchange-revo%E2%84%A2-high-flow-intellectual-property/index.html)[.](https://e3d-online.com/blogs/news/revo-high-flow-intellectual-property)
+You can read all about how the Revo High Flow project has navigated Bondtech’s intellectual property [in this blog by Clare](../rapidchange-revo%E2%84%A2-high-flow-intellectual-property/README.md)[.](https://e3d-online.com/blogs/news/revo-high-flow-intellectual-property)
 
 ### The chosen geometry
 
@@ -89,11 +89,11 @@ Here’s a word from one of the Engineers behind this project, James:
 
 “We use PLA for all our testing as it is one of the more difficult materials to obtain high flow rates with when compared to PETG or ASA. It’s also the most commonly used plastic in 3D printing. We use [Prusament Jet Black PLA](https://blog.prusa3d.com/launching-prusament-the-best-filament-that-you-can-inspect-yourself_8810/) for all flow testing due to its dimensional accuracy and consistent and reproducible characteristics across batches. A key aspect of the development has been measuring the force required to extrude at increasing flow rates of each design, ensuring that results are repeatable and ensuring the nozzles are strong enough to avoid being damaged by cold extrusion.”
 
-If you want more information on how we validate our flow rate data to ensure it is accurately portrayed, you should check out the [testing procedure section](https://e3d-online.zendesk.com/hc/en-us/articles/6467176228253#h_01GBZ644VKZQVW81CJ5XQ8RVJB) of our Revo Nozzle Maximum flow rates documentation.
+If you want more information on how we validate our flow rate data to ensure it is accurately portrayed, you should check out the [testing procedure section](../../../help-centre/articles/6467176228253-Revo-Nozzle-Maximum-Flow-Rates/README.md#h_01GBZ644VKZQVW81CJ5XQ8RVJB) of our Revo Nozzle Maximum flow rates documentation.
 
 ### How well does it flow?
 
-We’ve tried almost every HotEnd on the market and often find that their stated flow rate values are quite literally 'sliced' in half when subjected to our testing procedure. We believe it’s important to test a HotEnd under normal use case conditions to ensure values for flow rate aren’t artificially inflated. We also provide a flow rate value for each nozzle size as it has a huge effect on the maximum flow rate. **[You can find a full document of flow rates for different nozzle sizes and materials here.](../../../pages/revo-nozzle-maximum-flow-rates/index.html)**
+We’ve tried almost every HotEnd on the market and often find that their stated flow rate values are quite literally 'sliced' in half when subjected to our testing procedure. We believe it’s important to test a HotEnd under normal use case conditions to ensure values for flow rate aren’t artificially inflated. We also provide a flow rate value for each nozzle size as it has a huge effect on the maximum flow rate. **[You can find a full document of flow rates for different nozzle sizes and materials here.](../../../pages/revo-nozzle-maximum-flow-rates/README.md)**
 
 ### Revo High Flow Nozzle Flow Rates
 
@@ -182,4 +182,4 @@ A high flow nozzle can be distinguished from a standard nozzle in two ways:
 1. The circle where the high flow geometry in inserted, located on the bottom of the nozzle (only visible when clean).
 2. When the sock is removed the nozzle diameter followed by ‘HF’ is engraved for easy identification.
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

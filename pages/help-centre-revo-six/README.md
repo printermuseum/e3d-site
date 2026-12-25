@@ -85,7 +85,7 @@ You will need:
 * Prusa MK3/MK3S/MK3S+
 * **24V Revo Six or Revo Six MK3 Edition**
 * *Double-check your printer before buying 12V or 24V. All MK3 Prusa Printers are 24V as standard.*
-* *Check out our Blog if you are unsure on whether you need a 12 or 24V Revo Six:* [12V vs 24V Blog](../../blogs/news/12v-vs-24v/index.html)
+* *Check out our Blog if you are unsure on whether you need a 12 or 24V Revo Six:* [12V vs 24V Blog](../../blogs/news/12v-vs-24v/README.md)
 
 ### [Start](#start)
 
@@ -125,7 +125,7 @@ You will need:
 
 ![](../../pictures/Fan_off_revo_1.svg)
 
-* Your Revo Six is sent fully assembled. If it has partially disassembled in transit, or if you have taken it apart yourself, check out [**this guide**](https://e3d-online.zendesk.com/hc/en-us/articles/4408428411153) for how to assemble it.
+* Your Revo Six is sent fully assembled. If it has partially disassembled in transit, or if you have taken it apart yourself, check out [**this guide**](../../help-centre/articles/4408428411153-Revo-Six-Assembly-Guide/README.md) for how to assemble it.
 * Remove the collect clip from the V6, press down on the collet and slide the PTFE tube out.
 
 ![](../../pictures/V6-175-AS_1_44e022ed-6398-4751-852a-6ca7bfd79d0d.svg)

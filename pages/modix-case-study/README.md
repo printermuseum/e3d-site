@@ -11,7 +11,7 @@ Case study
 
 Discover how E3D helped Modix with an extrusion system for large-scale parts that keeps on printing no matter what materials are thrown at it.
 
-[Get in touch](../contact-us/index.html)
+[Get in touch](../contact-us/README.md)
 
 ![](../../cdn/shop/files/Modix_Machine_1.png)
 
@@ -61,4 +61,4 @@ Fitting tried and tested E3D extrusion systems into their 3D printers meant Modi
 
 Partner with E3D to develop extrusion systems that unlock new possibilities.
 
-[Get in touch](../contact-us/index.html)
+[Get in touch](../contact-us/README.md)

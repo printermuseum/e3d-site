@@ -57,7 +57,7 @@ In the six years since we released 0.15mm V6 nozzles, filament manufacturing has
 
 **6. Update your slicer profiles**
 
-If you don’t have a dedicated profile available on your slicer, a good profile to start with is with a 0.25mm nozzle profile. The key changes are to update extrusion widths and layer heights. For more detailed settings, head to [The E3D Help Centre](https://e3d-online.zendesk.com/hc/en-us "The E3D Help Centre").
+If you don’t have a dedicated profile available on your slicer, a good profile to start with is with a 0.25mm nozzle profile. The key changes are to update extrusion widths and layer heights. For more detailed settings, head to [The E3D Help Centre](../../../help-centre/index.html "The E3D Help Centre").
 
 ![Saruman bust print with 0.15mm Nozzle](../../../pictures/P1620273.jpg)*Saruman bust by [Fotis Mint](https://twitter.com/fotismint?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor "Fotis Mint "). Printed with a 0.15mm Nozzle and 0.07 layer height.*
 
@@ -77,4 +77,4 @@ If you have further questions, we’re available for your questions on [Discord]
 
 [Buy 0.15mm Revo Nozzle](../../../products/revo-nozzles/index.html "Revo Nozzle product page")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

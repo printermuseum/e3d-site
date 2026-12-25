@@ -9,15 +9,15 @@ Share
 
 Link
 
-The vast majority of [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/index.html) customers out there are enjoying the product, however, we have noticed and been dealing with, a number of issues that have cropped up since launch. We’d like to clarify a few things, apologise to those of you affected, and ensure our users have all the information they need and know what to do if they’re having issues.
+The vast majority of [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/README.md) customers out there are enjoying the product, however, we have noticed and been dealing with, a number of issues that have cropped up since launch. We’d like to clarify a few things, apologise to those of you affected, and ensure our users have all the information they need and know what to do if they’re having issues.
 
 As is sometimes the case with new products, the initial batch had some teething issues, but these issues are not widespread. If your Hemera is working fine, then there is no need to worry, but should you experience some issues we’ve put together the following info so you know how to get help.
 
 There are more details below, however in summary:
 
-* There have been some issues with **misalignment of gears**. If this has happened to you then contact [customer support](../../../contact/index.html), we will replace a couple of components to rectify the issue.
+* There have been some issues with **misalignment of gears**. If this has happened to you then contact [customer support](../../../contact/README.md), we will replace a couple of components to rectify the issue.
   This issue has now been fully resolved by our engineering team.
-* There have been some issues with **cracking gears**. If this has happened to you then contact [customer support](../../../contact/index.html), we will replace the affected shaft to rectify the issue.
+* There have been some issues with **cracking gears**. If this has happened to you then contact [customer support](../../../contact/README.md), we will replace the affected shaft to rectify the issue.
   The issue has now been fully resolved by our engineering team.
 * There is a **cosmetic defect with the heatsink pin** - some Hemera heatsinks have a small cosmetic defect where swarf from pressing in the idler-pivot-pin protrudes through the front of the heatsink. This does not affect functionality.
   We are still exploring solutions for this.
@@ -26,7 +26,7 @@ There are more details below, however in summary:
 
 The first thing to say is that issues with cracking and misalignment are uncommon, and if your hemera is working fine then there is nothing to worry about.
 
-Separately to the above issues, our supply chain for [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/index.html) has been disrupted by COVID-19 which is why we are currently out of stock and unable to resupply resellers. With this in mind, we opted to bring back the small amount of stock that resellers had on hand to perform further checks on their holdings. By getting them back and testing those parts it means that when we restart shipping in the future we will have a ‘clean break’ where we are certain that all units going out have been subject to the same controls.
+Separately to the above issues, our supply chain for [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/README.md) has been disrupted by COVID-19 which is why we are currently out of stock and unable to resupply resellers. With this in mind, we opted to bring back the small amount of stock that resellers had on hand to perform further checks on their holdings. By getting them back and testing those parts it means that when we restart shipping in the future we will have a ‘clean break’ where we are certain that all units going out have been subject to the same controls.
 
 As with any E3D product issue in the past - we look after our customers, and stand behind our product. We have a history of looking after customers when, on the odd occasion, things haven't gone to plan. It’s a history we're proud of, and we don't plan to abandon that track record any time soon. If you are having an issue with the geartrain of your Hemera then get in touch - we'll sort you out pronto.
 
@@ -38,9 +38,9 @@ The root cause of this issue is that, in a small proportion of motors, the dista
 
 If the distance between the large-gear and pinion-gear (Called out as D in the image) is too small then the gears are pressed together very firmly. The excessive contact force between the gears causes them to not run smoothly, and this causes the extruder to not be able to extrude effectively.
 
-If your [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/index.html) gears quickly develop a significant amount of orange rust-like dust on the large gear (within a few hours of printing) of the extruder this is related to gear spacing issue and you should contact support. This isn’t a defect with the ‘stainlessness’ of the steel or anything of that nature - it’s a mechanical issue that results in the removal of the [passivated surface](https://en.wikipedia.org/wiki/Passivation_(chemistry)#Stainless_steel) of the gears which ultimately causes an oxidative effect, with the mechanical issue solved the issue goes away.
+If your [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/README.md) gears quickly develop a significant amount of orange rust-like dust on the large gear (within a few hours of printing) of the extruder this is related to gear spacing issue and you should contact support. This isn’t a defect with the ‘stainlessness’ of the steel or anything of that nature - it’s a mechanical issue that results in the removal of the [passivated surface](https://en.wikipedia.org/wiki/Passivation_(chemistry)#Stainless_steel) of the gears which ultimately causes an oxidative effect, with the mechanical issue solved the issue goes away.
 
-If you are experiencing that your [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/index.html) is not running smoothly, or the surface of your gear teeth is showing signs of wear or rust please get in touch with customer service.
+If you are experiencing that your [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/README.md) is not running smoothly, or the surface of your gear teeth is showing signs of wear or rust please get in touch with customer service.
 
 ## Cracking Gears
 
@@ -52,13 +52,13 @@ Gears need to be extremely hard in order to resist wear and function correctly o
 
 We have now established a heat-treatment regime that assures that the gears are tough as well as hard, and which has been verified by both external laboratory material testing and empirical testing in house.
 
-You can check your [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/index.html) gears using the method outlined in our video [here](https://www.youtube.com/watch?v=fkH5p4snn20).
+You can check your [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/README.md) gears using the method outlined in our video [here](https://www.youtube.com/watch?v=fkH5p4snn20).
 
 ![](../../../pictures/Capture-1024x497_large.png)[![](https://e3d-online.com/wp/wp-content/uploads/2020/03/Capture-1024x497.png)](https://www.youtube.com/watch?v=fkH5p4snn20)
 
 We are now able to ensure with confidence that this will not occur in any more gears, and are able to provide known good replacement gears for anybody that has cracked gears.
 
-If your [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/index.html) is working well then there is no need to worry. Cracked gears will be obvious as they would slip on the shaft and your Hemera will not extrude.
+If your [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/README.md) is working well then there is no need to worry. Cracked gears will be obvious as they would slip on the shaft and your Hemera will not extrude.
 
 ## Cosmetic Defect with Heatsink Pin
 
@@ -100,4 +100,4 @@ As E3D grow, the number of products that we have to get out the door has dramati
 
 We are satisfied that we have fully rectified the two issues discussed above, and as soon as our supply chain is back in full swing we are looking forward to having Hemera back on the shelves and in plentiful supply.
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

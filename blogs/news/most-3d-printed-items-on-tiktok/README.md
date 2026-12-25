@@ -15,7 +15,7 @@ In the world of social media, TikTok is popular for short-form videos that users
 
 ## **The six most popular items to 3D print on TikTok**
 
-At E3D we have a very big – and actively growing – consumer following. Lots of our customers choose E3D for [3D printer parts](../../../collections/printer-parts/index.html), and we also attract a young following on our [community forum](https://forum.e3d-online.com/) and [Discord server](https://discord.com/invite/Y3YEe5j) because we’ve been in the game a long time. But with 3D printing becoming more popular and accessible for consumers, we wanted to see which items are making their way into the TikTok world and becoming quick video trends.
+At E3D we have a very big – and actively growing – consumer following. Lots of our customers choose E3D for [3D printer parts](../../../collections/printer-parts/README.md), and we also attract a young following on our [community forum](https://forum.e3d-online.com/) and [Discord server](https://discord.com/invite/Y3YEe5j) because we’ve been in the game a long time. But with 3D printing becoming more popular and accessible for consumers, we wanted to see which items are making their way into the TikTok world and becoming quick video trends.
 
 From weird and wacky, to wonderfully practical, let’s deep-dive into the alluring 3D printing world on TikTok…
 
@@ -95,4 +95,4 @@ Want more cool 3D printing content? You can follow E3D on our [blog](../index.ht
 
 1 <https://www.iabuk.com/opinions/rise-short-form-video-gen-z-social-revolution>
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

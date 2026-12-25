@@ -15,7 +15,7 @@ Watch the video here: <https://www.youtube.com/watch?v=-ENvmzqets4>
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Parent Product
 (0)
@@ -96,7 +96,7 @@ Parent Product
 * SuperVolcano (1)
   SuperVolcano (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -110,22 +110,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 1 product
 
 * ![Image of Heatsink with Coupling](../../cdn/shop/products/pt1000-Hero.jpg)
   ![](../../cdn/shop/products/pt1000-Detail.jpg)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
   Regular price
 

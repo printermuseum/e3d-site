@@ -9,10 +9,10 @@ Help Centre
 
 [![Creality Support: Brass Unicorn Nozzle](../../cdn/shop/files/Setup.497.png)
 
-### Creality Support: Brass Unicorn Nozzle](../creality-support-brass-unicorn-nozzle/index.html)[![Creality Support: Creality K2 High Flow ObXidian Nozzle](../../cdn/shop/files/Setup.498.png)
+### Creality Support: Brass Unicorn Nozzle](../creality-support-brass-unicorn-nozzle/README.md)[![Creality Support: Creality K2 High Flow ObXidian Nozzle](../../cdn/shop/files/Setup.498.png)
 
-### Creality Support: Creality K2 High Flow ObXidian Nozzle](../creality-support-creality-k2-high-flow-obxidian-nozzle/index.html)[![Creality Support: DiamondBack Unicorn Nozzles](../../cdn/shop/files/untitled.656.png)
+### Creality Support: Creality K2 High Flow ObXidian Nozzle](../creality-support-creality-k2-high-flow-obxidian-nozzle/README.md)[![Creality Support: DiamondBack Unicorn Nozzles](../../cdn/shop/files/untitled.656.png)
 
-### Creality Support: DiamondBack Unicorn Nozzles](../creality-support-diamondback-unicorn-nozzles/index.html)[![Creality Support: High Flow ObXidian Unicorn Nozzles](../../cdn/shop/files/Setup.498.png)
+### Creality Support: DiamondBack Unicorn Nozzles](../creality-support-diamondback-unicorn-nozzles/README.md)[![Creality Support: High Flow ObXidian Unicorn Nozzles](../../cdn/shop/files/Setup.498.png)
 
-### Creality Support: High Flow ObXidian Unicorn Nozzles](../creality-support-high-flow-obxidian-unicorn-nozzles/index.html)
+### Creality Support: High Flow ObXidian Unicorn Nozzles](../creality-support-high-flow-obxidian-unicorn-nozzles/README.md)

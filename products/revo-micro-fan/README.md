@@ -14,7 +14,7 @@ of
 
 # Revo™ Micro Fan
 
-[## Revo™ Micro Fan](index.html)
+[## Revo™ Micro Fan](HOME.md)
 
 ## Product Features
 
@@ -37,7 +37,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo Micro Fan](../../cdn/shop/products/microfan_63dc1ef4-734a-4bb1-b829-639a6c5687d8.jpg)
 
@@ -62,7 +62,7 @@ CN
 
 ## Description
 
-This tiny 5V fan is designed to fit a [Revo Micro](../revo-micro/index.html) heatsink. A compact 5V regulator board is included to step down a maximum input of 24V – [a standard used by most popular 3D printers today](../../blogs/news/12v-vs-24v/index.html).
+This tiny 5V fan is designed to fit a [Revo Micro](../revo-micro/README.md) heatsink. A compact 5V regulator board is included to step down a maximum input of 24V – [a standard used by most popular 3D printers today](../../blogs/news/12v-vs-24v/README.md).
 
 **Please note:** The regulator board must be used with this fan if the input voltage is over 5V. An input over 5V without a regulator will break the fan!
 

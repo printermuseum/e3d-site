@@ -13,7 +13,7 @@ Related products for various V6 hotends.
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -111,7 +111,7 @@ Printer Compatibility
 * Prusa MK3.5 (1)
   Prusa MK3.5 (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Parent Product
 
@@ -122,7 +122,7 @@ Parent Product
 * Hemera (1)
   Hemera (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -136,36 +136,36 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Filament Diameter
 
 * 1.75mm (1)
   1.75mm (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Voltage
 
 * 24V (1)
   24V (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 3 products
 
 * ![Image of V6 Nozzle Fun Pack 1.75mm](../../cdn/shop/products/funpack-Hero.jpg)
   ![](../../cdn/shop/products/funpack-Detail.jpg)
 
-  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/index.html)
+  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/README.md)
 
-  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/index.html)
+  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/README.md)
 
   Regular price
 
@@ -184,9 +184,9 @@ Sort by:
 * ![Image of Prusa V6 24V HotEnd For Prusa MK3](../../cdn/shop/products/prusa-hotend-Hero-noptfe-noflush_22fe7719-b0bf-432c-a23f-ab3033412287.jpg)
   ![](../../cdn/shop/products/prusa-hotend-Context_b75d3ba3-28c5-4aee-9a03-5b6c44296855.jpg)
 
-  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/index.html)
+  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/README.md)
 
-  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/index.html)
+  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/README.md)
 
   Regular price
 
@@ -204,11 +204,11 @@ Sort by:
    per
 * ![Image of V6 Metal Only HotEnd](../../cdn/shop/products/v6-metal-parts-only.jpg)
 
-  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/index.html)
+  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/README.md)
 
   Sold out
 
-  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/index.html)
+  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/README.md)
 
   Regular price
 

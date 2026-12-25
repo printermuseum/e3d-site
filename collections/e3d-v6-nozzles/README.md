@@ -17,7 +17,7 @@ Whether you're creating detailed miniatures or need robust, speedy prints, these
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -106,7 +106,7 @@ Printer Compatibility
 * Prusa Mini (4)
   Prusa Mini (4 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Parent Product
 
@@ -121,7 +121,7 @@ Parent Product
 * Chimera (1)
   Chimera (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -135,29 +135,29 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Filament Diameter
 
 * 1.75mm (4)
   1.75mm (4 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 4 products
 
 * ![Image of E3D V6 1.75mm Brass Nozzles](../../cdn/shop/files/V6_Brass.png)
   ![](../../cdn/shop/files/untitled.533.png)
 
-  ### [E3D V6 1.75mm Brass Nozzles](../../products/e3d-v6-brass-nozzles/index.html)
+  ### [E3D V6 1.75mm Brass Nozzles](../../products/e3d-v6-brass-nozzles/README.md)
 
-  ### [E3D V6 1.75mm Brass Nozzles](../../products/e3d-v6-brass-nozzles/index.html)
+  ### [E3D V6 1.75mm Brass Nozzles](../../products/e3d-v6-brass-nozzles/README.md)
 
   Regular price
 
@@ -176,9 +176,9 @@ Sort by:
 * ![Image of E3D V6 Hardened Steel 1.75mm Nozzle](../../cdn/shop/files/Nozzlecollection.116.png)
   ![](../../cdn/shop/files/V6-HS-hero.webp)
 
-  ### [E3D V6 Hardened Steel 1.75mm Nozzle](../../products/e3d-v6-hardened-steel-nozzle/index.html)
+  ### [E3D V6 Hardened Steel 1.75mm Nozzle](../../products/e3d-v6-hardened-steel-nozzle/README.md)
 
-  ### [E3D V6 Hardened Steel 1.75mm Nozzle](../../products/e3d-v6-hardened-steel-nozzle/index.html)
+  ### [E3D V6 Hardened Steel 1.75mm Nozzle](../../products/e3d-v6-hardened-steel-nozzle/README.md)
 
   Regular price
 
@@ -196,9 +196,9 @@ Sort by:
    per
 * ![Image of E3D V6 ObXidian Nozzles](../../cdn/shop/files/Nozzlecollection.113.png)
 
-  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/index.html)
+  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/README.md)
 
-  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/index.html)
+  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/README.md)
 
   Regular price
 
@@ -217,9 +217,9 @@ Sort by:
 * ![Image of E3D V6 Nozzle X Nozzles 1.75mm](../../cdn/shop/files/Nozzlecollection.114.png)
   ![](../../cdn/shop/files/V6-NozzleX-Hero.webp)
 
-  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/index.html)
+  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/README.md)
 
-  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/index.html)
+  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/README.md)
 
   Regular price
 

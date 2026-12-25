@@ -103,4 +103,4 @@ If this year's show is anything to go by, there's plenty more to look forward to
 
 **See you next year, Formnext!**
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

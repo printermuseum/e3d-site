@@ -13,7 +13,7 @@ A collection of 3D printer extruder hobbs
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Price
 
@@ -48,21 +48,21 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 1 product
 
 * ![Image of Hemera Replacement Drivetrain](../../cdn/shop/products/20210119_155609.jpg)
 
-  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/index.html)
+  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/README.md)
 
-  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/index.html)
+  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/README.md)
 
   Regular price
 

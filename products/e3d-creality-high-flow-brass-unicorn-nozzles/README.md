@@ -16,7 +16,7 @@ of
 
 # Creality High Flow Brass Unicorn Nozzles
 
-[## Creality High Flow Brass Unicorn Nozzles](index.html)
+[## Creality High Flow Brass Unicorn Nozzles](HOME.md)
 
 ## Product Features
 
@@ -60,7 +60,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -75,7 +75,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Creality High Flow Brass Unicorn Nozzles](../../cdn/shop/files/HF_Brass_0.6mm_1.png)
 ![Image of Creality High Flow Brass Unicorn Nozzles](../../cdn/shop/files/HFBrassCutaway.png)
@@ -126,7 +126,7 @@ Avoid additional charges and lead time by ordering from [your local E3D Reseller
 
 ## Documentation
 
-* [Datasheet](../../pages/creality-support-brass-unicorn-nozzle/index.html)
+* [Datasheet](../../pages/creality-support-brass-unicorn-nozzle/README.md)
 
 ## What's In The Box
 

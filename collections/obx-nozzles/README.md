@@ -15,7 +15,7 @@ The innovative E3DLC™ coating used in ObXidian products delivers **excepti
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -213,7 +213,7 @@ Printer Compatibility
 * Bambu Lab P1S (1)
   Bambu Lab P1S (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Parent Product
 
@@ -238,7 +238,7 @@ Parent Product
 * Revo Voron (2)
   Revo Voron (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -252,36 +252,36 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Filament Diameter
 
 * 1.75mm (1)
   1.75mm (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Maximum Temperature
 
 * 300°C (1)
   300°C (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 9 products
 
 * ![Image of Revo ObXidian® Nozzles](../../cdn/shop/files/0400_SF_OBX.68.png)
   ![](../../cdn/shop/files/Untitled_design_87.png)
 
-  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/index.html)
+  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/README.md)
 
-  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/index.html)
+  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/README.md)
 
   Regular price
 
@@ -300,9 +300,9 @@ Sort by:
 * ![Image of High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../cdn/shop/files/bambu_hotend_hero.jpg)
   ![](../../cdn/shop/files/E3D_Bambu_hero2.jpg)
 
-  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/README.md)
 
-  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/README.md)
 
   Regular price
 
@@ -321,9 +321,9 @@ Sort by:
 * ![Image of High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/Bambu_Lab_HotEnd_For_X1C.jpg)
   ![](../../cdn/shop/files/0.6_Bambu_Lab_HotEnd_for_P1P_P1S.jpg)
 
-  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/README.md)
 
-  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/README.md)
 
   Regular price
 
@@ -342,9 +342,9 @@ Sort by:
 * ![Image of Revo High Flow ObXidian® Nozzles](../../cdn/shop/files/0400_HF_OBX.71.png)
   ![](../../cdn/shop/files/0600_HF_OBX.72.png)
 
-  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/index.html)
+  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/README.md)
 
-  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/index.html)
+  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/README.md)
 
   Regular price
 
@@ -363,9 +363,9 @@ Sort by:
 * ![Image of ObXidian® High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/OBX-0400.319_18bc6d94-2db2-419a-8d19-b7b290e33ef9.png)
   ![](../../cdn/shop/files/OBX-0800.321.png)
 
-  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/index.html)
+  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/README.md)
 
-  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/index.html)
+  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/README.md)
 
   Regular price
 
@@ -384,9 +384,9 @@ Sort by:
 * ![Image of ObXidian® Prusa Nextruder Nozzles](../../cdn/shop/files/Prusa_MK4_XL_OBX_0600_2.jpg)
   ![](../../cdn/shop/files/Prusa_MK4_XL_OBX_0400.jpg)
 
-  ### [ObXidian® Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-prusa-nozzles-for-mk4-xl/index.html)
+  ### [ObXidian® Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-prusa-nozzles-for-mk4-xl/README.md)
 
-  ### [ObXidian® Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-prusa-nozzles-for-mk4-xl/index.html)
+  ### [ObXidian® Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-prusa-nozzles-for-mk4-xl/README.md)
 
   Regular price
 
@@ -405,9 +405,9 @@ Sort by:
 * ![Image of High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.678.png)
   ![](../../cdn/shop/files/Bambu_A1_DB_04.668.png)
 
-  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/index.html)
+  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/README.md)
 
-  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/index.html)
+  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/README.md)
 
   Regular price
 
@@ -425,9 +425,9 @@ Sort by:
    per
 * ![Image of E3D V6 ObXidian Nozzles](../../cdn/shop/files/Nozzlecollection.113.png)
 
-  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/index.html)
+  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/README.md)
 
-  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/index.html)
+  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/README.md)
 
   Regular price
 
@@ -445,9 +445,9 @@ Sort by:
    per
 * ![Image of E3D Volcano ObXidian](../../cdn/shop/files/nozzle-Volcano-HS_73b38b55-1a83-4a54-8ce7-601a10627752.webp)
 
-  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/index.html)
+  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/README.md)
 
-  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/index.html)
+  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/README.md)
 
   Regular price
 

@@ -14,7 +14,7 @@ of
 
 # Fully Loaded Sock Pack
 
-[## Fully Loaded Sock Pack](index.html)
+[## Fully Loaded Sock Pack](HOME.md)
 
 ## Product Features
 
@@ -37,7 +37,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Fully Loaded Sock Pack](../../cdn/shop/products/sockpackwhitespace.jpg)
 
@@ -64,4 +64,4 @@ CN
 
 ![](../../pictures/nozzle_size_callouts-01.png)
 
-The Revo Fully Loaded Sock Pack contains two socks for each [Revo Nozzle](../revo-nozzles/index.html) size and an additional two for the [Revo HeaterCore](../revo-heatercore/index.html).
+The Revo Fully Loaded Sock Pack contains two socks for each [Revo Nozzle](../revo-nozzles/README.md) size and an additional two for the [Revo HeaterCore](../revo-heatercore/README.md).

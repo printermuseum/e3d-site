@@ -29,11 +29,11 @@ I’ve been involved in 3D printing since 2008 while I was living in San Francis
 
 Partnering with E3D means I can supply my customers with E3D products, which is a cornerstone of what makes Printed Solid what it is today. We’re known for giving the right answers and right solutions for 3D printing and I don’t think we can do that without E3D.
 
-We also get to help out with [community competitions](../brad-s-community-competition-show-off-your-comic-related-builds/index.html)!
+We also get to help out with [community competitions](../brad-s-community-competition-show-off-your-comic-related-builds/README.md)!
 
 ## **Which E3D products are most popular with your customers?**
 
-The [nozzles](../../../collections/nozzles/index.html)! With all the different sizes and materials and options, everyone loves playing with them and consistently pushing their printers to the limits.
+The [nozzles](../../../collections/nozzles/README.md)! With all the different sizes and materials and options, everyone loves playing with them and consistently pushing their printers to the limits.
 
 # **“We’re known for giving the right answers and right solutions for 3D printing and I don’t think we can do that without E3D.”**
 
@@ -51,7 +51,7 @@ We offer phone and email support 5 days a week. Customers can reach us at 302-43
 
 ## **Do you have all the documentation you need for our products?**
 
-[The documentation for E3D products](https://e3d-online.zendesk.com/hc/en-us/categories/360002673037-Sales-Enquiry) is very well done and leaves very little question in our minds on how to assemble or repair E3D products.
+[The documentation for E3D products](../../../help-centre/categories/360002673037-Sales-Enquiry/README.md) is very well done and leaves very little question in our minds on how to assemble or repair E3D products.
 
 # **“The amount of support tickets we receive for E3D products being defective are a fraction of that for any other manufacturer.”**
 
@@ -75,6 +75,6 @@ When the weather is nice over there I’m a big fan of Irish whiskeys!
 
 E3D are here to help! We supply high-quality 3D printing extrusion systems and engineering know-how to top names in the 3D printing industry. Partner with us and set your customers up for success.
 
-# [**Partner with E**](https://e3d-online.zendesk.com/hc/en-us/categories/360002673037-Sales-Enquiry)3D
+# [**Partner with E**](../../../help-centre/categories/360002673037-Sales-Enquiry/README.md)3D
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

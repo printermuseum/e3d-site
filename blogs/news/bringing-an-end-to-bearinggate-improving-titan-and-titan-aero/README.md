@@ -9,7 +9,7 @@ Share
 
 Link
 
-After the[unfortunate sequence of events which led to Bearing-Gate](../../../blog/2018/01/22/bearinggate/index.html) and following some serious stress-testing by the engineering team here at E3D, we're happy to announce that all Titan Extruder products (including Titan Aero), are back in stock with a complete bearing and lid solution .
+After the[unfortunate sequence of events which led to Bearing-Gate](../../../blog/2018/01/22/bearinggate/README.md) and following some serious stress-testing by the engineering team here at E3D, we're happy to announce that all Titan Extruder products (including Titan Aero), are back in stock with a complete bearing and lid solution .
 
 Briefly, here's a summary of what we've done:
 
@@ -41,4 +41,4 @@ Please remember that if you've had a bearing failure in the meantime you can [e
 
 If you're at all worried about your Titan lid, replacements are now available on [our website](https://e3d-online.com/titan-fix-kit-bearings-lid).
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

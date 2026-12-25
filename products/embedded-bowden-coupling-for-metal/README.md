@@ -14,7 +14,7 @@ of
 
 # Embedded Bowden Coupling Clip for Metal
 
-[## Embedded Bowden Coupling Clip for Metal](index.html)
+[## Embedded Bowden Coupling Clip for Metal](HOME.md)
 
 ## Product Features
 
@@ -41,7 +41,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -56,7 +56,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Embedded Bowden Coupling for Metal](../../cdn/shop/products/Embedded-Bowden-ColletHero.jpg)
 
@@ -74,4 +74,4 @@ The couplings are designed to take PTFE tubing with an outer diameter of 3.18mm 
 
 These fittings are used in both types of the 1.75mm V6 hotends, the 3.0mm Bowden V6 hotend, and the Cyclops/Chimera/Kraken/ Hemera HotEnds.
 
-Pairs with [collet clips](../collet-clips-pack-of-2/index.html)
+Pairs with [collet clips](../collet-clips-pack-of-2/README.md)

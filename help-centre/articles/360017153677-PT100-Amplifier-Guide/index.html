@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>PT100 Amplifier Guide – E3D Help Centre</title>
+<meta content="The PT100 amplifier board reads a PT100 sensor and outputs a voltage from 0-5v on the signal pin. The board has been designed to have the..." name="description"/><meta content="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="PT100 Amplifier Guide" property="og:title"/>
+<meta content="The PT100 amplifier board reads a PT100 sensor and outputs a voltage from 0-5v on the signal pin. The board has been designed to have the same gain and signal output as the Ultimaker2 electronics. ..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/360017153677-PT100-Amplifier-Guide" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/360017153677-PT100-Amplifier-Guide" rel="canonical"/>
+
+
+
+
+
+
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+
+
+
+</head>
+<body class="">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div class="logo">
+<a href="../../index.html" title="Home">
+<img alt="E3D Help Centre Help Center home page" src="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB"/>
+</a>
+</div>
+<div class="nav-wrapper-desktop">
+<nav aria-label="User navigation" class="user-nav" id="user-nav">
+<ul class="user-nav-list">
+<li></li>
+<li><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a></li>
+<li>
+<a class="sign-in" href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F360017153677-PT100-Amplifier-Guide" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+</ul>
+</nav>
+</div>
+<div class="nav-wrapper-mobile">
+
+<nav aria-expanded="false" class="menu-list-mobile" id="user-nav-mobile">
+<ul class="menu-list-mobile-items">
+<li class="item">
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F360017153677-PT100-Amplifier-Guide" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+<li class="nav-divider"></li>
+<li class="item"></li>
+<li class="item"><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new" role="menuitem">Submit a request</a></li>
+<li class="nav-divider"></li>
+
+</ul>
+</nav>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<div class="sub-nav">
+<nav aria-label="Current location">
+<ol class="breadcrumbs">
+<li>
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li>
+<a href="../../categories/6051540453917-E3D-Classics-Support/index.html">E3D Classics Support</a>
+</li>
+<li>
+<a href="../../sections/6157622931869-Electrical-Parts/index.html">Electrical Parts</a>
+</li>
+</ol>
+</nav>
+<div class="search-container">
+<svg aria-hidden="true" class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+
+</div>
+</div>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="PT100 Amplifier Guide">
+          PT100 Amplifier Guide
+          
+        </h1>
+
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><p class="summary originalText">The PT100 amplifier board reads a PT100 sensor and outputs a voltage from 0-5v on the signal pin. The board has been designed to have the same gain and signal output as the Ultimaker2 electronics. This means that it is compatible with the same temperature table that already exists in marlin firmware.</p>
+<div id="Wiki_Details">
+<div class="wikiRenderedText renderedText originalText" id="wikiRenderedText" itemprop="text">
+<p>The Maximum rated temperature for the PT100 is 500°C.</p>
+<div class="clearer"></div>
+<div class="headerContainer">
+<h2 class="header" id="Section_Connections">Connections</h2>
+</div>
+<p>It is important to understand that the PT100 amplifier is not a thermistor, and cannot just be plugged into the normal thermistor inputs of your electronics.</p>
+<p>The PT100 board needs the 0v and 5v pins to be connected to a power source, the current requirements are very small, so you can just connect this to any 5v and 0v pins on your controller board. This provides power to the board so it can do it's amplifying thing.</p>
+<p>The Signal output pin then needs to be connected to a spare analog input pin on your electronics board. Look at your specific controller boards circuit diagram, and find a pin that is currently unused that begins with a capital 'A'. These are usually available on expansion or auxiliary headers labelled AUX or EXP. For example, on a RAMPS board, you might use the pin 'A3' which is located on header AUX-1.</p>
+<div class="imageBox imageBox_center"><img alt="Block Image" class="hasMenu hasLarge" height="1114" src="../../guide-pictures/PN3Rhbq4CKcX6IbK.jpg" width="1558"/></div>
+<div class="clearer"></div>
+<div class="clearer"></div>
+<div class="headerContainer">
+<h2 class="header" id="Section_Software">Software</h2>
+</div>
+<p>You now need to tell Marlin which pin you have connected your PT100 signal to and tell it that you are using a PT100 Amplifier.</p>
+<p>First, so that Marlin knows which pin to look at, we need to edit the "pins.h" file of the firmware. This can be done in the standard Arduino editor. The pins.h file contains pin definitions for a whole range of boards, it is important that you edit the correct part of the file that deals with your specific controller board. For RAMPS 1.4 we scroll through the file until we find the part of the file that deals with RAMPS boards, this starts at around line 550.</p>
+<p>NOTE: In Marlin 1.1.x, the file for a RAMPS 1.4 board is called "pins_RAMPS.h," modify this instead.</p>
+<p>Then we find the line that specifically deals with the first temperature sensor (0). This is on line 708 for this specific case, and looks like this:</p>
+<p><tt>#define TEMP_0_PIN 13 // ANALOG NUMBERING</tt></p>
+<p>We can see that currently, marlin will look at analog pin 13 for the temperature sensor. We have connected our new sensor to analog pin 'A3' on the controller board, so we change the number 13 to 3:</p>
+<p><tt>#define TEMP_0_PIN 3 // ANALOG NUMBERING</tt></p>
+<p>That's it for pins.h, just remember to find and use the right board section. If you're using dual extruders both with PT100s then you'll obviously have to reconfigure the other pins too.</p>
+<p>Now we need to tell marlin what type of sensor we have connected. This is done in the configuration.h file of the firmware. In the thermal settings area of the file where you would normally configure your thermistor type:</p>
+<p><tt>#define TEMP_SENSOR_0 5</tt></p>
+<p>Currently, in my case, it is set to sensor type 5, which is for the standard E3D Semitec thermistor. We need to change this to the PT100 setting which is sensor type 20:</p>
+<p><tt>#define TEMP_SENSOR_0 20</tt></p>
+<p>That's all for the firmware. You should now be able to compile and upload it, and with everything connected to the board, you should now be seeing temperatures reading properly from your new PT100 sensor!</p>
+<p><em>Please note the A3 pin will not necessarily be the analogue pin that you are connecting to, for example on a RUMBA board you would connect to the A10 pin, so check the board schematic for the number of the Analog pin that you are using.</em></p>
+<div class="clearer"></div>
+<div class="headerContainer">
+<h2 class="header" id="Section_Troubleshooting">Troubleshooting</h2>
+</div>
+<ul>
+<li>Take a resistance reading from your PT100 cartridge (removed from the amplifier board) it should read roughly 100ohms at room temperature.</li>
+</ul>
+<ul>
+<li>Make sure the 5v pin is outputting a stable 5v.</li>
+</ul>
+<ul>
+<li>When the board is connected to GND and a 5v line at room temperature if you probe signal and GND it should read roughly 1.2v.</li>
+</ul>
+<ul>
+<li>Make sure you have fully defined the signal pin, Pin 3 won't always be the Pin that your board uses, double check your specific board's schematics what pin you need to define.</li>
+</ul>
+<ul>
+<li>The signal pin must be connected to a spare analog pin, you cannot use a digital pin.</li>
+</ul>
+<div class="clearer"></div>
+<div class="headerContainer">
+<h2 class="header" id="Section_Additional_Boards">Additional Boards</h2>
+</div>
+<p>RUMBA</p>
+<div class="imageBox imageBox_center"><img alt="Block Image" class="hasMenu hasLarge" height="893" src="../../guide-pictures/bVrfUJIUeRA5JXDm.png" width="1501"/></div>
+<div class="clearer"></div>
+<div class="imageBox imageBox_center"><img alt="Block Image" class="hasMenu hasLarge" height="190" src="../../guide-pictures/QUWfpaOcolBgsRwG.jpg" width="322"/></div>
+<div class="clearer"></div>
+<div class="headerContainer">
+<h2 class="header" id="Section_Output_Characteristics">Output Characteristics</h2>
+</div>
+<p>Assuming a stable 5V supply - the output from the board will be as follows.</p>
+<table class="table table-bordered table-condensed">
+<tbody>
+<tr>
+<td>Temp.</td>
+<td>VOut.</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1.11</td>
+</tr>
+<tr>
+<td>10</td>
+<td>1.15</td>
+</tr>
+<tr>
+<td>20</td>
+<td>1.20</td>
+</tr>
+<tr>
+<td>30</td>
+<td>1.24</td>
+</tr>
+<tr>
+<td>40</td>
+<td>1.28</td>
+</tr>
+<tr>
+<td>50</td>
+<td>1.32</td>
+</tr>
+<tr>
+<td>60</td>
+<td>1.36</td>
+</tr>
+<tr>
+<td>70</td>
+<td>1.40</td>
+</tr>
+<tr>
+<td>80</td>
+<td>1.44</td>
+</tr>
+<tr>
+<td>90</td>
+<td>1.48</td>
+</tr>
+<tr>
+<td>100</td>
+<td>1.52</td>
+</tr>
+<tr>
+<td>110</td>
+<td>1.56</td>
+</tr>
+<tr>
+<td>120</td>
+<td>1.61</td>
+</tr>
+<tr>
+<td>130</td>
+<td>1.65</td>
+</tr>
+<tr>
+<td>140</td>
+<td>1.68</td>
+</tr>
+<tr>
+<td>150</td>
+<td>1.72</td>
+</tr>
+<tr>
+<td>160</td>
+<td>1.76</td>
+</tr>
+<tr>
+<td>170</td>
+<td>1.80</td>
+</tr>
+<tr>
+<td>180</td>
+<td>1.84</td>
+</tr>
+<tr>
+<td>190</td>
+<td>1.88</td>
+</tr>
+<tr>
+<td>200</td>
+<td>1.92</td>
+</tr>
+<tr>
+<td>210</td>
+<td>1.96</td>
+</tr>
+<tr>
+<td>220</td>
+<td>2.00</td>
+</tr>
+<tr>
+<td>230</td>
+<td>2.04</td>
+</tr>
+<tr>
+<td>240</td>
+<td>2.07</td>
+</tr>
+<tr>
+<td>250</td>
+<td>2.11</td>
+</tr>
+<tr>
+<td>260</td>
+<td>2.15</td>
+</tr>
+<tr>
+<td>270</td>
+<td>2.18</td>
+</tr>
+<tr>
+<td>280</td>
+<td>2.22</td>
+</tr>
+<tr>
+<td>290</td>
+<td>2.26</td>
+</tr>
+<tr>
+<td>300</td>
+<td>2.29</td>
+</tr>
+<tr>
+<td>310</td>
+<td>2.33</td>
+</tr>
+<tr>
+<td>320</td>
+<td>2.37</td>
+</tr>
+<tr>
+<td>330</td>
+<td>2.41</td>
+</tr>
+<tr>
+<td>340</td>
+<td>2.44</td>
+</tr>
+<tr>
+<td>350</td>
+<td>2.48</td>
+</tr>
+<tr>
+<td>360</td>
+<td>2.51</td>
+</tr>
+<tr>
+<td>370</td>
+<td>2.55</td>
+</tr>
+<tr>
+<td>380</td>
+<td>2.58</td>
+</tr>
+<tr>
+<td>390</td>
+<td>2.62</td>
+</tr>
+<tr>
+<td>400</td>
+<td>2.66</td>
+</tr>
+<tr>
+<td>500</td>
+<td>3.00</td>
+</tr>
+<tr>
+<td>600</td>
+<td>3.33</td>
+</tr>
+<tr>
+<td>700</td>
+<td>3.63</td>
+</tr>
+<tr>
+<td>800</td>
+<td>3.93</td>
+</tr>
+<tr>
+<td>900</td>
+<td>4.21</td>
+</tr>
+<tr>
+<td>1000</td>
+<td>4.48</td>
+</tr>
+<tr>
+<td>1100</td>
+<td>4.73</td>
+</tr>
+</tbody>
+</table>
+<div class="clearer"></div>
+<div class="headerContainer"></div>
+</div>
+</div></div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+</div>
+
+
+
+</footer>
+
+</article>
+</div>
+</div>
+</main>
+<footer class="footer">
+<div class="footer-inner">
+<a href="../../index.html" title="Home">E3D Help Centre</a>
+<div class="footer-language-selector">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

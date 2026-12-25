@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>Revo Hemera PID Tuning (Marlin Firmware) – E3D Help Centre</title>
+<meta content="For best results, it is important to PID tune your Revo Hemera. PID tuning your Heater will ensure you maintain a more consistent..." name="description"/><meta content="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="Revo Hemera PID Tuning (Marlin Firmware)" property="og:title"/>
+<meta content="For best results, it is important to PID tune your Revo Hemera. PID tuning your Heater will ensure you maintain a more consistent temperature at your HotEnd which will result in better print qualit..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/4409016188945-Revo-Hemera-PID-Tuning-Marlin-Firmware" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/4409016188945-Revo-Hemera-PID-Tuning-Marlin-Firmware" rel="canonical"/>
+
+
+
+
+
+
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+
+
+
+</head>
+<body class="">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div class="logo">
+<a href="../../index.html" title="Home">
+<img alt="E3D Help Centre Help Center home page" src="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB"/>
+</a>
+</div>
+<div class="nav-wrapper-desktop">
+<nav aria-label="User navigation" class="user-nav" id="user-nav">
+<ul class="user-nav-list">
+<li></li>
+<li><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a></li>
+<li>
+<a class="sign-in" href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F4409016188945-Revo-Hemera-PID-Tuning-Marlin-Firmware" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+</ul>
+</nav>
+</div>
+<div class="nav-wrapper-mobile">
+
+<nav aria-expanded="false" class="menu-list-mobile" id="user-nav-mobile">
+<ul class="menu-list-mobile-items">
+<li class="item">
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F4409016188945-Revo-Hemera-PID-Tuning-Marlin-Firmware" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+<li class="nav-divider"></li>
+<li class="item"></li>
+<li class="item"><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new" role="menuitem">Submit a request</a></li>
+<li class="nav-divider"></li>
+
+</ul>
+</nav>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<div class="sub-nav">
+<nav aria-label="Current location">
+<ol class="breadcrumbs">
+<li>
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li>
+<a href="../../categories/6439191603357-Revo-Support/index.html">Revo_Support</a>
+</li>
+<li>
+<a href="../../sections/6455313614365-Revo-Hemera/index.html">Revo_Hemera</a>
+</li>
+</ol>
+</nav>
+<div class="search-container">
+<svg aria-hidden="true" class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+
+</div>
+</div>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="Revo Hemera PID Tuning (Marlin Firmware)">
+          Revo Hemera PID Tuning (Marlin Firmware)
+          
+        </h1>
+
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><p><span class="wysiwyg-color-black">For best results, it is important to PID tune your Revo Hemera. PID tuning your Heater will ensure you maintain a more consistent temperature at your HotEnd which will result in better print quality. </span></p>
+<p><span class="wysiwyg-color-black">It can also have the added benefit of improving heat up times.</span></p>
+<p><span class="wysiwyg-color-pink130">A PID tune can be carried out in a number of ways and will vary depending on your choice of Firmware. This guide follows the process of PID tuning a 3D Printer running Marlin 2.0.</span></p>
+<p><span class="wysiwyg-color-black">At E3D we recommend that you PID tune for the temperature that you will most commonly be printing at.</span></p>
+<p><span class="wysiwyg-color-pink110">If you plan to print mostly PLA, PID tuning at 200°C should give you good results.                  However, if you plan to print at a wide range of temperatures, say between 200 and 280 degrees, you might want to PID tune at 240°C to limit potential inaccuracy.</span></p>
+<p><span class="wysiwyg-color-black">Some 3D Printers will allow you to PID tune directly from their LCD screen menu. Check to see if yours has this function first as it might save you some time. Make sure to 'Save to EEPROM' (M500) once you have completed your PID tune to ensure the results are saved.</span></p>
+<p> </p>
+<h1>Downloading Pronterface</h1>
+<p>Another way to complete a PID tune is externally via USB connection.</p>
+<p><a href="#h_01FJ9RX1NCN6GXJ442QK9EBZHZ" target="_self"><strong>Click HERE if you already have Pronterface installed to skip this step.</strong></a></p>
+<p>Pronterface is free software that allows manual entry of Gcode via a terminal style interface.</p>
+<p>You can download and install it here:</p>
+<pre><a href="https://www.pronterface.com/" rel="noopener" target="_blank">https://www.pronterface.com/</a></pre>
+<p> </p>
+<p><img alt="Screenshot_2021-10-18_125911.png" height="192" src="../../pictures-and-files/4409168789393-Screenshot_2021-10-18_125911.png" width="363"/></p>
+<p>Click on Get it.</p>
+<p> </p>
+<p><img alt="Screenshot_2021-10-18_130014.png" src="../../pictures-and-files/4409169072785-Screenshot_2021-10-18_130014.png"/></p>
+<p>Click on Git repository.</p>
+<p> </p>
+<p><img alt="Screenshot_2021-10-18_134158.png" src="../../pictures-and-files/4409169104273-Screenshot_2021-10-18_134158.png"/></p>
+<p>Scroll down past the file list and find the precompiled versions. Click on the Link.</p>
+<p> </p>
+<p><img alt="Screenshot_2021-10-18_134217.png" src="../../pictures-and-files/4409169124753-Screenshot_2021-10-18_134217.png"/></p>
+<p>Download the Zip file that corresponds to your computer.</p>
+<p>Extract the Zip file and open the application. You may want to consider moving Pronterface to somewhere other than downloads for easier access later on.</p>
+<p> </p>
+<h1 id="h_01FJ9RX1NCN6GXJ442QK9EBZHZ">Connecting to the Printer</h1>
+<p><img alt="Screenshot_2021-10-18_134917.png" src="../../pictures-and-files/4409169239825-Screenshot_2021-10-18_134917.png"/></p>
+<p>You should now have Pronterface open.</p>
+<p>Connect your printer to your computer using the cable supplied with your Printer/Mainboard. One end to a free USB port on your computer and the other to the corresponding port on your printers mainboard.</p>
+<p><span class="wysiwyg-color-pink120">Be gentle with the port on the mainboard as these can be fragile.</span></p>
+<p> </p>
+<p><img alt="Screenshot_2021-10-18_141203.png" src="../../pictures-and-files/4409171676561-Screenshot_2021-10-18_141203.png"/></p>
+<p>Click on Port in the top left hand corner to refresh and you should notice a port appear. Once a port has appeared, click Connect.</p>
+<p>With the a connection to the printer now established, we can begin the PID tune.</p>
+<p> </p>
+<p><img alt="Screenshot_2021-10-18_141548.png" src="../../pictures-and-files/4409169794065-Screenshot_2021-10-18_141548.png"/></p>
+<p>Use the bar in the bottom right of the interface to send commands to the printer. </p>
+<p> </p>
+<h1>PID TUNING</h1>
+<p><span class="wysiwyg-color-black">Type out a PID autotune command and press enter to send it. Don't forget to alter the temperature value if you plan on regularly printing at higher temps than 200<span>°C.</span></span></p>
+<p><span class="wysiwyg-color-pink110">M303 C5 E0 S200</span></p>
+<p class="wysiwyg-indent2">M303 - Pid autotune command</p>
+<p class="wysiwyg-indent2">C5 - The number of cycles (five)</p>
+<p class="wysiwyg-indent2">E0 - What you want to tune (Default Extruder)</p>
+<p class="wysiwyg-indent2">S200 - The temperature you want to tune at (200<span>°C)</span></p>
+<p><span class="wysiwyg-color-black">Let the printer run through the cycles, this will take a few minutes to complete. After it has run through all 5 cycles Kp, Ki, and Kd values will be displayed in the dialogue box.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">Make a note of these values and send the following command using the values you just received:</span><span class="wysiwyg-color-black"></span><span class="wysiwyg-color-black"></span></p>
+<p><span class="wysiwyg-color-black"><strong>M301 P</strong>[your Kp value] <strong>I</strong>[your Ki value] <strong>D</strong>[your Kd value]</span><span class="wysiwyg-color-black"></span></p>
+<p><span class="wysiwyg-color-pink110">M301 P33.14 I56.34 D29.65 - Do not simply copy this. Your values will be different.</span></p>
+<p><strong><span class="wysiwyg-color-black">Now send M500 to save these values to the printers EEPROM.</span></strong><span class="wysiwyg-color-black"></span></p>
+<p><span class="wysiwyg-color-pink120">If you do not send an M500, the changes will not be saved.</span></p>
+<p><span class="wysiwyg-color-black">You may now disconnect the printer from your computer. </span><span class="wysiwyg-color-black">PID Tuning is now complete.</span></p></div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+</div>
+
+
+
+</footer>
+
+</article>
+</div>
+</div>
+</main>
+<footer class="footer">
+<div class="footer-inner">
+<a href="../../index.html" title="Home">E3D Help Centre</a>
+<div class="footer-language-selector">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

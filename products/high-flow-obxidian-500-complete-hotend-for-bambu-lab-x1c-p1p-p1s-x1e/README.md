@@ -26,7 +26,7 @@ of
 
 # High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1
 
-[## High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](index.html)
+[## High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](HOME.md)
 
 ## Product Features
 
@@ -69,7 +69,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -84,7 +84,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/X1C04.png)
 ![Image of High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/Allinone.808.png)

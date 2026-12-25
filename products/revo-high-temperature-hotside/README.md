@@ -25,7 +25,7 @@ of
 
 # Revo® High-Temperature Hotside
 
-[## Revo® High-Temperature Hotside](index.html)
+[## Revo® High-Temperature Hotside](HOME.md)
 
 ## Product Features
 
@@ -77,7 +77,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -92,7 +92,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo High-Temperatre Hotside](../../cdn/shop/files/PT1000HT.png)
 ![Image of Revo High-Temperatre Hotside](../../cdn/shop/files/PT100HT.png)
@@ -136,11 +136,11 @@ These Hotside kits allow Revo users to upgrade their set-ups to enable reliable 
 
 ### High Temperature, Abrasive-Resistant Nozzles
 
-Much like [ObXidian](../revo-nozzles/index.html), HT-Abrasive nozzles have a hardened steel tip and copper spreader segment to optimise the transmission of heat to the heatsink. This assembly is then coated with Chromium Nitride to provide abrasive resistance up to 500°C.
+Much like [ObXidian](../revo-nozzles/README.md), HT-Abrasive nozzles have a hardened steel tip and copper spreader segment to optimise the transmission of heat to the heatsink. This assembly is then coated with Chromium Nitride to provide abrasive resistance up to 500°C.
 
 ### Fully Customisable
 
-Configure your ideal high temperature HotEnd. Choose between a [PT100](../pt100-temperature-sensor/index.html) or [PT1000](../pt1000-temperature-sensor/index.html), as well as either a [standard heater cartridge](../standard-heater-cartridge-40w/index.html "Standard Heater Cartridge") (up to 400°C) or [high temperature heater cartridge](../revo-high-temperature-heater-cartridge/index.html) (up to 500°C).
+Configure your ideal high temperature HotEnd. Choose between a [PT100](../pt100-temperature-sensor/README.md) or [PT1000](../pt1000-temperature-sensor/README.md), as well as either a [standard heater cartridge](../standard-heater-cartridge-40w/index.html "Standard Heater Cartridge") (up to 400°C) or [high temperature heater cartridge](../revo-high-temperature-heater-cartridge/README.md) (up to 500°C).
 
 ### Rapid Identification
 
@@ -160,7 +160,7 @@ Avoid additional charges and lead time by ordering from [your local E3D Reseller
 
 [Revo High-Temperature Hotside Datasheet](../../pages/revo-support-revo-ht-hotsides/index.html "E3D Revo High Temperature Hotside Datasheet ")
 
-[Revo Nozzle Cleaning Guidelines](../../pages/revo-support-revo-nozzles/index.html)
+[Revo Nozzle Cleaning Guidelines](../../pages/revo-support-revo-nozzles/README.md)
 
 ## What's In The Box
 

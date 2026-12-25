@@ -13,7 +13,7 @@ A collection of All E3D Spares
 
 ## Filter:
 
-[Remove all](../all-spares/index.html)
+[Remove all](../all-spares/README.md)
 
 Parent Product
 (0)
@@ -162,7 +162,7 @@ Parent Product
 * Revo Voron (2)
   Revo Voron (2 products)
 
-[Clear](../all-spares/index.html)
+[Clear](../all-spares/README.md)
 
 Price
 
@@ -176,14 +176,14 @@ From
 
 To
 
-[Clear](../all-spares/index.html)
+[Clear](../all-spares/README.md)
 
 Filament Diameter
 
 * 1.75mm (2)
   1.75mm (2 products)
 
-[Clear](../all-spares/index.html)
+[Clear](../all-spares/README.md)
 
 Voltage
 
@@ -192,21 +192,21 @@ Voltage
 * 24V (3)
   24V (3 products)
 
-[Clear](../all-spares/index.html)
+[Clear](../all-spares/README.md)
 
 Sort by:
 
-[Remove all](../all-spares/index.html)
+[Remove all](../all-spares/README.md)
 
-[Remove all](../all-spares/index.html)
+[Remove all](../all-spares/README.md)
 
 ## 41 products
 
 * ![Image of  Plated Copper Volcano Block](../../cdn/shop/products/heaterblock-volcano-PC_a08ca50c-f957-4259-9216-004a8ffc9b88.jpg)
 
-  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/index.html)
+  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/README.md)
 
-  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/index.html)
+  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/README.md)
 
   Regular price
 
@@ -224,9 +224,9 @@ Sort by:
    per
 * ![Image of Fully Loaded Sock Pack](../../cdn/shop/products/sockpackwhitespace.jpg)
 
-  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/index.html)
+  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/README.md)
 
-  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/index.html)
+  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/README.md)
 
   Regular price
 
@@ -244,9 +244,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Heater Cartridge 24V](../../cdn/shop/products/e3d-prusa-heating-cartridge-24v-40w-290309-en.jpg)
 
-  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/index.html)
+  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/README.md)
 
-  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/index.html)
+  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/README.md)
 
   Regular price
 
@@ -265,9 +265,9 @@ Sort by:
 * ![Image of Revo Nozzle Triple Pack Socks](../../cdn/shop/files/RedSock.jpg)
   ![](../../cdn/shop/files/GreenSock.jpg)
 
-  ### [Revo® Nozzle Triple Sock Packs](../../products/revo-nozzle-triple-sock-pack/index.html)
+  ### [Revo® Nozzle Triple Sock Packs](../../products/revo-nozzle-triple-sock-pack/README.md)
 
-  ### [Revo® Nozzle Triple Sock Packs](../../products/revo-nozzle-triple-sock-pack/index.html)
+  ### [Revo® Nozzle Triple Sock Packs](../../products/revo-nozzle-triple-sock-pack/README.md)
 
   Regular price
 
@@ -285,9 +285,9 @@ Sort by:
    per
 * ![Image of Revo Spring Triple Pack](../../cdn/shop/products/springtriplepack.jpg)
 
-  ### [Revo™ Spring Triple Pack](../../products/revo-spring-triple-pack/index.html)
+  ### [Revo™ Spring Triple Pack](../../products/revo-spring-triple-pack/README.md)
 
-  ### [Revo™ Spring Triple Pack](../../products/revo-spring-triple-pack/index.html)
+  ### [Revo™ Spring Triple Pack](../../products/revo-spring-triple-pack/README.md)
 
   Regular price
 
@@ -305,9 +305,9 @@ Sort by:
    per
 * ![Image of Revo Hemera Upgrade Kit](../../cdn/shop/products/hemeraupgradekit.jpg)
 
-  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/index.html)
+  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/README.md)
 
-  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/index.html)
+  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/README.md)
 
   Regular price
 
@@ -325,9 +325,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/products/heatbreak-Prusa-Hero.jpg)
 
-  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/index.html)
+  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/README.md)
 
-  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/index.html)
+  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/README.md)
 
   Regular price
 
@@ -345,9 +345,9 @@ Sort by:
    per
 * ![Image of Hemera Hot Side](../../cdn/shop/products/HermesHotside2.jpg)
 
-  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/index.html)
+  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/README.md)
 
-  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/index.html)
+  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/README.md)
 
   Regular price
 
@@ -365,9 +365,9 @@ Sort by:
    per
 * ![Image of Hemera Fixings Kit](../../cdn/shop/products/HermesFixings2.jpg)
 
-  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/index.html)
+  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/README.md)
 
-  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/index.html)
+  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/README.md)
 
   Regular price
 
@@ -386,9 +386,9 @@ Sort by:
 * ![Image of Revo Extension Cable Kits](../../cdn/shop/products/ExtensionKitW1.png)
   ![](../../cdn/shop/products/ExtensionKitW2.png)
 
-  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/index.html)
+  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/README.md)
 
-  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/index.html)
+  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/README.md)
 
   Regular price
 
@@ -406,9 +406,9 @@ Sort by:
    per
 * ![Image of Hemera Bowden Adapter](../../cdn/shop/products/Bowdaptor.jpg)
 
-  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/index.html)
+  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/README.md)
 
-  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/index.html)
+  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/README.md)
 
   Regular price
 
@@ -426,9 +426,9 @@ Sort by:
    per
 * ![Image of Revo Voron HeatSink](../../cdn/shop/products/TopDownView_1.jpg)
 
-  ### [Revo™ Voron HeatSink](../../products/revo-voron-heatsink/index.html)
+  ### [Revo™ Voron HeatSink](../../products/revo-voron-heatsink/README.md)
 
-  ### [Revo™ Voron HeatSink](../../products/revo-voron-heatsink/index.html)
+  ### [Revo™ Voron HeatSink](../../products/revo-voron-heatsink/README.md)
 
   Regular price
 
@@ -446,9 +446,9 @@ Sort by:
    per
 * ![Image of Hemera Idler Kit](../../cdn/shop/products/IdlerKit.jpg)
 
-  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/index.html)
+  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/README.md)
 
-  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/index.html)
+  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/README.md)
 
   Regular price
 
@@ -467,9 +467,9 @@ Sort by:
 * ![Image of Hemera XS Motor](../../cdn/shop/products/XSMotor1.png)
   ![](../../cdn/shop/products/XSMotor2.png)
 
-  ### [Hemera XS Motor](../../products/hemera-xs-motor/index.html)
+  ### [Hemera XS Motor](../../products/hemera-xs-motor/README.md)
 
-  ### [Hemera XS Motor](../../products/hemera-xs-motor/index.html)
+  ### [Hemera XS Motor](../../products/hemera-xs-motor/README.md)
 
   Regular price
 
@@ -488,9 +488,9 @@ Sort by:
 * ![Image of Revo Six Heatsink](../../cdn/shop/products/Sixsink.jpg)
   ![](../../cdn/shop/products/Sixsink2.jpg)
 
-  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/index.html)
+  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/README.md)
 
-  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/index.html)
+  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/README.md)
 
   Regular price
 
@@ -508,9 +508,9 @@ Sort by:
    per
 * ![Image of Hemera Replacement Drivetrain](../../cdn/shop/products/20210119_155609.jpg)
 
-  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/index.html)
+  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/README.md)
 
-  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/index.html)
+  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/README.md)
 
   Regular price
 

@@ -15,7 +15,7 @@ of
 
 # Revo High Flow Hotside Packs
 
-[## Revo High Flow Hotside Packs](index.html)
+[## Revo High Flow Hotside Packs](HOME.md)
 
 ## Product Features
 
@@ -61,7 +61,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -76,7 +76,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo High Flow Hotside Packs](../../cdn/shop/files/Revo_HotSide_Pack_Bags.165.png)
 ![Image of Revo High Flow Hotside Packs](../../cdn/shop/files/Revo_HotSide_Pack_Bags.164.png)

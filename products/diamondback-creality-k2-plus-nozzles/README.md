@@ -17,7 +17,7 @@ of
 
 # DiamondBack Creality K2 Plus Nozzles
 
-[## DiamondBack Creality K2 Plus Nozzles](index.html)
+[## DiamondBack Creality K2 Plus Nozzles](HOME.md)
 
 ## Product Features
 
@@ -54,7 +54,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -69,7 +69,7 @@ US
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of DiamondBack Creality K2 Plus Nozzles](../../cdn/shop/files/DB_K2_04_Front.1139.png)
 ![Image of DiamondBack Creality K2 Plus Nozzles](../../cdn/shop/files/Untitled_design_42.png)

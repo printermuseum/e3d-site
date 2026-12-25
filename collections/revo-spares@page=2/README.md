@@ -15,7 +15,7 @@ A Collection of all RapidChange Revo Spares.
 
 ## Filter:
 
-[Remove all](../revo-spares/index.html)
+[Remove all](../revo-spares/README.md)
 
 Parent Product
 (0)
@@ -182,7 +182,7 @@ Parent Product
 * Revo Voron (9)
   Revo Voron (9 products)
 
-[Clear](../revo-spares/index.html)
+[Clear](../revo-spares/README.md)
 
 Price
 
@@ -196,14 +196,14 @@ From
 
 To
 
-[Clear](../revo-spares/index.html)
+[Clear](../revo-spares/README.md)
 
 Filament Diameter
 
 * 1.75mm (1)
   1.75mm (1 products)
 
-[Clear](../revo-spares/index.html)
+[Clear](../revo-spares/README.md)
 
 Voltage
 
@@ -212,7 +212,7 @@ Voltage
 * 24V (2)
   24V (2 products)
 
-[Clear](../revo-spares/index.html)
+[Clear](../revo-spares/README.md)
 
 Compatible filament
 
@@ -233,7 +233,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../revo-spares/index.html)
+[Clear](../revo-spares/README.md)
 
 Maximum Temperature
 
@@ -242,22 +242,22 @@ Maximum Temperature
 * 500°C (3)
   500°C (3 products)
 
-[Clear](../revo-spares/index.html)
+[Clear](../revo-spares/README.md)
 
 Sort by:
 
-[Remove all](../revo-spares/index.html)
+[Remove all](../revo-spares/README.md)
 
-[Remove all](../revo-spares/index.html)
+[Remove all](../revo-spares/README.md)
 
 ## 36 products
 
 * ![Image of Revo Micro HeatSink](../../cdn/shop/products/Microsink.jpg)
   ![](../../cdn/shop/products/microsink2.jpg)
 
-  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/index.html)
+  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/README.md)
 
-  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/index.html)
+  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/README.md)
 
   Regular price
 
@@ -276,9 +276,9 @@ Sort by:
 * ![Image of Revo Hemera Heatsink](../../cdn/shop/products/HemeraSpring1_1.png)
   ![](../../cdn/shop/products/HemeraSpring2_1.png)
 
-  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/README.md)
 
-  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/README.md)
 
   Regular price
 
@@ -297,9 +297,9 @@ Sort by:
 * ![Image of Revo High-Temperature Nozzles](../../cdn/shop/files/0800_HT.80_1ebd872f-e9b2-4cd5-8587-111eb4109e02.png)
   ![](../../cdn/shop/files/0600_HT.79_4dd2b739-857a-47ee-a653-a8cc44cce09a.png)
 
-  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/index.html)
+  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/README.md)
 
-  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/index.html)
+  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/README.md)
 
   Regular price
 
@@ -317,9 +317,9 @@ Sort by:
    per
 * ![Image of Revo Micro Fan](../../cdn/shop/products/microfan_63dc1ef4-734a-4bb1-b829-639a6c5687d8.jpg)
 
-  ### [Revo™ Micro Fan](../../products/revo-micro-fan/index.html)
+  ### [Revo™ Micro Fan](../../products/revo-micro-fan/README.md)
 
-  ### [Revo™ Micro Fan](../../products/revo-micro-fan/index.html)
+  ### [Revo™ Micro Fan](../../products/revo-micro-fan/README.md)
 
   Regular price
 
@@ -337,9 +337,9 @@ Sort by:
    per
 * ![Image of Roto Filament Sensor Prusa MK3S Edition](../../cdn/shop/files/7_cdcf12dc-c70a-4460-97f1-65030777e5c5.png)
 
-  ### [Roto Filament Sensor Prusa MK3S Edition](../../products/roto-sensor-prusa/index.html)
+  ### [Roto Filament Sensor Prusa MK3S Edition](../../products/roto-sensor-prusa/README.md)
 
-  ### [Roto Filament Sensor Prusa MK3S Edition](../../products/roto-sensor-prusa/index.html)
+  ### [Roto Filament Sensor Prusa MK3S Edition](../../products/roto-sensor-prusa/README.md)
 
   Regular price
 
@@ -358,9 +358,9 @@ Sort by:
 * ![Image of Revo High Temperature HeaterBlock](../../cdn/shop/files/HTHeaterBlock2.png)
   ![](../../cdn/shop/files/HTHeaterBlock1.png)
 
-  ### [Revo™ High-Temperature HeaterBlock](../../products/revo-high-temperature-heaterblock/index.html)
+  ### [Revo™ High-Temperature HeaterBlock](../../products/revo-high-temperature-heaterblock/README.md)
 
-  ### [Revo™ High-Temperature HeaterBlock](../../products/revo-high-temperature-heaterblock/index.html)
+  ### [Revo™ High-Temperature HeaterBlock](../../products/revo-high-temperature-heaterblock/README.md)
 
   Regular price
 
@@ -379,9 +379,9 @@ Sort by:
 * ![Image of Roto Motor](../../cdn/shop/files/5_68a9e8fb-aaad-4f2b-bb4c-64e9f2f0a5a8.png)
   ![](../../cdn/shop/files/6_54456ec1-089c-4c29-bdb1-23cea0fa363a.png)
 
-  ### [Roto Motor](../../products/roto-motor/index.html)
+  ### [Roto Motor](../../products/roto-motor/README.md)
 
-  ### [Roto Motor](../../products/roto-motor/index.html)
+  ### [Roto Motor](../../products/roto-motor/README.md)
 
   Regular price
 
@@ -399,9 +399,9 @@ Sort by:
    per
 * ![Image oF Revo Micro Fan Duct](../../cdn/shop/products/MicroFanDuct.jpg)
 
-  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/index.html)
+  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/README.md)
 
-  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/index.html)
+  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/README.md)
 
   Regular price
 
@@ -419,9 +419,9 @@ Sort by:
    per
 * ![Image of Revo High Temperature HeaterBlock](../../cdn/shop/files/RevoHTHeaterCartridge.png)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
   Regular price
 
@@ -440,11 +440,11 @@ Sort by:
 * ![Image of Duet 3 ToolBoard for Roto Extruder](../../cdn/shop/files/Duet3RotoToolboardv1.0_3.png)
   ![](../../cdn/shop/files/Duet3RotoToolboardv1.0_2.png)
 
-  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/index.html)
+  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/README.md)
 
   Sold out
 
-  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/index.html)
+  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/README.md)
 
   Regular price
 
@@ -465,9 +465,9 @@ Sort by:
 * ![Image of Butt Splice Connectors](../../cdn/shop/products/MicrosoftTeams-image_225.png)
   ![](../../cdn/shop/products/MicrosoftTeams-image_224.png)
 
-  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/index.html)
+  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/README.md)
 
-  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/index.html)
+  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/README.md)
 
   Regular price
 
@@ -485,9 +485,9 @@ Sort by:
    per
 * ![Image of Roto Filament Sensor](../../cdn/shop/files/prusarotofilamentsensorandcable.jpg)
 
-  ### [Roto Filament Sensor](../../products/roto-filament-sensor/index.html)
+  ### [Roto Filament Sensor](../../products/roto-filament-sensor/README.md)
 
-  ### [Roto Filament Sensor](../../products/roto-filament-sensor/index.html)
+  ### [Roto Filament Sensor](../../products/roto-filament-sensor/README.md)
 
   Regular price
 
@@ -506,9 +506,9 @@ Sort by:
 * ![Image of 3 Wire Roto Fan Kit](../../cdn/shop/files/Untitled-1_fcee98b2-a9ad-4b6f-8f42-b0257090dd10.jpg)
   ![](../../cdn/shop/files/14_3fc2dfa5-1a4a-4300-8990-b0e882b66623.png)
 
-  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/index.html)
+  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/README.md)
 
-  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/index.html)
+  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/README.md)
 
   Regular price
 
@@ -527,9 +527,9 @@ Sort by:
 * ![Image of 2 Wire Roto Fan Kit](../../cdn/shop/files/Untitled-1_4fae39c4-2316-4229-a63e-45b4d1c43cab.jpg)
   ![](../../cdn/shop/files/12_366a1885-ee90-4838-b3ea-c8ab992b7a64.png)
 
-  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/index.html)
+  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/README.md)
 
-  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/index.html)
+  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/README.md)
 
   Regular price
 
@@ -545,9 +545,9 @@ Sort by:
 
   /
    per
-* ### [5V Regulator Board](../../products/5v-regulator-board/index.html)
+* ### [5V Regulator Board](../../products/5v-regulator-board/README.md)
 
-  ### [5V Regulator Board](../../products/5v-regulator-board/index.html)
+  ### [5V Regulator Board](../../products/5v-regulator-board/README.md)
 
   Regular price
 
@@ -563,9 +563,9 @@ Sort by:
 
   /
    per
-* ### [Roto Fixings Kit](../../products/roto-fixings-kit/index.html)
+* ### [Roto Fixings Kit](../../products/roto-fixings-kit/README.md)
 
-  ### [Roto Fixings Kit](../../products/roto-fixings-kit/index.html)
+  ### [Roto Fixings Kit](../../products/roto-fixings-kit/README.md)
 
   Regular price
 

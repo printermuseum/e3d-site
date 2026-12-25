@@ -145,13 +145,13 @@ Not accelerometers but you can do some very interesting things with laser interf
 
 **What is your favourite nozzle for CF-Nylon when printing functional parts?** 
 
-[Nozzle X](../nozzle-x-the-one-nozzle-to-rule-them-all/index.html), for now… 
+[Nozzle X](../nozzle-x-the-one-nozzle-to-rule-them-all/README.md), for now… 
 
 ![](../../../pictures/Fav_Nozzle.jpg) 
 
 **Y’all REALLY love that optical inspection device.**  
 
-Yes we do, it’s a fantastic bit of kit and really good at checking the roundness of holes, something I can’t do with my [phone camera](../appearances-can-be-deceiving/index.html). 
+Yes we do, it’s a fantastic bit of kit and really good at checking the roundness of holes, something I can’t do with my [phone camera](../appearances-can-be-deceiving/README.md). 
 
  
 
@@ -169,4 +169,4 @@ Thank you to the community for submitting so many excellent questions. Hope
 
 Follow E3D on [Instagram](https://www.instagram.com/e3donline/?hl=en) to participate in future #AskAnExpert Events.
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

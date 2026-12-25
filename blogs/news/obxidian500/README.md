@@ -82,4 +82,4 @@ Thinking of buying a Prusa soon? Well good news is that you can [buy your nozzle
 
 [![](../../../pictures/Revo.png)](../../../collections/obxidian-500-revo-nozzles/index.html "ObXiDian 500 Revo collection")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

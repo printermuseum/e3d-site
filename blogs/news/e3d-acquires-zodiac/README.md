@@ -21,4 +21,4 @@ I am personally thrilled to be introducing the ZODIAC product line to E3D custom
 
 For us, it means we can be assured that great quality extrusion is more accessible than ever. The future of AM is exciting, and we’re here for it.
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

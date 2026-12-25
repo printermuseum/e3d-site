@@ -9,7 +9,7 @@ Share
 
 Link
 
-As a special Christmas treat this week we're bringing you a triple-whammy of stocking filler product releases! Get your digits fiddling with E3D's new hardened hobbs, [plated copper heater blocks](../../../v6-plated-copper-heater-block/index.html), and nozzles.
+As a special Christmas treat this week we're bringing you a triple-whammy of stocking filler product releases! Get your digits fiddling with E3D's new hardened hobbs, [plated copper heater blocks](../../../v6-plated-copper-heater-block/README.md), and nozzles.
 
 Note that we said *plated copper*, not *copper plated*! These blocks and nozzles are made of high temperature copper alloy and plated with non-stick nickel (and laser-engraved with the E3D logo for that bling-tastic finish).
 
@@ -23,7 +23,7 @@ Bare copper at high temperatures will react with atmospheric oxygen and begin to
 
 ![](https://e3d-online.com/image/data/Plated_Copper/copper_blocks_nozzles_web_1.jpg)​
 
-## [Copper Nozzles](../../../V6-Hotend-Copper-Nozzles/index.html)
+## [Copper Nozzles](../../../V6-Hotend-Copper-Nozzles/README.md)
 
 ![](../../../pictures/V6-PC-hero_large.jpg)
 
@@ -60,4 +60,4 @@ The unhardened hobb had a similar amount of wear to the hobb we took out of the 
 
 By contrast the hardened hobb was essentially untouched apart from slight cosmetic wear of the black oxide coating, and it would appear that you are good to crack on indefinitely.
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

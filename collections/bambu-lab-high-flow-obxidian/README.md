@@ -15,7 +15,7 @@ These premium Bambu Lab-approved HotEnds allow you to**print faster, stronger, 
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -84,7 +84,7 @@ Printer Compatibility
 * Bambu Lab P1S (1)
   Bambu Lab P1S (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -98,22 +98,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 3 products
 
 * ![Image of High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../cdn/shop/files/bambu_hotend_hero.jpg)
   ![](../../cdn/shop/files/E3D_Bambu_hero2.jpg)
 
-  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/README.md)
 
-  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/README.md)
 
   Regular price
 
@@ -132,9 +132,9 @@ Sort by:
 * ![Image of High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/Bambu_Lab_HotEnd_For_X1C.jpg)
   ![](../../cdn/shop/files/0.6_Bambu_Lab_HotEnd_for_P1P_P1S.jpg)
 
-  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/README.md)
 
-  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/README.md)
 
   Regular price
 
@@ -153,9 +153,9 @@ Sort by:
 * ![Image of High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.678.png)
   ![](../../cdn/shop/files/Bambu_A1_DB_04.668.png)
 
-  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/index.html)
+  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/README.md)
 
-  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/index.html)
+  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/README.md)
 
   Regular price
 

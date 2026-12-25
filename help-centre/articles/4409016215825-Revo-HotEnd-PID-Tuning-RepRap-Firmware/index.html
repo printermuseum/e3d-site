@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>Revo HotEnd PID Tuning (RepRap Firmware) – E3D Help Centre</title>
+<meta content="For best results, it is important to PID tune your Revo HotEnd. PID tuning your Heater will ensure you maintain a more consistent..." name="description"/><meta content="https:/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="Revo HotEnd PID Tuning (RepRap Firmware)" property="og:title"/>
+<meta content="For best results, it is important to PID tune your Revo HotEnd. PID tuning your Heater will ensure you maintain a more consistent temperature at your HotEnd which will result in better print qualit..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/4409016215825-Revo-HotEnd-PID-Tuning-RepRap-Firmware" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/4409016215825-Revo-HotEnd-PID-Tuning-RepRap-Firmware" rel="canonical"/>
+
+
+
+
+
+
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+
+
+
+</head>
+<body class="">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div class="logo">
+<a href="../../index.html" title="Home">
+<img alt="E3D Help Centre Help Center home page" src="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB"/>
+</a>
+</div>
+<div class="nav-wrapper-desktop">
+<nav aria-label="User navigation" class="user-nav" id="user-nav">
+<ul class="user-nav-list">
+<li></li>
+<li><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a></li>
+<li>
+<a class="sign-in" href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F4409016215825-Revo-HotEnd-PID-Tuning-RepRap-Firmware" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+</ul>
+</nav>
+</div>
+<div class="nav-wrapper-mobile">
+
+<nav aria-expanded="false" class="menu-list-mobile" id="user-nav-mobile">
+<ul class="menu-list-mobile-items">
+<li class="item">
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F4409016215825-Revo-HotEnd-PID-Tuning-RepRap-Firmware" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+<li class="nav-divider"></li>
+<li class="item"></li>
+<li class="item"><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new" role="menuitem">Submit a request</a></li>
+<li class="nav-divider"></li>
+
+</ul>
+</nav>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<div class="sub-nav">
+<nav aria-label="Current location">
+<ol class="breadcrumbs">
+<li>
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li>
+<a href="../../categories/6297260879517-Additional-Information/index.html">Additional Information</a>
+</li>
+<li>
+<a href="../../sections/6297313882909-Additional-Revo-Articles/index.html">Additional Revo Articles</a>
+</li>
+</ol>
+</nav>
+<div class="search-container">
+<svg aria-hidden="true" class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+
+</div>
+</div>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="Revo HotEnd PID Tuning (RepRap Firmware)">
+          Revo HotEnd PID Tuning (RepRap Firmware)
+          
+        </h1>
+
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><p><span class="wysiwyg-color-black">For best results, it is important to PID tune your Revo HotEnd. PID tuning your Heater will ensure you maintain a more consistent temperature at your HotEnd which will result in better print quality. </span></p>
+<p><span class="wysiwyg-color-black">It can also have the added benefit of improving heat-up times.</span><span class="wysiwyg-color-black"></span></p>
+<p><span class="wysiwyg-color-pink130">A PID tune can be carried out in a number of ways and will vary depending on your choice of Firmware. This guide follows the process of PID tuning a 3D Printer running <strong>RepRap Firmware</strong>.</span></p>
+<p><span class="wysiwyg-color-black">At E3D we recommend that you PID tune for the temperature that you will most commonly be printing at.</span></p>
+<p><span class="wysiwyg-color-pink110">If you plan to print mostly PLA, PID tuning at 200°C should give you good results.                  However, if you plan to print at a wide range of temperatures, say between 200 and 280 degrees, you might want to PID tune at 240°C to limit potential inaccuracy.</span></p>
+<p> </p>
+<h1>PID tuning through the Duet Interface:</h1>
+<p><img alt="Screenshot_2021-10-20_092903.png" src="https://e3d-online.zendesk.com/hc/article_attachments/4409273494417/Screenshot_2021-10-20_092903.png"/></p>
+<p>1. Turn on your printer and open up your Duet Interface webpage.</p>
+<p><img alt="Screenshot_2021-10-20_093129.png" src="https://e3d-online.zendesk.com/hc/article_attachments/4409280513297/Screenshot_2021-10-20_093129.png"/></p>
+<p>2. Click on console in the menu on the left. We will be using the 'Send code...' box to complete the PID tune.</p>
+<p> </p>
+<h1>RepRap Firmware 3.2 and Later</h1>
+<p>From Reprap Firmware 3.2 onwards, a new heater tuning algorithm was introduced. It is more accurate, completes faster and allows you to tune a whole tool rather than just the heater. </p>
+<p><strong>To check what version of firmware you are using, go to Settings &gt; General in the left hand menu.</strong></p>
+<p><a href="#h_01FJEEX6252RBAB26MP9X77VZA" target="_self">If you are using an earlier version of RepRap Firmware, click HERE.</a></p>
+<p> </p>
+<p>Use the M303 command to run a PID auto tune. Send it using the 'Send code...' bar in console.</p>
+<p><span class="wysiwyg-color-pink110">M303 T0 S205</span></p>
+<p>M303 - PID auto tune command</p>
+<p>T0 - Which Tool? - <em>Remember to cross check this to ensure you are tuning the right tool!</em></p>
+<p>S205 - What Temperature? (205<span>°C)</span></p>
+<p> </p>
+<p><span><img alt="Screenshot_2021-10-20_095548.png" src="https://e3d-online.zendesk.com/hc/article_attachments/4409274313745/Screenshot_2021-10-20_095548.png"/></span></p>
+<p><span>Wait for the auto tuning to finish before doing anything else. Once it is complete, your console should look like</span><span> this. </span><span>As it should state in your console, the old M307 command must be replaced by this new one. To do this, you must copy the entire M307 command over to your config.g. </span></p>
+<p><span><img alt="Screenshot_2021-10-20_095807.png" src="https://e3d-online.zendesk.com/hc/article_attachments/4409282574225/Screenshot_2021-10-20_095807.png"/></span></p>
+<p><span>Go to System &gt; config.g.</span></p>
+<p><span><img alt="Screenshot_2021-10-20_104536.png" src="https://e3d-online.zendesk.com/hc/article_attachments/4409282613649/Screenshot_2021-10-20_104536.png"/></span></p>
+<p><span>Find the line beginning with M307 and replace it with the copied values from the PID autotune. </span></p>
+<p><span class="wysiwyg-color-pink120">Remember to click the save icon and not the X when leaving config.g.</span></p>
+<p> </p>
+<h1 id="h_01FJEEX6252RBAB26MP9X77VZA"><span>For RepRap Firmware 3.1 and earlier</span></h1>
+<p>Use the M303 command to run a PID auto tune. Send it using the 'Send code...' bar in console.</p>
+<p>For most accurate results, you should set your part cooling fan speed to your most commonly used fan speed. Between 75% and 100% is a good value for PLA.</p>
+<p><span class="wysiwyg-color-pink110">M303 H1 S205</span></p>
+<p>M303 - PID auto tune command</p>
+<p>H1 - Which Heater? - <em>Remember to cross check this to ensure you are tuning the right heater!</em></p>
+<p>S205 - What Temperature? (205<span>°C)</span></p>
+<p> </p>
+<p><span>When the PID tune is complete, send an M500 to save the new parameters. </span></p>
+<p><span class="wysiwyg-color-pink130">If you run into the following error message when sending M500, <span>"M501 was not executed in config.g" you need to add an M501 to the very end of your config.g.</span></span></p>
+<p> </p>
+<p><span>You can also make a note of the outputted PID parameters and manually change these values in config.g if M500 isn't working for you.</span></p>
+<p> </p>
+<p> </p>
+<p> </p></div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+</div>
+
+
+
+</footer>
+
+</article>
+</div>
+</div>
+</main>
+<footer class="footer">
+<div class="footer-inner">
+<a href="../../index.html" title="Home">E3D Help Centre</a>
+<div class="footer-language-selector">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

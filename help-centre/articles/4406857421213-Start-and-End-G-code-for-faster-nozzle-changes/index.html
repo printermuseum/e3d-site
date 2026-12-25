@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>Start and End G-code for faster nozzle changes – E3D Help Centre</title>
+<meta content="Did you know nozzle changes can be made even faster by making minor tweaks to your slicer start and end G-code? - This guide will take..." name="description"/><meta content="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="Start and End G-code for faster nozzle changes" property="og:title"/>
+<meta content="Did you know nozzle changes can be made even faster by making minor tweaks to your slicer start and end G-code? - This guide will take you through the process of getting it set up.This guide cannot..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/4406857421213-Start-and-End-G-code-for-faster-nozzle-changes" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/4406857421213-Start-and-End-G-code-for-faster-nozzle-changes" rel="canonical"/>
+
+
+
+
+
+
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+
+
+
+</head>
+<body class="">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div class="logo">
+<a href="../../index.html" title="Home">
+<img alt="E3D Help Centre Help Center home page" src="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB"/>
+</a>
+</div>
+<div class="nav-wrapper-desktop">
+<nav aria-label="User navigation" class="user-nav" id="user-nav">
+<ul class="user-nav-list">
+<li></li>
+<li><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a></li>
+<li>
+<a class="sign-in" href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F4406857421213-Start-and-End-G-code-for-faster-nozzle-changes" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+</ul>
+</nav>
+</div>
+<div class="nav-wrapper-mobile">
+
+<nav aria-expanded="false" class="menu-list-mobile" id="user-nav-mobile">
+<ul class="menu-list-mobile-items">
+<li class="item">
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F4406857421213-Start-and-End-G-code-for-faster-nozzle-changes" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+<li class="nav-divider"></li>
+<li class="item"></li>
+<li class="item"><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new" role="menuitem">Submit a request</a></li>
+<li class="nav-divider"></li>
+
+</ul>
+</nav>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<div class="sub-nav">
+<nav aria-label="Current location">
+<ol class="breadcrumbs">
+<li>
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li>
+<a href="../../categories/6439191603357-Revo-Support/index.html">Revo_Support</a>
+</li>
+<li>
+<a href="../../sections/6453444765213-Revo-Nozzles/index.html">Revo_Nozzles</a>
+</li>
+</ol>
+</nav>
+<div class="search-container">
+<svg aria-hidden="true" class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+
+</div>
+</div>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="Start and End G-code for faster nozzle changes">
+          Start and End G-code for faster nozzle changes
+          
+        </h1>
+
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><p>Did you know nozzle changes can be made even faster by making minor tweaks to your slicer start and end G-code? - This guide will take you through the process of getting it set up.<br/><span class="wysiwyg-color-pink130">This guide cannot provide a universal start and end G-code as there are just too many variables between printers. Instead, this guide will show you the basics of how to add to your existing slicer setup.</span></p>
+<p><span class="wysiwyg-color-pink120">Modifying G-code has the potential to cause damage to your printer. Read the guide carefully and make sure you understand what you are doing before making any changes to your G-code.</span></p>
+<h1>Why modify the start/end G-code? </h1>
+<p>Modifying the end Gcode of your Slicer with a long retract releases the filament from the nozzle when the print finishes. As a result, the nozzle can be unscrewed without heating up and removing the filament first.  </p>
+<p> </p>
+<h1>Finding the G-code section of your slicer</h1>
+<p><strong>For Prusaslicer:</strong></p>
+<p>Printer Settings &gt; Custom G-code <br/><br/><img alt="Screenshot_2022-02-15_155716.png" height="250" src="../../pictures-and-files/4407437587741-Screenshot_2022-02-15_155716.png" width="697"/><br/><br/></p>
+<p><strong>For Cura:</strong></p>
+<p>Manage Printers &gt; Machine Settings</p>
+<p><img alt="Screenshot_2022-02-15_155812.png" height="321" src="../../pictures-and-files/4407414439325-Screenshot_2022-02-15_155812.png" width="709"/></p>
+<p> </p>
+<h1>Editing the end G-code</h1>
+<p><span class="wysiwyg-color-pink110">End G-code for a stock Ender 3 Profile on Cura: (Note: some of the G-code is off-screen)</span></p>
+<p><img alt="Screenshot_2022-02-15_120133.png" height="231" src="../../pictures-and-files/4406995341469-Screenshot_2022-02-15_120133.png" width="454"/></p>
+<p><span class="wysiwyg-color-pink130">Anything that comes after a semicolon ( ; ) is just a note.</span></p>
+<p>Notice the line of G-code that has been added:</p>
+<pre>G1 E-18 F800 ;retract filament from meltzone</pre>
+<p><strong>G1 signifies a linear movement.</strong></p>
+<p><span class="wysiwyg-color-pink120">You should make sure that you are in 'Relative positioning mode'. (Or 'Extruder relative mode' for Prusaslicer) for this line of G-code.</span></p>
+<p><strong>E-18 is a retraction of 18mm (The minus sign IS important!)<br/></strong>A retraction of 18mm should bring the filament clear of the melt zone. This is a high value which should work first time but feel free to test this at lower values for yourself.<br/><span class="wysiwyg-color-pink130">Be aware that if you are using a direct drive extruder, retracting too far may cause the filament to retract all the way out of the gears.<br/></span><strong>F is feed rate in mm/min<br/></strong>A feed rate of 800 seems to give a consistent filament tip. Getting the filament tip right is super important as otherwise, it can get stuck on its way back in! - If you are struggling to get consistent tips, it can help to extrude slightly before retracting.<br/><span class="wysiwyg-color-pink110">G1 E2 F800 ;Extrude slightly <br/></span></p>
+<p> </p>
+<h1>Editing the start Gcode</h1>
+<p>As you have modified the end G-code to retract the filament, you may also need to tweak the start Gcode to ensure the filament still has plenty of time to reach the nozzle and purge before the print begins. </p>
+<p>You could do this by adding: G1 E18 F400, following the same process as you did for the end G-code.<br/>This is a little messy though as if your previous print failed, or if you changed filament etc. you'll end up with excess filament being pushed out onto your build plate.<br/><br/><strong>A cleaner way is to account for the difference within your purge line:</strong><br/>On some slicer setups, the purge line may already be big enough to account for the difference. Try it for yourself to see if your purge line is long enough. If yours isn't, you can modify it like this:<br/><br/><span class="wysiwyg-color-pink110">Modifying the start G-code on a Prusa: (Note: some of the G-code is offscreen)<br/></span><strong>From:</strong><br/><img alt="Screenshot_2022-02-15_153845.png" src="../../pictures-and-files/4407409201565-Screenshot_2022-02-15_153845.png"/><br/><strong>To:</strong><br/><img alt="Screenshot_2022-02-15_153806.png" src="../../pictures-and-files/4407404743581-Screenshot_2022-02-15_153806.png"/></p>
+<p>Notice the line that has been edited:</p>
+<pre>G1 X200.00 E30 F500.0 ; intro line</pre>
+<p><strong>This increases the length of the purge from 100mm to 200mm.<br/></strong>A longer purge line means more time for the filament to reach the nozzle.<br/><br/><strong>The extruded volume is higher moving from 21.5 to 30.<br/></strong>This creates a wider purge line which also means more time for the filament to reach the nozzle.<br/><br/><strong>The feed rate (movement speed) is halved for the second part of the movement.<br/></strong>Reducing the movement speed can be used to offset the increase in flow rate.<br/><span class="wysiwyg-color-pink130">The first half of the intro line (from 0X to 60X) is left the same in this example but this could also be edited in the same way if required.</span></p>
+<p><br/><br/></p></div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+</div>
+
+
+
+</footer>
+
+</article>
+</div>
+</div>
+</main>
+<footer class="footer">
+<div class="footer-inner">
+<a href="../../index.html" title="Home">E3D Help Centre</a>
+<div class="footer-language-selector">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

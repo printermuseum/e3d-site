@@ -14,7 +14,7 @@ of
 
 # V6 HotEnd - Metal Only
 
-[## V6 HotEnd - Metal Only](index.html)
+[## V6 HotEnd - Metal Only](HOME.md)
 
 ## Product Features
 
@@ -44,7 +44,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -59,7 +59,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of V6 Metal Only HotEnd](../../cdn/shop/products/v6-metal-parts-only.jpg)
 

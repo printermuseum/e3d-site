@@ -19,13 +19,13 @@ Getting Revo into the hands of the 3D printing community was something very clos
 
 ## **Pre-order Revo from E3D today**
 
-We're pleased to announce that [Revo Hemera](../../../products/revo-hemera/index.html), [Revo Six](../../../products/revo-six/index.html), [Revo Micro](../../../products/revo-micro/index.html), [Revo Nozzles](../../../products/revo-nozzles/index.html "Revo Nozzles from E3D"), plus other [Revo accessories](../../../collections/revo/index.html) in our new Revo ecosystem are available for [pre-order NOW](../../../collections/revo/index.html "Revo pre-sales")!
+We're pleased to announce that [Revo Hemera](../../../products/revo-hemera/README.md), [Revo Six](../../../products/revo-six/README.md), [Revo Micro](../../../products/revo-micro/README.md), [Revo Nozzles](../../../products/revo-nozzles/index.html "Revo Nozzles from E3D"), plus other [Revo accessories](../../../collections/revo/README.md) in our new Revo ecosystem are available for [pre-order NOW](../../../collections/revo/index.html "Revo pre-sales")!
 
 Whatever 3D printer you use, Revo allows you to rapidly change nozzles, making it easier to use the right tool for each job or material.
 
 * Need to 3D print something fast? An [0.80mm Revo Nozzle](../../../products/revo-nozzles/index.html "Revo Nozzles from E3D") is perfect for a thicker extrusion width to cut down on print time – ideal for large 3D prints.
 * Need to print objects with crisp details? An [0.25mm Revo Nozzle](../../../products/revo-nozzles/index.html "Revo Nozzles from E3D") helps you achieve a fine extrusion width for higher print resolution and smaller, more detailed objects.
-* Running multiple 3D printers on a deadline? If a nozzle becomes blocked or jammed, simply swap it out for a new one (we’re selling them in [multipacks](../../../products/revo-nozzles/index.html)!) Each nozzle change refreshes the area that’s been in contact with molten plastic, so you can get back to 3D printing with minimal machine downtime.
+* Running multiple 3D printers on a deadline? If a nozzle becomes blocked or jammed, simply swap it out for a new one (we’re selling them in [multipacks](../../../products/revo-nozzles/README.md)!) Each nozzle change refreshes the area that’s been in contact with molten plastic, so you can get back to 3D printing with minimal machine downtime.
 
 ![Revo Nozzles from E3D](../../../pictures/Revo-Nozzles_3e23c752-83f0-480c-ad4b-2543f7109d50.png)
 
@@ -37,7 +37,7 @@ We’re ready to produce more Revo Nozzles to adapt your 3D printer to all kinds
 
 [Video](https://www.youtube.com/embed/a5e0KujI2Ko)
 
-Besides nozzles, we’ve developed an entirely new [heater technology](../../../products/revo-heatercore/index.html) for Revo. Our compact new HeaterCore is smaller, neater, and more robust than traditional heaterblocks. It's designed with a safer positive temperature coefficient (PTC) heater that reduces power as it gets hotter, drastically reducing the maximum thermal runaway temperature and associated hazards.
+Besides nozzles, we’ve developed an entirely new [heater technology](../../../products/revo-heatercore/README.md) for Revo. Our compact new HeaterCore is smaller, neater, and more robust than traditional heaterblocks. It's designed with a safer positive temperature coefficient (PTC) heater that reduces power as it gets hotter, drastically reducing the maximum thermal runaway temperature and associated hazards.
 
 ![Revo HeaterCore](../../../pictures/Revo-HeaterCore.png)*The [Revo HeaterCore](../../../products/revo-heatercore/index.html "Revo HeaterCore from E3D") is the latest heating and sensing technology from E3D*
 
@@ -47,22 +47,22 @@ After your Revo pre-order is placed, we’ll keep you up to date on the status o
 
 Revo production lines are running, but we are still spooling up to full capacity. When parts are ready (estimated March 2022), they’ll be shipped to you wherever you are in the world!
 
-(While you wait, why not brush up on the [Revo documentation](https://e3d-online.zendesk.com/hc/en-us) already available in our Help Centre?)
+(While you wait, why not brush up on the [Revo documentation](../../../help-centre/README.md) already available in our Help Centre?)
 
 ## Pre-order pricing
 
 ![RapidChange Revo pre-order pricing](../../../pictures/Revo_Pricing.png)
 
-[Shop Revo products](../../../collections/revo/index.html)
+[Shop Revo products](../../../collections/revo/README.md)
 
 ## **Sanjay’s foundation**
 
-We’ve been overwhelmed with the outpouring of supportive messages from the 3D printing community and beyond following the [sad news about Sanjay](../sanjaymortimer/index.html). Our most heartfelt thanks go out to everyone for being such wonderful humans during such a challenging time.
+We’ve been overwhelmed with the outpouring of supportive messages from the 3D printing community and beyond following the [sad news about Sanjay](../sanjaymortimer/README.md). Our most heartfelt thanks go out to everyone for being such wonderful humans during such a challenging time.
 
-Lots of you on our [Discord](https://discord.com/invite/Y3YEe5j) have expressed your ideas and desire to donate to Sanjay’s foundation. Rest assured we're working hard to get this organised. Bringing it together in a way that honours him properly will take time, so please bear with us. We’ll be sure to update you on [our blog](../index.html), on [our socials](https://linktr.ee/e3donline), and on [Discord](https://discord.com/invite/Y3YEe5j) when we have more news.
+Lots of you on our [Discord](https://discord.com/invite/Y3YEe5j) have expressed your ideas and desire to donate to Sanjay’s foundation. Rest assured we're working hard to get this organised. Bringing it together in a way that honours him properly will take time, so please bear with us. We’ll be sure to update you on [our blog](../HOME.md), on [our socials](https://linktr.ee/e3donline), and on [Discord](https://discord.com/invite/Y3YEe5j) when we have more news.
 
 Merry Christmas from everyone at E3D! Ho-ho-HotEnds.
 
-[Shop Revo products](../../../collections/revo/index.html)
+[Shop Revo products](../../../collections/revo/README.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

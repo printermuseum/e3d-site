@@ -118,4 +118,4 @@ You need to print faster? Check out our new [Revo ObXidian™ High Flow Nozzles
 
 Buying outside the UK? Avoid additional charges and lead times by ordering from your local E3D Reseller. Looking for more technical info? Documentation for ObXidian is available on the [E3D Help Centre](https://web.archive.org/web/20250614053110/https://e3d-online.zendesk.com/hc/en-us). If you have further questions, we’re available to chat on [Discord](https://web.archive.org/web/20250614053110/https://discord.gg/3ufMsQts7d) or social media. Don’t forget to follow [our blog](https://web.archive.org/web/20250614053110/https://e3d-online.com/blogs/news) for the latest E3D news and updates!
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

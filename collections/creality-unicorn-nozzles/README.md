@@ -13,7 +13,7 @@ Compatible with K1C, K1 Max and Ender 3 V3/Plus 3D printers.
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -70,7 +70,7 @@ Printer Compatibility
 * Creality Ender 3 V3 Plus (3)
   Creality Ender 3 V3 Plus (3 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -84,22 +84,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 3 products
 
 * ![Image of Creality High Flow Brass Unicorn Nozzles](../../cdn/shop/files/HF_Brass_0.6mm_1.png)
   ![](../../cdn/shop/files/HFBrassCutaway.png)
 
-  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/index.html)
+  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/README.md)
 
-  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/index.html)
+  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -118,9 +118,9 @@ Sort by:
 * ![Image of Creality High Flow ObXidian®  Unicorn Nozzles](../../cdn/shop/files/Creality_K1_Nozzle.299.png)
   ![](../../cdn/shop/files/HFObXCutaway.png)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -139,9 +139,9 @@ Sort by:
 * ![Image of DiamondBack Creality Unicorn Nozzles](../../cdn/shop/files/OBXHFCUTAWAYACCURATE.351.png)
   ![](../../cdn/shop/files/untitled.421_69d35ca7-f57f-4175-a17e-2641ae6f19ea.png)
 
-  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/index.html)
+  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/README.md)
 
-  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/index.html)
+  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/README.md)
 
   Regular price
 

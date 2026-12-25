@@ -15,7 +15,7 @@ A collection of nozzles compatible with RapidChange Revo kits. Whatever your FDM
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Parent Product
 (0)
@@ -167,7 +167,7 @@ Parent Product
 * Revo Voron (7)
   Revo Voron (7 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -181,14 +181,14 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Filament Diameter
 
 * 1.75mm (1)
   1.75mm (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Compatible filament
 
@@ -209,7 +209,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Maximum Temperature
 
@@ -218,22 +218,22 @@ Maximum Temperature
 * 500°C (5)
   500°C (5 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 12 products
 
 * ![Image of Revo ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0800OBD_d57e1287-45f2-41bc-8fe2-6c36c94a1e34.png)
   ![](../../cdn/shop/files/Revo0400OBD_f5ac936a-e916-47d2-a710-edcc4700b8a7.png)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
   Regular price
 
@@ -252,9 +252,9 @@ Sort by:
 * ![Image of Revo High Flow ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0400OBD.png)
   ![](../../cdn/shop/files/Revo0600OBD.png)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
   Regular price
 
@@ -273,9 +273,9 @@ Sort by:
 * ![Image of Revo® High Flow HTA Nozzles](../../cdn/shop/files/1400_HFHTX.89.png)
   ![](../../cdn/shop/files/1200_HFHTX.88.png)
 
-  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/index.html)
+  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/README.md)
 
-  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/index.html)
+  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/README.md)
 
   Regular price
 
@@ -294,9 +294,9 @@ Sort by:
 * ![Image of Revo High-Temperature Nozzles](../../cdn/shop/files/0800_HT.80_1ebd872f-e9b2-4cd5-8587-111eb4109e02.png)
   ![](../../cdn/shop/files/0600_HT.79_4dd2b739-857a-47ee-a653-a8cc44cce09a.png)
 
-  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/index.html)
+  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/README.md)
 
-  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/index.html)
+  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/README.md)
 
   Regular price
 
@@ -315,9 +315,9 @@ Sort by:
 * ![Image of Revo High Flow ObXidian® Nozzles](../../cdn/shop/files/0400_HF_OBX.71.png)
   ![](../../cdn/shop/files/0600_HF_OBX.72.png)
 
-  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/index.html)
+  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/README.md)
 
-  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/index.html)
+  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/README.md)
 
   Regular price
 
@@ -336,9 +336,9 @@ Sort by:
 * ![Image of Revo DiamondBack Nozzles](../../cdn/shop/files/0250_Diamond.90.png)
   ![](../../cdn/shop/files/0400_Diamond.91.png)
 
-  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/index.html)
+  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/README.md)
 
-  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/index.html)
+  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/README.md)
 
   Regular price
 
@@ -357,9 +357,9 @@ Sort by:
 * ![Image of Revo® HTA Nozzles](../../cdn/shop/files/0800_HT.80.png)
   ![](../../cdn/shop/files/0400_HT.78.png)
 
-  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/index.html)
+  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/README.md)
 
-  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/index.html)
+  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/README.md)
 
   Regular price
 
@@ -378,9 +378,9 @@ Sort by:
 * ![Image of Revo® Belt & Non Planar Nozzles](../../cdn/shop/files/0400_SF_Brass_Belt.53.png)
   ![](../../cdn/shop/files/0600_SF_Brass_Belt.54.png)
 
-  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/index.html)
+  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/README.md)
 
-  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/index.html)
+  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/README.md)
 
   Regular price
 
@@ -399,9 +399,9 @@ Sort by:
 * ![Image of Revo High Flow Nozzles](../../cdn/shop/files/0400_HF_Brass.56.png)
   ![](../../cdn/shop/files/0600_HF_Brass.57.png)
 
-  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/index.html)
+  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/README.md)
 
-  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/index.html)
+  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/README.md)
 
   Regular price
 
@@ -420,9 +420,9 @@ Sort by:
 * ![Image of Revo ObXidian® Nozzles](../../cdn/shop/files/0400_SF_OBX.68.png)
   ![](../../cdn/shop/files/Untitled_design_87.png)
 
-  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/index.html)
+  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/README.md)
 
-  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/index.html)
+  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/README.md)
 
   Regular price
 
@@ -440,9 +440,9 @@ Sort by:
    per
 * ![Image of Fully Loaded Sock Pack](../../cdn/shop/products/sockpackwhitespace.jpg)
 
-  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/index.html)
+  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/README.md)
 
-  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/index.html)
+  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/README.md)
 
   Regular price
 
@@ -461,9 +461,9 @@ Sort by:
 * ![Image of Revo Brass Nozzles](../../cdn/shop/files/0150_SF_Brass.48.png)
   ![](../../cdn/shop/files/0250_SF_Brass.49.png)
 
-  ### [Revo® Brass Nozzles](../../products/revo-nozzles/index.html)
+  ### [Revo® Brass Nozzles](../../products/revo-nozzles/README.md)
 
-  ### [Revo® Brass Nozzles](../../products/revo-nozzles/index.html)
+  ### [Revo® Brass Nozzles](../../products/revo-nozzles/README.md)
 
   Regular price
 

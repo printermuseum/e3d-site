@@ -13,7 +13,7 @@ A collection of spare parts for the V6 Prusa HotEnd.
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -94,7 +94,7 @@ Printer Compatibility
 * Prusa Mini (1)
   Prusa Mini (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Parent Product
 
@@ -105,7 +105,7 @@ Parent Product
 * Hemera (1)
   Hemera (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -119,29 +119,29 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Filament Diameter
 
 * 1.75mm (1)
   1.75mm (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 8 products
 
 * ![Image of Pack of 3 V6 Silicone Socks](../../cdn/shop/products/silicone-sock-standard-hero.jpg)
   ![](../../cdn/shop/products/silicone-sock-standard-detail.jpg)
 
-  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/index.html)
+  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/README.md)
 
-  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/index.html)
+  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/README.md)
 
   Regular price
 
@@ -160,9 +160,9 @@ Sort by:
 * ![Image of Pack of 3 V6 Socks Pro](../../cdn/shop/products/Pro-Socks-hero.jpg)
   ![](../../cdn/shop/products/Pro-Socks-detail.jpg)
 
-  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/index.html)
+  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/README.md)
 
-  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/index.html)
+  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/README.md)
 
   Regular price
 
@@ -181,9 +181,9 @@ Sort by:
 * ![Image of V6 Nozzle Fun Pack 1.75mm](../../cdn/shop/products/funpack-Hero.jpg)
   ![](../../cdn/shop/products/funpack-Detail.jpg)
 
-  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/index.html)
+  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/README.md)
 
-  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/index.html)
+  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/README.md)
 
   Regular price
 
@@ -201,9 +201,9 @@ Sort by:
    per
 * ![Image of V6 Plated Copper HeaterBlock](../../cdn/shop/products/heaterblock-v6-PC.jpg)
 
-  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/index.html)
+  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/README.md)
 
-  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/index.html)
+  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/README.md)
 
   Regular price
 
@@ -221,9 +221,9 @@ Sort by:
    per
 * ![Image of Embedded Bowden Coupling for Metal](../../cdn/shop/products/Embedded-Bowden-ColletHero.jpg)
 
-  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/index.html)
+  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/README.md)
 
-  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/index.html)
+  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/README.md)
 
   Regular price
 
@@ -241,9 +241,9 @@ Sort by:
    per
 * ![Image of V6 Aluminium HeaterBlock for Sensor Cartridges](../../cdn/shop/products/heaterblock-v6_86ae9b2b-d3dd-47f1-a0aa-273d3118d8e9.jpg)
 
-  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/index.html)
+  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/README.md)
 
-  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/index.html)
+  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/README.md)
 
   Regular price
 
@@ -261,9 +261,9 @@ Sort by:
    per
 * ![Image of Universal V6 Heatsink with Coupling](../../cdn/shop/products/heatsink-v6-1.75mm-Hero_824aa86b-5d58-4553-854f-8bf72445b9eb.jpg)
 
-  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/index.html)
+  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/README.md)
 
-  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/index.html)
+  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/README.md)
 
   Regular price
 
@@ -281,9 +281,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/products/heatbreak-Prusa-Hero.jpg)
 
-  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/index.html)
+  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/README.md)
 
-  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/index.html)
+  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/README.md)
 
   Regular price
 

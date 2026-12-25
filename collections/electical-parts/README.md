@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Parent Product
 (0)
@@ -80,7 +80,7 @@ Parent Product
 * Lite6 (1)
   Lite6 (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -94,22 +94,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 1 product
 
 * ![Image of a PT100 Temperature Sensor](../../cdn/shop/products/pt-100-Hero.jpg)
   ![](../../cdn/shop/products/pt-100-Context.jpg)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
   Regular price
 

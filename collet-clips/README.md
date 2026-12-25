@@ -17,7 +17,7 @@ Search
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Price
 
@@ -73,17 +73,17 @@ Sort by:
 * Price, low to high
 * Price, high to low
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 4 results
 
 * ![Image of Embedded Bowden Coupling for Metal](../cdn/shop/products/Embedded-Bowden-ColletHero.jpg)
 
-  ### [Embedded Bowden Coupling Clip for Metal](../products/embedded-bowden-coupling-for-metal/index.html)
+  ### [Embedded Bowden Coupling Clip for Metal](../products/embedded-bowden-coupling-for-metal/README.md)
 
-  ### [Embedded Bowden Coupling Clip for Metal](../products/embedded-bowden-coupling-for-metal/index.html)
+  ### [Embedded Bowden Coupling Clip for Metal](../products/embedded-bowden-coupling-for-metal/README.md)
 
   5.0 /
   5.0
@@ -106,9 +106,9 @@ Sort by:
 
   /
    per
-* ### [Metal Collet Clip 1.75mm](../products/custom-duet-metal-collet-1-75mm/index.html)
+* ### [Metal Collet Clip 1.75mm](../products/custom-duet-metal-collet-1-75mm/README.md)
 
-  ### [Metal Collet Clip 1.75mm](../products/custom-duet-metal-collet-1-75mm/index.html)
+  ### [Metal Collet Clip 1.75mm](../products/custom-duet-metal-collet-1-75mm/README.md)
 
   Regular price
 
@@ -127,9 +127,9 @@ Sort by:
 * ![Image of Collet Clips 1.75mm](../cdn/shop/products/collet-clip-175-hero_1.jpg)
   ![](../cdn/shop/products/collet-clip-Context.jpg)
 
-  ### [Collet Clips 1.75mm](../products/collet-clips-pack-of-2/index.html)
+  ### [Collet Clips 1.75mm](../products/collet-clips-pack-of-2/README.md)
 
-  ### [Collet Clips 1.75mm](../products/collet-clips-pack-of-2/index.html)
+  ### [Collet Clips 1.75mm](../products/collet-clips-pack-of-2/README.md)
 
   Regular price
 
@@ -148,9 +148,9 @@ Sort by:
 * ![Image of Roto Heatsink](../cdn/shop/files/3_8cf84db9-8518-413b-8671-5bab0867d70f.png)
   ![](../cdn/shop/files/4_4f0ed673-f37f-4bc3-99c8-2ebad864f497.png)
 
-  ### [Roto Heatsink](../products/roto-heatsink/index.html)
+  ### [Roto Heatsink](../products/roto-heatsink/README.md)
 
-  ### [Roto Heatsink](../products/roto-heatsink/index.html)
+  ### [Roto Heatsink](../products/roto-heatsink/README.md)
 
   Regular price
 

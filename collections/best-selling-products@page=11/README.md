@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../best-selling-products/index.html)
+[Remove all](../best-selling-products/README.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](../best-selling-products/index.html)
+[Clear](../best-selling-products/README.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../best-selling-products/index.html)
+[Clear](../best-selling-products/README.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../best-selling-products/index.html)
+[Clear](../best-selling-products/README.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](../best-selling-products/index.html)
+[Clear](../best-selling-products/README.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](../best-selling-products/index.html)
+[Clear](../best-selling-products/README.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../best-selling-products/index.html)
+[Clear](../best-selling-products/README.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../best-selling-products/index.html)
+[Clear](../best-selling-products/README.md)
 
 Maximum Temperature
 
@@ -592,12 +592,12 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../best-selling-products/index.html)
+[Clear](../best-selling-products/README.md)
 
 Sort by:
 
-[Remove all](../best-selling-products/index.html)
+[Remove all](../best-selling-products/README.md)
 
-[Remove all](../best-selling-products/index.html)
+[Remove all](../best-selling-products/README.md)
 
 ## 172 products

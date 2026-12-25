@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../all-products-collection/index.html)
+[Remove all](../all-products-collection/README.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Maximum Temperature
 
@@ -592,23 +592,23 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Sort by:
 
-[Remove all](../all-products-collection/index.html)
+[Remove all](../all-products-collection/README.md)
 
-[Remove all](../all-products-collection/index.html)
+[Remove all](../all-products-collection/README.md)
 
 ## 170 products
 
 * ![Image of Hemera XS Bowden Cover](../../cdn/shop/files/HemeraXSCover-spare.jpg)
 
-  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/index.html)
+  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/README.md)
 
   Sold out
 
-  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/index.html)
+  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/README.md)
 
   Regular price
 
@@ -628,11 +628,11 @@ Sort by:
   Sold out
 * ![Image of Hemera Extension Cable for Toolchanging](../../cdn/shop/products/HemeraMotorExtCable.jpg)
 
-  ### [Hemera Extension Cable for ToolChanger](../../products/hemera-extension-cable-for-toolchanger/index.html)
+  ### [Hemera Extension Cable for ToolChanger](../../products/hemera-extension-cable-for-toolchanger/README.md)
 
   Sold out
 
-  ### [Hemera Extension Cable for ToolChanger](../../products/hemera-extension-cable-for-toolchanger/index.html)
+  ### [Hemera Extension Cable for ToolChanger](../../products/hemera-extension-cable-for-toolchanger/README.md)
 
   Regular price
 
@@ -653,9 +653,9 @@ Sort by:
 * ![Image of Roto Heatsink](../../cdn/shop/files/3_8cf84db9-8518-413b-8671-5bab0867d70f.png)
   ![](../../cdn/shop/files/4_4f0ed673-f37f-4bc3-99c8-2ebad864f497.png)
 
-  ### [Roto Heatsink](../../products/roto-heatsink/index.html)
+  ### [Roto Heatsink](../../products/roto-heatsink/README.md)
 
-  ### [Roto Heatsink](../../products/roto-heatsink/index.html)
+  ### [Roto Heatsink](../../products/roto-heatsink/README.md)
 
   Regular price
 
@@ -671,11 +671,11 @@ Sort by:
 
   /
    per
-* ### [MS-XY-AS](../../products/ms-xy-as/index.html)
+* ### [MS-XY-AS](../../products/ms-xy-as/README.md)
 
   Sold out
 
-  ### [MS-XY-AS](../../products/ms-xy-as/index.html)
+  ### [MS-XY-AS](../../products/ms-xy-as/README.md)
 
   Regular price
 

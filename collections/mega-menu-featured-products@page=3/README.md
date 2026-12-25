@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../mega-menu-featured-products/index.html)
+[Remove all](../mega-menu-featured-products/README.md)
 
 Printer Compatibility
 (0)
@@ -371,7 +371,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Parent Product
 
@@ -410,7 +410,7 @@ Parent Product
 * Revo Voron (9)
   Revo Voron (9 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Price
 
@@ -424,14 +424,14 @@ From
 
 To
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Filament Diameter
 
 * 1.75mm (7)
   1.75mm (7 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Voltage
 
@@ -442,7 +442,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Compatible filament
 
@@ -463,7 +463,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Maximum Temperature
 
@@ -472,22 +472,22 @@ Maximum Temperature
 * 500°C (5)
   500°C (5 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Sort by:
 
-[Remove all](../mega-menu-featured-products/index.html)
+[Remove all](../mega-menu-featured-products/README.md)
 
-[Remove all](../mega-menu-featured-products/index.html)
+[Remove all](../mega-menu-featured-products/README.md)
 
 ## 66 products
 
 * ![Image of PZ Probe](../../cdn/shop/files/bedcloseup.189.png)
   ![](../../cdn/shop/files/PZWasherKit_V2.png)
 
-  ### [PZ Probe™](../../products/pz-probe/index.html)
+  ### [PZ Probe™](../../products/pz-probe/README.md)
 
-  ### [PZ Probe™](../../products/pz-probe/index.html)
+  ### [PZ Probe™](../../products/pz-probe/README.md)
 
   Regular price
 
@@ -506,9 +506,9 @@ Sort by:
 * ![Image of Revo® High Flow HTA Nozzles](../../cdn/shop/files/1400_HFHTX.89.png)
   ![](../../cdn/shop/files/1200_HFHTX.88.png)
 
-  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/index.html)
+  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/README.md)
 
-  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/index.html)
+  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/README.md)
 
   Regular price
 
@@ -526,9 +526,9 @@ Sort by:
    per
 * ![Image of Revo Six Coldside Kits](../../cdn/shop/files/REVO-SIX-12V24V-COLD.jpg)
 
-  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/index.html)
+  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/README.md)
 
-  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/index.html)
+  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/README.md)
 
   Regular price
 
@@ -547,9 +547,9 @@ Sort by:
 * ![Image of V6 1.75mm All-Metal HotEnd](../../cdn/shop/products/v6-hero.jpg)
   ![](../../cdn/shop/products/v6-Context.jpg)
 
-  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/index.html)
+  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/README.md)
 
-  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/index.html)
+  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/README.md)
 
   Regular price
 
@@ -568,9 +568,9 @@ Sort by:
 * ![Image of Revo High-Temperature Nozzles](../../cdn/shop/files/0800_HT.80_1ebd872f-e9b2-4cd5-8587-111eb4109e02.png)
   ![](../../cdn/shop/files/0600_HT.79_4dd2b739-857a-47ee-a653-a8cc44cce09a.png)
 
-  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/index.html)
+  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/README.md)
 
-  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/index.html)
+  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/README.md)
 
   Regular price
 
@@ -588,9 +588,9 @@ Sort by:
    per
 * ![Image of E3D Volcano ObXidian](../../cdn/shop/files/nozzle-Volcano-HS_73b38b55-1a83-4a54-8ce7-601a10627752.webp)
 
-  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/index.html)
+  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/README.md)
 
-  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/index.html)
+  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/README.md)
 
   Regular price
 
@@ -609,9 +609,9 @@ Sort by:
 * ![Image of DiamondBack Creality Unicorn Nozzles](../../cdn/shop/files/OBXHFCUTAWAYACCURATE.351.png)
   ![](../../cdn/shop/files/untitled.421_69d35ca7-f57f-4175-a17e-2641ae6f19ea.png)
 
-  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/index.html)
+  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/README.md)
 
-  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/index.html)
+  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -630,9 +630,9 @@ Sort by:
 * ![Image of Revo Creality Coldside Kits](../../cdn/shop/files/REVO-CR-COLD.png)
   ![](../../cdn/shop/files/REVO-CR-SPR-COLD_dc378b66-4f8b-410f-a5aa-d72045e4a032.png)
 
-  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/index.html)
+  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/README.md)
 
-  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/index.html)
+  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/README.md)
 
   Regular price
 
@@ -651,9 +651,9 @@ Sort by:
 * ![Image of Roto Extruder](../../cdn/shop/files/rotoforborochure.522.png)
   ![](../../cdn/shop/files/RotoSensored.jpg)
 
-  ### [Roto Extruder](../../products/roto-extruder/index.html)
+  ### [Roto Extruder](../../products/roto-extruder/README.md)
 
-  ### [Roto Extruder](../../products/roto-extruder/index.html)
+  ### [Roto Extruder](../../products/roto-extruder/README.md)
 
   Regular price
 
@@ -671,9 +671,9 @@ Sort by:
    per
 * ![Image of Revo High Temperature HeaterBlock](../../cdn/shop/files/RevoHTHeaterCartridge.png)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
   Regular price
 
@@ -692,9 +692,9 @@ Sort by:
 * ![Image of Creality High Flow Brass Unicorn Nozzles](../../cdn/shop/files/HF_Brass_0.6mm_1.png)
   ![](../../cdn/shop/files/HFBrassCutaway.png)
 
-  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/index.html)
+  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/README.md)
 
-  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/index.html)
+  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -713,9 +713,9 @@ Sort by:
 * ![Image of Revo Genius Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-GEN-PT1K-24V.png)
   ![](../../cdn/shop/files/REVO-HOT-KIT-GEN-PT100-24V.png)
 
-  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/index.html)
+  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/README.md)
 
-  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/index.html)
+  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/README.md)
 
   Regular price
 
@@ -734,11 +734,11 @@ Sort by:
 * ![Image pf Roto Extruder Prusa MK3 Edition](../../cdn/shop/files/RotoMK3.327.png)
   ![](../../cdn/shop/files/RotoMK3Coldside.323.png)
 
-  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/index.html)
+  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/README.md)
 
   Sold out
 
-  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/index.html)
+  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/README.md)
 
   Regular price
 
@@ -759,9 +759,9 @@ Sort by:
 * ![Image of Creality High Flow ObXidian®  Unicorn Nozzles](../../cdn/shop/files/Creality_K1_Nozzle.299.png)
   ![](../../cdn/shop/files/HFObXCutaway.png)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -780,9 +780,9 @@ Sort by:
 * ![Image of DiamondBack MK8 Nozzles](../../cdn/shop/files/1_d06dffc2-353c-45ab-b76a-03daa6abf1b8.png)
   ![](../../cdn/shop/files/2_d77815a2-b426-486f-9b49-dbd3d6b0fe7d.png)
 
-  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/index.html)
+  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/README.md)
 
-  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/index.html)
+  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/README.md)
 
   Regular price
 
@@ -801,9 +801,9 @@ Sort by:
 * ![Image of Roto Motor](../../cdn/shop/files/5_68a9e8fb-aaad-4f2b-bb4c-64e9f2f0a5a8.png)
   ![](../../cdn/shop/files/6_54456ec1-089c-4c29-bdb1-23cea0fa363a.png)
 
-  ### [Roto Motor](../../products/roto-motor/index.html)
+  ### [Roto Motor](../../products/roto-motor/README.md)
 
-  ### [Roto Motor](../../products/roto-motor/index.html)
+  ### [Roto Motor](../../products/roto-motor/README.md)
 
   Regular price
 

@@ -29,7 +29,7 @@ You don’t need to pay premium prices for perfect 3D prints: **Hemera will boos
 
 Hemera is the first combined extruder-HotEnd of its kind, drawing on almost **10 years of E3D extrusion system research and development**. This precision engineered and manufactured extrusion system is **compatible with all popular 1.75mm 3D printing materials**, so you can 3D print with **PLA, ABS, PETG, Nylon, carbon fibre filled materials, TPUs**, and more.
 
-Hemera is available in **12V** or **24V** to suit all popular machine types. Everything you need to start 3D printing is included in the box, and our [detailed documentation](https://e3d-online.zendesk.com/hc/en-us/categories/360002685558-Hemera) guides you through mounting on popular 3D printers, including **Prusa, Creality, LulzBot**, and **Artillery**.
+Hemera is available in **12V** or **24V** to suit all popular machine types. Everything you need to start 3D printing is included in the box, and our [detailed documentation](../../../help-centre/categories/360002685558-Hemera/README.md) guides you through mounting on popular 3D printers, including **Prusa, Creality, LulzBot**, and **Artillery**.
 
 ![](../../../pictures/E7bm5sSWUAQiErV.jpg)
 
@@ -37,7 +37,7 @@ Hemera is available in **12V** or **24V** to suit all popular machine types. Eve
 
 *3D printer: Prusa MK3S*
 
-*Extrusion system:* [*E3D Hemera*](../../../products/e3d-hemera-direct-kit-1-75mm/index.html)
+*Extrusion system:* [*E3D Hemera*](../../../products/e3d-hemera-direct-kit-1-75mm/README.md)
 
 *Material: Polyalchemy Silver Elixir PLA*
 
@@ -71,7 +71,7 @@ Discover exciting new 3D printing materials that your stock extrusion system cou
 >
 > — Filament Frenzy ™ (@FilamentFrenzy) [October 20, 2020](https://twitter.com/FilamentFrenzy/status/1318531799665037312?ref_src=twsrc%5Etfw)
 
-After it’s mounted on your 3D printer, Hemera is simple to use. All user-interactions happen at the top of the unit, including filament loading and idler tension. Just rotate the thumbscrew to adjust grip. Prefer a Bowden configuration? Hemera excels in this too. Just use our aftermarket [Bowden adaptor](../../../products/e3d-hemera-bowdapter/index.html) (or ‘Bowdaptor’, as we like to call it), and you’re ready to go.
+After it’s mounted on your 3D printer, Hemera is simple to use. All user-interactions happen at the top of the unit, including filament loading and idler tension. Just rotate the thumbscrew to adjust grip. Prefer a Bowden configuration? Hemera excels in this too. Just use our aftermarket [Bowden adaptor](../../../products/e3d-hemera-bowdapter/README.md) (or ‘Bowdaptor’, as we like to call it), and you’re ready to go.
 
 ![E3D Hemera TPU 3D printed insole](../../../pictures/TPU_form_fitting_insole.jpg)
 
@@ -79,7 +79,7 @@ After it’s mounted on your 3D printer, Hemera is simple to use. All user-inter
 
 *3D printer: Creality Ender 3 V2*
 
-*Extrusion system:* [*E3D Hemera*](../../../products/e3d-hemera-direct-kit-1-75mm/index.html)
+*Extrusion system:* [*E3D Hemera*](../../../products/e3d-hemera-direct-kit-1-75mm/README.md)
 
 *Material: Monster Green SpoolWorks FleXD*
 
@@ -87,11 +87,11 @@ After it’s mounted on your 3D printer, Hemera is simple to use. All user-inter
 
 Hemera’s custom heatbreak is compatible with the E3D V6 ecosystem, so you can use it with a standard V6 nozzle, Nozzle X, Volcano, or Super Volcano. Why not try:
 
-* **BIG 3D prints.** Use a [Volcano](../../../products/volcano-nozzles/index.html) or [SuperVolcano](https://e3d-online.com/products/supervolcano-nozzles) nozzle for high volumetric flow, ideal for 3D printers with large build envelopes. Hemera’s high-torque motor and gearing produces extrusion force greater than 100N without losing torque or stripping PLA – that’s more than double the force of similar products on the market.
+* **BIG 3D prints.** Use a [Volcano](../../../products/volcano-nozzles/README.md) or [SuperVolcano](https://e3d-online.com/products/supervolcano-nozzles) nozzle for high volumetric flow, ideal for 3D printers with large build envelopes. Hemera’s high-torque motor and gearing produces extrusion force greater than 100N without losing torque or stripping PLA – that’s more than double the force of similar products on the market.
 
-* **Abrasives and composites.** Hemera’s hardened steel extruder hobbs are highly resistant to wear from abrasive and composite filaments. Upgrading Hemera to [Nozzle X](../../../products/v6-nozzles/index.html) means your 3D printer is ready for carbon and glass fibre filled materials, for serious industrial applications.
+* **Abrasives and composites.** Hemera’s hardened steel extruder hobbs are highly resistant to wear from abrasive and composite filaments. Upgrading Hemera to [Nozzle X](../../../products/v6-nozzles/README.md) means your 3D printer is ready for carbon and glass fibre filled materials, for serious industrial applications.
 
-* **High temperature materials.** Hemera’s standard components offer a max temp of 285°C. [If you need to go higher](https://e3d-online.zendesk.com/hc/en-us/articles/360018487837-Hemera-Maximum-Temperature-Upgrade-Path-), upgrade the thermistor to a [PT100](../../../products/pt100-temperature-sensor/index.html) or [PT1000](../../../products/pt1000-temperature-sensor/index.html), or add a [V6 compatible thermocouple](../../../products/external-thermocouple-board-v1-0/index.html) and [copper block](../../../products/v6-plated-copper-heater-block/index.html), so you can 3D print industrial high temperature materials like PEEK. As Hemera uses an all-metal design, there’s no need to worry about PTFE going bad.
+* **High temperature materials.** Hemera’s standard components offer a max temp of 285°C. [If you need to go higher](../../../help-centre/articles/360018487837-Hemera-Maximum-Temperature-Upgrade-Path/README.md), upgrade the thermistor to a [PT100](../../../products/pt100-temperature-sensor/README.md) or [PT1000](../../../products/pt1000-temperature-sensor/README.md), or add a [V6 compatible thermocouple](../../../products/external-thermocouple-board-v1-0/README.md) and [copper block](../../../products/v6-plated-copper-heater-block/README.md), so you can 3D print industrial high temperature materials like PEEK. As Hemera uses an all-metal design, there’s no need to worry about PTFE going bad.
 
 ![All-in-one extruder comparison](../../../pictures/1_Hemera_comparison.png)
 
@@ -123,9 +123,9 @@ Hemera’s custom motor end-caps provide convenient T-slots for flat mounting on
 
 *‘The Dragon Egg’ by* [*Loubie3D*](https://twitter.com/loubie_3d)
 
-*3D printer:* [*E3D ToolChanger*](../../../products/toolchanger-hemera-bundle/index.html)
+*3D printer:* [*E3D ToolChanger*](../../../products/toolchanger-hemera-bundle/README.md)
 
-*Extrusion system:* [*E3D Hemera*](../../../products/e3d-hemera-direct-kit-1-75mm/index.html)
+*Extrusion system:* [*E3D Hemera*](../../../products/e3d-hemera-direct-kit-1-75mm/README.md)
 
 *Material: Polyalchemy Merlot, Gold Rush, and Nightshade PLA*
 
@@ -135,9 +135,9 @@ Hemera’s custom motor end-caps provide convenient T-slots for flat mounting on
 
 *‘Voodoo Bree’ by [ArteCreator](https://twitter.com/artecreator)*
 
-*3D printer:* [*E3D ToolChanger*](../../../products/toolchanger-hemera-bundle/index.html)
+*3D printer:* [*E3D ToolChanger*](../../../products/toolchanger-hemera-bundle/README.md)
 
-*Extrusion system:* [*E3D Hemera*](../../../products/e3d-hemera-direct-kit-1-75mm/index.html)
+*Extrusion system:* [*E3D Hemera*](../../../products/e3d-hemera-direct-kit-1-75mm/README.md)
 
 *Material: Fillamentum Green Grass, Vertigo Jade, Mukha, Vertigo Mistique, and Rapunzel Silver PLA*
 
@@ -155,15 +155,15 @@ A common problem with extruders and HotEnds is uncontrolled and unintentional co
 
 # **Trusted by professionals**
 
-The future of additive manufacturing and 3D printing is in the hands of university and private research teams around the world. [Academic researchers use Hemera](../hemera-toolchanger/index.html) for additive manufacturing research and study, and you’ll find Hemera integrated into [well-known 3D printer brands](https://shop.lulzbot.com/sidekick).
+The future of additive manufacturing and 3D printing is in the hands of university and private research teams around the world. [Academic researchers use Hemera](../hemera-toolchanger/README.md) for additive manufacturing research and study, and you’ll find Hemera integrated into [well-known 3D printer brands](https://shop.lulzbot.com/sidekick).
 
 ![E3D Hemera Jewel Thief](../../../pictures/Jewelthief_opt.jpg)
 
 *‘The Jewel Thief’ by* [*Loubie3D*](https://twitter.com/loubie_3d)
 
-*3D printer:* [*E3D ToolChanger*](../../../products/toolchanger-hemera-bundle/index.html)
+*3D printer:* [*E3D ToolChanger*](../../../products/toolchanger-hemera-bundle/README.md)
 
-*Extrusion system:* [*E3D Hemera*](../../../products/e3d-hemera-direct-kit-1-75mm/index.html)
+*Extrusion system:* [*E3D Hemera*](../../../products/e3d-hemera-direct-kit-1-75mm/README.md)
 
 *Material: Polyalchemy Onyx, Abyss, Ruby PLA, Fillamentum Rapunzel, Ivory, and Jade PLA*
 
@@ -173,12 +173,12 @@ The future of additive manufacturing and 3D printing is in the hands of universi
 
 # **Unparalleled product support**
 
-Every E3D product includes free lifetime support. E3D customer support agents are on hand to answer any order queries, product questions, or anything else you can think of. Our online documentation includes free Hemera hardware and firmware [setup guides](https://e3d-online.zendesk.com/hc/en-us/categories/360002685558-Hemera) for popular machines, and our active community of 3D printing experts are [available in real time](https://discord.com/invite/Y3YEe5j) if you need extra help. You might even talk to the engineers who designed your product!
+Every E3D product includes free lifetime support. E3D customer support agents are on hand to answer any order queries, product questions, or anything else you can think of. Our online documentation includes free Hemera hardware and firmware [setup guides](../../../help-centre/categories/360002685558-Hemera/README.md) for popular machines, and our active community of 3D printing experts are [available in real time](https://discord.com/invite/Y3YEe5j) if you need extra help. You might even talk to the engineers who designed your product!
 
 **![Product support](../../../pictures/upgradeguides.png)**
 
-Hemera is available for sale in over 50 countries via on our [online shop](../../../products/e3d-hemera-direct-kit-1-75mm/index.html), [Amazon](https://www.amazon.co.uk/stores/E3D/E3D/page/CA6E6C4D-0006-4004-B412-D3D857748282), and our [global network of resellers](https://e3d-online.com/pages/resellers), so it’s easy to enhance your 3D printer’s performance wherever you are in the world. Buy one today and do more with your 3D printer!
+Hemera is available for sale in over 50 countries via on our [online shop](../../../products/e3d-hemera-direct-kit-1-75mm/README.md), [Amazon](https://www.amazon.co.uk/stores/E3D/E3D/page/CA6E6C4D-0006-4004-B412-D3D857748282), and our [global network of resellers](https://e3d-online.com/pages/resellers), so it’s easy to enhance your 3D printer’s performance wherever you are in the world. Buy one today and do more with your 3D printer!
 
-# [**Buy Hemera**](../../../products/revo-hemera/index.html)
+# [**Buy Hemera**](../../../products/revo-hemera/README.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

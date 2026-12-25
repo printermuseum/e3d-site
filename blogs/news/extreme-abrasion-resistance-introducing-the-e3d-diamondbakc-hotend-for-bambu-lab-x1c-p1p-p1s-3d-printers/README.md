@@ -15,7 +15,7 @@ Share
 
 Link
 
-*TL;DR Building on the great success of our [E3D High Flow ObXidian Complete HotEnd](../../../products/ass-hf-obx-bambu/index.html) for Bambu Lab printers, we are thrilled to announce our latest product: The DiamondBack Complete HotEnd for Bambu Lab X1 and P1 Series printers. This new product has a PCD (PolyCrystalline Diamond) tip that upgrades your Bambu Lab printer be able to print the most advanced abrasive materials on the market today.*
+*TL;DR Building on the great success of our [E3D High Flow ObXidian Complete HotEnd](../../../products/ass-hf-obx-bambu/README.md) for Bambu Lab printers, we are thrilled to announce our latest product: The DiamondBack Complete HotEnd for Bambu Lab X1 and P1 Series printers. This new product has a PCD (PolyCrystalline Diamond) tip that upgrades your Bambu Lab printer be able to print the most advanced abrasive materials on the market today.*
 
 ## The Diamond-Factor
 
@@ -29,7 +29,7 @@ If you want all the nerdy details about the manufacture of PCD diamonds, how the
 
 ## An Effortless Upgrade
 
-Just like our E3D High Flow ObXidian Complete [HotEnds](../../../products/ass-hf-obx-bambu/index.html) for the Bambu Lab printers: you can unlock the capabilities offered by the DiamondBack HotEnd with a simple install that takes less than 5 minutes! Simply follow this upgrade guide.
+Just like our E3D High Flow ObXidian Complete [HotEnds](../../../products/ass-hf-obx-bambu/README.md) for the Bambu Lab printers: you can unlock the capabilities offered by the DiamondBack HotEnd with a simple install that takes less than 5 minutes! Simply follow this upgrade guide.
 
 [Video](https://www.youtube.com/embed/QcwIUCE7Lp0)
 
@@ -47,4 +47,4 @@ We also love working with the fun, engaging, and highly technical team at Diamon
 
 E3D's vision is to "Change the way humanity manufactures goods"; bringing this additional capability to the customers of the world's fastest growing printer manufacturer brings us a huge amount of pride. We are already tackling other challenges to make your printer better. Watch this space
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

@@ -15,7 +15,7 @@ The innovative ultra-hard coating in the ObXiDian 500 range**delivers massiv
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Parent Product
 (0)
@@ -113,7 +113,7 @@ Parent Product
 * Revo Voron (2)
   Revo Voron (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -127,29 +127,29 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Maximum Temperature
 
 * 500°C (2)
   500°C (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 2 products
 
 * ![Image of Revo High Flow ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0400OBD.png)
   ![](../../cdn/shop/files/Revo0600OBD.png)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
   Regular price
 
@@ -168,9 +168,9 @@ Sort by:
 * ![Image of Revo ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0800OBD_d57e1287-45f2-41bc-8fe2-6c36c94a1e34.png)
   ![](../../cdn/shop/files/Revo0400OBD_f5ac936a-e916-47d2-a710-edcc4700b8a7.png)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
   Regular price
 

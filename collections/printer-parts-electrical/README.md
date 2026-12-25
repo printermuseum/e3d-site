@@ -15,7 +15,7 @@ A collection of electrical parts to power your 3D printer. Whether you need 12V,
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Parent Product
 (0)
@@ -153,7 +153,7 @@ Parent Product
 * Revo Voron (1)
   Revo Voron (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -167,7 +167,7 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Voltage
 
@@ -176,22 +176,22 @@ Voltage
 * 24V (1)
   24V (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 7 products
 
 * ![Image of Thermistor Cartridge](../../cdn/shop/products/thermistor-Hero.jpg)
   ![](../../cdn/shop/products/thermistor-Detail.jpg)
 
-  ### [Thermistor Cartridge](../../products/thermistor-cartridge/index.html)
+  ### [Thermistor Cartridge](../../products/thermistor-cartridge/README.md)
 
-  ### [Thermistor Cartridge](../../products/thermistor-cartridge/index.html)
+  ### [Thermistor Cartridge](../../products/thermistor-cartridge/README.md)
 
   Regular price
 
@@ -210,9 +210,9 @@ Sort by:
 * ![Image of a PT100 Temperature Sensor](../../cdn/shop/products/pt-100-Hero.jpg)
   ![](../../cdn/shop/products/pt-100-Context.jpg)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
   Regular price
 
@@ -230,11 +230,11 @@ Sort by:
    per
 * ![Image of External Thermocouple Board](../../cdn/shop/products/thermocouple-boards-hero_b42695b2-5251-4597-b87d-b6b1514ddbee.jpg)
 
-  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/index.html)
+  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/README.md)
 
   Sold out
 
-  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/index.html)
+  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/README.md)
 
   Regular price
 
@@ -254,11 +254,11 @@ Sort by:
   Sold out
 * ![Image of Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink](../../cdn/shop/products/TMC2208-hero.jpg)
 
-  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/index.html)
+  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/README.md)
 
   Sold out
 
-  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/index.html)
+  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/README.md)
 
   Regular price
 
@@ -279,9 +279,9 @@ Sort by:
 * ![Image of Heatsink with Coupling](../../cdn/shop/products/pt1000-Hero.jpg)
   ![](../../cdn/shop/products/pt1000-Detail.jpg)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
   Regular price
 
@@ -299,9 +299,9 @@ Sort by:
    per
 * ![Image of Revo High Temperature HeaterBlock](../../cdn/shop/files/RevoHTHeaterCartridge.png)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
   Regular price
 
@@ -320,9 +320,9 @@ Sort by:
 * ![Image of Standard Heater Cartridge 40W](../../cdn/shop/files/Red_Heater.jpg)
   ![](../../cdn/shop/files/Yellow_Heater.jpg)
 
-  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/README.md)
 
-  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/README.md)
 
   Regular price
 

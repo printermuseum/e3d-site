@@ -46,4 +46,4 @@ Documentation for Zodiac products is available on the E3D Help Centre. If you ha
 
 Buy Nozzles Today!
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

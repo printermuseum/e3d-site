@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Price
 
@@ -46,22 +46,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 2 products
 
 * ![Image of MK8 Nozzles](../../cdn/shop/products/MK81.png)
   ![](../../cdn/shop/products/MK8.6.png)
 
-  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/index.html)
+  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/README.md)
 
-  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/index.html)
+  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/README.md)
 
   Regular price
 
@@ -80,9 +80,9 @@ Sort by:
 * ![Image of Triple Pack of MK8 Nozzles](../../cdn/shop/products/4_-_Copy.jpg)
   ![](../../cdn/shop/products/MK8.4_-_Copy.jpg)
 
-  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/index.html)
+  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/README.md)
 
-  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/index.html)
+  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/README.md)
 
   Regular price
 

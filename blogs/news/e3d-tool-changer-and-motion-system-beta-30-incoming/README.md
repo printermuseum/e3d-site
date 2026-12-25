@@ -9,7 +9,7 @@ Share
 
 Link
 
-# [The ToolChanger is out of Beta and available to buy now!](../../../tc-ms/index.html)
+# [The ToolChanger is out of Beta and available to buy now!](../../../tc-ms/README.md)
 
 Back in March we announced that we’ve been developing what might just be the coolest thing to hit 3D printing in a very long time, our tool-changing motion system!  Hopefully this blog post answers most of your questions but as always we know that you will be eager to find out more, therefore we will be hosting a live Q & A session at 5pm UK time 31st August, ask your questions [here.](https://docs.google.com/forms/d/e/1FAIpQLScIw9Rj3a-iSyh_C118LDKL1Mr7CYpE9w8ZyWl9H_amiLU8ww/viewform?usp=sf_link) So, without further ado, let us update you on what's been happening over these past few months.
 
@@ -90,10 +90,10 @@ Other parts which are yet to have their design and price finalised:
 * Laser cut back & side panels
 * Other tools
 
-### [The ToolChanger is available to buy now!](../../../tc-ms/index.html)
+### [The ToolChanger is available to buy now!](../../../tc-ms/README.md)
 
 ### Questions:
 
 While we’ve tried to answer as much as we can, we are sure that you guys will still have many more questions. We have created another [Google Form](https://docs.google.com/forms/d/e/1FAIpQLScIw9Rj3a-iSyh_C118LDKL1Mr7CYpE9w8ZyWl9H_amiLU8ww/viewform?usp=sf_link) for you to fill out and ask your questions, these will then be answered during a live Q & A session at 5pm UK time 31st August 2018.
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

@@ -16,7 +16,7 @@ of
 
 # E3D V6 1.75mm Brass Nozzles
 
-[## E3D V6 1.75mm Brass Nozzles](index.html)
+[## E3D V6 1.75mm Brass Nozzles](HOME.md)
 
 ## Product Features
 
@@ -65,7 +65,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -80,7 +80,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of E3D V6 1.75mm Brass Nozzles](../../cdn/shop/files/V6_Brass.png)
 ![Image of E3D V6 1.75mm Brass Nozzles](../../cdn/shop/files/untitled.533.png)

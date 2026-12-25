@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Maximum Temperature
 
@@ -592,22 +592,22 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Sort by:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 ## 172 products
 
 * ![Image of Triple Pack of MK8 Nozzles](../../cdn/shop/products/4_-_Copy.jpg)
   ![](../../cdn/shop/products/MK8.4_-_Copy.jpg)
 
-  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/index.html)
+  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/README.md)
 
-  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/index.html)
+  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/README.md)
 
   Regular price
 
@@ -626,9 +626,9 @@ Sort by:
 * ![Image of Butt Splice Connectors](../../cdn/shop/products/MicrosoftTeams-image_225.png)
   ![](../../cdn/shop/products/MicrosoftTeams-image_224.png)
 
-  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/index.html)
+  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/README.md)
 
-  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/index.html)
+  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/README.md)
 
   Regular price
 
@@ -647,9 +647,9 @@ Sort by:
 * ![Image of MK8 Nozzles](../../cdn/shop/products/MK81.png)
   ![](../../cdn/shop/products/MK8.6.png)
 
-  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/index.html)
+  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/README.md)
 
-  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/index.html)
+  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/README.md)
 
   Regular price
 
@@ -668,11 +668,11 @@ Sort by:
 * ![Image of V6 Hemera XS Direct Kit](../../cdn/shop/products/V6HemeraXS2.0.png)
   ![](../../cdn/shop/products/V6HemeraXS3.0.png)
 
-  ### [V6 Hemera XS Direct Kit](../../products/hemera-xs-direct-kit/index.html)
+  ### [V6 Hemera XS Direct Kit](../../products/hemera-xs-direct-kit/README.md)
 
   Sold out
 
-  ### [V6 Hemera XS Direct Kit](../../products/hemera-xs-direct-kit/index.html)
+  ### [V6 Hemera XS Direct Kit](../../products/hemera-xs-direct-kit/README.md)
 
   Regular price
 
@@ -693,9 +693,9 @@ Sort by:
 * ![Image of Hemera XS Motor](../../cdn/shop/products/XSMotor1.png)
   ![](../../cdn/shop/products/XSMotor2.png)
 
-  ### [Hemera XS Motor](../../products/hemera-xs-motor/index.html)
+  ### [Hemera XS Motor](../../products/hemera-xs-motor/README.md)
 
-  ### [Hemera XS Motor](../../products/hemera-xs-motor/index.html)
+  ### [Hemera XS Motor](../../products/hemera-xs-motor/README.md)
 
   Regular price
 
@@ -714,9 +714,9 @@ Sort by:
 * ![Image of Revo Extension Cable Kits](../../cdn/shop/products/ExtensionKitW1.png)
   ![](../../cdn/shop/products/ExtensionKitW2.png)
 
-  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/index.html)
+  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/README.md)
 
-  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/index.html)
+  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/README.md)
 
   Regular price
 
@@ -734,9 +734,9 @@ Sort by:
    per
 * ![Image of Revo Voron HeatSink](../../cdn/shop/products/TopDownView_1.jpg)
 
-  ### [Revo™ Voron HeatSink](../../products/revo-voron-heatsink/index.html)
+  ### [Revo™ Voron HeatSink](../../products/revo-voron-heatsink/README.md)
 
-  ### [Revo™ Voron HeatSink](../../products/revo-voron-heatsink/index.html)
+  ### [Revo™ Voron HeatSink](../../products/revo-voron-heatsink/README.md)
 
   Regular price
 
@@ -754,9 +754,9 @@ Sort by:
    per
 * ![Image of Revo Hemera Upgrade Kit](../../cdn/shop/products/hemeraupgradekit.jpg)
 
-  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/index.html)
+  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/README.md)
 
-  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/index.html)
+  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/README.md)
 
   Regular price
 
@@ -774,9 +774,9 @@ Sort by:
    per
 * ![Image oF Revo Micro Fan Duct](../../cdn/shop/products/MicroFanDuct.jpg)
 
-  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/index.html)
+  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/README.md)
 
-  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/index.html)
+  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/README.md)
 
   Regular price
 
@@ -794,9 +794,9 @@ Sort by:
    per
 * ![Image of Revo Micro Fan](../../cdn/shop/products/microfan_63dc1ef4-734a-4bb1-b829-639a6c5687d8.jpg)
 
-  ### [Revo™ Micro Fan](../../products/revo-micro-fan/index.html)
+  ### [Revo™ Micro Fan](../../products/revo-micro-fan/README.md)
 
-  ### [Revo™ Micro Fan](../../products/revo-micro-fan/index.html)
+  ### [Revo™ Micro Fan](../../products/revo-micro-fan/README.md)
 
   Regular price
 
@@ -815,9 +815,9 @@ Sort by:
 * ![Image of Revo Six Heatsink](../../cdn/shop/products/Sixsink.jpg)
   ![](../../cdn/shop/products/Sixsink2.jpg)
 
-  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/index.html)
+  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/README.md)
 
-  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/index.html)
+  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/README.md)
 
   Regular price
 
@@ -836,9 +836,9 @@ Sort by:
 * ![Image of Revo Micro HeatSink](../../cdn/shop/products/Microsink.jpg)
   ![](../../cdn/shop/products/microsink2.jpg)
 
-  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/index.html)
+  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/README.md)
 
-  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/index.html)
+  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/README.md)
 
   Regular price
 
@@ -857,9 +857,9 @@ Sort by:
 * ![Image of Revo Hemera Heatsink](../../cdn/shop/products/HemeraSpring1_1.png)
   ![](../../cdn/shop/products/HemeraSpring2_1.png)
 
-  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/README.md)
 
-  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/README.md)
 
   Regular price
 

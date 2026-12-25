@@ -13,7 +13,7 @@ Link
 
 **LulzBot is one of the most well-known 3D printing brands in the USA. They run a large operation, producing thousands of 3D printers, and employing roughly 100 staff. Their 3D printing customer base ranges from engineers, to designers, to factory-floor workers, to makers. Changes have happened at LulzBot since they began in 2011, but one thing that’s remained steady is their manufacturing partnership with E3D.**
 
-LulzBot’s Universal Mounting System Tool Head provides a durable base for filament extrusion that allows users to equip their printer for almost any application, and E3D technology is at the heart of it. All 2.85mm LulzBot Tool Heads in the Universal Mounting System make use of the [Titan Aero](../../../products/titan-aero/index.html). From the high detail 0.25mm nozzle on the SL Tool Head to the 1.2mm hardened steel nozzle on the HS+ Tool Head, E3D extrusion systems provide LulzBot 3D printers with rugged, reliable, and repeatable service.
+LulzBot’s Universal Mounting System Tool Head provides a durable base for filament extrusion that allows users to equip their printer for almost any application, and E3D technology is at the heart of it. All 2.85mm LulzBot Tool Heads in the Universal Mounting System make use of the [Titan Aero](../../../products/titan-aero/README.md). From the high detail 0.25mm nozzle on the SL Tool Head to the 1.2mm hardened steel nozzle on the HS+ Tool Head, E3D extrusion systems provide LulzBot 3D printers with rugged, reliable, and repeatable service.
 
 |  |
 | --- |
@@ -65,6 +65,6 @@ Become an OEM partner and benefit from our unique service offering:
 * Dedicated account management
 * Technical support
 
-**[Discover more](../../../pages/case-studies/index.html)**
+**[Discover more](../../../pages/case-studies/README.md)**
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

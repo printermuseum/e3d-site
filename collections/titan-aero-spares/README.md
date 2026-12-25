@@ -15,7 +15,7 @@ A selection of spare parts for your E3D Titan Aero HotEnd.
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Parent Product
 (0)
@@ -110,7 +110,7 @@ Parent Product
 * SuperVolcano (1)
   SuperVolcano (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -124,14 +124,14 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Filament Diameter
 
 * 1.75mm (2)
   1.75mm (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Voltage
 
@@ -140,22 +140,22 @@ Voltage
 * 24V (1)
   24V (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 6 products
 
 * ![Image of Pack of 3 V6 Silicone Socks](../../cdn/shop/products/silicone-sock-standard-hero.jpg)
   ![](../../cdn/shop/products/silicone-sock-standard-detail.jpg)
 
-  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/index.html)
+  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/README.md)
 
-  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/index.html)
+  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/README.md)
 
   Regular price
 
@@ -174,9 +174,9 @@ Sort by:
 * ![Image of V6 Heatbreak](../../cdn/shop/products/heatbreak-Prusa-Hero_d4ce1eef-7566-4583-8868-182de6db0b4f.jpg)
   ![](../../cdn/shop/products/Heatbreak-SS-Hero2.jpg)
 
-  ### [V6 HeatBreak](../../products/v6-heat-break/index.html)
+  ### [V6 HeatBreak](../../products/v6-heat-break/README.md)
 
-  ### [V6 HeatBreak](../../products/v6-heat-break/index.html)
+  ### [V6 HeatBreak](../../products/v6-heat-break/README.md)
 
   Regular price
 
@@ -195,9 +195,9 @@ Sort by:
 * ![Image of Thermistor Cartridge](../../cdn/shop/products/thermistor-Hero.jpg)
   ![](../../cdn/shop/products/thermistor-Detail.jpg)
 
-  ### [Thermistor Cartridge](../../products/thermistor-cartridge/index.html)
+  ### [Thermistor Cartridge](../../products/thermistor-cartridge/README.md)
 
-  ### [Thermistor Cartridge](../../products/thermistor-cartridge/index.html)
+  ### [Thermistor Cartridge](../../products/thermistor-cartridge/README.md)
 
   Regular price
 
@@ -216,9 +216,9 @@ Sort by:
 * ![Image of Collet Clips 1.75mm](../../cdn/shop/products/collet-clip-175-hero_1.jpg)
   ![](../../cdn/shop/products/collet-clip-Context.jpg)
 
-  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/index.html)
+  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/README.md)
 
-  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/index.html)
+  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/README.md)
 
   Regular price
 
@@ -236,9 +236,9 @@ Sort by:
    per
 * ![Image of V6 Aluminium HeaterBlock for Sensor Cartridges](../../cdn/shop/products/heaterblock-v6_86ae9b2b-d3dd-47f1-a0aa-273d3118d8e9.jpg)
 
-  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/index.html)
+  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/README.md)
 
-  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/index.html)
+  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/README.md)
 
   Regular price
 
@@ -257,9 +257,9 @@ Sort by:
 * ![Image of Standard Heater Cartridge 40W](../../cdn/shop/files/Red_Heater.jpg)
   ![](../../cdn/shop/files/Yellow_Heater.jpg)
 
-  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/README.md)
 
-  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/README.md)
 
   Regular price
 

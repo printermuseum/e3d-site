@@ -9,13 +9,13 @@
 
 ![Remembering Sanjay Mortimer: 1989 - 2021](../../cdn/shop/articles/MicrosoftTeams-image_113.jpg)
 
-### [Remembering Sanjay Mortimer: 1989 - 2021](../news/sanjaymortimer/index.html)
+### [Remembering Sanjay Mortimer: 1989 - 2021](../news/sanjaymortimer/README.md)
 
 December 1, 2021Clare Difazio
 
 It is with the heaviest of hearts that E3D are announcing the death of one of our founding directors, Sanjay Mortimer. He passed away on Saturday 27th November.
 
-### [Remembering Sanjay Mortimer: 1989 - 2021](../news/sanjaymortimer/index.html)
+### [Remembering Sanjay Mortimer: 1989 - 2021](../news/sanjaymortimer/README.md)
 
 December 1, 2021Clare Difazio
 
@@ -23,7 +23,7 @@ It is with the heaviest of hearts that E3D are announcing the death of one of ou
 
 ![E3D's new colourful RapidChange Revo nozzles sizes 0.25 (yellow), 0.4 (red), 0.6 (blue) and 0.8 (green).](../../cdn/shop/articles/Untitled-2.jpg)
 
-### [RapidChange Revo™ Nozzles: Easy to screw in, ha...](../news/revo-nozzle-features/index.html)
+### [RapidChange Revo™ Nozzles: Easy to screw in, ha...](../news/revo-nozzle-features/README.md)
 
 November 24, 2021Will Hardy
 
@@ -31,7 +31,7 @@ E3D gives you the rundown of our new RapidChange Revo Nozzles.
 
 1 comment
 
-### [RapidChange Revo™ Nozzles: Easy to screw in, ha...](../news/revo-nozzle-features/index.html)
+### [RapidChange Revo™ Nozzles: Easy to screw in, ha...](../news/revo-nozzle-features/README.md)
 
 November 24, 2021Will Hardy
 
@@ -41,13 +41,13 @@ E3D gives you the rundown of our new RapidChange Revo Nozzles.
 
 ![E3D community shoutouts: The Witcher by Jason Walker](../../cdn/shop/articles/IMG_20210803_161216_4812b3ee-1026-46a8-80d3-58b6fea96d77.jpg)
 
-### [E3D community shoutouts: The Witcher by Jason W...](../news/jason-walker/index.html)
+### [E3D community shoutouts: The Witcher by Jason W...](../news/jason-walker/README.md)
 
 November 15, 2021Dan Rock
 
 Jason Walker shared his light up Wolf School Medallion design with us!
 
-### [E3D community shoutouts: The Witcher by Jason W...](../news/jason-walker/index.html)
+### [E3D community shoutouts: The Witcher by Jason W...](../news/jason-walker/README.md)
 
 November 15, 2021Dan Rock
 
@@ -55,13 +55,13 @@ Jason Walker shared his light up Wolf School Medallion design with us!
 
 ![E3D community shoutouts: Meet Johan Gude](../../cdn/shop/articles/CroppedVelociraptor_50844f9b-12a6-4461-871a-4e9aab4fbc5e.jpg)
 
-### [E3D community shoutouts: Meet Johan Gude](../news/johangude/index.html)
+### [E3D community shoutouts: Meet Johan Gude](../news/johangude/README.md)
 
 November 11, 2021Georgia Willans
 
 3D printed velociraptors, coffee tables, and more!
 
-### [E3D community shoutouts: Meet Johan Gude](../news/johangude/index.html)
+### [E3D community shoutouts: Meet Johan Gude](../news/johangude/README.md)
 
 November 11, 2021Georgia Willans
 
@@ -69,13 +69,13 @@ November 11, 2021Georgia Willans
 
 ![Why E3D? We mean business](../../cdn/shop/articles/hero_ec1a9c53-70ab-4cb0-b9d0-6d3192b27a0e.jpg)
 
-### [Why E3D? We mean business](../news/why-e3d/index.html)
+### [Why E3D? We mean business](../news/why-e3d/README.md)
 
 November 9, 2021Matt Jani
 
 Bringing a professional 3D printer to market comes with a unique set of design challenges. The biggest challenge? The extrusion system. E3D are here to help you get it right.
 
-### [Why E3D? We mean business](../news/why-e3d/index.html)
+### [Why E3D? We mean business](../news/why-e3d/README.md)
 
 November 9, 2021Matt Jani
 
@@ -83,13 +83,13 @@ Bringing a professional 3D printer to market comes with a unique set of design c
 
 ![RapidChange Revo™: 3D printing accessibility for everyone](../../cdn/shop/articles/arthritis-hands-dexterity-square_82ef44f1-82de-4588-a97c-1881ac8863c9.jpg)
 
-### [RapidChange Revo™: 3D printing accessibility fo...](../news/rapidchange-revo-accessibility-for-everyone/index.html)
+### [RapidChange Revo™: 3D printing accessibility fo...](../news/rapidchange-revo-accessibility-for-everyone/README.md)
 
 November 8, 2021Matt Jani
 
 Natalie in Customer Service received a touching message from a customer in the USA who beta tested our up-and-coming product ecosystem RapidChange Revo.
 
-### [RapidChange Revo™: 3D printing accessibility fo...](../news/rapidchange-revo-accessibility-for-everyone/index.html)
+### [RapidChange Revo™: 3D printing accessibility fo...](../news/rapidchange-revo-accessibility-for-everyone/README.md)
 
 November 8, 2021Matt Jani
 

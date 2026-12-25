@@ -67,4 +67,4 @@ Without further ado, we welcome you to go and have a browse through our #E3DLega
 
 # [SHOP SALE](http://e3d.online/25OFFSaleBlog)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

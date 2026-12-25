@@ -55,7 +55,7 @@ The improvements don’t end there though:
 
 # How easy is this upgrade?
 
-You can find the full Prusa MK3(S/+) upgrade guide [here.](https://e3d-online.zendesk.com/hc/en-us/articles/4410028113169-Revo-Six-Prusa-MK3-S-upgrade-guide- "Prusa MK3 upgrade guide") 
+You can find the full Prusa MK3(S/+) upgrade guide [here.](../../../help-centre/articles/4410028113169-Revo-Six-Prusa-MK3-MK3S-MK3S-upgrade-guide/index.html "Prusa MK3 upgrade guide") 
 To upgrade your Prusa MK3 to a Revo Six, here’s what you need to do:
 
 * Remove your V6
@@ -95,7 +95,7 @@ Again, don’t just take our word for it, check out [De3dprintman’s thoughts](
 
 Revo Six is a drop-in replacement for any machine using a stock V6 HotEnd – the height, diameter, and mounting are identical, so it’s easy to fit into your existing print head.
 
-Stock MK2 printers used a V6, so upgrading to Revo Six will be just as easy as the MK3 upgrade. You can even follow the [MK3 upgrade guide](https://e3d-online.zendesk.com/hc/en-us/articles/4410028113169-Revo-Six-Prusa-MK3-S-upgrade-guide- "Revo MK3 upgrade guide") although some of the disassembly steps will vary due to the difference in design between the two.
+Stock MK2 printers used a V6, so upgrading to Revo Six will be just as easy as the MK3 upgrade. You can even follow the [MK3 upgrade guide](../../../help-centre/articles/4410028113169-Revo-Six-Prusa-MK3-MK3S-MK3S-upgrade-guide/index.html "Revo MK3 upgrade guide") although some of the disassembly steps will vary due to the difference in design between the two.
 
 # **Can I use Revo Micro on my MK3?**
 
@@ -109,4 +109,4 @@ Revo Micro, Six and Hemera are already available for pre-order and are schedu
 
 [Discover the Revo range](../../../collections/revo-hotends/index.html "The Revo range")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

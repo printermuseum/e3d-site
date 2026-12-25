@@ -111,4 +111,4 @@ A ToolChanger is cheaper and more capable than a lot of the prosumer machines cu
 
 # [Explore all ToolChanger options](../../../products/toolchanger-hemera-bundle/index.html "E3D Hemera ToolChanger")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

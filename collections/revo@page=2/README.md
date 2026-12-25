@@ -15,7 +15,7 @@ This unique ecosystem makes 3D printing easier, more reliable, and more accessib
 
 ## Filter:
 
-[Remove all](../revo/index.html)
+[Remove all](../revo/README.md)
 
 Printer Compatibility
 (0)
@@ -214,7 +214,7 @@ Printer Compatibility
 * Voron 2.4 (2)
   Voron 2.4 (2 products)
 
-[Clear](../revo/index.html)
+[Clear](../revo/README.md)
 
 Parent Product
 
@@ -237,7 +237,7 @@ Parent Product
 * Revo Voron (7)
   Revo Voron (7 products)
 
-[Clear](../revo/index.html)
+[Clear](../revo/README.md)
 
 Price
 
@@ -251,7 +251,7 @@ From
 
 To
 
-[Clear](../revo/index.html)
+[Clear](../revo/README.md)
 
 Voltage
 
@@ -260,7 +260,7 @@ Voltage
 * 24V (4)
   24V (4 products)
 
-[Clear](../revo/index.html)
+[Clear](../revo/README.md)
 
 Compatible filament
 
@@ -281,7 +281,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../revo/index.html)
+[Clear](../revo/README.md)
 
 Maximum Temperature
 
@@ -290,21 +290,21 @@ Maximum Temperature
 * 500°C (2)
   500°C (2 products)
 
-[Clear](../revo/index.html)
+[Clear](../revo/README.md)
 
 Sort by:
 
-[Remove all](../revo/index.html)
+[Remove all](../revo/README.md)
 
-[Remove all](../revo/index.html)
+[Remove all](../revo/README.md)
 
 ## 30 products
 
 * ![Image of Revo Creality Sprite Adaptor](../../cdn/shop/files/RevoCrealitySpriteAdaptor.png)
 
-  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/index.html)
+  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/README.md)
 
-  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/index.html)
+  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/README.md)
 
   Regular price
 
@@ -323,9 +323,9 @@ Sort by:
 * ![Image of Revo Extension Cable Kits](../../cdn/shop/products/ExtensionKitW1.png)
   ![](../../cdn/shop/products/ExtensionKitW2.png)
 
-  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/index.html)
+  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/README.md)
 
-  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/index.html)
+  ### [Revo Extension Cable Kits](../../products/revo-extension-cable-kit/README.md)
 
   Regular price
 
@@ -344,9 +344,9 @@ Sort by:
 * ![Image of Revo Genius Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-GEN-PT1K-24V.png)
   ![](../../cdn/shop/files/REVO-HOT-KIT-GEN-PT100-24V.png)
 
-  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/index.html)
+  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/README.md)
 
-  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/index.html)
+  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/README.md)
 
   Regular price
 
@@ -365,9 +365,9 @@ Sort by:
 * ![Image of Revo High Flow Hotside Packs](../../cdn/shop/files/Revo_HotSide_Pack_Bags.165.png)
   ![](../../cdn/shop/files/Revo_HotSide_Pack_Bags.164.png)
 
-  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/index.html)
+  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/README.md)
 
-  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/index.html)
+  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/README.md)
 
   Regular price
 
@@ -386,9 +386,9 @@ Sort by:
 * ![Image of Revo® High Flow HTA Nozzles](../../cdn/shop/files/1400_HFHTX.89.png)
   ![](../../cdn/shop/files/1200_HFHTX.88.png)
 
-  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/index.html)
+  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/README.md)
 
-  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/index.html)
+  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/README.md)
 
   Regular price
 
@@ -407,9 +407,9 @@ Sort by:
 * ![Image of Revo® HTA Nozzles](../../cdn/shop/files/0800_HT.80.png)
   ![](../../cdn/shop/files/0400_HT.78.png)
 
-  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/index.html)
+  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/README.md)
 
-  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/index.html)
+  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/README.md)
 
   Regular price
 
@@ -428,9 +428,9 @@ Sort by:
 * ![Image of Revo High Flow ObXidian® Nozzles](../../cdn/shop/files/0400_HF_OBX.71.png)
   ![](../../cdn/shop/files/0600_HF_OBX.72.png)
 
-  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/index.html)
+  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/README.md)
 
-  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/index.html)
+  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/README.md)
 
   Regular price
 
@@ -449,9 +449,9 @@ Sort by:
 * ![Image of Revo Prusa Coldside Kits](../../cdn/shop/files/REVO-SIX-PRUSA-COLD.jpg)
   ![](../../cdn/shop/files/REVO-MICRO-PMINI-COLD.jpg)
 
-  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/index.html)
+  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/README.md)
 
-  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/index.html)
+  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/README.md)
 
   Regular price
 
@@ -469,9 +469,9 @@ Sort by:
    per
 * ![Image of Revo Six Coldside Kits](../../cdn/shop/files/REVO-SIX-12V24V-COLD.jpg)
 
-  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/index.html)
+  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/README.md)
 
-  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/index.html)
+  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/README.md)
 
   Regular price
 
@@ -490,9 +490,9 @@ Sort by:
 * ![Image of Revo Starter Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-12V24V.png)
   ![](../../cdn/shop/files/REVO-HOT-KIT-CR-12V24V.png)
 
-  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/index.html)
+  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/README.md)
 
-  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/index.html)
+  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/README.md)
 
   Regular price
 
@@ -510,9 +510,9 @@ Sort by:
    per
 * ![Image of Revo Voron Coldside Kit](../../cdn/shop/files/REVO-VORON-COLD.jpg)
 
-  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/index.html)
+  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/README.md)
 
-  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/index.html)
+  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/README.md)
 
   Regular price
 
@@ -531,9 +531,9 @@ Sort by:
 * ![Image of Revo Voron PZ Probe™ Coldside](../../cdn/shop/files/bedcloseup.161.png)
   ![](../../cdn/shop/files/RevoPZProbeVoronColdsideKit.webp)
 
-  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/index.html)
+  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/README.md)
 
-  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/index.html)
+  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/README.md)
 
   Regular price
 
@@ -552,9 +552,9 @@ Sort by:
 * ![Image of Roto Extruder](../../cdn/shop/files/rotoforborochure.522.png)
   ![](../../cdn/shop/files/RotoSensored.jpg)
 
-  ### [Roto Extruder](../../products/roto-extruder/index.html)
+  ### [Roto Extruder](../../products/roto-extruder/README.md)
 
-  ### [Roto Extruder](../../products/roto-extruder/index.html)
+  ### [Roto Extruder](../../products/roto-extruder/README.md)
 
   Regular price
 
@@ -573,11 +573,11 @@ Sort by:
 * ![Image pf Roto Extruder Prusa MK3 Edition](../../cdn/shop/files/RotoMK3.327.png)
   ![](../../cdn/shop/files/RotoMK3Coldside.323.png)
 
-  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/index.html)
+  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/README.md)
 
   Sold out
 
-  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/index.html)
+  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/README.md)
 
   Regular price
 

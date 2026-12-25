@@ -11,7 +11,7 @@ Link
 
 Here they are, probably the most requested product we’ve released! Since the reddit thread where the enterprising amaurer3210 created his own and we showed off the first early prototypes of these we’ve had people clamouring for them. It took us by surprise! They took longer than expected as we had to learn an entirely new class of materials and manufacturing methods, - surprisingly different from what we’re used to.
 
-We’re making them available as a [pack of 3 socks for £3.50](../../../v6-sock-3pack/index.html), and because these are shaped to fit the newer cartridge style heater block we’ve made a convenient pack that includes [everything you need to upgrade to cartridge based thermistors and silicone socks](https://e3d-online.com/V6-Block-Sock-Kit) in a single product.
+We’re making them available as a [pack of 3 socks for £3.50](../../../v6-sock-3pack/README.md), and because these are shaped to fit the newer cartridge style heater block we’ve made a convenient pack that includes [everything you need to upgrade to cartridge based thermistors and silicone socks](https://e3d-online.com/V6-Block-Sock-Kit) in a single product.
 
 We’re now shipping one of these with every HotEnd full kit we send out, with no price increase (excluding Cyclops and Volcano, onto which these will not fit).
 
@@ -57,4 +57,4 @@ They are designed to fit most optimally when using the most popular 0.40mm nozzl
 
 And yes, we’re nearly there on the Volcano version - some tweaks needed, but expect these to land in the next few weeks and be included in Volcano packs by default, and for separate purchase too.
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

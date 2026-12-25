@@ -179,7 +179,7 @@ Help Centre
 
 ![](../../pictures/Mounting_roto_motor_fcd3d595-1d37-4a62-9cbe-3a4e92165d75.svg)
 
-* You can get yourself a Roto Motor [here](../../products/roto-motor/index.html).
+* You can get yourself a Roto Motor [here](../../products/roto-motor/README.md).
 
 ![](../../pictures/Roto_motor_mounted_fbd0b55f-88ad-487e-ba76-97fee4ba819a.svg)
 

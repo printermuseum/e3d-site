@@ -15,7 +15,7 @@ Featuring products from our popular [ObXidian](../obx-nozzles/index.html "ObXi
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -190,7 +190,7 @@ Printer Compatibility
 * Creality Hi (2)
   Creality Hi (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Parent Product
 
@@ -213,7 +213,7 @@ Parent Product
 * Revo Voron (1)
   Revo Voron (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -227,7 +227,7 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Voltage
 
@@ -236,22 +236,22 @@ Voltage
 * 24V (2)
   24V (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 14 products
 
 * ![Image of DiamondBack Creality K2 Plus Nozzles](../../cdn/shop/files/DB_K2_04_Front.1139.png)
   ![](../../cdn/shop/files/Untitled_design_42.png)
 
-  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/index.html)
+  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/README.md)
 
-  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/index.html)
+  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/README.md)
 
   Regular price
 
@@ -270,9 +270,9 @@ Sort by:
 * ![Image of High Flow ObXidian® Creality K2 Plus Nozzles](../../cdn/shop/files/0.4mm.png)
   ![](../../cdn/shop/files/HeroImage.png)
 
-  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/index.html)
+  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/README.md)
 
-  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/index.html)
+  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/README.md)
 
   Regular price
 
@@ -291,9 +291,9 @@ Sort by:
 * ![Image of DiamondBack Creality Unicorn Nozzles](../../cdn/shop/files/OBXHFCUTAWAYACCURATE.351.png)
   ![](../../cdn/shop/files/untitled.421_69d35ca7-f57f-4175-a17e-2641ae6f19ea.png)
 
-  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/index.html)
+  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/README.md)
 
-  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/index.html)
+  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -312,9 +312,9 @@ Sort by:
 * ![Image of Creality High Flow Brass Unicorn Nozzles](../../cdn/shop/files/HF_Brass_0.6mm_1.png)
   ![](../../cdn/shop/files/HFBrassCutaway.png)
 
-  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/index.html)
+  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/README.md)
 
-  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/index.html)
+  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -333,9 +333,9 @@ Sort by:
 * ![Image of Creality High Flow ObXidian®  Unicorn Nozzles](../../cdn/shop/files/Creality_K1_Nozzle.299.png)
   ![](../../cdn/shop/files/HFObXCutaway.png)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -354,9 +354,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For Creality Spider](../../cdn/shop/files/Spider_0.25mm_542aecaf-23c7-4fa2-8448-fdad45c0e0fa.jpg)
   ![](../../cdn/shop/files/Spider_0.4mm_1baa8347-1f71-44b7-8a3c-916721a29a9c.jpg)
 
-  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/README.md)
 
-  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/README.md)
 
   Regular price
 
@@ -375,9 +375,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For Creality K1](../../cdn/shop/files/DB_25_K1.png)
   ![](../../cdn/shop/files/DB_04_K1.png)
 
-  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/README.md)
 
-  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/README.md)
 
   Regular price
 
@@ -396,9 +396,9 @@ Sort by:
 * ![Image of Revo Creality Coldside Kits](../../cdn/shop/files/REVO-CR-COLD.png)
   ![](../../cdn/shop/files/REVO-CR-SPR-COLD_dc378b66-4f8b-410f-a5aa-d72045e4a032.png)
 
-  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/index.html)
+  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/README.md)
 
-  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/index.html)
+  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/README.md)
 
   Regular price
 
@@ -417,9 +417,9 @@ Sort by:
 * ![Image of Revo Starter Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-12V24V.png)
   ![](../../cdn/shop/files/REVO-HOT-KIT-CR-12V24V.png)
 
-  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/index.html)
+  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/README.md)
 
-  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/index.html)
+  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/README.md)
 
   Regular price
 
@@ -437,9 +437,9 @@ Sort by:
    per
 * ![Image of Revo Creality Sprite Adaptor](../../cdn/shop/files/RevoCrealitySpriteAdaptor.png)
 
-  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/index.html)
+  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/README.md)
 
-  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/index.html)
+  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/README.md)
 
   Regular price
 
@@ -458,9 +458,9 @@ Sort by:
 * ![Image of Triple Pack of MK8 Nozzles](../../cdn/shop/products/4_-_Copy.jpg)
   ![](../../cdn/shop/products/MK8.4_-_Copy.jpg)
 
-  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/index.html)
+  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/README.md)
 
-  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/index.html)
+  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/README.md)
 
   Regular price
 
@@ -479,9 +479,9 @@ Sort by:
 * ![Image of Butt Splice Connectors](../../cdn/shop/products/MicrosoftTeams-image_225.png)
   ![](../../cdn/shop/products/MicrosoftTeams-image_224.png)
 
-  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/index.html)
+  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/README.md)
 
-  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/index.html)
+  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/README.md)
 
   Regular price
 
@@ -500,9 +500,9 @@ Sort by:
 * ![Image of MK8 Nozzles](../../cdn/shop/products/MK81.png)
   ![](../../cdn/shop/products/MK8.6.png)
 
-  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/index.html)
+  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/README.md)
 
-  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/index.html)
+  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/README.md)
 
   Regular price
 
@@ -521,9 +521,9 @@ Sort by:
 * ![Image of Revo HeaterCores](../../cdn/shop/files/allheatercores.jpg)
   ![](../../cdn/shop/products/MicrosoftTeams-image_1.jpg)
 
-  ### [Revo™ HeaterCores](../../products/revo-heatercore/index.html)
+  ### [Revo™ HeaterCores](../../products/revo-heatercore/README.md)
 
-  ### [Revo™ HeaterCores](../../products/revo-heatercore/index.html)
+  ### [Revo™ HeaterCores](../../products/revo-heatercore/README.md)
 
   Regular price
 

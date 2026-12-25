@@ -13,7 +13,7 @@ All E3D products that are discountable. This excludes resold products such as Du
 
 ## Filter:
 
-[Remove all](../all-e3d-products-for-discount-codes/index.html)
+[Remove all](../all-e3d-products-for-discount-codes/README.md)
 
 Printer Compatibility
 (0)
@@ -210,7 +210,7 @@ Printer Compatibility
 * Prusa MK3.5 (1)
   Prusa MK3.5 (1 products)
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Parent Product
 
@@ -249,7 +249,7 @@ Parent Product
 * Revo Voron (3)
   Revo Voron (3 products)
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Price
 
@@ -263,14 +263,14 @@ From
 
 To
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Filament Diameter
 
 * 1.75mm (4)
   1.75mm (4 products)
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Voltage
 
@@ -279,7 +279,7 @@ Voltage
 * 24V (4)
   24V (4 products)
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Compatible filament
 
@@ -300,21 +300,21 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../all-e3d-products-for-discount-codes/index.html)
+[Clear](../all-e3d-products-for-discount-codes/README.md)
 
 Sort by:
 
-[Remove all](../all-e3d-products-for-discount-codes/index.html)
+[Remove all](../all-e3d-products-for-discount-codes/README.md)
 
-[Remove all](../all-e3d-products-for-discount-codes/index.html)
+[Remove all](../all-e3d-products-for-discount-codes/README.md)
 
 ## 60 products
 
 * ![Image of Vocano Block for Sensor Cartridges](../../cdn/shop/products/heaterblock-volcano_a657d1bf-1f24-40ee-b60f-7b36a2b362a2.jpg)
 
-  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/index.html)
+  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/README.md)
 
-  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/index.html)
+  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/README.md)
 
   Regular price
 
@@ -332,11 +332,11 @@ Sort by:
    per
 * ![Image of V6 Metal Only HotEnd](../../cdn/shop/products/v6-metal-parts-only.jpg)
 
-  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/index.html)
+  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/README.md)
 
   Sold out
 
-  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/index.html)
+  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/README.md)
 
   Regular price
 
@@ -356,9 +356,9 @@ Sort by:
   Sold out
 * ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/files/Prusa-Thermsitor.jpg)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
   Regular price
 
@@ -376,9 +376,9 @@ Sort by:
    per
 * ![Image of Hemera Heatbreak](../../cdn/shop/products/Heatbreak2.jpg)
 
-  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/index.html)
+  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/README.md)
 
-  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/index.html)
+  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/README.md)
 
   Regular price
 
@@ -397,9 +397,9 @@ Sort by:
 * ![Image of V6 Fan Duct](../../cdn/shop/products/fan-shroud-hero.jpg)
   ![](../../cdn/shop/products/fan-shroud-context.jpg)
 
-  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/index.html)
+  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/README.md)
 
-  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/index.html)
+  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/README.md)
 
   Regular price
 
@@ -418,9 +418,9 @@ Sort by:
 * ![Image of HotEnd Cleaning Filament](../../cdn/shop/products/cleaning-filament-hero.jpg)
   ![](../../cdn/shop/files/61l2l1w4jJL._SL1500.jpg)
 
-  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html)
+  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md)
 
-  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html)
+  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md)
 
   Regular price
 
@@ -438,9 +438,9 @@ Sort by:
    per
 * ![Image of Universal V6 Heatsink with Coupling](../../cdn/shop/products/heatsink-v6-1.75mm-Hero_824aa86b-5d58-4553-854f-8bf72445b9eb.jpg)
 
-  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/index.html)
+  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/README.md)
 
-  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/index.html)
+  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/README.md)
 
   Regular price
 
@@ -458,9 +458,9 @@ Sort by:
    per
 * ![Image of  Plated Copper Volcano Block](../../cdn/shop/products/heaterblock-volcano-PC_a08ca50c-f957-4259-9216-004a8ffc9b88.jpg)
 
-  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/index.html)
+  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/README.md)
 
-  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/index.html)
+  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/README.md)
 
   Regular price
 
@@ -478,9 +478,9 @@ Sort by:
    per
 * ![Image of Fully Loaded Sock Pack](../../cdn/shop/products/sockpackwhitespace.jpg)
 
-  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/index.html)
+  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/README.md)
 
-  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/index.html)
+  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/README.md)
 
   Regular price
 
@@ -499,9 +499,9 @@ Sort by:
 * ![Image of Heatsink with Coupling](../../cdn/shop/products/pt1000-Hero.jpg)
   ![](../../cdn/shop/products/pt1000-Detail.jpg)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
   Regular price
 
@@ -519,9 +519,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Heater Cartridge 24V](../../cdn/shop/products/e3d-prusa-heating-cartridge-24v-40w-290309-en.jpg)
 
-  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/index.html)
+  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/README.md)
 
-  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/index.html)
+  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/README.md)
 
   Regular price
 
@@ -539,11 +539,11 @@ Sort by:
    per
 * ![Image of Stainless Steel Ruler](../../cdn/shop/products/t-150mm-steel-ruler_02_1_d2f43c56-cb04-4e09-b4bb-13c56be0633d.jpg)
 
-  ### [Stainless Steel Ruler](../../products/stainless-steel-ruler/index.html)
+  ### [Stainless Steel Ruler](../../products/stainless-steel-ruler/README.md)
 
   Sold out
 
-  ### [Stainless Steel Ruler](../../products/stainless-steel-ruler/index.html)
+  ### [Stainless Steel Ruler](../../products/stainless-steel-ruler/README.md)
 
   Regular price
 
@@ -564,9 +564,9 @@ Sort by:
 * ![Image of Revo Nozzle Triple Pack Socks](../../cdn/shop/files/RedSock.jpg)
   ![](../../cdn/shop/files/GreenSock.jpg)
 
-  ### [Revo® Nozzle Triple Sock Packs](../../products/revo-nozzle-triple-sock-pack/index.html)
+  ### [Revo® Nozzle Triple Sock Packs](../../products/revo-nozzle-triple-sock-pack/README.md)
 
-  ### [Revo® Nozzle Triple Sock Packs](../../products/revo-nozzle-triple-sock-pack/index.html)
+  ### [Revo® Nozzle Triple Sock Packs](../../products/revo-nozzle-triple-sock-pack/README.md)
 
   Regular price
 
@@ -584,9 +584,9 @@ Sort by:
    per
 * ![Image of Revo Spring Triple Pack](../../cdn/shop/products/springtriplepack.jpg)
 
-  ### [Revo™ Spring Triple Pack](../../products/revo-spring-triple-pack/index.html)
+  ### [Revo™ Spring Triple Pack](../../products/revo-spring-triple-pack/README.md)
 
-  ### [Revo™ Spring Triple Pack](../../products/revo-spring-triple-pack/index.html)
+  ### [Revo™ Spring Triple Pack](../../products/revo-spring-triple-pack/README.md)
 
   Regular price
 
@@ -604,9 +604,9 @@ Sort by:
    per
 * ![Image of Revo Hemera Upgrade Kit](../../cdn/shop/products/hemeraupgradekit.jpg)
 
-  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/index.html)
+  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/README.md)
 
-  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/index.html)
+  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/README.md)
 
   Regular price
 
@@ -624,9 +624,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/products/heatbreak-Prusa-Hero.jpg)
 
-  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/index.html)
+  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/README.md)
 
-  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/index.html)
+  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/README.md)
 
   Regular price
 

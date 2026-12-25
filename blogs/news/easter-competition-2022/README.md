@@ -43,4 +43,4 @@ We also have a dedicated [Discord show-off and support channel](https://discor
 
 Post your entries on [Twitter](https://twitter.com/E3DOnline),  [Instagram](https://www.instagram.com/e3donline/),  [Facebook](https://www.facebook.com/e3donline/), or our [Discord](https://discord.com/invite/Y3YEe5j "E3D Discord"). If you prefer, you can even submit it as a make on [Printables.](https://www.printables.com/social/193579-e3d/models "E3D Printables account") Remember to tag us and use #E3DEgg! The competition will close at midnight (BST) on April 18th, and we will be announcing the winner the following day!
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

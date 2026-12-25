@@ -15,7 +15,7 @@ The innovative ultra-hard coating in the ObXiDian 500 range delivers significant
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -204,7 +204,7 @@ Printer Compatibility
 * Bambu Lab X2D (1)
   Bambu Lab X2D (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Parent Product
 
@@ -227,7 +227,7 @@ Parent Product
 * Revo Voron (2)
   Revo Voron (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -241,29 +241,29 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Maximum Temperature
 
 * 500°C (3)
   500°C (3 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 5 products
 
 * ![Image of High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../cdn/shop/files/ObXiDian_500_H2P2X2A2_Black_0.6mm_1.png)
   ![](../../cdn/shop/files/ObXiDian_500_H2P2X2A2_Black_0.6mm_2.png)
 
-  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/index.html)
+  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/README.md)
 
-  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/index.html)
+  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/README.md)
 
   Regular price
 
@@ -282,9 +282,9 @@ Sort by:
 * ![Image of High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/Allinone.808.png)
   ![](../../cdn/shop/files/Allinone.802.png)
 
-  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/index.html)
+  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/README.md)
 
-  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/index.html)
+  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/README.md)
 
   Regular price
 
@@ -303,9 +303,9 @@ Sort by:
 * ![Image of ObXiDian® 500 Prusa Nextruder Nozzles](../../cdn/shop/files/0600_OBD_PRUSA_SF.851.png)
   ![](../../cdn/shop/files/0400_OBD_PRUSA_SF.850.png)
 
-  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/index.html)
+  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/README.md)
 
-  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/index.html)
+  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/README.md)
 
   Regular price
 
@@ -324,9 +324,9 @@ Sort by:
 * ![Image of Revo High Flow ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0400OBD.png)
   ![](../../cdn/shop/files/Revo0600OBD.png)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
   Regular price
 
@@ -345,9 +345,9 @@ Sort by:
 * ![Image of Revo ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0800OBD_d57e1287-45f2-41bc-8fe2-6c36c94a1e34.png)
   ![](../../cdn/shop/files/Revo0400OBD_f5ac936a-e916-47d2-a710-edcc4700b8a7.png)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
   Regular price
 

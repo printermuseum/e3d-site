@@ -99,7 +99,7 @@ The Volcano nozzle Hot tightening guide focuses on the hotside; the process is t
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md) (internal cleaning method)
 * Warm pull (internal cleaning method)
 * Cold pull (internal cleaning method)
 * Brass brush (external cleaning method)
@@ -114,7 +114,7 @@ The Volcano nozzle Hot tightening guide focuses on the hotside; the process is t
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md) (internal cleaning method)
 * Warm pull (internal cleaning method)
 * Cold pull (internal cleaning method)
 * Brass brush (external cleaning method)
@@ -129,7 +129,7 @@ The Volcano nozzle Hot tightening guide focuses on the hotside; the process is t
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md) (internal cleaning method)
 * Warm pull (internal cleaning method)
 * Cold pull (internal cleaning method)
 * Brass brush (external cleaning method)
@@ -144,7 +144,7 @@ The Volcano nozzle Hot tightening guide focuses on the hotside; the process is t
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md) (internal cleaning method)
 * Warm pull (internal cleaning method)
 * Cold pull (internal cleaning method)
 * Brass brush (external cleaning method)
@@ -159,7 +159,7 @@ The Volcano nozzle Hot tightening guide focuses on the hotside; the process is t
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md) (internal cleaning method)
 
 #### Non-recommended cleaning methods
 
@@ -171,7 +171,7 @@ The Volcano nozzle Hot tightening guide focuses on the hotside; the process is t
 ## Maximum Volumetric Flow Rates
 
 * The maximum achievable flow rate of a HotEnd is dependent on a number of factors and as a result, cannot be accurately portrayed in one single value. Line width, layer height, print temperature and extrusion force (as well as other factors) can all have an effect on the maximum achievable flow rate.
-  More on this in the [testing procedure](https://e3d-online.zendesk.com/hc/en-us/articles/8960252072093/live_preview/01JY1G2SS34BT03VWEQVPS6SFQ#h_01GBZ644VKZQVW81CJ5XQ8RVJB) outlined below.
+  More on this in the [testing procedure](../../help-centre/articles/8960252072093-V6-Volcano-SuperVolcano-Maximum-flow-rates/README.md#h_01GBZ644VKZQVW81CJ5XQ8RVJB) outlined below.
 * This document provides flow rates per Nozzle size and filament type. These values have been validated by our in-house Engineering team and offer a reasonable estimate of what you can expect to get from your Revo Nozzles. This is a live document and it may be updated to reflect our most up-to-date values.
 * Your own 3D Printer setup and filament choice will have an effect on the maximum VFR you can achieve so bear this in mind when referring to these values.
 

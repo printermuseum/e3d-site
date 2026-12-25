@@ -9,7 +9,7 @@ Share
 
 Link
 
-Just about everyone has heard of E3D’s new [ToolChanger.](../../../blog/2019/01/23/the-e3d-toolchanger-beta-30-is-taking-shape/index.html) Although still in its Beta phase, it’s looking to take the 3D printing world by storm by offering a new solution for people wanting to print with multiple materials in the same print. Despite only being available to our Beta testers at the moment, we've been overwhelmed by the support and enthusiasm we've received from the community on the whole.
+Just about everyone has heard of E3D’s new [ToolChanger.](../../../blog/2019/01/23/the-e3d-toolchanger-beta-30-is-taking-shape/README.md) Although still in its Beta phase, it’s looking to take the 3D printing world by storm by offering a new solution for people wanting to print with multiple materials in the same print. Despite only being available to our Beta testers at the moment, we've been overwhelmed by the support and enthusiasm we've received from the community on the whole.
 
 Although the ToolChanger demo kit isn't something we recommended for every maker, we still want to hear your great ideas as applications for the ToolChanger. 
 
@@ -74,4 +74,4 @@ Great Examples of Multi-Material Prints
 
 Good luck and feel free to drop any questions or concerns you may have in the comments below!
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

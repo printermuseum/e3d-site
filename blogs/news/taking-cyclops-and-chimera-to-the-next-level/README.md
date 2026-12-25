@@ -17,11 +17,11 @@ We're proud to announce new and improved dual extrusion from E3D. [Chimera+ and
 
 **Chimera+**is a two-filament, two-nozzle HotEnd designed to print two separate materials. It's capable of handling two-colour prints but really excels when printing parts that require a dedicated support material.
 
-[![](../../../other-hosts/i.imgur.com/akDeWjq.gif "dual extrusion from e3d")](../../../index.html)Choose your fighter.
+[![](../../../other-hosts/i.imgur.com/akDeWjq.gif "dual extrusion from e3d")](../../../HOME.md)Choose your fighter.
 
 ### Why did they need upgrading?
 
-It’s always been easy to swap a V6 for dual extrusion with a Chimera thanks to the HotEnd’s small footprint and shared hot side. When V6 blocks upgraded to cartridge-style thermistors and heater cartridges, Chimera was brought along for the ride. It also lent itself to easy modification with [silicone socks](../../../v6-sock-3pack/index.html), [Volcano](https://e3d-online.com/volcano-kits), etc.
+It’s always been easy to swap a V6 for dual extrusion with a Chimera thanks to the HotEnd’s small footprint and shared hot side. When V6 blocks upgraded to cartridge-style thermistors and heater cartridges, Chimera was brought along for the ride. It also lent itself to easy modification with [silicone socks](../../../v6-sock-3pack/README.md), [Volcano](https://e3d-online.com/volcano-kits), etc.
 
 Cyclops, on the other hand, was harder to get to grips with. It never really integrated especially well with the rest of the E3D ecosystem, what with its own unique heater block that still required bead-style thermistors. This was something of a shame as for those with the time and willingness to tame the beast Cyclops had a lot of rewards to offer. 
 
@@ -45,7 +45,7 @@ Following the success of [Titan Aqua](https://e3d-online.com/titan-aqua-hotend-
 
 However, this water-cooled heat sink has some benefits all of its own. For example, it’s so compact that we actually ditched plans to make a watercooled V6, as the latter would actually be bigger and more expensive than a watercooled chimera with only one hot side. So if you’ve been waiting for a water-cooled V6 hot-end then this is your moment; the Chimera Aqua is for you!
 
-Chimera Aqua and Cyclops Aqua are all-metal HotEnds designed to be used in bowden set-ups. This means that they can happily operate in even higher chamber temperatures than Titan Aqua. Chimera Aqua can be modded with [copper blocks](../../../v6-plated-copper-heater-block/index.html) and [nozzles](https://e3d-online.com/v6-nozzles-plated-copper) for super-high temperature printing.
+Chimera Aqua and Cyclops Aqua are all-metal HotEnds designed to be used in bowden set-ups. This means that they can happily operate in even higher chamber temperatures than Titan Aqua. Chimera Aqua can be modded with [copper blocks](../../../v6-plated-copper-heater-block/README.md) and [nozzles](https://e3d-online.com/v6-nozzles-plated-copper) for super-high temperature printing.
 
 ![](../../../pictures/Cyc-with-prints-1-600x385_large.jpg)
 
@@ -92,6 +92,6 @@ MatX, with its excellent inter-layer adhesion and flow properties, prints like a
   + Bead type temperature sensors
   + Parts suitable for V6 systems.
 
-[![](../../../other-hosts/i.imgur.com/PIl3A4A.gif "E3D: Make It Your Own")](../../../index.html)
+[![](../../../other-hosts/i.imgur.com/PIl3A4A.gif "E3D: Make It Your Own")](../../../HOME.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

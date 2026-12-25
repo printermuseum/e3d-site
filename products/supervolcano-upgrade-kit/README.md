@@ -17,7 +17,7 @@ Search
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -162,17 +162,17 @@ Sort by:
 * Price, low to high
 * Price, high to low
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 15 results
 
 * ![Image of E3D Volcano Nozzle X 1.75mm Nozzle](../../cdn/shop/files/nozzle-Volcano-NozX.webp)
 
-  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../e3d-volcano-nozzle-x-nozzle/index.html)
+  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../e3d-volcano-nozzle-x-nozzle/README.md)
 
-  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../e3d-volcano-nozzle-x-nozzle/index.html)
+  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../e3d-volcano-nozzle-x-nozzle/README.md)
 
   5.0 /
   5.0
@@ -197,9 +197,9 @@ Sort by:
    per
 * ![Image of Hemera Heatbreak](../../cdn/shop/products/Heatbreak2.jpg)
 
-  ### [Hemera HeatBreak](../e3d-hemera-heatbreak/index.html)
+  ### [Hemera HeatBreak](../e3d-hemera-heatbreak/README.md)
 
-  ### [Hemera HeatBreak](../e3d-hemera-heatbreak/index.html)
+  ### [Hemera HeatBreak](../e3d-hemera-heatbreak/README.md)
 
   Regular price
 
@@ -218,9 +218,9 @@ Sort by:
 * ![Image of 3 pack of Silicone Socks for Volcano](../../cdn/shop/products/Volcano-Sock-Hero.jpg)
   ![](../../cdn/shop/products/Volcano-Sock-Detail.jpg)
 
-  ### [Silicone Socks for Volcano (3Pack)](../silicone-socks-for-volcano-3pack/index.html)
+  ### [Silicone Socks for Volcano (3Pack)](../silicone-socks-for-volcano-3pack/README.md)
 
-  ### [Silicone Socks for Volcano (3Pack)](../silicone-socks-for-volcano-3pack/index.html)
+  ### [Silicone Socks for Volcano (3Pack)](../silicone-socks-for-volcano-3pack/README.md)
 
   3.5 /
   5.0
@@ -245,9 +245,9 @@ Sort by:
    per
 * ![Image of E3D Volcano Hardened Steel Nozzles 1.75mm](../../cdn/shop/files/nozzle-Volcano-HS.webp)
 
-  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../e3d-volcano-hardened-steel-nozzles/index.html)
+  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../e3d-volcano-hardened-steel-nozzles/README.md)
 
-  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../e3d-volcano-hardened-steel-nozzles/index.html)
+  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../e3d-volcano-hardened-steel-nozzles/README.md)
 
   Regular price
 
@@ -266,9 +266,9 @@ Sort by:
 * ![Image of Revo High Flow Nozzles](../../cdn/shop/files/0400_HF_Brass.56.png)
   ![](../../cdn/shop/files/0600_HF_Brass.57.png)
 
-  ### [Revo® High Flow Nozzles](../revo-high-flow-nozzles/index.html)
+  ### [Revo® High Flow Nozzles](../revo-high-flow-nozzles/README.md)
 
-  ### [Revo® High Flow Nozzles](../revo-high-flow-nozzles/index.html)
+  ### [Revo® High Flow Nozzles](../revo-high-flow-nozzles/README.md)
 
   5.0 /
   5.0
@@ -293,9 +293,9 @@ Sort by:
    per
 * ![Image of E3D Volcano ObXidian](../../cdn/shop/files/nozzle-Volcano-HS_73b38b55-1a83-4a54-8ce7-601a10627752.webp)
 
-  ### [E3D Volcano ObXidian](../e3d-volcano-obxidian/index.html)
+  ### [E3D Volcano ObXidian](../e3d-volcano-obxidian/README.md)
 
-  ### [E3D Volcano ObXidian](../e3d-volcano-obxidian/index.html)
+  ### [E3D Volcano ObXidian](../e3d-volcano-obxidian/README.md)
 
   Regular price
 
@@ -313,9 +313,9 @@ Sort by:
    per
 * ![Image of Vocano Block for Sensor Cartridges](../../cdn/shop/products/heaterblock-volcano_a657d1bf-1f24-40ee-b60f-7b36a2b362a2.jpg)
 
-  ### [Volcano Block for Sensor Cartridges](../volcano-block-for-sensor-cartridges/index.html)
+  ### [Volcano Block for Sensor Cartridges](../volcano-block-for-sensor-cartridges/README.md)
 
-  ### [Volcano Block for Sensor Cartridges](../volcano-block-for-sensor-cartridges/index.html)
+  ### [Volcano Block for Sensor Cartridges](../volcano-block-for-sensor-cartridges/README.md)
 
   Regular price
 
@@ -334,9 +334,9 @@ Sort by:
 * ![Image of ObXidian® High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/OBX-0400.319_18bc6d94-2db2-419a-8d19-b7b290e33ef9.png)
   ![](../../cdn/shop/files/OBX-0800.321.png)
 
-  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../genuine-e3d-obxidian-high-flow-prusa-nozzles/index.html)
+  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../genuine-e3d-obxidian-high-flow-prusa-nozzles/README.md)
 
-  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../genuine-e3d-obxidian-high-flow-prusa-nozzles/index.html)
+  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../genuine-e3d-obxidian-high-flow-prusa-nozzles/README.md)
 
   4.0 /
   5.0
@@ -362,9 +362,9 @@ Sort by:
 * ![Image of Brass High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/BRA-0600.323.png)
   ![](../../cdn/shop/files/BRA-0800.325.png)
 
-  ### [Brass High Flow Prusa Nextruder Nozzles](../e3d-high-flow-nextruder-nozzles/index.html)
+  ### [Brass High Flow Prusa Nextruder Nozzles](../e3d-high-flow-nextruder-nozzles/README.md)
 
-  ### [Brass High Flow Prusa Nextruder Nozzles](../e3d-high-flow-nextruder-nozzles/index.html)
+  ### [Brass High Flow Prusa Nextruder Nozzles](../e3d-high-flow-nextruder-nozzles/README.md)
 
   4.33 /
   5.0
@@ -389,9 +389,9 @@ Sort by:
    per
 * ![Image of  Plated Copper Volcano Block](../../cdn/shop/products/heaterblock-volcano-PC_a08ca50c-f957-4259-9216-004a8ffc9b88.jpg)
 
-  ### [Volcano Plated Copper HeaterBlock](../plated-copper-volcano-block/index.html)
+  ### [Volcano Plated Copper HeaterBlock](../plated-copper-volcano-block/README.md)
 
-  ### [Volcano Plated Copper HeaterBlock](../plated-copper-volcano-block/index.html)
+  ### [Volcano Plated Copper HeaterBlock](../plated-copper-volcano-block/README.md)
 
   Regular price
 
@@ -409,9 +409,9 @@ Sort by:
    per
 * ![Image of DiamondBack Volcano Nozzles](../../cdn/shop/files/Untitled_design_36_5fbef8d2-f660-48c8-a415-daae440709b6.png)
 
-  ### [DiamondBack Volcano Nozzles](../diamondback-volcano-nozzles/index.html)
+  ### [DiamondBack Volcano Nozzles](../diamondback-volcano-nozzles/README.md)
 
-  ### [DiamondBack Volcano Nozzles](../diamondback-volcano-nozzles/index.html)
+  ### [DiamondBack Volcano Nozzles](../diamondback-volcano-nozzles/README.md)
 
   Regular price
 
@@ -430,9 +430,9 @@ Sort by:
 * ![Image of Revo Hemera Heatsink](../../cdn/shop/products/HemeraSpring1_1.png)
   ![](../../cdn/shop/products/HemeraSpring2_1.png)
 
-  ### [Revo™ Hemera Heatsink](../revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../revo-hemera-sink/README.md)
 
-  ### [Revo™ Hemera Heatsink](../revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../revo-hemera-sink/README.md)
 
   Regular price
 
@@ -450,9 +450,9 @@ Sort by:
    per
 * ![Image of Roto Heatsink Temperature Sensor Kit](../../cdn/shop/files/2_ca71dfe7-c716-44a7-a268-4c31a14b1a02.png)
 
-  ### [Roto Heatsink Temperature Sensor Kit](../roto-heatsink-temperature-sensor-kit/index.html)
+  ### [Roto Heatsink Temperature Sensor Kit](../roto-heatsink-temperature-sensor-kit/README.md)
 
-  ### [Roto Heatsink Temperature Sensor Kit](../roto-heatsink-temperature-sensor-kit/index.html)
+  ### [Roto Heatsink Temperature Sensor Kit](../roto-heatsink-temperature-sensor-kit/README.md)
 
   Regular price
 
@@ -471,9 +471,9 @@ Sort by:
 * ![Image of Hemera XS Extruder](../../cdn/shop/files/HEMERA-XS-175-COLD-D-12V24V_V2.png)
   ![](../../cdn/shop/files/HEMERA-XS-175-COLD-B.png)
 
-  ### [Hemera XS Extruder](../revo-hemera-xs-coldside-kits/index.html)
+  ### [Hemera XS Extruder](../revo-hemera-xs-coldside-kits/README.md)
 
-  ### [Hemera XS Extruder](../revo-hemera-xs-coldside-kits/index.html)
+  ### [Hemera XS Extruder](../revo-hemera-xs-coldside-kits/README.md)
 
   Regular price
 
@@ -492,11 +492,11 @@ Sort by:
 * ![Image of V6 Hemera XS Direct Kit](../../cdn/shop/products/V6HemeraXS2.0.png)
   ![](../../cdn/shop/products/V6HemeraXS3.0.png)
 
-  ### [V6 Hemera XS Direct Kit](../hemera-xs-direct-kit/index.html)
+  ### [V6 Hemera XS Direct Kit](../hemera-xs-direct-kit/README.md)
 
   Sold out
 
-  ### [V6 Hemera XS Direct Kit](../hemera-xs-direct-kit/index.html)
+  ### [V6 Hemera XS Direct Kit](../hemera-xs-direct-kit/README.md)
 
   Regular price
 

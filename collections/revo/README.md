@@ -15,7 +15,7 @@ This unique ecosystem makes 3D printing easier, more reliable, and more accessib
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -214,7 +214,7 @@ Printer Compatibility
 * Voron 2.4 (2)
   Voron 2.4 (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Parent Product
 
@@ -237,7 +237,7 @@ Parent Product
 * Revo Voron (7)
   Revo Voron (7 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -251,7 +251,7 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Voltage
 
@@ -260,7 +260,7 @@ Voltage
 * 24V (4)
   24V (4 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Compatible filament
 
@@ -281,7 +281,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Maximum Temperature
 
@@ -290,22 +290,22 @@ Maximum Temperature
 * 500°C (2)
   500°C (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 30 products
 
 * ![Image of Revo Brass Nozzles](../../cdn/shop/files/0150_SF_Brass.48.png)
   ![](../../cdn/shop/files/0250_SF_Brass.49.png)
 
-  ### [Revo® Brass Nozzles](../../products/revo-nozzles/index.html)
+  ### [Revo® Brass Nozzles](../../products/revo-nozzles/README.md)
 
-  ### [Revo® Brass Nozzles](../../products/revo-nozzles/index.html)
+  ### [Revo® Brass Nozzles](../../products/revo-nozzles/README.md)
 
   Regular price
 
@@ -323,9 +323,9 @@ Sort by:
    per
 * ![Image of Revo Hemera Upgrade Kit](../../cdn/shop/products/hemeraupgradekit.jpg)
 
-  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/index.html)
+  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/README.md)
 
-  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/index.html)
+  ### [Revo™ Hemera Upgrade Kit](../../products/revo-hemera-upgrade-kit/README.md)
 
   Regular price
 
@@ -343,9 +343,9 @@ Sort by:
    per
 * ![Image of Fully Loaded Sock Pack](../../cdn/shop/products/sockpackwhitespace.jpg)
 
-  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/index.html)
+  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/README.md)
 
-  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/index.html)
+  ### [Fully Loaded Sock Pack](../../products/revo-sockpack/README.md)
 
   Regular price
 
@@ -363,9 +363,9 @@ Sort by:
    per
 * ![Image of Revo Spring Triple Pack](../../cdn/shop/products/springtriplepack.jpg)
 
-  ### [Revo™ Spring Triple Pack](../../products/revo-spring-triple-pack/index.html)
+  ### [Revo™ Spring Triple Pack](../../products/revo-spring-triple-pack/README.md)
 
-  ### [Revo™ Spring Triple Pack](../../products/revo-spring-triple-pack/index.html)
+  ### [Revo™ Spring Triple Pack](../../products/revo-spring-triple-pack/README.md)
 
   Regular price
 
@@ -384,9 +384,9 @@ Sort by:
 * ![Image of Revo HeaterCores](../../cdn/shop/files/allheatercores.jpg)
   ![](../../cdn/shop/products/MicrosoftTeams-image_1.jpg)
 
-  ### [Revo™ HeaterCores](../../products/revo-heatercore/index.html)
+  ### [Revo™ HeaterCores](../../products/revo-heatercore/README.md)
 
-  ### [Revo™ HeaterCores](../../products/revo-heatercore/index.html)
+  ### [Revo™ HeaterCores](../../products/revo-heatercore/README.md)
 
   Regular price
 
@@ -404,9 +404,9 @@ Sort by:
    per
 * ![Image oF Revo Micro Fan Duct](../../cdn/shop/products/MicroFanDuct.jpg)
 
-  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/index.html)
+  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/README.md)
 
-  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/index.html)
+  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/README.md)
 
   Regular price
 
@@ -424,9 +424,9 @@ Sort by:
    per
 * ![Image of Revo Micro Fan](../../cdn/shop/products/microfan_63dc1ef4-734a-4bb1-b829-639a6c5687d8.jpg)
 
-  ### [Revo™ Micro Fan](../../products/revo-micro-fan/index.html)
+  ### [Revo™ Micro Fan](../../products/revo-micro-fan/README.md)
 
-  ### [Revo™ Micro Fan](../../products/revo-micro-fan/index.html)
+  ### [Revo™ Micro Fan](../../products/revo-micro-fan/README.md)
 
   Regular price
 
@@ -445,9 +445,9 @@ Sort by:
 * ![Image of Revo Six Heatsink](../../cdn/shop/products/Sixsink.jpg)
   ![](../../cdn/shop/products/Sixsink2.jpg)
 
-  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/index.html)
+  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/README.md)
 
-  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/index.html)
+  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/README.md)
 
   Regular price
 
@@ -466,9 +466,9 @@ Sort by:
 * ![Image of Revo Micro HeatSink](../../cdn/shop/products/Microsink.jpg)
   ![](../../cdn/shop/products/microsink2.jpg)
 
-  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/index.html)
+  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/README.md)
 
-  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/index.html)
+  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/README.md)
 
   Regular price
 
@@ -487,9 +487,9 @@ Sort by:
 * ![Image of Revo Hemera Heatsink](../../cdn/shop/products/HemeraSpring1_1.png)
   ![](../../cdn/shop/products/HemeraSpring2_1.png)
 
-  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/README.md)
 
-  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/README.md)
 
   Regular price
 
@@ -508,9 +508,9 @@ Sort by:
 * ![Image of Revo Nozzle Triple Pack Socks](../../cdn/shop/files/RedSock.jpg)
   ![](../../cdn/shop/files/GreenSock.jpg)
 
-  ### [Revo® Nozzle Triple Sock Packs](../../products/revo-nozzle-triple-sock-pack/index.html)
+  ### [Revo® Nozzle Triple Sock Packs](../../products/revo-nozzle-triple-sock-pack/README.md)
 
-  ### [Revo® Nozzle Triple Sock Packs](../../products/revo-nozzle-triple-sock-pack/index.html)
+  ### [Revo® Nozzle Triple Sock Packs](../../products/revo-nozzle-triple-sock-pack/README.md)
 
   Regular price
 
@@ -529,9 +529,9 @@ Sort by:
 * ![Image of Revo ObXidian® Nozzles](../../cdn/shop/files/0400_SF_OBX.68.png)
   ![](../../cdn/shop/files/Untitled_design_87.png)
 
-  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/index.html)
+  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/README.md)
 
-  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/index.html)
+  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/README.md)
 
   Regular price
 
@@ -550,9 +550,9 @@ Sort by:
 * ![Image of Revo High Flow Nozzles](../../cdn/shop/files/0400_HF_Brass.56.png)
   ![](../../cdn/shop/files/0600_HF_Brass.57.png)
 
-  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/index.html)
+  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/README.md)
 
-  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/index.html)
+  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/README.md)
 
   Regular price
 
@@ -571,9 +571,9 @@ Sort by:
 * ![Image of Revo High-Temperatre Hotside](../../cdn/shop/files/PT100HT.png)
   ![](../../cdn/shop/files/PT100UHT.png)
 
-  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/index.html)
+  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/README.md)
 
-  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/index.html)
+  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/README.md)
 
   Regular price
 
@@ -592,9 +592,9 @@ Sort by:
 * ![Image of Revo® Belt & Non Planar Nozzles](../../cdn/shop/files/0400_SF_Brass_Belt.53.png)
   ![](../../cdn/shop/files/0600_SF_Brass_Belt.54.png)
 
-  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/index.html)
+  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/README.md)
 
-  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/index.html)
+  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/README.md)
 
   Regular price
 
@@ -613,9 +613,9 @@ Sort by:
 * ![Image of Revo Creality Coldside Kits](../../cdn/shop/files/REVO-CR-COLD.png)
   ![](../../cdn/shop/files/REVO-CR-SPR-COLD_dc378b66-4f8b-410f-a5aa-d72045e4a032.png)
 
-  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/index.html)
+  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/README.md)
 
-  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/index.html)
+  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/README.md)
 
   Regular price
 

@@ -14,7 +14,7 @@ of
 
 # Revo Creality Sprite Adaptor
 
-[## Revo Creality Sprite Adaptor](index.html)
+[## Revo Creality Sprite Adaptor](HOME.md)
 
 ## Product Features
 
@@ -37,7 +37,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo Creality Sprite Adaptor](../../cdn/shop/files/RevoCrealitySpriteAdaptor.png)
 

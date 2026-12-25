@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Maximum Temperature
 
@@ -592,22 +592,22 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 172 products
 
 * ![Image of Pack of 3 V6 Silicone Socks](../../cdn/shop/products/silicone-sock-standard-hero.jpg)
   ![](../../cdn/shop/products/silicone-sock-standard-detail.jpg)
 
-  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/index.html)
+  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/README.md)
 
-  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/index.html)
+  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/README.md)
 
   Regular price
 
@@ -626,9 +626,9 @@ Sort by:
 * ![Image of V6 Heatbreak](../../cdn/shop/products/heatbreak-Prusa-Hero_d4ce1eef-7566-4583-8868-182de6db0b4f.jpg)
   ![](../../cdn/shop/products/Heatbreak-SS-Hero2.jpg)
 
-  ### [V6 HeatBreak](../../products/v6-heat-break/index.html)
+  ### [V6 HeatBreak](../../products/v6-heat-break/README.md)
 
-  ### [V6 HeatBreak](../../products/v6-heat-break/index.html)
+  ### [V6 HeatBreak](../../products/v6-heat-break/README.md)
 
   Regular price
 
@@ -647,9 +647,9 @@ Sort by:
 * ![Image of Thermistor Cartridge](../../cdn/shop/products/thermistor-Hero.jpg)
   ![](../../cdn/shop/products/thermistor-Detail.jpg)
 
-  ### [Thermistor Cartridge](../../products/thermistor-cartridge/index.html)
+  ### [Thermistor Cartridge](../../products/thermistor-cartridge/README.md)
 
-  ### [Thermistor Cartridge](../../products/thermistor-cartridge/index.html)
+  ### [Thermistor Cartridge](../../products/thermistor-cartridge/README.md)
 
   Regular price
 
@@ -667,9 +667,9 @@ Sort by:
    per
 * ![Image of PTFE Bowden Tubing](../../cdn/shop/products/PTFE-Tubing_28_71898b12-f8d1-4f47-bf16-01fb84aea13b.jpg)
 
-  ### [PTFE Bowden Tubing (100mm) (1.75mm Filament)](../../products/ptfe-bowden-tubing-100mm-1-75mm-filament/index.html)
+  ### [PTFE Bowden Tubing (100mm) (1.75mm Filament)](../../products/ptfe-bowden-tubing-100mm-1-75mm-filament/README.md)
 
-  ### [PTFE Bowden Tubing (100mm) (1.75mm Filament)](../../products/ptfe-bowden-tubing-100mm-1-75mm-filament/index.html)
+  ### [PTFE Bowden Tubing (100mm) (1.75mm Filament)](../../products/ptfe-bowden-tubing-100mm-1-75mm-filament/README.md)
 
   Regular price
 
@@ -688,9 +688,9 @@ Sort by:
 * ![Image of Collet Clips 1.75mm](../../cdn/shop/products/collet-clip-175-hero_1.jpg)
   ![](../../cdn/shop/products/collet-clip-Context.jpg)
 
-  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/index.html)
+  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/README.md)
 
-  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/index.html)
+  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/README.md)
 
   Regular price
 
@@ -709,9 +709,9 @@ Sort by:
 * ![Image of Pack of 3 V6 Socks Pro](../../cdn/shop/products/Pro-Socks-hero.jpg)
   ![](../../cdn/shop/products/Pro-Socks-detail.jpg)
 
-  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/index.html)
+  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/README.md)
 
-  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/index.html)
+  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/README.md)
 
   Regular price
 
@@ -730,9 +730,9 @@ Sort by:
 * ![Image of Revo Brass Nozzles](../../cdn/shop/files/0150_SF_Brass.48.png)
   ![](../../cdn/shop/files/0250_SF_Brass.49.png)
 
-  ### [Revo® Brass Nozzles](../../products/revo-nozzles/index.html)
+  ### [Revo® Brass Nozzles](../../products/revo-nozzles/README.md)
 
-  ### [Revo® Brass Nozzles](../../products/revo-nozzles/index.html)
+  ### [Revo® Brass Nozzles](../../products/revo-nozzles/README.md)
 
   Regular price
 
@@ -751,9 +751,9 @@ Sort by:
 * ![Image of V6 Nozzle Fun Pack 1.75mm](../../cdn/shop/products/funpack-Hero.jpg)
   ![](../../cdn/shop/products/funpack-Detail.jpg)
 
-  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/index.html)
+  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/README.md)
 
-  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/index.html)
+  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/README.md)
 
   Regular price
 
@@ -771,9 +771,9 @@ Sort by:
    per
 * ![Image of V6 Plated Copper HeaterBlock](../../cdn/shop/products/heaterblock-v6-PC.jpg)
 
-  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/index.html)
+  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/README.md)
 
-  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/index.html)
+  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/README.md)
 
   Regular price
 
@@ -792,9 +792,9 @@ Sort by:
 * ![Image of 3 pack of Silicone Socks for Volcano](../../cdn/shop/products/Volcano-Sock-Hero.jpg)
   ![](../../cdn/shop/products/Volcano-Sock-Detail.jpg)
 
-  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/index.html)
+  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/README.md)
 
-  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/index.html)
+  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/README.md)
 
   Regular price
 
@@ -813,9 +813,9 @@ Sort by:
 * ![Image of a PT100 Temperature Sensor](../../cdn/shop/products/pt-100-Hero.jpg)
   ![](../../cdn/shop/products/pt-100-Context.jpg)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
   Regular price
 
@@ -834,9 +834,9 @@ Sort by:
 * ![Image of V6 1.75mm All-Metal HotEnd](../../cdn/shop/products/v6-hero.jpg)
   ![](../../cdn/shop/products/v6-Context.jpg)
 
-  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/index.html)
+  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/README.md)
 
-  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/index.html)
+  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/README.md)
 
   Regular price
 
@@ -854,9 +854,9 @@ Sort by:
    per
 * ![Image of Embedded Bowden Coupling for Metal](../../cdn/shop/products/Embedded-Bowden-ColletHero.jpg)
 
-  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/index.html)
+  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/README.md)
 
-  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/index.html)
+  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/README.md)
 
   Regular price
 
@@ -875,9 +875,9 @@ Sort by:
 * ![Image of Revo ObXidian® Nozzles](../../cdn/shop/files/0400_SF_OBX.68.png)
   ![](../../cdn/shop/files/Untitled_design_87.png)
 
-  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/index.html)
+  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/README.md)
 
-  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/index.html)
+  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/README.md)
 
   Regular price
 
@@ -896,9 +896,9 @@ Sort by:
 * ![Image of High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../cdn/shop/files/bambu_hotend_hero.jpg)
   ![](../../cdn/shop/files/E3D_Bambu_hero2.jpg)
 
-  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/README.md)
 
-  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/README.md)
 
   Regular price
 
@@ -917,9 +917,9 @@ Sort by:
 * ![Image of Revo HeaterCores](../../cdn/shop/files/allheatercores.jpg)
   ![](../../cdn/shop/products/MicrosoftTeams-image_1.jpg)
 
-  ### [Revo™ HeaterCores](../../products/revo-heatercore/index.html)
+  ### [Revo™ HeaterCores](../../products/revo-heatercore/README.md)
 
-  ### [Revo™ HeaterCores](../../products/revo-heatercore/index.html)
+  ### [Revo™ HeaterCores](../../products/revo-heatercore/README.md)
 
   Regular price
 

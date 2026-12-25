@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Maximum Temperature
 
@@ -592,22 +592,22 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Sort by:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 ## 172 products
 
 * ![Image of Collet Clips 1.75mm](../../cdn/shop/products/collet-clip-175-hero_1.jpg)
   ![](../../cdn/shop/products/collet-clip-Context.jpg)
 
-  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/index.html)
+  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/README.md)
 
-  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/index.html)
+  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/README.md)
 
   Regular price
 
@@ -625,11 +625,11 @@ Sort by:
    per
 * ![Image of ColorFabb Carbon Fibre XT-CF20 Filament](../../cdn/shop/products/xt-cf20-300_16_1_3ec8611a-d65e-460c-8d65-c09d8f0b894e.jpg)
 
-  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/index.html)
+  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/README.md)
 
   Sold out
 
-  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/index.html)
+  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/README.md)
 
   Regular price
 
@@ -650,9 +650,9 @@ Sort by:
 * ![Image of V6 Nozzle Fun Pack 1.75mm](../../cdn/shop/products/funpack-Hero.jpg)
   ![](../../cdn/shop/products/funpack-Detail.jpg)
 
-  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/index.html)
+  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/README.md)
 
-  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/index.html)
+  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/README.md)
 
   Regular price
 
@@ -670,9 +670,9 @@ Sort by:
    per
 * ![Image of Embedded Bowden Coupling for Metal](../../cdn/shop/products/Embedded-Bowden-ColletHero.jpg)
 
-  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/index.html)
+  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/README.md)
 
-  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/index.html)
+  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/README.md)
 
   Regular price
 
@@ -690,11 +690,11 @@ Sort by:
    per
 * ![Image of V6 Metal Only HotEnd](../../cdn/shop/products/v6-metal-parts-only.jpg)
 
-  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/index.html)
+  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/README.md)
 
   Sold out
 
-  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/index.html)
+  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/README.md)
 
   Regular price
 
@@ -714,11 +714,11 @@ Sort by:
   Sold out
 * ![Image of Stainless Steel Ruler](../../cdn/shop/products/t-150mm-steel-ruler_02_1_d2f43c56-cb04-4e09-b4bb-13c56be0633d.jpg)
 
-  ### [Stainless Steel Ruler](../../products/stainless-steel-ruler/index.html)
+  ### [Stainless Steel Ruler](../../products/stainless-steel-ruler/README.md)
 
   Sold out
 
-  ### [Stainless Steel Ruler](../../products/stainless-steel-ruler/index.html)
+  ### [Stainless Steel Ruler](../../products/stainless-steel-ruler/README.md)
 
   Regular price
 
@@ -739,9 +739,9 @@ Sort by:
 * ![Image of V6 Heatbreak](../../cdn/shop/products/heatbreak-Prusa-Hero_d4ce1eef-7566-4583-8868-182de6db0b4f.jpg)
   ![](../../cdn/shop/products/Heatbreak-SS-Hero2.jpg)
 
-  ### [V6 HeatBreak](../../products/v6-heat-break/index.html)
+  ### [V6 HeatBreak](../../products/v6-heat-break/README.md)
 
-  ### [V6 HeatBreak](../../products/v6-heat-break/index.html)
+  ### [V6 HeatBreak](../../products/v6-heat-break/README.md)
 
   Regular price
 
@@ -759,9 +759,9 @@ Sort by:
    per
 * ![Image of Hemera Bowden Adapter](../../cdn/shop/products/Bowdaptor.jpg)
 
-  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/index.html)
+  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/README.md)
 
-  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/index.html)
+  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/README.md)
 
   Regular price
 
@@ -779,9 +779,9 @@ Sort by:
    per
 * ![Image of Hemera Fixings Kit](../../cdn/shop/products/HermesFixings2.jpg)
 
-  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/index.html)
+  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/README.md)
 
-  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/index.html)
+  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/README.md)
 
   Regular price
 
@@ -799,9 +799,9 @@ Sort by:
    per
 * ![Image of Hemera Hot Side](../../cdn/shop/products/HermesHotside2.jpg)
 
-  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/index.html)
+  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/README.md)
 
-  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/index.html)
+  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/README.md)
 
   Regular price
 
@@ -819,9 +819,9 @@ Sort by:
    per
 * ![Image of Hemera Heatbreak](../../cdn/shop/products/Heatbreak2.jpg)
 
-  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/index.html)
+  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/README.md)
 
-  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/index.html)
+  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/README.md)
 
   Regular price
 
@@ -839,9 +839,9 @@ Sort by:
    per
 * ![Image of Hemera Idler Kit](../../cdn/shop/products/IdlerKit.jpg)
 
-  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/index.html)
+  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/README.md)
 
-  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/index.html)
+  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/README.md)
 
   Regular price
 

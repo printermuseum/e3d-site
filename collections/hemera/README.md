@@ -15,7 +15,7 @@ Please note it is not possible to build a Hemera using only spares as the gears 
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Price
 
@@ -50,21 +50,21 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 9 products
 
 * ![Image of V6 Aluminium HeaterBlock for Sensor Cartridges](../../cdn/shop/products/heaterblock-v6_86ae9b2b-d3dd-47f1-a0aa-273d3118d8e9.jpg)
 
-  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/index.html)
+  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/README.md)
 
-  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/index.html)
+  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/README.md)
 
   Regular price
 
@@ -82,9 +82,9 @@ Sort by:
    per
 * ![Image of Hemera Heatbreak](../../cdn/shop/products/Heatbreak2.jpg)
 
-  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/index.html)
+  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/README.md)
 
-  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/index.html)
+  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/README.md)
 
   Regular price
 
@@ -102,9 +102,9 @@ Sort by:
    per
 * ![Image of Hemera Hot Side](../../cdn/shop/products/HermesHotside2.jpg)
 
-  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/index.html)
+  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/README.md)
 
-  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/index.html)
+  ### [E3D Hemera Hot Side](../../products/e3d-hemera-hot-side/README.md)
 
   Regular price
 
@@ -122,9 +122,9 @@ Sort by:
    per
 * ![Image of Hemera Fixings Kit](../../cdn/shop/products/HermesFixings2.jpg)
 
-  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/index.html)
+  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/README.md)
 
-  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/index.html)
+  ### [Hemera Fixings Kit](../../products/e3d-hemera-fixings-kit/README.md)
 
   Regular price
 
@@ -142,9 +142,9 @@ Sort by:
    per
 * ![Image of Hemera Bowden Adapter](../../cdn/shop/products/Bowdaptor.jpg)
 
-  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/index.html)
+  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/README.md)
 
-  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/index.html)
+  ### [E3D Hemera Bowdapter](../../products/e3d-hemera-bowdapter/README.md)
 
   Regular price
 
@@ -162,9 +162,9 @@ Sort by:
    per
 * ![Image of Hemera Idler Kit](../../cdn/shop/products/IdlerKit.jpg)
 
-  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/index.html)
+  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/README.md)
 
-  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/index.html)
+  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/README.md)
 
   Regular price
 
@@ -182,9 +182,9 @@ Sort by:
    per
 * ![Image of Hemera Replacement Drivetrain](../../cdn/shop/products/20210119_155609.jpg)
 
-  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/index.html)
+  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/README.md)
 
-  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/index.html)
+  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/README.md)
 
   Regular price
 
@@ -203,9 +203,9 @@ Sort by:
 * ![Image of Revo Hemera Heatsink](../../cdn/shop/products/HemeraSpring1_1.png)
   ![](../../cdn/shop/products/HemeraSpring2_1.png)
 
-  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/README.md)
 
-  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/README.md)
 
   Regular price
 
@@ -223,11 +223,11 @@ Sort by:
    per
 * ![Image of Hemera XS Bowden Cover](../../cdn/shop/files/HemeraXSCover-spare.jpg)
 
-  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/index.html)
+  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/README.md)
 
   Sold out
 
-  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/index.html)
+  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/README.md)
 
   Regular price
 

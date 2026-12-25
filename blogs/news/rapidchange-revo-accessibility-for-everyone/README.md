@@ -11,7 +11,7 @@ Link
 
 When it comes to enjoying the benefits of a product, nothing says it better than positive customer feedback.
 
-E3D’s innovations are always designed with the user in mind, and when we get great feedback, it makes it all worth it. That’s why we’ve shared the message below. It’s a touching message Natalie in Customer Service received from a customer in the USA who beta tested our up-and-coming product ecosystem, [RapidChange Revo](../rapidchangerevo/index.html). We share it with his permission:
+E3D’s innovations are always designed with the user in mind, and when we get great feedback, it makes it all worth it. That’s why we’ve shared the message below. It’s a touching message Natalie in Customer Service received from a customer in the USA who beta tested our up-and-coming product ecosystem, [RapidChange Revo](../rapidchangerevo/README.md). We share it with his permission:
 
 ***“I felt the need to write to thank you on behalf of the disabled 3D printing community. Your upcoming design is a life changer for those of us that no longer have the manual dexterity to work on our home printers. There are many like myself that without help of another, a simple nozzle clog or filament blow out can mean the end of a 3D printer. I just thought you should know what this means to us with disabilities. Your innovation is going to touch the lives of so many.”***
 
@@ -33,7 +33,7 @@ Maintaining any 3D printer needs good manual dexterity. Most HotEnds need tools 
 
 ## Removing barriers to creativity
 
-RapidChange Revo draws on everything we’ve learned during our [ten years manufacturing HotEnds](https://e3d-online.com/pages/about) for customers and [top 3D printer manufacturers](../../../pages/case-studies/index.html "E3D case studies") all over the world. If you love 3D printing but are affected by a disability, RapidChange Revo might be for you. Find out more about it in our [announcement blog](../rapidchangerevo/index.html).
+RapidChange Revo draws on everything we’ve learned during our [ten years manufacturing HotEnds](https://e3d-online.com/pages/about) for customers and [top 3D printer manufacturers](../../../pages/case-studies/index.html "E3D case studies") all over the world. If you love 3D printing but are affected by a disability, RapidChange Revo might be for you. Find out more about it in our [announcement blog](../rapidchangerevo/README.md).
 
 Our production team are working hard to produce our first batch of RapidChange Revo units which we expect to ship in the coming months. Pre-orders are opening very soon – join our [Discord community](https://discord.com/invite/Y3YEe5j) for up-to-the-minute updates!
 
@@ -54,8 +54,8 @@ Simple things like not being able to get screws back into the heaterblock could 
 
 ***“For me, 3D printing has become not just a distraction from the physical pain, but also gives me the ability to create again. Most home 3D printers don't have many disability-friendly features, so when I saw what you were developing, I just had to reach out and thank you. Your new RapidChange Revo ecosystem is going to change my life. I understand how that can sound like an exaggeration – it's hard to imagine your fingers not following your mind’s instructions – but that’s how it is for me.”***
 
-We love to hear stories like this from our community and we wish Marc all the best! Why not subscribe to his [YouTube channel](https://www.youtube.com/channel/UC1mK28ZlOCCYwB5F5s5SmAQ "Upgrades Complete YouTube")? And, if you have a similar story, why not drop our friendly Customer Service team [a message](../../../pages/contact-us/index.html) to tell us about it?
+We love to hear stories like this from our community and we wish Marc all the best! Why not subscribe to his [YouTube channel](https://www.youtube.com/channel/UC1mK28ZlOCCYwB5F5s5SmAQ "Upgrades Complete YouTube")? And, if you have a similar story, why not drop our friendly Customer Service team [a message](../../../pages/contact-us/README.md) to tell us about it?
 
 # [**Discover RapidChange Revo**](../rapidchangerevo/index.html "RapidChange Revo")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

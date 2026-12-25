@@ -17,7 +17,7 @@ of
 
 # Roto Vitamins
 
-[## Roto Vitamins](index.html)
+[## Roto Vitamins](HOME.md)
 
 ## Product Features
 
@@ -48,7 +48,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -63,7 +63,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Roto Vitamins](../../cdn/shop/files/rotovitaminssetup.244.png)
 ![Image of Roto Vitamins](../../cdn/shop/files/rotovitaminssetup.241.png)
@@ -95,7 +95,7 @@ The kit includes a 1mm dowel pin that provides a smooth ramp for the idler clip 
 
 ### Additional Upgrades
 
-Explore our [Toolboard](../../collections/toolboards/index.html) and [filament monitoring](../roto-filament-sensor/index.html) options to enhance your hands-off printing experience.
+Explore our [Toolboard](../../collections/toolboards/README.md) and [filament monitoring](../roto-filament-sensor/README.md) options to enhance your hands-off printing experience.
 
 ### Perfectly Paired With Voron
 

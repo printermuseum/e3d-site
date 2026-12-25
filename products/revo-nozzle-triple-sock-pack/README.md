@@ -22,7 +22,7 @@ of
 
 # Revo® Nozzle Triple Sock Packs
 
-[## Revo® Nozzle Triple Sock Packs](index.html)
+[## Revo® Nozzle Triple Sock Packs](HOME.md)
 
 ## Product Features
 
@@ -65,7 +65,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -80,7 +80,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo Nozzle Triple Pack Socks](../../cdn/shop/files/PurpleSock.jpg)
 ![Image of Revo Nozzle Triple Pack Socks](../../cdn/shop/files/RedSock.jpg)
@@ -110,7 +110,7 @@ Nozzle Diameter
 
 ## Description
 
-These triple Revo® Nozzle Sock Packs contain 3 of each [Revo Nozzle](../revo-nozzles/index.html) size or an additional three socks for your [Revo HeaterCore](../revo-heatercore/index.html).
+These triple Revo® Nozzle Sock Packs contain 3 of each [Revo Nozzle](../revo-nozzles/README.md) size or an additional three socks for your [Revo HeaterCore](../revo-heatercore/README.md).
 
 ### Buying Outside the UK?
 

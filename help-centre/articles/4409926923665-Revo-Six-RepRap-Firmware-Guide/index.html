@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>Revo Six RepRap Firmware Guide – E3D Help Centre</title>
+<meta content="With your Revo Six assembled and installed, next you need to configure your RepRap firmware.   We need to make sure the following are set..." name="description"/><meta content="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="Revo Six RepRap Firmware Guide" property="og:title"/>
+<meta content="With your Revo Six assembled and installed, next you need to configure your RepRap firmware.
+ 
+We need to make sure the following are set correctly:
+- Heater/Thermistor Parameters
+- Maximum Tempera..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/4409926923665-Revo-Six-RepRap-Firmware-Guide" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/4409926923665-Revo-Six-RepRap-Firmware-Guide" rel="canonical"/>
+
+
+
+
+
+
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+
+
+
+</head>
+<body class="">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div class="logo">
+<a href="../../index.html" title="Home">
+<img alt="E3D Help Centre Help Center home page" src="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB"/>
+</a>
+</div>
+<div class="nav-wrapper-desktop">
+<nav aria-label="User navigation" class="user-nav" id="user-nav">
+<ul class="user-nav-list">
+<li></li>
+<li><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a></li>
+<li>
+<a class="sign-in" href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F4409926923665-Revo-Six-RepRap-Firmware-Guide" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+</ul>
+</nav>
+</div>
+<div class="nav-wrapper-mobile">
+
+<nav aria-expanded="false" class="menu-list-mobile" id="user-nav-mobile">
+<ul class="menu-list-mobile-items">
+<li class="item">
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F4409926923665-Revo-Six-RepRap-Firmware-Guide" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+<li class="nav-divider"></li>
+<li class="item"></li>
+<li class="item"><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new" role="menuitem">Submit a request</a></li>
+<li class="nav-divider"></li>
+
+</ul>
+</nav>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<div class="sub-nav">
+<nav aria-label="Current location">
+<ol class="breadcrumbs">
+<li>
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li>
+<a href="../../categories/6439191603357-Revo-Support/index.html">Revo_Support</a>
+</li>
+<li>
+<a href="../../sections/6439328129181-Revo-Six/index.html">Revo_Six</a>
+</li>
+</ol>
+</nav>
+<div class="search-container">
+<svg aria-hidden="true" class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+
+</div>
+</div>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="Revo Six RepRap Firmware Guide">
+          Revo Six RepRap Firmware Guide
+          
+        </h1>
+
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><p>With your Revo Six assembled and installed, next you need to configure your RepRap firmware.</p>
+<p> </p>
+<p><strong>We need to make sure the following are set correctly:</strong></p>
+<p>- Heater/Thermistor Parameters</p>
+<p>- Maximum Temperature</p>
+<p> </p>
+<p>First, you will need a copy of RepRap Firmware. You can simply edit your existing firmware or you can use the online<span> </span><a href="https://configurator.reprapfirmware.org/" rel="nofollow noopener noreferrer">configuration tool</a> to create a new version.</p>
+<p><span class="wysiwyg-color-pink130">You should only need to use the configuration tool if you do not have a working firmware of your own.</span></p>
+<p><span class="wysiwyg-color-black">These values are the same as for V6 with a standard thermistor and heater cartridge. </span></p>
+<p> </p>
+<h1>Heater and Thermistor Values</h1>
+<p><span class="wysiwyg-color-pink130">To check what version of firmware you are using, go to Settings &gt; General in the left hand menu of the Duet Web Interface.</span></p>
+<p><span class="wysiwyg-color-black"><img alt="Screenshot_2021-10-20_095807.png" src="../../pictures-and-files/4409926847121-Screenshot_2021-10-20_095807.png"/></span></p>
+<p>Go to System &gt; config.g :</p>
+<p><strong>For firmware versions 1.16 and earlier</strong>, replace the existing M305 command in the config.g file with:<span> </span></p>
+<pre><tt>M305 P1 B4388</tt></pre>
+<p><strong>For firmware versions 1.17 and later but lower than 3.0</strong>, replace it with the following command instead:<span> </span></p>
+<pre><tt>M305 P1 B4725 C7.060000e-8</tt></pre>
+<p> </p>
+<p><strong>For firmware versions 3.0 and later, it is slightly more complex:</strong></p>
+<p>You need to add the following into your existing M308 command:<span> </span></p>
+<pre>T100000 B4725 C7.060000e-8</pre>
+<div class="fa fa-circle bullet bullet_black"><span>(Update the existing values and add on any missing parameters)</span></div>
+<div class="fa fa-circle bullet bullet_black"><span class="wysiwyg-color-pink110">If you started with:                                                                                                                                  <em>M308 S1 P"e0temp" Y"thermistor" T100000 B4092</em>                                                                            You should alter it to:                                                                                                                                  <em>M308 S1 P"e0temp" Y"thermistor" T100000 B4725 C7.060000e-8 </em></span></div>
+<div class="fa fa-circle bullet bullet_black"></div>
+<div class="fa fa-circle bullet bullet_black"><span class="wysiwyg-color-pink120">Remember to PID tune your heater after altering these firmware values or it may result in a heater fault.</span></div>
+<div class="fa fa-circle bullet bullet_black"></div>
+<p>If using the configuration tool:</p>
+<p>Click on the Calculate Thermistor Coefficients button in the Heaters section, and select:</p>
+<pre><tt>Semitec 104-GT2 (used by E3D)<span> </span></tt></pre>
+<p class="wysiwyg-indent2">from the drop-down menu.</p>
+<h3> </h3>
+<h1>Maximum Temperature</h1>
+<p>In config.g:</p>
+<p>Locate the Heaters section and ensure the temperature limit is set to 300 degrees.</p>
+<p><img alt="Screenshot_2021-10-27_164858.png" src="../../pictures-and-files/4409926897169-Screenshot_2021-10-27_164858.png"/></p>
+<p><span class="wysiwyg-color-pink120">Make sure you change the temperature limit of your HotEnd and not your heated bed.</span></p>
+<p> </p>
+<p>If using the configuration tool:</p>
+<p>Update your maximum temperature by going to the heaters tab and ensuring the option is set to:</p>
+<pre><tt>300</tt></pre>
+<p> </p>
+<p>Remember to restart your printer for your new values to come into effect.</p>
+<p><span class="wysiwyg-color-pink120">You should PID tune your heater after altering these firmware values or it may result in a heater fault.</span></p></div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+</div>
+
+
+
+</footer>
+
+</article>
+</div>
+</div>
+</main>
+<footer class="footer">
+<div class="footer-inner">
+<a href="../../index.html" title="Home">E3D Help Centre</a>
+<div class="footer-language-selector">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

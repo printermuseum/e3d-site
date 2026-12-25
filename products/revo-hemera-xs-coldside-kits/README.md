@@ -16,7 +16,7 @@ of
 
 # Hemera XS Extruder
 
-[## Hemera XS Extruder](index.html)
+[## Hemera XS Extruder](HOME.md)
 
 ## Product Features
 
@@ -61,7 +61,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -76,7 +76,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Hemera XS Extruder](../../cdn/shop/files/HEMERA-XS-175-COLD-D-12V24V_V2.png)
 ![Image of Hemera XS Extruder](../../cdn/shop/files/HEMERA-XS-175-COLD-B.png)

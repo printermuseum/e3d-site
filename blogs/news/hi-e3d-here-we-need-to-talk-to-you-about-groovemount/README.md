@@ -54,4 +54,4 @@ However, we sadly don’t have every type and make of 3D printer available in-ho
 
 We are releasing [this product in beta (1.75mm only, suitable for bowden or direct systems)](https://e3d-online.com/v6-threaded-heatsink), and want to hear from you the user how you want to mount your HotEnds . We’ve chosen threads as we think they are a versatile solution and translate well to manufacture but are open to more suggestions. Use the hashtag #screwyV6 on Twitter to tell us what you think, or feel free to message us on Facebook!
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

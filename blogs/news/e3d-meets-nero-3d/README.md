@@ -17,7 +17,7 @@ NERO 3D has caught our attention in the last year or so. His [popular YouTube ch
 
 He was also a key contributor during the Revo [beta](https://e3d-online.zendesk.com/hc/en-us/requests/new?ticket_form_id=360000243458 "Become a beta tester") we ran through 2020 – 2021, and he’s turned into one of our biggest Revo evangelists since then.
 
-After we interviewed [Chris Riley from Chris’s Basement](../e3d-talks-to-chris-basement/index.html), we asked Nero if he wanted to get featured on our website. He was very excited about the idea, so here we are!
+After we interviewed [Chris Riley from Chris’s Basement](../e3d-talks-to-chris-basement/README.md), we asked Nero if he wanted to get featured on our website. He was very excited about the idea, so here we are!
 
 ![Nero 3D](../../../pictures/Nero-promo-shot.jpg)
 
@@ -143,10 +143,10 @@ You can follow Nero on his [YouTube channel](https://www.youtube.com/channel/UCm
 
 We love to get to know our community better. Are you a 3D printing community champion like Nero who wants to get featured on our blog? Let us know! Chat to us directly on [Discord](https://discord.com/invite/Y3YEe5j) or get in touch with our [customer service team](https://e3d-online.zendesk.com/hc/en-us/requests/new) to get featured.
 
-Don’t forget to read about other 3D printing community champions on [the E3D blog](../index.html).
+Don’t forget to read about other 3D printing community champions on [the E3D blog](../HOME.md).
 
 Did you know our new [Revo ecosystem](https://e3d-online.com/pages/revo "Revo by E3D") is shipping RIGHT NOW?! This includes spare parts like [separate HeaterCores](../../../products/revo-heatercore/index.html "Revo HeaterCore"), and lots of other things. You can order everything direct from us, or grab what you need from our [global reseller network](https://e3d-online.com/pages/resellers)!
 
 [**Buy Revo today**](https://e3d-online.com/search?q=revo "E3D Revo products")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

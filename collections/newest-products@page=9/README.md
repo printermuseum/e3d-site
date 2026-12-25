@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Maximum Temperature
 
@@ -592,22 +592,22 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Sort by:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 ## 172 products
 
 * ![Image of Prusa V6 24V HotEnd For Prusa MK3](../../cdn/shop/products/prusa-hotend-Hero-noptfe-noflush_22fe7719-b0bf-432c-a23f-ab3033412287.jpg)
   ![](../../cdn/shop/products/prusa-hotend-Context_b75d3ba3-28c5-4aee-9a03-5b6c44296855.jpg)
 
-  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/index.html)
+  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/README.md)
 
-  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/index.html)
+  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/README.md)
 
   Regular price
 
@@ -625,11 +625,11 @@ Sort by:
    per
 * ![Image of Titan Aqua Pinon Gear](../../cdn/shop/products/aqua-pinion-gear.jpg)
 
-  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/index.html)
+  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/README.md)
 
   Sold out
 
-  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/index.html)
+  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/README.md)
 
   Regular price
 
@@ -649,9 +649,9 @@ Sort by:
   Sold out
 * ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/products/heatbreak-Prusa-Hero.jpg)
 
-  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/index.html)
+  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/README.md)
 
-  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/index.html)
+  ### [Prusa Specific HeatBreak (MK2, MK3)](../../products/prusa-specific-heatbreak-mk2-mk3/README.md)
 
   Regular price
 
@@ -669,9 +669,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/files/Prusa-Thermsitor.jpg)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
   Regular price
 
@@ -689,9 +689,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Heater Cartridge 24V](../../cdn/shop/products/e3d-prusa-heating-cartridge-24v-40w-290309-en.jpg)
 
-  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/index.html)
+  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/README.md)
 
-  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/index.html)
+  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/README.md)
 
   Regular price
 
@@ -709,9 +709,9 @@ Sort by:
    per
 * ![Image of V6 Aluminium HeaterBlock for Sensor Cartridges](../../cdn/shop/products/heaterblock-v6_86ae9b2b-d3dd-47f1-a0aa-273d3118d8e9.jpg)
 
-  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/index.html)
+  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/README.md)
 
-  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/index.html)
+  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/README.md)
 
   Regular price
 
@@ -729,9 +729,9 @@ Sort by:
    per
 * ![Image of Universal V6 Heatsink with Coupling](../../cdn/shop/products/heatsink-v6-1.75mm-Hero_824aa86b-5d58-4553-854f-8bf72445b9eb.jpg)
 
-  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/index.html)
+  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/README.md)
 
-  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/index.html)
+  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/README.md)
 
   Regular price
 
@@ -750,9 +750,9 @@ Sort by:
 * ![Image of V6 1.75mm All-Metal HotEnd](../../cdn/shop/products/v6-hero.jpg)
   ![](../../cdn/shop/products/v6-Context.jpg)
 
-  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/index.html)
+  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/README.md)
 
-  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/index.html)
+  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/README.md)
 
   Regular price
 
@@ -770,11 +770,11 @@ Sort by:
    per
 * ![Image of Heatsink with Coupling](../../cdn/shop/products/MicrosoftTeams-image_335.png)
 
-  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/index.html)
+  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/README.md)
 
   Sold out
 
-  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/index.html)
+  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/README.md)
 
   Regular price
 
@@ -795,9 +795,9 @@ Sort by:
 * ![Image of Heatsink with Coupling](../../cdn/shop/products/pt1000-Hero.jpg)
   ![](../../cdn/shop/products/pt1000-Detail.jpg)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
   Regular price
 
@@ -815,9 +815,9 @@ Sort by:
    per
 * ![Image of PTFE Bowden Tubing](../../cdn/shop/products/PTFE-Tubing_28_71898b12-f8d1-4f47-bf16-01fb84aea13b.jpg)
 
-  ### [PTFE Bowden Tubing (100mm) (1.75mm Filament)](../../products/ptfe-bowden-tubing-100mm-1-75mm-filament/index.html)
+  ### [PTFE Bowden Tubing (100mm) (1.75mm Filament)](../../products/ptfe-bowden-tubing-100mm-1-75mm-filament/README.md)
 
-  ### [PTFE Bowden Tubing (100mm) (1.75mm Filament)](../../products/ptfe-bowden-tubing-100mm-1-75mm-filament/index.html)
+  ### [PTFE Bowden Tubing (100mm) (1.75mm Filament)](../../products/ptfe-bowden-tubing-100mm-1-75mm-filament/README.md)
 
   Regular price
 
@@ -835,11 +835,11 @@ Sort by:
    per
 * ![Image of External Thermocouple Board](../../cdn/shop/products/thermocouple-boards-hero_b42695b2-5251-4597-b87d-b6b1514ddbee.jpg)
 
-  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/index.html)
+  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/README.md)
 
   Sold out
 
-  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/index.html)
+  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/README.md)
 
   Regular price
 

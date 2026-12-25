@@ -9,13 +9,13 @@
 
 ![60 Second Tips: Bowden v Direct Drive](../../cdn/shop/articles/thumbnail-1_grande_ca822a0d-94ca-49fd-a206-93827261fd0c.jpg)
 
-### [60 Second Tips: Bowden v Direct Drive](../news/60-second-tips-bowden-v-direct-drive/index.html)
+### [60 Second Tips: Bowden v Direct Drive](../news/60-second-tips-bowden-v-direct-drive/README.md)
 
 January 30, 2019Sam Tumilty
 
 Should you use a Bowden or Direct Drive extruder? E3D explains.
 
-### [60 Second Tips: Bowden v Direct Drive](../news/60-second-tips-bowden-v-direct-drive/index.html)
+### [60 Second Tips: Bowden v Direct Drive](../news/60-second-tips-bowden-v-direct-drive/README.md)
 
 January 30, 2019Sam Tumilty
 
@@ -23,13 +23,13 @@ Should you use a Bowden or Direct Drive extruder? E3D explains.
 
 ![The E3D ToolChanger - Beta 30 is taking shape!](../../cdn/shop/articles/full-toolchanger-Context.jpg)
 
-### [The E3D ToolChanger - Beta 30 is taking shape!](../news/the-e3d-toolchanger-beta-30-is-taking-shape/index.html)
+### [The E3D ToolChanger - Beta 30 is taking shape!](../news/the-e3d-toolchanger-beta-30-is-taking-shape/README.md)
 
 January 23, 2019Adam Thomas
 
 Available To Buy Now! Machines are out in the wild and being put through their paces by our trusted Beta testers! So far, we've smoothly shipped 16 ToolChangers across Europe...
 
-### [The E3D ToolChanger - Beta 30 is taking shape!](../news/the-e3d-toolchanger-beta-30-is-taking-shape/index.html)
+### [The E3D ToolChanger - Beta 30 is taking shape!](../news/the-e3d-toolchanger-beta-30-is-taking-shape/README.md)
 
 January 23, 2019Adam Thomas
 
@@ -37,13 +37,13 @@ Available To Buy Now! Machines are out in the wild and being put through their p
 
 ![60 Second Tips: Storing your filament](../../cdn/shop/articles/thumbnail-1024x576.jpg)
 
-### [60 Second Tips: Storing your filament](../news/60-second-tips-storing-your-filament/index.html)
+### [60 Second Tips: Storing your filament](../news/60-second-tips-storing-your-filament/README.md)
 
 January 21, 2019Sam Tumilty
 
 This episode of 60 Second Tips is about the storing of filament, and what you should do if your filament gets damp.
 
-### [60 Second Tips: Storing your filament](../news/60-second-tips-storing-your-filament/index.html)
+### [60 Second Tips: Storing your filament](../news/60-second-tips-storing-your-filament/README.md)
 
 January 21, 2019Sam Tumilty
 
@@ -51,13 +51,13 @@ This episode of 60 Second Tips is about the storing of filament, and what you sh
 
 ![Introducing E3D's 60 Second Tips!](../../cdn/shop/articles/IMG_0186-1024x750.png)
 
-### [Introducing E3D's 60 Second Tips!](../news/introducing-e3ds-60-second-tips/index.html)
+### [Introducing E3D's 60 Second Tips!](../news/introducing-e3ds-60-second-tips/README.md)
 
 January 21, 2019Sam Tumilty
 
 Introducing E3D's 60 Second Tips!
 
-### [Introducing E3D's 60 Second Tips!](../news/introducing-e3ds-60-second-tips/index.html)
+### [Introducing E3D's 60 Second Tips!](../news/introducing-e3ds-60-second-tips/README.md)
 
 January 21, 2019Sam Tumilty
 
@@ -65,13 +65,13 @@ Introducing E3D's 60 Second Tips!
 
 ![Gates belts, pulleys and idlers now available!](../../cdn/shop/articles/advert-pic-thingy-new-1024x683.jpg)
 
-### [Gates belts, pulleys and idlers now available!](../news/gates-belts-pulleys-and-idlers-now-available/index.html)
+### [Gates belts, pulleys and idlers now available!](../news/gates-belts-pulleys-and-idlers-now-available/README.md)
 
 November 29, 2018Sam Tumilty
 
 We at E3D are offering belts in greater sizes than the puny 6mm standard used as the current market standard across 3D printers.
 
-### [Gates belts, pulleys and idlers now available!](../news/gates-belts-pulleys-and-idlers-now-available/index.html)
+### [Gates belts, pulleys and idlers now available!](../news/gates-belts-pulleys-and-idlers-now-available/README.md)
 
 November 29, 2018Sam Tumilty
 
@@ -79,13 +79,13 @@ We at E3D are offering belts in greater sizes than the puny 6mm standard used as
 
 ![Introducing E3D Nozzle X](../../cdn/shop/articles/Nozzle-X_grande_c6ffcd1c-6532-46a8-9e12-8b01f84e23e5.jpg)
 
-### [Introducing E3D Nozzle X](../news/nozzle-x-the-one-nozzle-to-rule-them-all/index.html)
+### [Introducing E3D Nozzle X](../news/nozzle-x-the-one-nozzle-to-rule-them-all/README.md)
 
 November 23, 2018Sam Tumilty
 
 Introducing Nozzle X, our one nozzle to rule them all.
 
-### [Introducing E3D Nozzle X](../news/nozzle-x-the-one-nozzle-to-rule-them-all/index.html)
+### [Introducing E3D Nozzle X](../news/nozzle-x-the-one-nozzle-to-rule-them-all/README.md)
 
 November 23, 2018Sam Tumilty
 

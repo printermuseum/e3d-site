@@ -13,7 +13,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Parent Product
 (0)
@@ -94,7 +94,7 @@ Parent Product
 * SuperVolcano (1)
   SuperVolcano (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -108,22 +108,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 6 products
 
 * ![Image of Pack of 3 V6 Socks Pro](../../cdn/shop/products/Pro-Socks-hero.jpg)
   ![](../../cdn/shop/products/Pro-Socks-detail.jpg)
 
-  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/index.html)
+  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/README.md)
 
-  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/index.html)
+  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/README.md)
 
   Regular price
 
@@ -141,9 +141,9 @@ Sort by:
    per
 * ![Image of V6 Plated Copper HeaterBlock](../../cdn/shop/products/heaterblock-v6-PC.jpg)
 
-  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/index.html)
+  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/README.md)
 
-  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/index.html)
+  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/README.md)
 
   Regular price
 
@@ -162,9 +162,9 @@ Sort by:
 * ![Image of a PT100 Temperature Sensor](../../cdn/shop/products/pt-100-Hero.jpg)
   ![](../../cdn/shop/products/pt-100-Context.jpg)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
   Regular price
 
@@ -183,9 +183,9 @@ Sort by:
 * ![Image of Heatsink with Coupling](../../cdn/shop/products/pt1000-Hero.jpg)
   ![](../../cdn/shop/products/pt1000-Detail.jpg)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
   Regular price
 
@@ -203,11 +203,11 @@ Sort by:
    per
 * ![Image of External Thermocouple Board](../../cdn/shop/products/thermocouple-boards-hero_b42695b2-5251-4597-b87d-b6b1514ddbee.jpg)
 
-  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/index.html)
+  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/README.md)
 
   Sold out
 
-  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/index.html)
+  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/README.md)
 
   Regular price
 
@@ -227,11 +227,11 @@ Sort by:
   Sold out
 * ![Image of Hemera XS Bowden Cover](../../cdn/shop/files/HemeraXSCover-spare.jpg)
 
-  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/index.html)
+  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/README.md)
 
   Sold out
 
-  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/index.html)
+  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/README.md)
 
   Regular price
 

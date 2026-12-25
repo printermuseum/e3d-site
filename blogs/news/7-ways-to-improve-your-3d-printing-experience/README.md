@@ -42,7 +42,7 @@ IPA is also useful to have on hand for other geeky hobbies besides 3D printing, 
 
 A great 3D print starts with a great first layer. It’s essential the nozzle is a close, constant distance over the whole area of the build plate for this. If the gap between the nozzle and bed is too large, material won’t adhere well, the print will fail, and the time and material invested in your 3D print will have all been for nothing (unless you want to post pics of it on our [#3d-print-fails channel on Discord](https://discord.gg/eQhzmc7add)).
 
-Levelling the bed will vary depending on the 3D printer you use, but generally it takes around ten minutes and it’s a simple process involving a regular piece of paper, and some knobs! Our partners at [MatterHackers](../meet-our-partners-matterhackers/index.html) have created this handy guide to walk you through it:
+Levelling the bed will vary depending on the 3D printer you use, but generally it takes around ten minutes and it’s a simple process involving a regular piece of paper, and some knobs! Our partners at [MatterHackers](../meet-our-partners-matterhackers/README.md) have created this handy guide to walk you through it:
 
 [Video](https://www.youtube.com/embed/AR2nKht6ijU)
 
@@ -68,7 +68,7 @@ Any fancy piece of hardware needs software to drive it, and 3D printers are no e
 
 What does a slicer do? It’s a software application that ‘slices’ your 3D model into horizontal layers so it can be 3D printed. It takes a 3D file as an input (such as an STL, OBJ, or 3MF), slices it up, and outputs the result as GCODE for your 3D printer.
 
-What’s GCODE? This is a machine language your 3D printer’s firmware interprets to control the axes, heater, and other parts during a print job. GCODE isn’t just used for 3D printing; it’s used in lots of different types of CAM equipment too, like CNC machines, laser cutters, and the super-advanced lathes we machine [Revo parts](../revo-cold-sides/index.html) on.
+What’s GCODE? This is a machine language your 3D printer’s firmware interprets to control the axes, heater, and other parts during a print job. GCODE isn’t just used for 3D printing; it’s used in lots of different types of CAM equipment too, like CNC machines, laser cutters, and the super-advanced lathes we machine [Revo parts](../revo-cold-sides/README.md) on.
 
 **What’s the best slicer?**
 
@@ -100,11 +100,11 @@ Ideal retraction distance can vary depending on your 3D printer’s extrusion sy
 
 If you’re using a direct drive setup, the extruder is close to the HotEnd and has better extrusion control, so the retraction distance will be lower.
 
-Sometimes tweaking the retraction speed can also help prevent print failures. If a retract move is too fast, it can grind away the filament, causing your print to fail. Reducing retraction speed will retract material more gently, without grinding it away in the process. Good retraction settings are useful for complex models with lots of gaps, like this Voronoi [Valentine’s heart](../e3d-valentines-day-competition-2022/index.html).
+Sometimes tweaking the retraction speed can also help prevent print failures. If a retract move is too fast, it can grind away the filament, causing your print to fail. Reducing retraction speed will retract material more gently, without grinding it away in the process. Good retraction settings are useful for complex models with lots of gaps, like this Voronoi [Valentine’s heart](../e3d-valentines-day-competition-2022/README.md).
 
 **Firmware 101**
 
-3D printer firmware is embedded software that runs on your 3D printer mainboard. Its main job is to interpret GCODE commands, like the ones created by your slicer. It can also do other things, like protect you from [thermal runaways](../revo-heatercore-features/index.html) using some clever built-in algorithms.
+3D printer firmware is embedded software that runs on your 3D printer mainboard. Its main job is to interpret GCODE commands, like the ones created by your slicer. It can also do other things, like protect you from [thermal runaways](../revo-heatercore-features/README.md) using some clever built-in algorithms.
 
 RepRap, Klipper, Repetier, Sprinter, and Marlin are common 3D printer firmware distributions. The most widely-used firmware is Marlin – if you’re using a Prusa, Creality, or even an Ultimaker, you’re probably running a flavour of it.
 
@@ -148,7 +148,7 @@ Here’s a good introduction to installing Hemera on a Creality CR-10 V2 (or V3!
 
 ## **3. Check or replace your fans**
 
-Fans are an essential part of a HotEnd, especially the one on the [cold side](../revo-cold-sides/index.html) - without this, you won’t have any extrusion at all! The cold side fan keeps part of the HotEnd cold so high-pressure molten material will flow out of the heated nozzle, instead of backflowing up the way it came. So, it’s important fans are functional to get good 3D printing results.
+Fans are an essential part of a HotEnd, especially the one on the [cold side](../revo-cold-sides/README.md) - without this, you won’t have any extrusion at all! The cold side fan keeps part of the HotEnd cold so high-pressure molten material will flow out of the heated nozzle, instead of backflowing up the way it came. So, it’s important fans are functional to get good 3D printing results.
 
 **Cold side fans**
 
@@ -222,6 +222,6 @@ There are a lot of variables to account for with all the different 3D printers o
 
 You can find support for E3D products on the E3D help centre. Or, if you’re really stuck, contact our dedicated [customer service team](https://e3d-online.zendesk.com/hc/en-us/requests/new) who can help you with any other issues.
 
-[**Explore E3D Help Centre**](https://e3d-online.zendesk.com/hc/en-us)
+[**Explore E3D Help Centre**](../../../help-centre/README.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

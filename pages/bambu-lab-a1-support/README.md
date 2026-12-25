@@ -9,6 +9,6 @@ Help Centre
 
 [![High Flow ObXidian HotEnd](../../cdn/shop/files/Bambu_A1_DB_04.711.png)
 
-### High Flow ObXidian HotEnd](../bambu-lab-a1-support-obxidian-nozzle/index.html)[![DiamondBack HotEnd](../../cdn/shop/files/Bambu_A1_DB_04.712.png)
+### High Flow ObXidian HotEnd](../bambu-lab-a1-support-obxidian-nozzle/README.md)[![DiamondBack HotEnd](../../cdn/shop/files/Bambu_A1_DB_04.712.png)
 
-### DiamondBack HotEnd](../bambu-lab-a1-support-diamondback-nozzle/index.html)
+### DiamondBack HotEnd](../bambu-lab-a1-support-diamondback-nozzle/README.md)

@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../all-products-collection/index.html)
+[Remove all](../all-products-collection/README.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Maximum Temperature
 
@@ -592,22 +592,22 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Sort by:
 
-[Remove all](../all-products-collection/index.html)
+[Remove all](../all-products-collection/README.md)
 
-[Remove all](../all-products-collection/index.html)
+[Remove all](../all-products-collection/README.md)
 
 ## 170 products
 
 * ![Image of Prusa V6 24V HotEnd For Prusa MK3](../../cdn/shop/products/prusa-hotend-Hero-noptfe-noflush_22fe7719-b0bf-432c-a23f-ab3033412287.jpg)
   ![](../../cdn/shop/products/prusa-hotend-Context_b75d3ba3-28c5-4aee-9a03-5b6c44296855.jpg)
 
-  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/index.html)
+  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/README.md)
 
-  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/index.html)
+  ### [Prusa V6 24V HotEnd For Prusa MK3](../../products/prusa-v6-hotend/README.md)
 
   Regular price
 
@@ -626,9 +626,9 @@ Sort by:
 * ![Image of High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/Bambu_Lab_HotEnd_For_X1C.jpg)
   ![](../../cdn/shop/files/0.6_Bambu_Lab_HotEnd_for_P1P_P1S.jpg)
 
-  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/README.md)
 
-  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/README.md)
 
   Regular price
 
@@ -646,9 +646,9 @@ Sort by:
    per
 * ![Image of V6 Aluminium HeaterBlock for Sensor Cartridges](../../cdn/shop/products/heaterblock-v6_86ae9b2b-d3dd-47f1-a0aa-273d3118d8e9.jpg)
 
-  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/index.html)
+  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/README.md)
 
-  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/index.html)
+  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/README.md)
 
   Regular price
 
@@ -667,9 +667,9 @@ Sort by:
 * ![Image of Revo High Flow Nozzles](../../cdn/shop/files/0400_HF_Brass.56.png)
   ![](../../cdn/shop/files/0600_HF_Brass.57.png)
 
-  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/index.html)
+  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/README.md)
 
-  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/index.html)
+  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/README.md)
 
   Regular price
 
@@ -687,9 +687,9 @@ Sort by:
    per
 * ![Image of Vocano Block for Sensor Cartridges](../../cdn/shop/products/heaterblock-volcano_a657d1bf-1f24-40ee-b60f-7b36a2b362a2.jpg)
 
-  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/index.html)
+  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/README.md)
 
-  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/index.html)
+  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/README.md)
 
   Regular price
 
@@ -707,11 +707,11 @@ Sort by:
    per
 * ![Image of V6 Metal Only HotEnd](../../cdn/shop/products/v6-metal-parts-only.jpg)
 
-  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/index.html)
+  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/README.md)
 
   Sold out
 
-  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/index.html)
+  ### [V6 HotEnd - Metal Only](../../products/v6-hotend-metal-only/README.md)
 
   Regular price
 
@@ -732,9 +732,9 @@ Sort by:
 * ![Image of DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../cdn/shop/files/Untitled_design_19_bde1979e-d93b-4ad8-82e5-1d8f553f384d.png)
   ![](../../cdn/shop/files/BambuDiamondBack.311.png)
 
-  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/README.md)
 
-  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/README.md)
 
   Regular price
 
@@ -752,9 +752,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/files/Prusa-Thermsitor.jpg)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
   Regular price
 
@@ -772,9 +772,9 @@ Sort by:
    per
 * ![Image of Hemera Heatbreak](../../cdn/shop/products/Heatbreak2.jpg)
 
-  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/index.html)
+  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/README.md)
 
-  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/index.html)
+  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/README.md)
 
   Regular price
 
@@ -793,9 +793,9 @@ Sort by:
 * ![Image of Revo High Flow ObXidian® Nozzles](../../cdn/shop/files/0400_HF_OBX.71.png)
   ![](../../cdn/shop/files/0600_HF_OBX.72.png)
 
-  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/index.html)
+  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/README.md)
 
-  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/index.html)
+  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/README.md)
 
   Regular price
 
@@ -814,9 +814,9 @@ Sort by:
 * ![Image of E3D V6 1.75mm Brass Nozzles](../../cdn/shop/files/V6_Brass.png)
   ![](../../cdn/shop/files/untitled.533.png)
 
-  ### [E3D V6 1.75mm Brass Nozzles](../../products/e3d-v6-brass-nozzles/index.html)
+  ### [E3D V6 1.75mm Brass Nozzles](../../products/e3d-v6-brass-nozzles/README.md)
 
-  ### [E3D V6 1.75mm Brass Nozzles](../../products/e3d-v6-brass-nozzles/index.html)
+  ### [E3D V6 1.75mm Brass Nozzles](../../products/e3d-v6-brass-nozzles/README.md)
 
   Regular price
 
@@ -835,9 +835,9 @@ Sort by:
 * ![Image of V6 Fan Duct](../../cdn/shop/products/fan-shroud-hero.jpg)
   ![](../../cdn/shop/products/fan-shroud-context.jpg)
 
-  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/index.html)
+  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/README.md)
 
-  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/index.html)
+  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/README.md)
 
   Regular price
 
@@ -856,9 +856,9 @@ Sort by:
 * ![Image of Revo Starter Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-12V24V.png)
   ![](../../cdn/shop/files/REVO-HOT-KIT-CR-12V24V.png)
 
-  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/index.html)
+  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/README.md)
 
-  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/index.html)
+  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/README.md)
 
   Regular price
 
@@ -877,9 +877,9 @@ Sort by:
 * ![Image of HotEnd Cleaning Filament](../../cdn/shop/products/cleaning-filament-hero.jpg)
   ![](../../cdn/shop/files/61l2l1w4jJL._SL1500.jpg)
 
-  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html)
+  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md)
 
-  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html)
+  ### [HotEnd Cleaning Filament - 1.75mm - 0.1kg](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md)
 
   Regular price
 
@@ -897,9 +897,9 @@ Sort by:
    per
 * ![Image of Universal V6 Heatsink with Coupling](../../cdn/shop/products/heatsink-v6-1.75mm-Hero_824aa86b-5d58-4553-854f-8bf72445b9eb.jpg)
 
-  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/index.html)
+  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/README.md)
 
-  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/index.html)
+  ### [Universal V6 1.75mm HeatSink with Coupling](../../products/v6-1-75mm-heatsink-with-coupling/README.md)
 
   Regular price
 
@@ -917,9 +917,9 @@ Sort by:
    per
 * ![Image of  Plated Copper Volcano Block](../../cdn/shop/products/heaterblock-volcano-PC_a08ca50c-f957-4259-9216-004a8ffc9b88.jpg)
 
-  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/index.html)
+  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/README.md)
 
-  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/index.html)
+  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/README.md)
 
   Regular price
 

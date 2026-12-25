@@ -41,4 +41,4 @@ No, you can only get student discount on your order. It's not possible to combin
 
 ## Ready to get 20% off?
 
-[Contact us](../contact-us/index.html)
+[Contact us](../contact-us/README.md)

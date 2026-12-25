@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -124,14 +124,14 @@ Printer Compatibility
 * Voron 2.4 (2)
   Voron 2.4 (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Parent Product
 
 * Revo Creality (1)
   Revo Creality (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -145,7 +145,7 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Voltage
 
@@ -154,22 +154,22 @@ Voltage
 * 24V (1)
   24V (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 7 products
 
 * ![Image of Revo Prusa Coldside Kits](../../cdn/shop/files/REVO-SIX-PRUSA-COLD.jpg)
   ![](../../cdn/shop/files/REVO-MICRO-PMINI-COLD.jpg)
 
-  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/index.html)
+  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/README.md)
 
-  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/index.html)
+  ### [Revo Prusa Coldside Kits](../../products/revo-prusa-coldside-kits/README.md)
 
   Regular price
 
@@ -188,9 +188,9 @@ Sort by:
 * ![Image of Revo Voron PZ Probe™ Coldside](../../cdn/shop/files/bedcloseup.161.png)
   ![](../../cdn/shop/files/RevoPZProbeVoronColdsideKit.webp)
 
-  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/index.html)
+  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/README.md)
 
-  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/index.html)
+  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/README.md)
 
   Regular price
 
@@ -208,9 +208,9 @@ Sort by:
    per
 * ![Image of Revo Voron Coldside Kit](../../cdn/shop/files/REVO-VORON-COLD.jpg)
 
-  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/index.html)
+  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/README.md)
 
-  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/index.html)
+  ### [Revo Voron Coldside Kit](../../products/revo-voron-coldside-kits/README.md)
 
   Regular price
 
@@ -228,9 +228,9 @@ Sort by:
    per
 * ![Image of Revo Six Coldside Kits](../../cdn/shop/files/REVO-SIX-12V24V-COLD.jpg)
 
-  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/index.html)
+  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/README.md)
 
-  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/index.html)
+  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/README.md)
 
   Regular price
 
@@ -249,9 +249,9 @@ Sort by:
 * ![Image of Revo Creality Coldside Kits](../../cdn/shop/files/REVO-CR-COLD.png)
   ![](../../cdn/shop/files/REVO-CR-SPR-COLD_dc378b66-4f8b-410f-a5aa-d72045e4a032.png)
 
-  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/index.html)
+  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/README.md)
 
-  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/index.html)
+  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/README.md)
 
   Regular price
 
@@ -270,9 +270,9 @@ Sort by:
 * ![Image of Roto Extruder](../../cdn/shop/files/rotoforborochure.522.png)
   ![](../../cdn/shop/files/RotoSensored.jpg)
 
-  ### [Roto Extruder](../../products/roto-extruder/index.html)
+  ### [Roto Extruder](../../products/roto-extruder/README.md)
 
-  ### [Roto Extruder](../../products/roto-extruder/index.html)
+  ### [Roto Extruder](../../products/roto-extruder/README.md)
 
   Regular price
 
@@ -291,11 +291,11 @@ Sort by:
 * ![Image pf Roto Extruder Prusa MK3 Edition](../../cdn/shop/files/RotoMK3.327.png)
   ![](../../cdn/shop/files/RotoMK3Coldside.323.png)
 
-  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/index.html)
+  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/README.md)
 
   Sold out
 
-  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/index.html)
+  ### [Roto Extruder Prusa MK3 Edition](../../products/roto-extruder-prusa-mk3-edition/README.md)
 
   Regular price
 

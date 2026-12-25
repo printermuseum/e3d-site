@@ -25,7 +25,7 @@ Flowalistik is a well-known face in the 3D printing community. His unique,�
 
 # **#E3DFlexibles2021**
 
-To coincide with getting [Hemera back on the shelves](../hemera-back-in-stock/index.html), we decided to run a competition focused on flexible materials. Hemera offers [top performance](https://e3d-online.com/pages/hemera-feature-page) with these materials thanks to its constrained filament path, so the lucky winner will receive a one-of-a-kind special-edition laser-engraved Flowalistik Signature Edition Hemera, along with some other E3D goodies. Details below:
+To coincide with getting [Hemera back on the shelves](../hemera-back-in-stock/README.md), we decided to run a competition focused on flexible materials. Hemera offers [top performance](https://e3d-online.com/pages/hemera-feature-page) with these materials thanks to its constrained filament path, so the lucky winner will receive a one-of-a-kind special-edition laser-engraved Flowalistik Signature Edition Hemera, along with some other E3D goodies. Details below:
 
 ## **Design brief**
 
@@ -78,4 +78,4 @@ If you have any questions, get in touch on the competition channels and we’ll 
 
 **Enter****on**[**Discord**](https://discord.com/invite/MeGCf4fAa5)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

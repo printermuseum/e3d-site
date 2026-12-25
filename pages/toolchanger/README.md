@@ -17,7 +17,7 @@ Search
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -97,17 +97,17 @@ Sort by:
 * Price, low to high
 * Price, high to low
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 3 results
 
 * ![Image of Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../cdn/shop/files/PrusaV6Adaptor.png)
 
-  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/index.html)
+  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/README.md)
 
-  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/index.html)
+  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/README.md)
 
   Regular price
 
@@ -125,11 +125,11 @@ Sort by:
    per
 * ![Image of Heatsink with Coupling](../../cdn/shop/products/MicrosoftTeams-image_335.png)
 
-  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/index.html)
+  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/README.md)
 
   Sold out
 
-  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/index.html)
+  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/README.md)
 
   Regular price
 
@@ -149,11 +149,11 @@ Sort by:
   Sold out
 * ![Image of Hemera Extension Cable for Toolchanging](../../cdn/shop/products/HemeraMotorExtCable.jpg)
 
-  ### [Hemera Extension Cable for ToolChanger](../../products/hemera-extension-cable-for-toolchanger/index.html)
+  ### [Hemera Extension Cable for ToolChanger](../../products/hemera-extension-cable-for-toolchanger/README.md)
 
   Sold out
 
-  ### [Hemera Extension Cable for ToolChanger](../../products/hemera-extension-cable-for-toolchanger/index.html)
+  ### [Hemera Extension Cable for ToolChanger](../../products/hemera-extension-cable-for-toolchanger/README.md)
 
   Regular price
 

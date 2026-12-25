@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>V6 Assembly Guide (Edition 2) – E3D Help Centre</title>
+<meta content="Safety Cautions  Be aware of your electronics. Don't work on your printer while it is plugged in or turned on. Be aware when you heat up..." name="description"/><meta content="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="V6 Assembly Guide (Edition 2)" property="og:title"/>
+<meta content="Safety Cautions
+
+Be aware of your electronics. Don't work on your printer while it is plugged in or turned on.
+Be aware when you heat up your new HotEnd not to burn yourself on the heater block noz..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/360017013257-V6-Assembly-Guide-Edition-2" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/360017013257-V6-Assembly-Guide-Edition-2" rel="canonical"/>
+
+
+
+
+
+
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+
+
+
+</head>
+<body class="">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div class="logo">
+<a href="../../index.html" title="Home">
+<img alt="E3D Help Centre Help Center home page" src="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB"/>
+</a>
+</div>
+<div class="nav-wrapper-desktop">
+<nav aria-label="User navigation" class="user-nav" id="user-nav">
+<ul class="user-nav-list">
+<li></li>
+<li><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a></li>
+<li>
+<a class="sign-in" href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F360017013257-V6-Assembly-Guide-Edition-2" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+</ul>
+</nav>
+</div>
+<div class="nav-wrapper-mobile">
+
+<nav aria-expanded="false" class="menu-list-mobile" id="user-nav-mobile">
+<ul class="menu-list-mobile-items">
+<li class="item">
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F360017013257-V6-Assembly-Guide-Edition-2" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+<li class="nav-divider"></li>
+<li class="item"></li>
+<li class="item"><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new" role="menuitem">Submit a request</a></li>
+<li class="nav-divider"></li>
+
+</ul>
+</nav>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<div class="sub-nav">
+<nav aria-label="Current location">
+<ol class="breadcrumbs">
+<li>
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li>
+<a href="../../categories/6051540453917-E3D-Classics-Support/index.html">E3D Classics Support</a>
+</li>
+<li>
+<a href="../../sections/6157539579037-V6/index.html">V6</a>
+</li>
+</ol>
+</nav>
+<div class="search-container">
+<svg aria-hidden="true" class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+
+</div>
+</div>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="V6 Assembly Guide (Edition 2)">
+          V6 Assembly Guide (Edition 2)
+          
+        </h1>
+
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><h1><a href="#h_01F08VNBBGZSPMKZSYPW4TWQTV" target="_self"><span class="wysiwyg-color-black">Safety Cautions</span></a></h1>
+<ul>
+<li>Be aware of your electronics. Don't work on your printer while it is plugged in or turned on.</li>
+<li>Be aware when you heat up your new HotEnd not to burn yourself on the heater block nozzle or heater cartridge.</li>
+<li>The standard V6 is capable of printing up to 300°C, do not exceed these temperatures unless you have replaced the relevant components. Please see the <a href="../360016227698-V6-Maximum-Temp-Upgrade-Path/index.html" rel="noopener" target="_blank">V6 Max Temperature Rating Guide</a> for more information.</li>
+<li>The firmware modification is not optional. It is a mandatory step. For more information please see: <a href="../../sections/6157539579037-V6/index.html" rel="noopener" target="_blank">V6 Firmware Guides</a></li>
+<li>Make sure you have ordered and received the correct voltage heater and fan to match the power supply of your printer. All of our current heater cartridges should have the voltage and wattage laser engraved on the cartridge.</li>
+<li>Connecting 12v parts to a 24v power supply can result in overheating, component damage, or fire. If you are unsure double-check the rating on your power supply.</li>
+<li>Your HotEnd and your printer are your responsibility. We cannot be held responsible for damages caused by the use, misuse or abuse of our products.</li>
+</ul>
+<h1 id="h_01F08VNW1TNSZYCEW34R7JTMHA"><a href="#h_01F08VNW1TNSZYCEW34R7JTMHA" target="_self">Kit Includes</a></h1>
+<p><img alt="whats_in_the_box_darker.svg" src="../../pictures-and-files/360016029297-whats_in_the_box_darker.svg"/></p>
+<table>
+<tbody>
+<tr>
+<td><a href="https://e3d-beta.myshopify.com/products/v6-heaterblock-for-sensor-cartridges" rel="noopener" target="_blank">A. 1x V6 HeaterBlock</a></td>
+<td><a href="https://e3d-beta.myshopify.com/products/collet-clips-pack-of-2?_pos=1&amp;_sid=741c32ab3&amp;_ss=r" rel="noopener" target="_blank">G. 1x Collet clip </a></td>
+<td><a href="https://e3d-beta.myshopify.com/products/fixing-kit-v6" rel="noopener" target="_blank">M. 1x M3 dome head screw</a></td>
+</tr>
+<tr>
+<td><a href="https://e3d-beta.myshopify.com/products/ptfe-bowden-tubing-100mm-1-75mm-filament?_pos=1&amp;_sid=ad015c582&amp;_ss=r" rel="noopener" target="_blank">B. 1x PTFE tube</a></td>
+<td><a href="https://e3d-beta.myshopify.com/products/embedded-bowden-collet-for-metal-1-75mm?_pos=2&amp;_sid=f2f74e1aa&amp;_ss=r" rel="noopener" target="_blank">H. 1x Collet</a></td>
+<td><a href="https://e3d-beta.myshopify.com/products/fixing-kit-v6" rel="noopener" target="_blank">N. 4x self-tapping screws</a></td>
+</tr>
+<tr>
+<td><a href="https://e3d-beta.myshopify.com/products/v6-heat-break?_pos=5&amp;_sid=048a84d0e&amp;_ss=r" rel="noopener" target="_blank">C. 1x V6 HeatBreak </a></td>
+<td><a href="https://e3d-beta.myshopify.com/collections/nozzles/products/v6-nozzles" rel="noopener" target="_blank">I. 1x V6 Nozzle </a></td>
+<td><a href="https://e3d-beta.myshopify.com/products/standard-heater-cartridge?_pos=2&amp;_sid=15a741aeb&amp;_ss=r" rel="noopener" target="_blank">O. 1x Heater cartridge</a></td>
+</tr>
+<tr>
+<td><a href="https://e3d-beta.myshopify.com/products/dc-fans?_pos=7&amp;_sid=86524de10&amp;_ss=r" rel="noopener" target="_blank">D. 1x 30 x 30 x 10 fan </a></td>
+<td><a href="https://e3d-beta.myshopify.com/products/v6-silicone-socks-pack-of-3?_pos=3&amp;_sid=8030db0fc&amp;_ss=r" rel="noopener" target="_blank">J. 1x V6 silicone sock </a></td>
+<td><a href="https://e3d-beta.myshopify.com/products/thermistor-cartridge?_pos=1&amp;_sid=5ec8525b7&amp;_ss=r" rel="noopener" target="_blank">P. 1x Thermistor cartridge </a></td>
+</tr>
+<tr>
+<td><a href="https://e3d-beta.myshopify.com/products/thermal-compound-paste?_pos=1&amp;_sid=d2bc8919d&amp;_ss=r" rel="noopener" target="_blank">E. 1x Thermal paste</a></td>
+<td><a href="https://e3d-beta.myshopify.com/products/v6-fan-duct?_pos=1&amp;_sid=8a6976c60&amp;_ss=r" rel="noopener" target="_blank">K. 1x Fan duct </a></td>
+<td><a href="https://e3d-beta.myshopify.com/products/fan-thermistor-molex-connector-cable?_pos=1&amp;_sid=7fcdb2390&amp;_ss=r" rel="noopener" target="_blank">Q. 2x Extension cable</a></td>
+</tr>
+<tr>
+<td><a href="https://e3d-beta.myshopify.com/products/v6-1-75mm-heatsink-with-coupling?_pos=9&amp;_sid=37dae91d4&amp;_ss=r" rel="noopener" target="_blank">F. 1x V6 heatsink </a></td>
+<td><a href="https://e3d-beta.myshopify.com/products/fixing-kit-v6" rel="noopener" target="_blank">L. 1x M3 grub screw </a></td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+<h1 class="wysiwyg-text-align-left" id="h_01F08VPHBERCMGM2WNAPSW56AD"><a href="#h_01F08VPHBERCMGM2WNAPSW56AD" rel="noopener" target="_blank">Assembly</a></h1>
+<p class="wysiwyg-text-align-left"><img alt="nozzle_orientation_v2.svg" src="../../pictures-and-files/360016091818-nozzle_orientation_v2.svg"/></p>
+<p class="wysiwyg-text-align-left">1. Screw the nozzle into the heater block, ensure this is done from the side with 3 holes otherwise the assembly will fail later on.</p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-pink130">The above image shows the same step from different perspectives. </span></p>
+<p class="wysiwyg-text-align-left"><img alt="Heatbreak_insertion_2.svg" src="../../pictures-and-files/360016093838-Heatbreak_insertion_2.svg"/></p>
+<p class="wysiwyg-text-align-left">2. Screw in the V6 HeatBreak, make sure the assembly is only finger tight at this point in time. Aim to have the top of the HeatBreak flush with the top surface of the HeaterBlock.</p>
+<p class="wysiwyg-text-align-left"> </p>
+<p class="wysiwyg-text-align-center"> </p>
+<p class="wysiwyg-text-align-center"><img alt="heatbreak_nozzle_check.png" src="../../pictures-and-files/360016403377-heatbreak_nozzle_check.png"/></p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-pink130">Before moving onto the next step check that the nozzle and break are in the correct position as per the above images.</span></p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-pink120">If the nozzle is fastened up against the HeaterBlock at this stage you will run a significant risk of not creating a seal during the hot tightening process which will lead to molten plastic leaking from the assembly.</span></p>
+<p class="wysiwyg-text-align-left"> </p>
+<p class="wysiwyg-text-align-left"><img alt="Insert_thermistor_png.png" src="../../pictures-and-files/360016301158-Insert_thermistor_png.png"/></p>
+<p class="wysiwyg-text-align-left">3. Slide the thermistor into the HeaterBlock fastening it with an M3 grub screw.</p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-pink120">Be careful not to over tighten as you will risk crushing the internal glass bead. </span></p>
+<p class="wysiwyg-text-align-left"><img alt="Insert_Heater_PNG.png" src="../../pictures-and-files/360016301278-Insert_Heater_PNG.png"/></p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-black60">4. Slide in the HeaterCartridge and fasten with the M3 Dome head screw.</span></p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-pink130">Deformation of the HeaterBlock is to be expected and ensures good surface area contact for efficient thermal transfer.</span></p>
+<p class="wysiwyg-text-align-left"> </p>
+<p class="wysiwyg-indent2">Before installing the heater cartridge it’s a good idea to double-check you are using the correct heater for the power supply you are using. The cartridge should be engraved with both the voltage and wattage, but it’s still worth double-checking with a multimeter:</p>
+<p class="wysiwyg-indent2"><strong>-</strong> A 12V 30W heater cartridge will read between 4.2 - 5.7 Ω.<br/><strong>-</strong> A 12V 40W heater cartridge will read between 3.1 - 3.8 Ω.</p>
+<p class="wysiwyg-indent2"><strong>-</strong> A 24V 30W heater cartridge will read between 16.7 - 22.6 Ω.<br/><strong>-</strong> A 24V 40W heater cartridge will read between 12.3 - 15.1 Ω.</p>
+<p class="wysiwyg-indent2">If your heater cartridge is reading out of specification contact <br/>support@e3d-online.com, <strong>do not</strong> attempt to heat up the heater cartridge if the reading is unexpected.</p>
+<p class="wysiwyg-text-align-left"><img alt="attach_sock_png.png" src="../../pictures-and-files/360016233537-attach_sock_png.png"/></p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-black60">5. Slide the silicone sock onto the HeaterBlock, </span></p>
+<p class="wysiwyg-text-align-left"><img alt="apply_paste_png.png" src="../../pictures-and-files/360016301678-apply_paste_png.png"/></p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-black60">6. Apply thermal paste to the long section of the HeatBreak only.</span><span class="wysiwyg-color-black"></span></p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-pink120">Do <strong>not</strong> apply the paste to the hot (short) section of the HeatBreak.</span></p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-pink130">If you have run out of thermal paste or are performing maintenance replacement paste can be purchased here. Alternatively, any CPU thermal paste can be used.</span></p>
+<p class="wysiwyg-text-align-left"><img alt="screw_sink_hotside_border.svg" src="../../pictures-and-files/360016049798-screw_sink_hotside_border.svg"/></p>
+<p class="wysiwyg-text-align-left">7. Screw the V6 HotSide into the V6 heatsink.</p>
+<p class="wysiwyg-text-align-left"><img alt="insert_PTFE.svg" src="../../pictures-and-files/360016052658-insert_PTFE.svg"/></p>
+<p class="wysiwyg-text-align-left">8. Insert the black collet into the top of the heatsink.</p>
+<p class="wysiwyg-text-align-left">    Slide in the PTFE tubing all the way down until it bottoms out on the top of the HeatBreak.</p>
+<p class="wysiwyg-text-align-left">    Slide in the collet clip between the collet lip and the aluminium to lock the PTFE tube in place.</p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-pink130">Make sure you have cut the PTFE tube square before inserting into the heatsink.</span></p>
+<p class="wysiwyg-text-align-left"><img alt="fan_assembly_w_border.svg" src="../../pictures-and-files/360015992357-fan_assembly_w_border.svg"/></p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-black60">9. Screw the x4 self-tapping plastic screws through the fan into the fan duct, this may require a lot of torque therefore using a well-fitting screwdriver will help.</span></p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-pink130">Make sure the sticker side of the fan is facing towards the heatsink if the sticker is showing on the same side as the screw heads you will need to disassemble and rotate the fan.</span></p>
+<p class="wysiwyg-text-align-left"> </p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-black60">10. Clip the fan duct assembly onto the heatsink, the overhang (facing upwards in the above image) can face either up or down depending on your setup.</span></p>
+<p class="wysiwyg-text-align-left"><img alt="connect_extension_wires_thicker.svg" src="../../pictures-and-files/360016070038-connect_extension_wires_thicker.svg"/></p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-black60">11. Connect the extension wires to both the thermistor and fan, this provides additional length making it easier to connect to your mainboard, whilst providing a quick release for maintenance or replacements.</span></p>
+<p class="wysiwyg-text-align-left"> </p>
+<h1 class="wysiwyg-text-align-left" id="h_01F08VQ406ACX41CHZ3FW43MRQ"><a href="#h_01F08VQ406ACX41CHZ3FW43MRQ" target="_self"><span class="wysiwyg-color-black60">Hot Tightening</span></a></h1>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-black60"><img alt="Hot_tightening.svg" src="../../pictures-and-files/360016005417-Hot_tightening.svg"/></span></p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-black60">12. The final step is to hot tighten the unit. </span></p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-black60">Using the onboard LCD heat the V6 up to 285°C (or if printing at higher temperatures 20°C above the temperature you plan on printing at) wait roughly a minute at 285°C to allow the different materials to equalise in temperature.</span></p>
+<p class="wysiwyg-text-align-left"> </p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-black60">13. Using a 7mm spanner and an adjustable wrench tightening the unit.</span></p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-pink120">You are aiming for 2Nm of torque here; if you apply too much pressure at this stage, you will risk shearing either the Nozzle or HeatBreak. If you are concerned, we recommend the use of a torque wrench set to 2Nm. </span></p>
+<p class="wysiwyg-text-align-left"> </p>
+<p class="wysiwyg-text-align-left"><span class="wysiwyg-color-black60">The V6 assembly is now complete. Visit the <a href="../../sections/360004772137-V6-Firmware-Guides/index.html" rel="noopener" target="_blank">firmware guide</a> to prepare your printer for its new V6 HotEnd.</span></p>
+<p class="wysiwyg-text-align-left"> </p></div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+</div>
+
+
+
+</footer>
+
+</article>
+</div>
+</div>
+</main>
+<footer class="footer">
+<div class="footer-inner">
+<a href="../../index.html" title="Home">E3D Help Centre</a>
+<div class="footer-language-selector">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

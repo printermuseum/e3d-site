@@ -99,8 +99,8 @@ We’re here to help at every step of your product journey. Our partners benefit
 
 **Account management.** A dedicated account manager is provided to every partner to assist with all product-related queries, project updates, and anything else that’s needed.
 
-Want your 3D printer to perform? [Partner with E3D today](https://e3d-online.zendesk.com/hc/en-us/categories/360002673037-Sales-Enquiry "Partner with E3D today") and set your customers up for 3D printing success. Want to know more about us? Follow us on [Facebook](https://www.facebook.com/e3donline "E3D on Facebook"), [Twitter](https://twitter.com/e3donline "E3D on Twitter"), [Instagram](https://www.instagram.com/e3donline "E3D on Instagram"), or [LinkedIn](https://www.linkedin.com/company/e3d-online "E3D on LinkedIn") to learn more.
+Want your 3D printer to perform? [Partner with E3D today](../../../help-centre/categories/360002673037-Sales-Enquiry/index.html "Partner with E3D today") and set your customers up for 3D printing success. Want to know more about us? Follow us on [Facebook](https://www.facebook.com/e3donline "E3D on Facebook"), [Twitter](https://twitter.com/e3donline "E3D on Twitter"), [Instagram](https://www.instagram.com/e3donline "E3D on Instagram"), or [LinkedIn](https://www.linkedin.com/company/e3d-online "E3D on LinkedIn") to learn more.
 
-[Explore partnership options](https://e3d-online.zendesk.com/hc/en-us/categories/360002673037-Sales-Enquiry "Partner with E3D")
+[Explore partnership options](../../../help-centre/categories/360002673037-Sales-Enquiry/index.html "Partner with E3D")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

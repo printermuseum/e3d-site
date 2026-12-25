@@ -9,7 +9,7 @@ Share
 
 Link
 
-How have Revo Nozzles improved on existing hardware? The development of our new [RapidChange Revo ecosystem](../rapidchangerevo/index.html) has left Revo Nozzles looking very different to their [V6 predecessor](../../../products/v6-all-metal-hotend/index.html). Looks aren’t the only thing that's changed though: Revo Nozzles are an integral part of the new ecosystem and are key to a number of improvements.
+How have Revo Nozzles improved on existing hardware? The development of our new [RapidChange Revo ecosystem](../rapidchangerevo/README.md) has left Revo Nozzles looking very different to their [V6 predecessor](../../../products/v6-all-metal-hotend/README.md). Looks aren’t the only thing that's changed though: Revo Nozzles are an integral part of the new ecosystem and are key to a number of improvements.
 
 In this blog, we share some of the leading features of our new Revo Nozzles, developed specifically for use within our new ecosystem.
 
@@ -67,4 +67,4 @@ Brass Revo Nozzles will be available at launch (soon!) and our new [ObXidian Noz
 
 [Explore E3D Blog](../index.html "E3D blog")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

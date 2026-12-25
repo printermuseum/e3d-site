@@ -15,7 +15,7 @@ Upgrade your Bambu Lab A1/A1 Mini with a range of Bambu Lab-approved premium Ho
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -66,7 +66,7 @@ Printer Compatibility
 * Bambu Lab A2L (2)
   Bambu Lab A2L (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -80,22 +80,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 2 products
 
 * ![Image of High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.678.png)
   ![](../../cdn/shop/files/Bambu_A1_DB_04.668.png)
 
-  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/index.html)
+  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/README.md)
 
-  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/index.html)
+  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/README.md)
 
   Regular price
 
@@ -114,9 +114,9 @@ Sort by:
 * ![Image of DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.675.png)
   ![](../../cdn/shop/files/Bambu_A1_DB_04.684.png)
 
-  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/README.md)
 
-  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/README.md)
 
   Regular price
 

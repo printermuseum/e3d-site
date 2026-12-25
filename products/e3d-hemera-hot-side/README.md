@@ -14,7 +14,7 @@ of
 
 # E3D Hemera Hot Side
 
-[## E3D Hemera Hot Side](index.html)
+[## E3D Hemera Hot Side](HOME.md)
 
 ## Product Features
 
@@ -37,7 +37,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Hemera Hot Side](../../cdn/shop/products/HermesHotside2.jpg)
 

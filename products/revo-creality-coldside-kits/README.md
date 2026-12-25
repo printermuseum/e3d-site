@@ -15,7 +15,7 @@ of
 
 # Revo Creality Coldside Kits
 
-[## Revo Creality Coldside Kits](index.html)
+[## Revo Creality Coldside Kits](HOME.md)
 
 ## Product Features
 
@@ -55,7 +55,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -70,7 +70,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo Creality Coldside Kits](../../cdn/shop/files/REVO-CR-COLD.png)
 ![Image of Revo Creality Coldside Kits](../../cdn/shop/files/REVO-CR-SPR-COLD_dc378b66-4f8b-410f-a5aa-d72045e4a032.png)

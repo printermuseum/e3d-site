@@ -43,7 +43,7 @@ Our funky rainbow HotEnd display had the latest Revo cold sides on display, incl
 
 **Revo Voron.** The perfect upgrade for Voron 3D printers. This is a lightweight, rigid mounted cold side that's intended to work with the Voron StealthBurner. Of course, it works with other 3D printers too. We’re releasing this design under the GPLv3, and drawings and products are expected to go live late April 2022.
 
-**[Revo Hemera XS](../../../products/revo-hemera-xs/index.html).** We saw people in the community swapping out the original Hemera motor for a smaller one, so we thought we’d make a Hemera with a smaller motor. This Hemera is 11mm shorter and 92g lighter! We’ll be shipping this from May, and we’ll be making XS motors available as spares, too.
+**[Revo Hemera XS](../../../products/revo-hemera-xs/README.md).** We saw people in the community swapping out the original Hemera motor for a smaller one, so we thought we’d make a Hemera with a smaller motor. This Hemera is 11mm shorter and 92g lighter! We’ll be shipping this from May, and we’ll be making XS motors available as spares, too.
 
 ![3D printed dragons](../../../pictures/dragons.jpg)
 
@@ -113,4 +113,4 @@ Couldn’t make it? Don’t worry, we plan to attend plenty more events this yea
 
 [Explore E3D events](https://e3d-online.com/pages/events)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

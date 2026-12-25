@@ -41,7 +41,7 @@ The active cooling’s effect is exemplified through the use of a mounted DC fan
 
 In some more advanced cooling systems other techniques are used, such as passive cooling, pumped air cooling and even liquid cooling. 
 
-[Liquid cooling](../../../products/titan-aqua/index.html) is typically reserved for advanced extrusion systems and is more efficient than fan cooling. A continuous stream of cool water is pulled from a reservoir and through the HeatSink, continuously collecting heat transmitted as it travels through the HeatSink. This heated water is then delivered back into the fan-cooled reservoir and recycled.
+[Liquid cooling](../../../products/titan-aqua/README.md) is typically reserved for advanced extrusion systems and is more efficient than fan cooling. A continuous stream of cool water is pulled from a reservoir and through the HeatSink, continuously collecting heat transmitted as it travels through the HeatSink. This heated water is then delivered back into the fan-cooled reservoir and recycled.
 
 Liquid cooling is the go-to cooling method when printing in heated enclosures (where fan cooling alone is less effective) or when working with high temperature polymers such as [PEEK](https://en.wikipedia.org/wiki/Polyether_ether_ketone). 
 
@@ -97,18 +97,18 @@ Printing more advanced polymers (which require temperatures above 300°C) is eas
 
 **![](../../../pictures/Temperature_Sensor_social.jpg)**
 
-The [thermistor](../../../products/thermistor-cartridge/index.html) is a specific type of sensor responsible for detecting the temperature of the HeaterBlock. Based on the detected heat, the sensor sends a signal to the heater cartridge switching it on or off. This in turn cajoles the hotside into retaining an idealised temperature - in a process more commonly known as a control loop.
+The [thermistor](../../../products/thermistor-cartridge/README.md) is a specific type of sensor responsible for detecting the temperature of the HeaterBlock. Based on the detected heat, the sensor sends a signal to the heater cartridge switching it on or off. This in turn cajoles the hotside into retaining an idealised temperature - in a process more commonly known as a control loop.
 
 * If the block is **below** the desired temperature the signal switches **on** the heater cartridge
 * If the block is **above** the desired temperature the heat sensor switches the heater cartridge **off**.
 
-Some temperature sensors do their job better than standard thermistors. Those who want sharper results and faster reactions can upgrade to [PT100s](../../../products/pt100-temperature-sensor/index.html) or even [thermocouples](https://e3d-online.com/products/type-k-thermocouple-cartridge?_pos=2&_sid=dc7c3d0cc&_ss=r) - these use alternative methods at sensing temperatures which are more complicated yet more reliable than standard thermistors.
+Some temperature sensors do their job better than standard thermistors. Those who want sharper results and faster reactions can upgrade to [PT100s](../../../products/pt100-temperature-sensor/README.md) or even [thermocouples](https://e3d-online.com/products/type-k-thermocouple-cartridge?_pos=2&_sid=dc7c3d0cc&_ss=r) - these use alternative methods at sensing temperatures which are more complicated yet more reliable than standard thermistors.
 
 ## **The Bowden Tube**
 
 **![](../../../pictures/Bowden_Tubing_social_6b8a6b82-7d52-47bf-9863-176103660995.jpg)**
 
-[Bowden tubing](../../../products/ptfe-bowden-tubing-100mm-1-75mm-filament/index.html) is a more atypical part of the HotEnd as it is only required for certain HotEnds. Typically made from slippery materials like PTFE, bowden tubing serves the purpose of cleanly delivering filament into the top of the HeatSink. With this role in mind, bowden tubing is much more vital in printers utilising bowden setups, than those using direct drive. 
+[Bowden tubing](../../../products/ptfe-bowden-tubing-100mm-1-75mm-filament/README.md) is a more atypical part of the HotEnd as it is only required for certain HotEnds. Typically made from slippery materials like PTFE, bowden tubing serves the purpose of cleanly delivering filament into the top of the HeatSink. With this role in mind, bowden tubing is much more vital in printers utilising bowden setups, than those using direct drive. 
 
 * In a direct drive setup the extruder is mounted to the top of the HotEnd, feeding directly into the HeatSink.
 * In bowden setups, the extruder is mounted elsewhere on the printer and feeds filament into bowden tubing. The other end of the tubing is inserted into the top of the printer’s HeatSink and is held in place with a collet clip.
@@ -123,7 +123,7 @@ The most effective bowden tubing has a well constrained, slippery filament path 
 
 **![](../../../pictures/Nozzle_social.jpg)**
 
-The [nozzle](../../../collections/nozzles/index.html) is the final piece which completes our HotEnd puzzle, and perhaps the most important. 
+The [nozzle](../../../collections/nozzles/README.md) is the final piece which completes our HotEnd puzzle, and perhaps the most important. 
 
 The internal geometries of a nozzle are precisely angled to allow optimal flow from its orifice and prevent clogs; its external geometries are also important. A well designed nozzle will have a flat tip surrounding its extrusion point which effectively ‘trowels down’ the layers of filament ejected from it. This flattening of layers is vital to ensure they bond to each other and the bed during the printing process. 
 
@@ -133,9 +133,9 @@ Nozzles are interchangeable and fit the user’s purpose. If the user wishes to 
 
 In a similar vein, nozzle materials are also switched out to take advantage of the strengths each material possesses.
 
-For instance, [hardened steel](../../../collections/nozzles/index.html) nozzles excel when faced with abrasive filaments such as carbon fibre, which would otherwise tear up a brass nozzle’s internal geometries. 
+For instance, [hardened steel](../../../collections/nozzles/README.md) nozzles excel when faced with abrasive filaments such as carbon fibre, which would otherwise tear up a brass nozzle’s internal geometries. 
 
-Whereas, [plated copper](../../../collections/nozzles/index.html) nozzles stay robust when heated to high temperatures, which nozzles made of other materials would soften at; making them ideal for printing polymers with substantial glass transitions.
+Whereas, [plated copper](../../../collections/nozzles/README.md) nozzles stay robust when heated to high temperatures, which nozzles made of other materials would soften at; making them ideal for printing polymers with substantial glass transitions.
 
 ## **What HotEnds Print**
 
@@ -183,6 +183,6 @@ Thankfully, heatcreep **can be tamed** and prevented; all it takes it a precisel
 
 So in short, HotEnds are complicated - more complicated than they’re given credit for; and they’re difficult to manufacture well. At E3D we’ve spent been designing HotEnds since 2012 and have done all the worrying for you, ensuring ideal functionality with every piece. Keeping you printing and not have you worrying about: what on earth ‘glass transition’ is; whether or not your temperature is properly balanced or if you'll wake up to a failed print and a clogged nozzle the next morning.
 
-Check out our range of [HotEnds](../../../collections/hotends/index.html).
+Check out our range of [HotEnds](../../../collections/hotends/README.md).
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

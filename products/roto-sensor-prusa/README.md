@@ -14,7 +14,7 @@ of
 
 # Roto Filament Sensor Prusa MK3S Edition
 
-[## Roto Filament Sensor Prusa MK3S Edition](index.html)
+[## Roto Filament Sensor Prusa MK3S Edition](HOME.md)
 
 ## Product Features
 
@@ -39,7 +39,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -54,7 +54,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Roto Filament Sensor Prusa MK3S Edition](../../cdn/shop/files/7_cdcf12dc-c70a-4460-97f1-65030777e5c5.png)
 

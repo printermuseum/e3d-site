@@ -29,4 +29,4 @@ T-Fill™ is available from Saturday April 1st, 2017. Enjoy!
 
 And now introducing SugarFull™! Filament 100% comprised of fine sugar, so that you can print your own sugar cubes!
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

@@ -142,7 +142,7 @@ The V6 nozzle Hot tightening guide focuses on the hotside; the process is the sa
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md) (internal cleaning method)
 * Warm pull (internal cleaning method)
 * Cold pull (internal cleaning method)
 * Brass brush (external cleaning method)
@@ -157,7 +157,7 @@ The V6 nozzle Hot tightening guide focuses on the hotside; the process is the sa
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md) (internal cleaning method)
 * Warm pull (internal cleaning method)
 * Cold pull (internal cleaning method)
 * Brass brush (external cleaning method)
@@ -172,7 +172,7 @@ The V6 nozzle Hot tightening guide focuses on the hotside; the process is the sa
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md) (internal cleaning method)
 * Warm pull (internal cleaning method)
 * Cold pull (internal cleaning method)
 * Brass brush (external cleaning method)
@@ -187,7 +187,7 @@ The V6 nozzle Hot tightening guide focuses on the hotside; the process is the sa
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md) (internal cleaning method)
 * Warm pull (internal cleaning method)
 * Cold pull (internal cleaning method)
 * Brass brush (external cleaning method)
@@ -202,7 +202,7 @@ The V6 nozzle Hot tightening guide focuses on the hotside; the process is the sa
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md) (internal cleaning method)
 
 #### Non-recommended cleaning methods
 
@@ -215,7 +215,7 @@ The V6 nozzle Hot tightening guide focuses on the hotside; the process is the sa
 
 #### Recommended cleaning methods:
 
-* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/index.html) (internal cleaning method)
+* [Nylon cleaning filament](../../products/hotend-cleaning-filament-1-75mm-0-1kg/README.md) (internal cleaning method)
 * Warm pull (internal cleaning method)
 * Cold pull (internal cleaning method)
 * Brass brush (external cleaning method)

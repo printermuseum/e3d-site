@@ -51,4 +51,4 @@ Luckily we’ve been working on creative nozzle coatings since [Nozzle X](../noz
 
 So, when there’s something scary under your print bed or strange ectoplasm oozing out of your nozzle, who you gonna call? Team E3D! 👻
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

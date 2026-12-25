@@ -15,7 +15,7 @@ of
 
 # Revo™ Six Heatsink
 
-[## Revo™ Six Heatsink](index.html)
+[## Revo™ Six Heatsink](HOME.md)
 
 ## Product Features
 
@@ -38,7 +38,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -53,7 +53,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo Six Heatsink](../../cdn/shop/products/Sixsink.jpg)
 ![Image of Revo Six Heatsink](../../cdn/shop/products/Sixsink2.jpg)
@@ -72,8 +72,8 @@ This is a replacement heatsink for [Revo™ Six](../revo-six/index.html "Revo Si
 
 - Identical height, diameter, and groove mounting to E3D V6 for drop-in upgradability
 
-- Works with [Revo HeaterCore](../revo-heatercore/index.html) and [Revo Nozzles](../revo-nozzles/index.html) – change nozzles without tools and hot tightening!
+- Works with [Revo HeaterCore](../revo-heatercore/README.md) and [Revo Nozzles](../revo-nozzles/README.md) – change nozzles without tools and hot tightening!
 
 **Please note:** This heatsink is not compatible E3D V6 ecosystem parts.
 
-Learn all about RapidChange Revo™ in [the blog](../../blogs/news/rapidchangerevo/index.html).
+Learn all about RapidChange Revo™ in [the blog](../../blogs/news/rapidchangerevo/README.md).

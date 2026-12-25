@@ -39,4 +39,4 @@ Volcano borrows from the standard E3D-v6 heater block and uses the same neat and
 
 We’re selling Volcano in easy to get started packs, which contain everything you need to start printing big strong stuff, fast. Volcano packs will contain the new Volcano heater block, an array of Volcano nozzles in many sizes, as well as a new heater cartridge and thermistor with cables. We also include the fixings and all the little trimmings you’ll need to get going. We want to make switching these parts out as easy as possible, and with the Volcano pack you should be able to just unplug your cabling, unscrew the old block, screw on the new one, and start printing!
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

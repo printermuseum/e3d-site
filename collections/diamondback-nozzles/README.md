@@ -15,7 +15,7 @@ Precision-engineered with a polycrystalline diamond (PCD) nozzle tip this ra
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Brand
 (0)
@@ -242,7 +242,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Printer Compatibility
 
@@ -319,7 +319,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Parent Product
 
@@ -328,7 +328,7 @@ Parent Product
 * Volcano (1)
   Volcano (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -342,36 +342,36 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Filament Diameter
 
 * 1.75mm (1)
   1.75mm (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Maximum Temperature
 
 * 300°C (1)
   300°C (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 15 products
 
 * ![Image of DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2](../../cdn/shop/files/DB_H2_Web_Front_04.1016.png)
   ![](../../cdn/shop/files/DB_H2_Web_Angle_02.1004_22487202-620a-44e7-90ac-d0df8738a85b.png)
 
-  ### [DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-hotend-for-bambu-lab-h2d-h2c-h2s-p2s/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-hotend-for-bambu-lab-h2d-h2c-h2s-p2s/README.md)
 
-  ### [DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-hotend-for-bambu-lab-h2d-h2c-h2s-p2s/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-hotend-for-bambu-lab-h2d-h2c-h2s-p2s/README.md)
 
   Regular price
 
@@ -390,9 +390,9 @@ Sort by:
 * ![Image of DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.675.png)
   ![](../../cdn/shop/files/Bambu_A1_DB_04.684.png)
 
-  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/README.md)
 
-  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/README.md)
 
   Regular price
 
@@ -411,9 +411,9 @@ Sort by:
 * ![Image of DiamondBack Prusa Nextruder Nozzles](../../cdn/shop/files/Prusa_Nozzle_0400.png)
   ![](../../cdn/shop/files/Prusa_Nozzle_0600.png)
 
-  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/index.html)
+  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/README.md)
 
-  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/index.html)
+  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/README.md)
 
   Regular price
 
@@ -432,9 +432,9 @@ Sort by:
 * ![Image of DiamondBack Creality Unicorn Nozzles](../../cdn/shop/files/OBXHFCUTAWAYACCURATE.351.png)
   ![](../../cdn/shop/files/untitled.421_69d35ca7-f57f-4175-a17e-2641ae6f19ea.png)
 
-  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/index.html)
+  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/README.md)
 
-  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/index.html)
+  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -453,9 +453,9 @@ Sort by:
 * ![Image of DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../cdn/shop/files/Untitled_design_19_bde1979e-d93b-4ad8-82e5-1d8f553f384d.png)
   ![](../../cdn/shop/files/BambuDiamondBack.311.png)
 
-  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/README.md)
 
-  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/README.md)
 
   Regular price
 
@@ -474,9 +474,9 @@ Sort by:
 * ![Image of Revo DiamondBack Nozzles](../../cdn/shop/files/0250_Diamond.90.png)
   ![](../../cdn/shop/files/0400_Diamond.91.png)
 
-  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/index.html)
+  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/README.md)
 
-  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/index.html)
+  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/README.md)
 
   Regular price
 
@@ -495,9 +495,9 @@ Sort by:
 * ![Image of Revo Genius Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-GEN-PT1K-24V.png)
   ![](../../cdn/shop/files/REVO-HOT-KIT-GEN-PT100-24V.png)
 
-  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/index.html)
+  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/README.md)
 
-  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/index.html)
+  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/README.md)
 
   Regular price
 
@@ -515,9 +515,9 @@ Sort by:
    per
 * ![Image of DiamondBack Volcano Nozzles](../../cdn/shop/files/Untitled_design_36_5fbef8d2-f660-48c8-a415-daae440709b6.png)
 
-  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/index.html)
+  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/README.md)
 
-  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/index.html)
+  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/README.md)
 
   Regular price
 
@@ -536,9 +536,9 @@ Sort by:
 * ![Image of DiamondBack MK8 Nozzles](../../cdn/shop/files/1_d06dffc2-353c-45ab-b76a-03daa6abf1b8.png)
   ![](../../cdn/shop/files/2_d77815a2-b426-486f-9b49-dbd3d6b0fe7d.png)
 
-  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/index.html)
+  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/README.md)
 
-  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/index.html)
+  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/README.md)
 
   Regular price
 
@@ -557,9 +557,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For UltiMaker S5](../../cdn/shop/files/UM_S5_0.25mm.jpg)
   ![](../../cdn/shop/files/UM_S5_0.4mm.jpg)
 
-  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/index.html)
+  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/README.md)
 
-  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/index.html)
+  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/README.md)
 
   Regular price
 
@@ -578,9 +578,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For Creality K1](../../cdn/shop/files/DB_25_K1.png)
   ![](../../cdn/shop/files/DB_04_K1.png)
 
-  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/README.md)
 
-  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/README.md)
 
   Regular price
 
@@ -599,9 +599,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For Creality Spider](../../cdn/shop/files/Spider_0.25mm_542aecaf-23c7-4fa2-8448-fdad45c0e0fa.jpg)
   ![](../../cdn/shop/files/Spider_0.4mm_1baa8347-1f71-44b7-8a3c-916721a29a9c.jpg)
 
-  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/README.md)
 
-  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/README.md)
 
   Regular price
 
@@ -620,9 +620,9 @@ Sort by:
 * ![Image of DiamondBack AnkerMake M5/M5C Nozzles](../../cdn/shop/files/AnkerMake_0.25mm_f5ca67f5-9b90-4704-bd1f-508f03d322bb.jpg)
   ![](../../cdn/shop/files/AnkerMake_0.4mm_5f5d80f3-ee19-4455-b5bb-72ca617700a7.jpg)
 
-  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/index.html)
+  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/README.md)
 
-  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/index.html)
+  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/README.md)
 
   Regular price
 
@@ -641,9 +641,9 @@ Sort by:
 * ![Image of DiamondBack Creality K2 Plus Nozzles](../../cdn/shop/files/DB_K2_04_Front.1139.png)
   ![](../../cdn/shop/files/Untitled_design_42.png)
 
-  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/index.html)
+  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/README.md)
 
-  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/index.html)
+  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/README.md)
 
   Regular price
 
@@ -661,9 +661,9 @@ Sort by:
    per
 * ![Image of DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2](../../cdn/shop/files/DiamondBackSocksforwebsite.png)
 
-  ### [DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-silicone-heatsocks-for-bambu-lab-h2-p2-x2-a2/index.html)
+  ### [DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-silicone-heatsocks-for-bambu-lab-h2-p2-x2-a2/README.md)
 
-  ### [DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-silicone-heatsocks-for-bambu-lab-h2-p2-x2-a2/index.html)
+  ### [DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-silicone-heatsocks-for-bambu-lab-h2-p2-x2-a2/README.md)
 
   Regular price
 

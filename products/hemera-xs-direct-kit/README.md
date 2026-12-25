@@ -16,7 +16,7 @@ of
 
 # V6 Hemera XS Direct Kit
 
-[## V6 Hemera XS Direct Kit](index.html)
+[## V6 Hemera XS Direct Kit](HOME.md)
 
 ## Product Features
 
@@ -57,7 +57,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -71,7 +71,7 @@ Country of Origin:
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of V6 Hemera XS Direct Kit](../../cdn/shop/products/V6HemeraXS2.0.png)
 ![Image of V6 Hemera XS Direct Kit](../../cdn/shop/products/V6HemeraXS3.0.png)
@@ -100,7 +100,7 @@ Built around the E3D ecosystem, Hemera is adaptable to meet your performance req
 
 ### Easily adaptable
 
-The T slot mounting system means you can easily [design mounts](https://e3d-online.zendesk.com/hc/en-us/articles/5722860978205-Hemera-XS-Datasheet "Mounting Guide") for your 3D printer to get you set up as quickly as possible.
+The T slot mounting system means you can easily [design mounts](../../help-centre/articles/5722860978205/index.html "Mounting Guide") for your 3D printer to get you set up as quickly as possible.
 
 ### A system designed to work together
 
@@ -126,7 +126,7 @@ Avoid additional charges and lead time by ordering from [your local E3D Reselle
 
 ## Documentation
 
-[V6 Hemera XS Datasheet](https://e3d-online.zendesk.com/hc/en-us/article_attachments/360018157138 "V6 Hemera XS Datasheet")
+[V6 Hemera XS Datasheet](../../help-centre/pictures-and-files/360018157138.pdf "V6 Hemera XS Datasheet")
 
 ## What's In The Box
 

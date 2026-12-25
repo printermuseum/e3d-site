@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Price
 
@@ -46,23 +46,23 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 1 product
 
 * ![Image of Heatsink with Coupling](../../cdn/shop/products/MicrosoftTeams-image_335.png)
 
-  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/index.html)
+  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/README.md)
 
   Sold out
 
-  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/index.html)
+  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/README.md)
 
   Regular price
 

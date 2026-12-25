@@ -13,7 +13,7 @@ All the parts you need to convert your Revo Setup to print all the way up to 500
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Parent Product
 (0)
@@ -99,7 +99,7 @@ Parent Product
 * Revo Voron (4)
   Revo Voron (4 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -113,29 +113,29 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Maximum Temperature
 
 * 500°C (2)
   500°C (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 5 products
 
 * ![Image of Revo® HTA Nozzles](../../cdn/shop/files/0800_HT.80.png)
   ![](../../cdn/shop/files/0400_HT.78.png)
 
-  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/index.html)
+  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/README.md)
 
-  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/index.html)
+  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/README.md)
 
   Regular price
 
@@ -154,9 +154,9 @@ Sort by:
 * ![Image of Revo High-Temperatre Hotside](../../cdn/shop/files/PT100HT.png)
   ![](../../cdn/shop/files/PT100UHT.png)
 
-  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/index.html)
+  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/README.md)
 
-  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/index.html)
+  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/README.md)
 
   Regular price
 
@@ -175,9 +175,9 @@ Sort by:
 * ![Image of Revo High-Temperature Nozzles](../../cdn/shop/files/0800_HT.80_1ebd872f-e9b2-4cd5-8587-111eb4109e02.png)
   ![](../../cdn/shop/files/0600_HT.79_4dd2b739-857a-47ee-a653-a8cc44cce09a.png)
 
-  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/index.html)
+  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/README.md)
 
-  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/index.html)
+  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/README.md)
 
   Regular price
 
@@ -196,9 +196,9 @@ Sort by:
 * ![Image of Revo High Temperature HeaterBlock](../../cdn/shop/files/HTHeaterBlock2.png)
   ![](../../cdn/shop/files/HTHeaterBlock1.png)
 
-  ### [Revo™ High-Temperature HeaterBlock](../../products/revo-high-temperature-heaterblock/index.html)
+  ### [Revo™ High-Temperature HeaterBlock](../../products/revo-high-temperature-heaterblock/README.md)
 
-  ### [Revo™ High-Temperature HeaterBlock](../../products/revo-high-temperature-heaterblock/index.html)
+  ### [Revo™ High-Temperature HeaterBlock](../../products/revo-high-temperature-heaterblock/README.md)
 
   Regular price
 
@@ -216,9 +216,9 @@ Sort by:
    per
 * ![Image of Revo High Temperature HeaterBlock](../../cdn/shop/files/RevoHTHeaterCartridge.png)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
   Regular price
 

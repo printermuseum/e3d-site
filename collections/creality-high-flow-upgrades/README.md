@@ -15,7 +15,7 @@ Unlock **next-level extrusion performance** and **impressive flow rate boosts** 
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -90,7 +90,7 @@ Printer Compatibility
 * Creality Hi (1)
   Creality Hi (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -104,22 +104,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 3 products
 
 * ![Image of High Flow ObXidian® Creality K2 Plus Nozzles](../../cdn/shop/files/0.4mm.png)
   ![](../../cdn/shop/files/HeroImage.png)
 
-  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/index.html)
+  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/README.md)
 
-  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/index.html)
+  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/README.md)
 
   Regular price
 
@@ -138,9 +138,9 @@ Sort by:
 * ![Image of Creality High Flow Brass Unicorn Nozzles](../../cdn/shop/files/HF_Brass_0.6mm_1.png)
   ![](../../cdn/shop/files/HFBrassCutaway.png)
 
-  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/index.html)
+  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/README.md)
 
-  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/index.html)
+  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -159,9 +159,9 @@ Sort by:
 * ![Image of Creality High Flow ObXidian®  Unicorn Nozzles](../../cdn/shop/files/Creality_K1_Nozzle.299.png)
   ![](../../cdn/shop/files/HFObXCutaway.png)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
   Regular price
 

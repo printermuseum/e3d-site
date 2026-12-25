@@ -14,7 +14,7 @@ of
 
 # Sanjay Mortimer Foundation Cotton Tote Bag
 
-[## Sanjay Mortimer Foundation Cotton Tote Bag](index.html)
+[## Sanjay Mortimer Foundation Cotton Tote Bag](HOME.md)
 
 ## Product Features
 
@@ -37,7 +37,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -52,7 +52,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Sanjay Mortimer Foundation Cotton Tote Bag](../../cdn/shop/files/Untitleddesign_16.png)
 

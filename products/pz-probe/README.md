@@ -16,7 +16,7 @@ of
 
 # PZ Probe™
 
-[## PZ Probe™](index.html)
+[## PZ Probe™](HOME.md)
 
 ## Product Features
 
@@ -39,7 +39,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -54,7 +54,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of PZ Probe](../../cdn/shop/files/bedcloseup.189.png)
 ![Image of PZ Probe](../../cdn/shop/files/PZWasherKit_V2.png)
@@ -77,7 +77,7 @@ Whether it’s for a 3D printing application or something entirely different –
 
 ### Configuring the PZ Probe Board
 
-The PZ Board can be customised in [5 different ways](../../pages/e3d-support-pz-probe/index.html), allowing you to choose the communication device that best suits you. Various commands can be used to fine-tune the settings, which are then saved to the preset of your choice. Further details about the PZ Probe configuration and commands are available in our [technical datasheet](../../pages/e3d-support-pz-probe/index.html). 
+The PZ Board can be customised in [5 different ways](../../pages/e3d-support-pz-probe/README.md), allowing you to choose the communication device that best suits you. Various commands can be used to fine-tune the settings, which are then saved to the preset of your choice. Further details about the PZ Probe configuration and commands are available in our [technical datasheet](../../pages/e3d-support-pz-probe/README.md). 
 
 **Please note:** The PZ Probe is an experimental device and may require additional configuration, fine-tuning and troubleshooting. The PZ Washer is sensitive to damage from excessive force, or damage to the FFC. Care should be taken at all times. Do not disassemble the PZ Voron Heatsink.
 

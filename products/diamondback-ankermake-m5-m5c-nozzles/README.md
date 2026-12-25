@@ -18,7 +18,7 @@ of
 
 # DiamondBack AnkerMake M5/M5C Nozzles
 
-[## DiamondBack AnkerMake M5/M5C Nozzles](index.html)
+[## DiamondBack AnkerMake M5/M5C Nozzles](HOME.md)
 
 ## Product Features
 
@@ -53,7 +53,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -68,7 +68,7 @@ US
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of DiamondBack AnkerMake M5/M5C Nozzles](../../cdn/shop/files/AnkerMake_0.4mm_5f5d80f3-ee19-4455-b5bb-72ca617700a7.jpg)
 ![Image of DiamondBack AnkerMake M5/M5C Nozzles](../../cdn/shop/files/AnkerMake_0.25mm_f5ca67f5-9b90-4704-bd1f-508f03d322bb.jpg)

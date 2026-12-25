@@ -11,7 +11,7 @@ Link
 
 After a year of cancelled events, things are finally getting back to normal! This meant we were able to visit [TCT](https://www.tct3sixty.com/event/en/page/home) this year and catch up with our friends in the 3D printing industry.
 
-This year’s E3D booth dominated our exhibition hall, with shiny new professional branding, new [OEM case studies](../../../pages/case-studies/index.html), and a hugely positive response to the announcement of our brand new HotEnd ecosystem – [RapidChange Revo](../rapidchangerevo/index.html).
+This year’s E3D booth dominated our exhibition hall, with shiny new professional branding, new [OEM case studies](../../../pages/case-studies/README.md), and a hugely positive response to the announcement of our brand new HotEnd ecosystem – [RapidChange Revo](../rapidchangerevo/README.md).
 
 ![Team E3D at TCT 3Sixty 2021](../../../pictures/teame3d2.jpg)
 
@@ -21,7 +21,7 @@ Here are our top five highlights:
 
 ## 1. We announced RapidChange Revo
 
-We announced the first three members of our new RapidChange Revo ecosystem: Revo Micro, Revo Six, and Revo Hemera. Each of these HotEnds are set to include 0.25, 0.4, 0.6 and 0.8mm brass RapidChange nozzles when they launch later in the year. Read more in [the announcement blog](../rapidchangerevo/index.html).
+We announced the first three members of our new RapidChange Revo ecosystem: Revo Micro, Revo Six, and Revo Hemera. Each of these HotEnds are set to include 0.25, 0.4, 0.6 and 0.8mm brass RapidChange nozzles when they launch later in the year. Read more in [the announcement blog](../rapidchangerevo/README.md).
 
 The response to our announcement was glowing, with press coverage from [3D Printing Industry](https://3dprintingindustry.com/news/e3d-online-launches-its-new-3d-printer-hotend-range-rapidchange-revo-196938/), [All 3DP](https://all3dp.com/4/e3d-reveals-the-rapidchange-revo-ecosystem/), [Electronics Weekly](https://www.electronicsweekly.com/news/products/emech-enclosures/uk-made-e3d-3d-printing-hot-end-tool-free-nozzle-change-2021-09/), and our good friend [Vector](https://www.youtube.com/channel/UCIi0sokRP7JKU-f0HHIhicw "Vector3D") [3D](https://www.youtube.com/channel/UCIi0sokRP7JKU-f0HHIhicw "Vector3D"):
 
@@ -87,8 +87,8 @@ See the full video from [Linus Tech Tips](https://youtu.be/C3xeBlEuufw?t=75 "E3D
 
 In other news, we recently made the shortlist for the 3D Printing Industry Awards. Shortlists are now open for voting until the 20th of October. Cast your votes [here](https://3dprintingindustry.com/news/2021-3d-printing-industry-awards-vote-now-196425/ "Vote for E3D in the 3D Printing Industry Awards").
 
-Follow [our blog](../index.html) or chat with us on [Discord](https://discord.com/invite/Y3YEe5j) for up-to-the minute E3D updates. And don’t forget to reserve your place in the queue for RapidChange when it goes on sale later in the year!
+Follow [our blog](../HOME.md) or chat with us on [Discord](https://discord.com/invite/Y3YEe5j) for up-to-the minute E3D updates. And don’t forget to reserve your place in the queue for RapidChange when it goes on sale later in the year!
 
 [RapidChange: Be the first to know more](https://mailchi.mp/e1bed6f4740e/rapidchange-interest)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

@@ -18,7 +18,7 @@ of
 
 # Duet 3 ToolBoard for Roto Extruder
 
-[## Duet 3 ToolBoard for Roto Extruder](index.html)
+[## Duet 3 ToolBoard for Roto Extruder](HOME.md)
 
 ## Product Features
 
@@ -41,7 +41,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -56,7 +56,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Duet 3 ToolBoard for Roto Extruder](../../cdn/shop/files/Duet3RotoToolboardv1.0_3.png)
 ![Image of Duet 3 ToolBoard for Roto Extruder](../../cdn/shop/files/Duet3RotoToolboardv1.0_2.png)

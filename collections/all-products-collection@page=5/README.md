@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../all-products-collection/index.html)
+[Remove all](../all-products-collection/README.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Maximum Temperature
 
@@ -592,22 +592,22 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../all-products-collection/index.html)
+[Clear](../all-products-collection/README.md)
 
 Sort by:
 
-[Remove all](../all-products-collection/index.html)
+[Remove all](../all-products-collection/README.md)
 
-[Remove all](../all-products-collection/index.html)
+[Remove all](../all-products-collection/README.md)
 
 ## 170 products
 
 * ![Image of Revo High-Temperatre Hotside](../../cdn/shop/files/PT100HT.png)
   ![](../../cdn/shop/files/PT100UHT.png)
 
-  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/index.html)
+  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/README.md)
 
-  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/index.html)
+  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/README.md)
 
   Regular price
 
@@ -625,9 +625,9 @@ Sort by:
    per
 * ![Image of Hemera Idler Kit](../../cdn/shop/products/IdlerKit.jpg)
 
-  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/index.html)
+  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/README.md)
 
-  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/index.html)
+  ### [E3D Hemera Idler Kit](../../products/e3d-hemera-idler-kit/README.md)
 
   Regular price
 
@@ -646,11 +646,11 @@ Sort by:
 * ![Image of Heat Heatshrink Wrap Assortment](../../cdn/shop/products/heatshrink-hero.jpg)
   ![](../../cdn/shop/products/61299_6_999535e5-6f4b-422f-93fb-f9708e4e9e7f.jpg)
 
-  ### [Heat Shrink Wrap Assortment (127 pcs)](../../products/heat-shrink-wrap-assortment-127-pcs/index.html)
+  ### [Heat Shrink Wrap Assortment (127 pcs)](../../products/heat-shrink-wrap-assortment-127-pcs/README.md)
 
   Sold out
 
-  ### [Heat Shrink Wrap Assortment (127 pcs)](../../products/heat-shrink-wrap-assortment-127-pcs/index.html)
+  ### [Heat Shrink Wrap Assortment (127 pcs)](../../products/heat-shrink-wrap-assortment-127-pcs/README.md)
 
   Regular price
 
@@ -671,9 +671,9 @@ Sort by:
 * ![Image of Revo® High Flow HTA Nozzles](../../cdn/shop/files/1400_HFHTX.89.png)
   ![](../../cdn/shop/files/1200_HFHTX.88.png)
 
-  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/index.html)
+  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/README.md)
 
-  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/index.html)
+  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/README.md)
 
   Regular price
 
@@ -692,9 +692,9 @@ Sort by:
 * ![Image of Hemera XS Motor](../../cdn/shop/products/XSMotor1.png)
   ![](../../cdn/shop/products/XSMotor2.png)
 
-  ### [Hemera XS Motor](../../products/hemera-xs-motor/index.html)
+  ### [Hemera XS Motor](../../products/hemera-xs-motor/README.md)
 
-  ### [Hemera XS Motor](../../products/hemera-xs-motor/index.html)
+  ### [Hemera XS Motor](../../products/hemera-xs-motor/README.md)
 
   Regular price
 
@@ -712,9 +712,9 @@ Sort by:
    per
 * ![Image of Revo Six Coldside Kits](../../cdn/shop/files/REVO-SIX-12V24V-COLD.jpg)
 
-  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/index.html)
+  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/README.md)
 
-  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/index.html)
+  ### [Revo Six Coldside Kits](../../products/revo-six-coldside-kits/README.md)
 
   Regular price
 
@@ -733,9 +733,9 @@ Sort by:
 * ![Image of ObXiDian® 500 Prusa Nextruder Nozzles](../../cdn/shop/files/0600_OBD_PRUSA_SF.851.png)
   ![](../../cdn/shop/files/0400_OBD_PRUSA_SF.850.png)
 
-  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/index.html)
+  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/README.md)
 
-  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/index.html)
+  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/README.md)
 
   Regular price
 
@@ -754,9 +754,9 @@ Sort by:
 * ![Image of Revo Creality Coldside Kits](../../cdn/shop/files/REVO-CR-COLD.png)
   ![](../../cdn/shop/files/REVO-CR-SPR-COLD_dc378b66-4f8b-410f-a5aa-d72045e4a032.png)
 
-  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/index.html)
+  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/README.md)
 
-  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/index.html)
+  ### [Revo Creality Coldside Kits](../../products/revo-creality-coldside-kits/README.md)
 
   Regular price
 
@@ -775,9 +775,9 @@ Sort by:
 * ![Image of Revo Six Heatsink](../../cdn/shop/products/Sixsink.jpg)
   ![](../../cdn/shop/products/Sixsink2.jpg)
 
-  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/index.html)
+  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/README.md)
 
-  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/index.html)
+  ### [Revo™ Six Heatsink](../../products/revo-six-heatsink/README.md)
 
   Regular price
 
@@ -796,9 +796,9 @@ Sort by:
 * ![Image of Roto Extruder](../../cdn/shop/files/rotoforborochure.522.png)
   ![](../../cdn/shop/files/RotoSensored.jpg)
 
-  ### [Roto Extruder](../../products/roto-extruder/index.html)
+  ### [Roto Extruder](../../products/roto-extruder/README.md)
 
-  ### [Roto Extruder](../../products/roto-extruder/index.html)
+  ### [Roto Extruder](../../products/roto-extruder/README.md)
 
   Regular price
 
@@ -816,9 +816,9 @@ Sort by:
    per
 * ![Image of E3D Volcano Nozzle X 1.75mm Nozzle](../../cdn/shop/files/nozzle-Volcano-NozX.webp)
 
-  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/index.html)
+  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/README.md)
 
-  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/index.html)
+  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/README.md)
 
   Regular price
 
@@ -837,9 +837,9 @@ Sort by:
 * ![Image of E3D V6 Nozzle X Nozzles 1.75mm](../../cdn/shop/files/Nozzlecollection.114.png)
   ![](../../cdn/shop/files/V6-NozzleX-Hero.webp)
 
-  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/index.html)
+  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/README.md)
 
-  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/index.html)
+  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/README.md)
 
   Regular price
 
@@ -857,9 +857,9 @@ Sort by:
    per
 * ![Image of Hemera Replacement Drivetrain](../../cdn/shop/products/20210119_155609.jpg)
 
-  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/index.html)
+  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/README.md)
 
-  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/index.html)
+  ### [Hemera Replacement Drivetrain](../../products/hemera-drivetrain-replacement/README.md)
 
   Regular price
 
@@ -878,9 +878,9 @@ Sort by:
 * ![Image of Revo High Flow ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0400OBD.png)
   ![](../../cdn/shop/files/Revo0600OBD.png)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
   Regular price
 
@@ -899,9 +899,9 @@ Sort by:
 * ![Image of High Flow ObXidian® Creality K2 Plus Nozzles](../../cdn/shop/files/0.4mm.png)
   ![](../../cdn/shop/files/HeroImage.png)
 
-  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/index.html)
+  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/README.md)
 
-  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/index.html)
+  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/README.md)
 
   Regular price
 
@@ -920,9 +920,9 @@ Sort by:
 * ![Image of MK8 Nozzles](../../cdn/shop/products/MK81.png)
   ![](../../cdn/shop/products/MK8.6.png)
 
-  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/index.html)
+  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/README.md)
 
-  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/index.html)
+  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/README.md)
 
   Regular price
 

@@ -47,23 +47,23 @@ I’ve only really used a few, and I only own two myself! Once I got the kinks w
 
 **Did you know we make the HotEnds for those? On that note, do you have a favourite 3D printing HotEnd?! We noticed an E3D V6 in your logo!**
 
-Good eye! 😉 The [E3D V6](../../../products/v6-all-metal-hotend/index.html) was the first HotEnd I really got on with, and still one of my favourites. I also chose it for the logo because it’s very visually distinctive, and people recognise it! Designers recognise good design, basically. **😉**
+Good eye! 😉 The [E3D V6](../../../products/v6-all-metal-hotend/README.md) was the first HotEnd I really got on with, and still one of my favourites. I also chose it for the logo because it’s very visually distinctive, and people recognise it! Designers recognise good design, basically. **😉**
 
 ![Allie Katz creates logo with a V6 HotEnd](../../../pictures/GraphicLogo02.png)
 
 *Our [V6 HotEnd](../../../products/v6-all-metal-hotend/index.html "E3D V6") made it into Allie's logo (even the groove mount!)*
 
-I’m very torn between whether my favourite 3D printing HotEnd is V6 or [Volcano HotEnds](../../../products/supervolcano-upgrade-kit/index.html). I LOVE the Volcano for its increased volumetric flow; I can print with pretty much the biggest nozzles imaginable for 1.75mm filament, and it never struggles. That said, it doesn’t have the nozzle range the V6 has, and as everyone on the internet already knows, I love me some nozzle variation. I currently have over 15 different [V6 nozzles](../../../products/v6-nozzles/index.html) and I’ve used almost every single one.
+I’m very torn between whether my favourite 3D printing HotEnd is V6 or [Volcano HotEnds](../../../products/supervolcano-upgrade-kit/README.md). I LOVE the Volcano for its increased volumetric flow; I can print with pretty much the biggest nozzles imaginable for 1.75mm filament, and it never struggles. That said, it doesn’t have the nozzle range the V6 has, and as everyone on the internet already knows, I love me some nozzle variation. I currently have over 15 different [V6 nozzles](../../../products/v6-nozzles/README.md) and I’ve used almost every single one.
 
 ### ***“The E3D V6 was the first HotEnd I really got on with, and still one of my favourites”***
 
 **Do you have a dream 3D printing setup?**
 
-There are probably quite a few 3D printers that I would love to get my hands on to try, but I think if I had to narrow it down, the [ToolChanger](../../../pages/toolchanger/index.html) is right at the top of the list because it can do SO MANY things, [beyond even additive manufacturing](../hemera-toolchanger/index.html). That would also give me an opportunity to get to try out more different HotEnds, like the [Revo](https://e3d-online.com/pages/revo)!
+There are probably quite a few 3D printers that I would love to get my hands on to try, but I think if I had to narrow it down, the [ToolChanger](../../../pages/toolchanger/README.md) is right at the top of the list because it can do SO MANY things, [beyond even additive manufacturing](../hemera-toolchanger/README.md). That would also give me an opportunity to get to try out more different HotEnds, like the [Revo](https://e3d-online.com/pages/revo)!
 
 **What about 3D printing materials? I bet you’ve seen a few of those in your time.**
 
-I LOVE colour, so my prints are often PLA, recycled or eco-friendly PLA where possible. That said, I have a deep love for the wild possibilities of TPU and have been working on [mastering the tricky material](../../../products/revo-hemera/index.html). I’m looking forward to levelling up with even softer TPU in the future.
+I LOVE colour, so my prints are often PLA, recycled or eco-friendly PLA where possible. That said, I have a deep love for the wild possibilities of TPU and have been working on [mastering the tricky material](../../../products/revo-hemera/README.md). I’m looking forward to levelling up with even softer TPU in the future.
 
 **We might have an extrusion system hitting the shelves soon to help with that 😉**
 **Tell us more about your clean air necklace project. What was the process to make it? Where’s the worst pollution it’s picked up so far?**
@@ -116,6 +116,6 @@ Don’t forget to check out [Allie’s portfolio](https://katzcreates.com/portfo
 
 Want to learn more about the makers and shakers in the 3D printing community? Keep an eye on the E3D blog!
 
-**[Explore E3D blog](../index.html)**
+**[Explore E3D blog](../HOME.md)**
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

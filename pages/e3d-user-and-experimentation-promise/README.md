@@ -12,7 +12,7 @@ By confirming your order using the ‘Revo User Error/Experimentation Promise di
 * 90-day Experimentation cover for Revo nozzles, in addition to your standard user warranty.
   + If your Revo nozzle breaks due to user error, E3D offers you 50% off the full price of a like-for-like replacement Revo nozzle. "Like-for-like" means the same variant nozzle in both material and orifice diameter.
 * Proof of purchase within the last 90 days is required; a receipt from either the E3D store or a genuine reseller channel will be accepted. E3D reserves the right to request return of the damaged nozzle at the shipper’s cost.
-* The Revo User Error/Experimentation Promise discount is only redeemable via [www.e3d-online.com](../../index.html). You must log in or create an account to redeem the offer.
+* The Revo User Error/Experimentation Promise discount is only redeemable via [www.e3d-online.com](../../HOME.md). You must log in or create an account to redeem the offer.
 * Only one discount code can be used per order, per person.
 * The discount code is not valid in conjunction with any other voucher code or offer unless otherwise stated.
 

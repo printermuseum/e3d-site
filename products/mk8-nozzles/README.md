@@ -18,7 +18,7 @@ of
 
 # E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers
 
-[## E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](index.html)
+[## E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](HOME.md)
 
 ## Product Features
 
@@ -57,7 +57,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -72,7 +72,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of MK8 Nozzles](../../cdn/shop/products/MK81.png)
 ![Image of MK8 Nozzles](../../cdn/shop/products/MK8.6.png)
@@ -104,7 +104,7 @@ Nozzle Diameter
 E3D's brass MK8 nozzles have optimal thermal properties for everyday printing, providing smooth layers for standard non-abrasive applications. Use our small nozzle orifices to achieve fine details or larger nozzle orifice sizes for more substantial, stronger prints. E3D’s MK8 Nozzles use the same tried and tested internal geometry as our V6 and Revo range of Nozzles. Helping you to avoid high back pressure issues.
 
 **Compatibility**
-A full list of compatible printers can be found [here](https://e3d-online.zendesk.com/hc/en-us/articles/6001996167197-MK8-Nozzle-compatibility-list "MK8 Compatibility")
+A full list of compatible printers can be found [here](../../help-centre/articles/6001996167197-MK8-Nozzle-compatibility-list/index.html "MK8 Compatibility")
 
 ### Buying Outside the UK?
 

@@ -15,7 +15,7 @@ A collection of the most popular Duet 3D products resold by E3D.
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Price
 
@@ -50,24 +50,24 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 1 product
 
 * ![Image of Duet 3 ToolBoard for Roto Extruder](../../cdn/shop/files/Duet3RotoToolboardv1.0_3.png)
   ![](../../cdn/shop/files/Duet3RotoToolboardv1.0_2.png)
 
-  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/index.html)
+  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/README.md)
 
   Sold out
 
-  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/index.html)
+  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/README.md)
 
   Regular price
 

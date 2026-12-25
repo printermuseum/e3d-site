@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Maximum Temperature
 
@@ -592,21 +592,21 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 172 products
 
 * ![Image of DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2](../../cdn/shop/files/DiamondBackSocksforwebsite.png)
 
-  ### [DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-silicone-heatsocks-for-bambu-lab-h2-p2-x2-a2/index.html)
+  ### [DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-silicone-heatsocks-for-bambu-lab-h2-p2-x2-a2/README.md)
 
-  ### [DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-silicone-heatsocks-for-bambu-lab-h2-p2-x2-a2/index.html)
+  ### [DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-silicone-heatsocks-for-bambu-lab-h2-p2-x2-a2/README.md)
 
   Regular price
 
@@ -625,9 +625,9 @@ Sort by:
 * ![Image of DiamondBack Creality K2 Plus Nozzles](../../cdn/shop/files/DB_K2_04_Front.1139.png)
   ![](../../cdn/shop/files/Untitled_design_42.png)
 
-  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/index.html)
+  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/README.md)
 
-  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/index.html)
+  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/README.md)
 
   Regular price
 
@@ -646,11 +646,11 @@ Sort by:
 * ![Image of Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P](../../cdn/shop/files/untitled.922_1.png)
   ![](../../cdn/shop/files/Bambu_Gear_Setup.1110.png)
 
-  ### [Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P & P1S](../../products/bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/index.html)
+  ### [Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P & P1S](../../products/bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/README.md)
 
   Sold out
 
-  ### [Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P & P1S](../../products/bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/index.html)
+  ### [Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P & P1S](../../products/bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/README.md)
 
   Regular price
 
@@ -671,9 +671,9 @@ Sort by:
 * ![Image of DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2](../../cdn/shop/files/DB_H2_Web_Front_04.1016.png)
   ![](../../cdn/shop/files/DB_H2_Web_Angle_02.1004_22487202-620a-44e7-90ac-d0df8738a85b.png)
 
-  ### [DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-hotend-for-bambu-lab-h2d-h2c-h2s-p2s/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-hotend-for-bambu-lab-h2d-h2c-h2s-p2s/README.md)
 
-  ### [DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-hotend-for-bambu-lab-h2d-h2c-h2s-p2s/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-hotend-for-bambu-lab-h2d-h2c-h2s-p2s/README.md)
 
   Regular price
 
@@ -692,9 +692,9 @@ Sort by:
 * ![Image of Revo ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0800OBD_d57e1287-45f2-41bc-8fe2-6c36c94a1e34.png)
   ![](../../cdn/shop/files/Revo0400OBD_f5ac936a-e916-47d2-a710-edcc4700b8a7.png)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
   Regular price
 
@@ -713,9 +713,9 @@ Sort by:
 * ![Image of High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../cdn/shop/files/ObXiDian_500_H2P2X2A2_Black_0.6mm_1.png)
   ![](../../cdn/shop/files/ObXiDian_500_H2P2X2A2_Black_0.6mm_2.png)
 
-  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/index.html)
+  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/README.md)
 
-  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/index.html)
+  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/README.md)
 
   Regular price
 
@@ -734,9 +734,9 @@ Sort by:
 * ![Image of High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/Allinone.808.png)
   ![](../../cdn/shop/files/Allinone.802.png)
 
-  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/index.html)
+  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/README.md)
 
-  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/index.html)
+  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/README.md)
 
   Regular price
 
@@ -755,9 +755,9 @@ Sort by:
 * ![Image of Revo High Flow ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0400OBD.png)
   ![](../../cdn/shop/files/Revo0600OBD.png)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
   Regular price
 
@@ -776,9 +776,9 @@ Sort by:
 * ![Image of ObXiDian® 500 Prusa Nextruder Nozzles](../../cdn/shop/files/0600_OBD_PRUSA_SF.851.png)
   ![](../../cdn/shop/files/0400_OBD_PRUSA_SF.850.png)
 
-  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/index.html)
+  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/README.md)
 
-  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/index.html)
+  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/README.md)
 
   Regular price
 
@@ -797,9 +797,9 @@ Sort by:
 * ![Image of DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.675.png)
   ![](../../cdn/shop/files/Bambu_A1_DB_04.684.png)
 
-  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/README.md)
 
-  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/README.md)
 
   Regular price
 
@@ -818,9 +818,9 @@ Sort by:
 * ![Image of High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.678.png)
   ![](../../cdn/shop/files/Bambu_A1_DB_04.668.png)
 
-  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/index.html)
+  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/README.md)
 
-  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/index.html)
+  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/README.md)
 
   Regular price
 
@@ -839,9 +839,9 @@ Sort by:
 * ![Image of High Flow ObXidian® Creality K2 Plus Nozzles](../../cdn/shop/files/0.4mm.png)
   ![](../../cdn/shop/files/HeroImage.png)
 
-  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/index.html)
+  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/README.md)
 
-  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/index.html)
+  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/README.md)
 
   Regular price
 
@@ -860,9 +860,9 @@ Sort by:
 * ![Image of Standard Heater Cartridge 40W](../../cdn/shop/files/Red_Heater.jpg)
   ![](../../cdn/shop/files/Yellow_Heater.jpg)
 
-  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/README.md)
 
-  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/README.md)
 
   Regular price
 
@@ -881,9 +881,9 @@ Sort by:
 * ![Image of E3D V6 Nozzle X Nozzles 1.75mm](../../cdn/shop/files/Nozzlecollection.114.png)
   ![](../../cdn/shop/files/V6-NozzleX-Hero.webp)
 
-  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/index.html)
+  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/README.md)
 
-  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/index.html)
+  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/README.md)
 
   Regular price
 
@@ -902,9 +902,9 @@ Sort by:
 * ![Image of DiamondBack Creality Unicorn Nozzles](../../cdn/shop/files/OBXHFCUTAWAYACCURATE.351.png)
   ![](../../cdn/shop/files/untitled.421_69d35ca7-f57f-4175-a17e-2641ae6f19ea.png)
 
-  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/index.html)
+  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/README.md)
 
-  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/index.html)
+  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -923,9 +923,9 @@ Sort by:
 * ![Image of DiamondBack Prusa Nextruder Nozzles](../../cdn/shop/files/Prusa_Nozzle_0400.png)
   ![](../../cdn/shop/files/Prusa_Nozzle_0600.png)
 
-  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/index.html)
+  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/README.md)
 
-  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/index.html)
+  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/README.md)
 
   Regular price
 

@@ -14,7 +14,7 @@ of
 
 # Revo™ Voron HeatSink
 
-[## Revo™ Voron HeatSink](index.html)
+[## Revo™ Voron HeatSink](HOME.md)
 
 ## Product Features
 
@@ -37,7 +37,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -52,7 +52,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo Voron HeatSink](../../cdn/shop/products/TopDownView_1.jpg)
 

@@ -15,7 +15,7 @@ The full range of nozzles from E3D. V6, Volcano, SuperVolcano, Cyclops, Revo, Zo
 
 ## Filter:
 
-[Remove all](../nozzles/index.html)
+[Remove all](../nozzles/README.md)
 
 Printer Brand
 (0)
@@ -345,7 +345,7 @@ Printer Brand
 * Bambu Lab (1)
   Bambu Lab (1 products)
 
-[Clear](../nozzles/index.html)
+[Clear](../nozzles/README.md)
 
 Printer Compatibility
 
@@ -428,7 +428,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../nozzles/index.html)
+[Clear](../nozzles/README.md)
 
 Parent Product
 
@@ -461,7 +461,7 @@ Parent Product
 * Revo Voron (7)
   Revo Voron (7 products)
 
-[Clear](../nozzles/index.html)
+[Clear](../nozzles/README.md)
 
 Price
 
@@ -475,14 +475,14 @@ From
 
 To
 
-[Clear](../nozzles/index.html)
+[Clear](../nozzles/README.md)
 
 Filament Diameter
 
 * 1.75mm (8)
   1.75mm (8 products)
 
-[Clear](../nozzles/index.html)
+[Clear](../nozzles/README.md)
 
 Compatible filament
 
@@ -503,7 +503,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../nozzles/index.html)
+[Clear](../nozzles/README.md)
 
 Maximum Temperature
 
@@ -512,22 +512,22 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../nozzles/index.html)
+[Clear](../nozzles/README.md)
 
 Sort by:
 
-[Remove all](../nozzles/index.html)
+[Remove all](../nozzles/README.md)
 
-[Remove all](../nozzles/index.html)
+[Remove all](../nozzles/README.md)
 
 ## 45 products
 
 * ![Image of DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.675.png)
   ![](../../cdn/shop/files/Bambu_A1_DB_04.684.png)
 
-  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/README.md)
 
-  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/README.md)
 
   Regular price
 
@@ -546,9 +546,9 @@ Sort by:
 * ![Image of Creality High Flow Brass Unicorn Nozzles](../../cdn/shop/files/HF_Brass_0.6mm_1.png)
   ![](../../cdn/shop/files/HFBrassCutaway.png)
 
-  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/index.html)
+  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/README.md)
 
-  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/index.html)
+  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -567,9 +567,9 @@ Sort by:
 * ![Image of Revo High-Temperature Nozzles](../../cdn/shop/files/0800_HT.80_1ebd872f-e9b2-4cd5-8587-111eb4109e02.png)
   ![](../../cdn/shop/files/0600_HT.79_4dd2b739-857a-47ee-a653-a8cc44cce09a.png)
 
-  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/index.html)
+  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/README.md)
 
-  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/index.html)
+  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/README.md)
 
   Regular price
 
@@ -588,9 +588,9 @@ Sort by:
 * ![Image of Creality High Flow ObXidian®  Unicorn Nozzles](../../cdn/shop/files/Creality_K1_Nozzle.299.png)
   ![](../../cdn/shop/files/HFObXCutaway.png)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -608,9 +608,9 @@ Sort by:
    per
 * ![Image of E3D Volcano ObXidian](../../cdn/shop/files/nozzle-Volcano-HS_73b38b55-1a83-4a54-8ce7-601a10627752.webp)
 
-  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/index.html)
+  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/README.md)
 
-  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/index.html)
+  ### [E3D Volcano ObXidian](../../products/e3d-volcano-obxidian/README.md)
 
   Regular price
 
@@ -629,9 +629,9 @@ Sort by:
 * ![Image of DiamondBack Creality Unicorn Nozzles](../../cdn/shop/files/OBXHFCUTAWAYACCURATE.351.png)
   ![](../../cdn/shop/files/untitled.421_69d35ca7-f57f-4175-a17e-2641ae6f19ea.png)
 
-  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/index.html)
+  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/README.md)
 
-  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/index.html)
+  ### [DiamondBack Creality Unicorn Nozzles](../../products/diamondback-creality-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -650,9 +650,9 @@ Sort by:
 * ![Image of DiamondBack MK8 Nozzles](../../cdn/shop/files/1_d06dffc2-353c-45ab-b76a-03daa6abf1b8.png)
   ![](../../cdn/shop/files/2_d77815a2-b426-486f-9b49-dbd3d6b0fe7d.png)
 
-  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/index.html)
+  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/README.md)
 
-  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/index.html)
+  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/README.md)
 
   Regular price
 
@@ -670,9 +670,9 @@ Sort by:
    per
 * ![Image of DiamondBack Volcano Nozzles](../../cdn/shop/files/Untitled_design_36_5fbef8d2-f660-48c8-a415-daae440709b6.png)
 
-  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/index.html)
+  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/README.md)
 
-  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/index.html)
+  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/README.md)
 
   Regular price
 
@@ -691,9 +691,9 @@ Sort by:
 * ![Image of Triple Pack of MK8 Nozzles](../../cdn/shop/products/4_-_Copy.jpg)
   ![](../../cdn/shop/products/MK8.4_-_Copy.jpg)
 
-  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/index.html)
+  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/README.md)
 
-  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/index.html)
+  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/README.md)
 
   Regular price
 
@@ -712,9 +712,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For Creality K1](../../cdn/shop/files/DB_25_K1.png)
   ![](../../cdn/shop/files/DB_04_K1.png)
 
-  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/README.md)
 
-  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/README.md)
 
   Regular price
 
@@ -733,9 +733,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For UltiMaker S5](../../cdn/shop/files/UM_S5_0.25mm.jpg)
   ![](../../cdn/shop/files/UM_S5_0.4mm.jpg)
 
-  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/index.html)
+  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/README.md)
 
-  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/index.html)
+  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/README.md)
 
   Regular price
 
@@ -754,9 +754,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For Creality Spider](../../cdn/shop/files/Spider_0.25mm_542aecaf-23c7-4fa2-8448-fdad45c0e0fa.jpg)
   ![](../../cdn/shop/files/Spider_0.4mm_1baa8347-1f71-44b7-8a3c-916721a29a9c.jpg)
 
-  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/README.md)
 
-  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/README.md)
 
   Regular price
 
@@ -775,9 +775,9 @@ Sort by:
 * ![Image of DiamondBack AnkerMake M5/M5C Nozzles](../../cdn/shop/files/AnkerMake_0.25mm_f5ca67f5-9b90-4704-bd1f-508f03d322bb.jpg)
   ![](../../cdn/shop/files/AnkerMake_0.4mm_5f5d80f3-ee19-4455-b5bb-72ca617700a7.jpg)
 
-  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/index.html)
+  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/README.md)
 
-  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/index.html)
+  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/README.md)
 
   Regular price
 

@@ -15,9 +15,9 @@ Link
 
 TL:DR: We’ve developed a tool-changing 3D printer, which might just be the coolest thing to hit 3D printing in a very long time. We’ve built it on what we think is one of the best motion systems ever put on a printer. 
 
-### *Note this blog post is about ToolChanger Version 1; read about how we updated the machine [here](../../../blog/2019/04/18/toolchanger-the-update-youve-all-been-waiting-for/index.html)*
+### *Note this blog post is about ToolChanger Version 1; read about how we updated the machine [here](../../../blog/2019/04/18/toolchanger-the-update-youve-all-been-waiting-for/README.md)*
 
-## ToolChanger is out of beta and available to [buy now!](../../../tc-ms/index.html)
+## ToolChanger is out of beta and available to [buy now!](../../../tc-ms/README.md)
 
 We’re going to be doing a speech about it at Midwest RepRap Festival too, which should be being live-streamed and we hope to be taking questions from social media too.
 
@@ -316,6 +316,6 @@ While milling things out of tool plate isn’t cheap, it does make for a superbl
 
 We assembled the motion system of our second iteration of this machine in about seven minutes. Yes, seven minutes. Electronics and wiring will depend on which system you choose, and how fastidious about making the wires beautiful you are, but the motion system is elegant and simple to put together.
 
-ToolChanger is available to [buy now!](../../../tc-ms/index.html)
+ToolChanger is available to [buy now!](../../../tc-ms/README.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

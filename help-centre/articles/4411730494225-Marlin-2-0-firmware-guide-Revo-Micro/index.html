@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>Marlin 2.0 firmware guide (Revo Micro) – E3D Help Centre</title>
+<meta content="Getting started This is a generic guide for getting started with Revo Micro on Marlin 2.0 Firmware.  Visual Studio Code is used to..." name="description"/><meta content="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="Marlin 2.0 firmware guide (Revo Micro)" property="og:title"/>
+<meta content="Getting started
+This is a generic guide for getting started with Revo Micro on Marlin 2.0 Firmware. 
+Visual Studio Code is used to compile Marlin 2.0 Firmware with the help of the PlatformIO extens..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/4411730494225-Marlin-2-0-firmware-guide-Revo-Micro" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/4411730494225-Marlin-2-0-firmware-guide-Revo-Micro" rel="canonical"/>
+
+
+
+
+
+
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+
+
+
+</head>
+<body class="">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div class="logo">
+<a href="../../index.html" title="Home">
+<img alt="E3D Help Centre Help Center home page" src="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB"/>
+</a>
+</div>
+<div class="nav-wrapper-desktop">
+<nav aria-label="User navigation" class="user-nav" id="user-nav">
+<ul class="user-nav-list">
+<li></li>
+<li><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a></li>
+<li>
+<a class="sign-in" href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F4411730494225-Marlin-2-0-firmware-guide-Revo-Micro" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+</ul>
+</nav>
+</div>
+<div class="nav-wrapper-mobile">
+
+<nav aria-expanded="false" class="menu-list-mobile" id="user-nav-mobile">
+<ul class="menu-list-mobile-items">
+<li class="item">
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F4411730494225-Marlin-2-0-firmware-guide-Revo-Micro" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+<li class="nav-divider"></li>
+<li class="item"></li>
+<li class="item"><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new" role="menuitem">Submit a request</a></li>
+<li class="nav-divider"></li>
+
+</ul>
+</nav>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<div class="sub-nav">
+<nav aria-label="Current location">
+<ol class="breadcrumbs">
+<li>
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li>
+<a href="../../categories/6439191603357-Revo-Support/index.html">Revo_Support</a>
+</li>
+<li>
+<a href="../../sections/6450924450333-Revo-Micro/index.html">Revo_Micro</a>
+</li>
+</ol>
+</nav>
+<div class="search-container">
+<svg aria-hidden="true" class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+
+</div>
+</div>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="Marlin 2.0 firmware guide (Revo Micro)">
+          Marlin 2.0 firmware guide (Revo Micro)
+          
+        </h1>
+
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><h1 id="h_01FFQ6Q1H0ZTT5HDZES5H8ARCJ"><a href="#h_01FFQ6Q1H0ZTT5HDZES5H8ARCJ" target="_self"><span class="wysiwyg-color-blue">Getting started</span></a></h1>
+<p><span class="wysiwyg-color-black">This is a generic guide for getting started with Revo Micro on Marlin 2.0 Firmware. </span></p>
+<p><span class="wysiwyg-color-black">Visual Studio Code is used to compile Marlin 2.0 Firmware with the help of the PlatformIO extension. This guide will take you through the process of installing these as well as setting up your Firmware specifically for Revo Micro. </span></p>
+<p><span class="wysiwyg-color-pink130">You can load higher resolution versions of images by clicking on them</span></p>
+<p> </p>
+<p>1. If you do not have Visual Studio code installed or a Marlin source firmware to work from, you should work through <a href="../4411538595345-How-to-install-VS-Code-and-prepare-Marlin-2-0/index.html" rel="noopener" target="_blank">this guide</a> first.</p>
+<p> </p>
+<p><a href="../../pictures-and-files/4406968329489-Screenshot_2021-09-10_1052461.png" rel="noopener" target="_blank"><img alt="Screenshot_2021-09-10_1052461.png" src="../../pictures-and-files/4406968329489-Screenshot_2021-09-10_1052461.png"/></a></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">2. Locate 'configuration.h' in the explorer tab and open it:</span></p>
+<pre class="wysiwyg-text-align-center"><span class="wysiwyg-color-black">Marlin <strong>-&gt;</strong> configuration.h</span></pre>
+<p> </p>
+<p><a href="../../pictures-and-files/4406969252241-Screenshot_2021-09-10_112148.png" rel="noopener" target="_blank"><img alt="Screenshot_2021-09-10_112148.png" src="../../pictures-and-files/4406969252241-Screenshot_2021-09-10_112148.png"/></a></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">3. Scroll through 'configuration.h' until you find the 'Thermal Settings' section or use <strong>Ctrl+F</strong>.</span></p>
+<p><span class="wysiwyg-color-pink130">Using CTRL+F on your keyboard and then typing in a keyword (Eg. 'Thermal Settings') can help to speed up navigation. It's worth knowing that your line numbers won't always match up with the ones in the guide so it is better to look for keywords rather than line numbers.</span></p>
+<p> </p>
+<p> </p>
+<p><a href="../../pictures-and-files/4406969185809-Screenshot_2021-09-10_1115292.png" rel="noopener" target="_blank"><img alt="Screenshot_2021-09-10_1115292.png" src="../../pictures-and-files/4406969185809-Screenshot_2021-09-10_1115292.png"/></a><a href="../../pictures-and-files/4406973139985-Screenshot_2021-09-10_1115011.png" rel="noopener" target="_blank"><img alt="Screenshot_2021-09-10_1115011.png" src="../../pictures-and-files/4406973139985-Screenshot_2021-09-10_1115011.png"/></a></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">4. For Revo Hemera with HeaterCore, change:</span></p>
+<pre><span class="wysiwyg-color-black">#define TEMP_SENSOR_0 1</span></pre>
+<p><span class="wysiwyg-color-black">to:</span></p>
+<pre><span class="wysiwyg-color-black">#define TEMP_SENSOR_0 5</span></pre>
+<p> </p>
+<p><span class="wysiwyg-color-pink130">Changing the definition here changes the type of thermistor that the board is expecting input from. </span></p>
+<p><span class="wysiwyg-color-pink120">If the Temperature Sensor type is not changed, this may result in incorrect temperature readings.</span></p>
+<p> </p>
+<p> </p>
+<p><a href="../../pictures-and-files/4406969564177-Screenshot_2021-09-10_1139171.png" rel="noopener" target="_blank"><img alt="Screenshot_2021-09-10_1139171.png" src="../../pictures-and-files/4406969564177-Screenshot_2021-09-10_1139171.png"/></a></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">5. Next we must locate the MAXTEMP values, you can set this value to 300.<br/><br/></span></p>
+<p><span class="wysiwyg-color-black">Change:</span></p>
+<pre><span class="wysiwyg-color-black">#define HEATER_0_MAXTEMP 275</span></pre>
+<p><span class="wysiwyg-color-black">to:</span></p>
+<pre><span class="wysiwyg-color-black">#define HEATER_0_MAXTEMP 300</span></pre>
+<p> </p>
+<p> </p>
+<p><a href="../../pictures-and-files/4406969497489-Screenshot_2021-09-10_1137091.png" rel="noopener" target="_blank"><span class="wysiwyg-color-black"><img alt="Screenshot_2021-09-10_1137091.png" src="../../pictures-and-files/4406969497489-Screenshot_2021-09-10_1137091.png"/></span></a></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">6. To ensure the safety triggers work, double-check that Heater 0 MinTemp is set to 5. </span></p>
+<pre><span class="wysiwyg-color-black">#define HEATER_0_MINTEMP 5</span></pre>
+<p><span class="wysiwyg-color-pink130">If you are printing in a particularly cold environment where the temperature might drop below 5<span>°C</span>, then you may want to decrease this value or heat the environment you will be printing in prior to printing.</span></p>
+<p> </p>
+<p> </p>
+<div>
+<div>
+<p><a href="../../pictures-and-files/4406980570769-Screenshot_2021-09-10_135149.png" target="_self"><img alt="Screenshot_2021-09-10_135149.png" src="../../pictures-and-files/4406980570769-Screenshot_2021-09-10_135149.png"/></a></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">7. To maximise your build area and ensure no space is lost, you may need to adjust your manual home position settings. </span></p>
+<p><span class="wysiwyg-color-pink110">Let's say that you've finished installing your Revo Micro and go to 'home' the printer. You find that the Nozzle is no longer in the same position as it was before. It is 12mm out in X and 16mm out in Y. If this isn't accommodated for in the firmware, you will lose 12mm of Build Area in X and 16mm in Y. By adjusting the manual home positions to -12 in X and -16 in Y, you can accommodate for the discrepancy and the nozzle will end up in the same position as it was prior to your Revo Micro upgrade.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-pink110"><img alt="Screenshot_2021-09-10_145838.png" src="../../pictures-and-files/4406975383825-Screenshot_2021-09-10_145838.png"/></span></p>
+<p> </p>
+<p><span class="wysiwyg-color-pink120">The discrepancy in your home position before and after the upgrade will vary from user to user as a result of your machine and your choice of mount. </span></p>
+<p><span class="wysiwyg-color-black">Unless you know what the exact offset between your old and new nozzle will be, it is a good idea to skip this step and come back to it once you've completed the upgrade and have homed the machine. That way you will be able to measure the distance yourself and make adjustments accordingly.</span></p>
+<p><span class="wysiwyg-color-pink120">In order for changes to the home position values to take effect, you must uncomment them. You do this by removing the two forward slashes ( // ) that come before '#define'.</span></p>
+<p> </p>
+<p> </p>
+<h1><span class="wysiwyg-color-blue">Compiling the Firmware</span></h1>
+<p><span class="wysiwyg-color-black">Before the firmware can be uploaded, it must be successfully compiled. </span></p>
+<p> </p>
+<p><img alt="Screenshot_2021-09-13_1436481.png" src="../../pictures-and-files/4407176892945-Screenshot_2021-09-13_1436481.png"/></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">10. You should be able to see a small tick on the left of the blue ribbon at the bottom of your screen.</span></p>
+<p> </p>
+<p><img alt="Screenshot_2021-09-13_144332.png" src="../../pictures-and-files/4407169197585-Screenshot_2021-09-13_144332.png"/></p>
+<p><font color="#000000">If you can't, you can bring it up by right-clicking on the blue ribbon and selecting 'PlatformIO IDE (Extension)'</font></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">11. Click on the tick and the compiling process should begin. The process shouldn't take more than a couple of minutes.</span></p>
+<p> </p>
+<p><img alt="Screenshot_2021-09-13_144932.png" src="../../pictures-and-files/4407177220241-Screenshot_2021-09-13_144932.png"/></p>
+<p><span class="wysiwyg-color-black">You should be greeted with a 'SUCCESS' message similar to this. </span></p>
+<p><span class="wysiwyg-color-pink130">If it fails, it is most likely to be caused by a mismatch between your board and your default environment. Return to the guide linked in step 1 and double-check the environment is correct.</span></p>
+<p> </p>
+<p> </p>
+<h1 id="h_01FFQ6RABGMS7FXBG8C065Y1AZ"><a href="#h_01FFQ6RABGMS7FXBG8C065Y1AZ" target="_self"><span class="wysiwyg-color-blue">Uploading the Firmware</span></a><span class="wysiwyg-color-blue"></span></h1>
+<p><span class="wysiwyg-color-black">The final step is to take your newly compiled firmware and upload it to your printers mainboard. </span></p>
+<p><img alt="Screenshot_2021-09-13_151930.png" src="../../pictures-and-files/4407177773073-Screenshot_2021-09-13_151930.png"/></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">12. Navigate back to the main 'Marlin-2.0.x' folder. Open up the .pio file.</span><span class="wysiwyg-color-black"></span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="Screenshot_2021-09-13_152014.png" src="../../pictures-and-files/4407177774353-Screenshot_2021-09-13_152014.png"/></span></p>
+<p><span class="wysiwyg-color-black">Click on build.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="Screenshot_2021-09-13_152035.png" src="../../pictures-and-files/4407177774609-Screenshot_2021-09-13_152035.png"/></span></p>
+<p><span class="wysiwyg-color-black">Click on LPC1768.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="Screenshot_2021-09-13_152253.png" src="../../pictures-and-files/4407170020369-Screenshot_2021-09-13_152253.png"/></span></p>
+<p><span class="wysiwyg-color-black">You should find a '.bin' file in this folder. </span></p>
+<p><span class="wysiwyg-color-pink130">VLC media player is installed on the computer being used for this guide and is viewing the file as a video file, to make sure it is a  .bin file, right-click and check the file properties.</span></p>
+<p><span class="wysiwyg-color-pink130">If you have compiled the firmware a number of times, you may be greeted with multiple .bin files. Make sure to choose the one with the most recent 'Date modified' if in doubt. </span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="Screenshot_2021-09-13_152820.png" src="../../pictures-and-files/4407170300177-Screenshot_2021-09-13_152820.png"/></span><span class="wysiwyg-color-black"></span></p>
+<p><span class="wysiwyg-color-black">13. Copy the file.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">14. Paste the file onto the SD or MicroSD card that fits into either your Mainboard or LCD screen.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-pink120">The "randomness" (timestamp) of the file name is required here, if you are tempted to rename the file make sure that you use a unique file name for each firmware flash you attempt. If you reuse an old name the screen might remain blank when restarting.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">15. Make sure the printer is turned off, insert the SD card back into the printer, then power on. </span></p>
+<p><span class="wysiwyg-color-black">The screen may remain black for a few seconds but should boot up with the new firmware. </span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">16. You should complete a PID tune before starting your first print. You can find a guide for PID tuning with Pronterface <a href="../4408957427729-Revo-HotEnd-PID-Tuning-Marlin-Firmware/index.html" rel="noopener" target="_self">here</a>.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">If unsure about any of the steps, please contact our Support Team.</span></p>
+</div>
+</div></div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+</div>
+
+
+
+</footer>
+
+</article>
+</div>
+</div>
+</main>
+<footer class="footer">
+<div class="footer-inner">
+<a href="../../index.html" title="Home">E3D Help Centre</a>
+<div class="footer-language-selector">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

@@ -13,7 +13,7 @@ A selection of Motors from E3D. Supplied with a 1m motor cable.
 
 ## 0 products
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## Sort by:
 
@@ -28,10 +28,10 @@ Filter
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 0 products
 
-## No products found Use fewer filters or [remove all](index.html)
+## No products found Use fewer filters or [remove all](HOME.md)

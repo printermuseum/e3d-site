@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../prusa-a6-flyer-collection/index.html)
+[Remove all](../prusa-a6-flyer-collection/README.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Maximum Temperature
 
@@ -592,22 +592,22 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Sort by:
 
-[Remove all](../prusa-a6-flyer-collection/index.html)
+[Remove all](../prusa-a6-flyer-collection/README.md)
 
-[Remove all](../prusa-a6-flyer-collection/index.html)
+[Remove all](../prusa-a6-flyer-collection/README.md)
 
 ## 169 products
 
 * ![Image of Butt Splice Connectors](../../cdn/shop/products/MicrosoftTeams-image_225.png)
   ![](../../cdn/shop/products/MicrosoftTeams-image_224.png)
 
-  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/index.html)
+  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/README.md)
 
-  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/index.html)
+  ### [Butt Splice Connectors - 5 Pack](../../products/butt-splice-connectors/README.md)
 
   Regular price
 
@@ -626,11 +626,11 @@ Sort by:
 * ![Image of Klipper ToolBoard for Roto Extruder](../../cdn/shop/files/Roto_Klipper_ToolBoard_Context.jpg)
   ![](../../cdn/shop/files/Roto_Klipper_ToolBoard.jpg)
 
-  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/index.html)
+  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/README.md)
 
   Sold out
 
-  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/index.html)
+  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/README.md)
 
   Regular price
 
@@ -650,9 +650,9 @@ Sort by:
   Sold out
 * ![Image of Revo Creality Sprite Adaptor](../../cdn/shop/files/RevoCrealitySpriteAdaptor.png)
 
-  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/index.html)
+  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/README.md)
 
-  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/index.html)
+  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/README.md)
 
   Regular price
 
@@ -670,9 +670,9 @@ Sort by:
    per
 * ![Image of Roto Filament Sensor](../../cdn/shop/files/prusarotofilamentsensorandcable.jpg)
 
-  ### [Roto Filament Sensor](../../products/roto-filament-sensor/index.html)
+  ### [Roto Filament Sensor](../../products/roto-filament-sensor/README.md)
 
-  ### [Roto Filament Sensor](../../products/roto-filament-sensor/index.html)
+  ### [Roto Filament Sensor](../../products/roto-filament-sensor/README.md)
 
   Regular price
 
@@ -690,11 +690,11 @@ Sort by:
    per
 * ![Image of Titan Aqua Pinon Gear](../../cdn/shop/products/aqua-pinion-gear.jpg)
 
-  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/index.html)
+  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/README.md)
 
   Sold out
 
-  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/index.html)
+  ### [Titan Aqua Pinion Gear](../../products/titan-aqua-pinion-gear/README.md)
 
   Regular price
 
@@ -715,9 +715,9 @@ Sort by:
 * ![Image of DiamondBack Creality K2 Plus Nozzles](../../cdn/shop/files/DB_K2_04_Front.1139.png)
   ![](../../cdn/shop/files/Untitled_design_42.png)
 
-  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/index.html)
+  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/README.md)
 
-  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/index.html)
+  ### [DiamondBack Creality K2 Plus Nozzles](../../products/diamondback-creality-k2-plus-nozzles/README.md)
 
   Regular price
 
@@ -735,9 +735,9 @@ Sort by:
    per
 * ![Image of DiamondBack Volcano Nozzles](../../cdn/shop/files/Untitled_design_36_5fbef8d2-f660-48c8-a415-daae440709b6.png)
 
-  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/index.html)
+  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/README.md)
 
-  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/index.html)
+  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/README.md)
 
   Regular price
 
@@ -753,9 +753,9 @@ Sort by:
 
   /
    per
-* ### [Metal Collet Clip 1.75mm](../../products/custom-duet-metal-collet-1-75mm/index.html)
+* ### [Metal Collet Clip 1.75mm](../../products/custom-duet-metal-collet-1-75mm/README.md)
 
-  ### [Metal Collet Clip 1.75mm](../../products/custom-duet-metal-collet-1-75mm/index.html)
+  ### [Metal Collet Clip 1.75mm](../../products/custom-duet-metal-collet-1-75mm/README.md)
 
   Regular price
 
@@ -773,9 +773,9 @@ Sort by:
    per
 * ![Image of DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2](../../cdn/shop/files/DiamondBackSocksforwebsite.png)
 
-  ### [DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-silicone-heatsocks-for-bambu-lab-h2-p2-x2-a2/index.html)
+  ### [DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-silicone-heatsocks-for-bambu-lab-h2-p2-x2-a2/README.md)
 
-  ### [DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-silicone-heatsocks-for-bambu-lab-h2-p2-x2-a2/index.html)
+  ### [DiamondBack Silicone HeatSocks for Bambu Lab H2, P2, X2 & A2](../../products/diamondback-silicone-heatsocks-for-bambu-lab-h2-p2-x2-a2/README.md)
 
   Regular price
 
@@ -791,11 +791,11 @@ Sort by:
 
   /
    per
-* ### [E-FAN-30-30-10-24V-BK](../../products/e-fan-30-30-10-24v-bk/index.html)
+* ### [E-FAN-30-30-10-24V-BK](../../products/e-fan-30-30-10-24v-bk/README.md)
 
   Sold out
 
-  ### [E-FAN-30-30-10-24V-BK](../../products/e-fan-30-30-10-24v-bk/index.html)
+  ### [E-FAN-30-30-10-24V-BK](../../products/e-fan-30-30-10-24v-bk/README.md)
 
   Regular price
 
@@ -816,9 +816,9 @@ Sort by:
 * ![Image of 3 Wire Roto Fan Kit](../../cdn/shop/files/Untitled-1_fcee98b2-a9ad-4b6f-8f42-b0257090dd10.jpg)
   ![](../../cdn/shop/files/14_3fc2dfa5-1a4a-4300-8990-b0e882b66623.png)
 
-  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/index.html)
+  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/README.md)
 
-  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/index.html)
+  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/README.md)
 
   Regular price
 
@@ -837,9 +837,9 @@ Sort by:
 * ![Image of Triple Pack of MK8 Nozzles](../../cdn/shop/products/4_-_Copy.jpg)
   ![](../../cdn/shop/products/MK8.4_-_Copy.jpg)
 
-  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/index.html)
+  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/README.md)
 
-  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/index.html)
+  ### [MK8 Nozzle Packs](../../products/mk8-nozzle-triple-packs/README.md)
 
   Regular price
 

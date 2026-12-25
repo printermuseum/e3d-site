@@ -9,13 +9,13 @@
 
 ![The E3D V6 HotEnd Design and Details](../../cdn/shop/articles/v6-Context.jpg)
 
-### [The E3D V6 HotEnd Design and Details](../news/the-e3d-v6-hotend-design-and-details/index.html)
+### [The E3D V6 HotEnd Design and Details](../news/the-e3d-v6-hotend-design-and-details/README.md)
 
 May 15, 2014Adam Thomas
 
 We're finally ready to release the full details of our new HotEnd, successor to the V5... The V6
 
-### [The E3D V6 HotEnd Design and Details](../news/the-e3d-v6-hotend-design-and-details/index.html)
+### [The E3D V6 HotEnd Design and Details](../news/the-e3d-v6-hotend-design-and-details/README.md)
 
 May 15, 2014Adam Thomas
 
@@ -23,13 +23,13 @@ We're finally ready to release the full details of our new HotEnd, successor to 
 
 ![Printing the unprintable using breakaway support on the Kraken](../../cdn/shop/articles/kraken-detail.jpg)
 
-### [Printing the unprintable using breakaway suppor...](../news/printing-the-unprintable-using-breakaway-support-on-the-kraken/index.html)
+### [Printing the unprintable using breakaway suppor...](../news/printing-the-unprintable-using-breakaway-support-on-the-kraken/README.md)
 
 February 14, 2014Adam Thomas
 
 Now we have finished doing all the pre-launch testing of The Kraken, we have finally got round to having some fun! We wanted to share our experiences in the hope that...
 
-### [Printing the unprintable using breakaway suppor...](../news/printing-the-unprintable-using-breakaway-support-on-the-kraken/index.html)
+### [Printing the unprintable using breakaway suppor...](../news/printing-the-unprintable-using-breakaway-support-on-the-kraken/README.md)
 
 February 14, 2014Adam Thomas
 

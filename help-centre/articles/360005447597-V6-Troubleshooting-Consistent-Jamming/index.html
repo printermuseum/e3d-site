@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>V6 Troubleshooting Consistent Jamming – E3D Help Centre</title>
+<meta content="There are a couple of reasons the V6 might Jam.   Retraction Length The first thing to check is the retraction length. If the retraction..." name="description"/><meta content="https://theme.zdassets.com/theme_assets/1210792/c6f96ec97823be0d3d979c8f0d365bfe4284ec93.png" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="V6 Troubleshooting Consistent Jamming" property="og:title"/>
+<meta content="There are a couple of reasons the V6 might Jam.
+ 
+Retraction Length
+The first thing to check is the retraction length. If the retraction length is set to more than 2mm then the molten filament can ..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/360005447597-V6-Troubleshooting-Consistent-Jamming" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/360005447597-V6-Troubleshooting-Consistent-Jamming" rel="canonical"/>
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="community-enabled">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div class="logo-img">
+<a href="../../index.html" title="Home">
+<img alt="E3D Help Centre Help Center home page" src="https://theme.zdassets.com/theme_assets/1210792/c6f96ec97823be0d3d979c8f0d365bfe4284ec93.png"/>
+</a>
+</div>
+<div class="nav-wrapper">
+
+<nav class="user-nav" id="user-nav">
+<a href="https://e3d-online.zendesk.com/hc/en-us/community/topics">Community</a>
+<a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a>
+</nav>
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F360005447597-V6-Troubleshooting-Consistent-Jamming" rel="nofollow" role="button" title="Opens a dialog">
+        Sign in
+      </a>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<nav class="sub-nav">
+<ol class="breadcrumbs">
+<li title="E3D Help Centre">
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li title="V6">
+<a href="../../categories/360002693297-V6/index.html">V6</a>
+</li>
+<li title="V6 FAQs">
+<a href="https://e3d-online.zendesk.com/hc/en-us/sections/360004174097-V6-FAQs">V6 FAQs</a>
+</li>
+</ol>
+<div class="search-container">
+<svg class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+</div>
+</nav>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="V6 Troubleshooting Consistent Jamming">
+          V6 Troubleshooting Consistent Jamming
+          
+        </h1>
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><p><span>There are a couple of reasons the V6 might Jam.</span></p>
+<p><span> </span></p>
+<p>Retraction Length</p>
+<p><span>The first thing to check is the retraction length. If the retraction length is set to more than 2mm then the molten filament can be pulled into the heat break where it will then cool potentially prohibiting new filament from being pushed into the nozzle.</span></p>
+<p><span>We recommend starting with a retraction distance of 0.5mm if you experience stringing or oozing you can incrementally increase this value up to 2mm. If you are still experiencing stinging/ oozing at 2mm then you should reduce the printing temperature.</span></p>
+<p><span> </span></p>
+<p><span>Filament residue</span></p>
+<p><span>Another reason you may have jams is residue in the nozzle causing a partial or full blockage. The best way to deal with this is to do a cold pull (atomic method), Thomas Sanladerer has a good video that talks about how to unclog your nozzle that can be found </span><a href="https://www.youtube.com/watch?v=g8uvh6kvr54"><span>here</span></a><span>.</span></p>
+<p><span>*If you are using the Nozzle X please find cleaning methods - <a href="../360016177978-Nozzle-X-Cleaning-Guidelines/index.html">https://e3d-online.zendesk.com/hc/en-us/articles/360016177978-Nozzle-X-Cleaning-Guidelines</a> </span></p>
+<p><span>Filament residue can be caused by a number of reasons, the filament being cooked in the hot end (ie sat at high temperature without being extruded for long periods of time), </span></p>
+<p><span> </span></p>
+<p><span>Printing too cold</span></p>
+<p><span>It may be that you are trying to print too cold for your filament, sometimes you will have to print slightly higher with our all-metal V6 than the HotEnd you previously used. try printing at the higher end of the recommended printing temperature for your chosen filament.</span></p>
+<p><span> </span></p>
+<p><span>Extruder torque too low.</span></p>
+<p><span>If you aren't using the Hemera Extruder or Titan extruder or a geared extruder the torque output might not be high enough to overcome the back pressure of the hotend. The first thing you can do is make sure you have a suitable VREF on your stepper driver. If this isn't solving the issue it is probably the case that you either need to accept a slower print speed or invest in a better extruder, ideally a <a href="https://e3d-online.com/products/e3d-hemera-bowden-kit-1-75mm" target="_self">Hemera Extruder</a> or </span><a href="https://e3d-online.com/titan-extruder"><span>titan extruder</span></a><span> with a compact but powerful motor. </span></p>
+<p><br/><br/></p></div>
+<div class="article-attachments">
+<ul class="attachments">
+</ul>
+</div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+<div class="article-share">
+
+</div>
+</div>
+
+
+
+</footer>
+</article></div></div></main>
+<footer class="footer">
+<div class="footer-inner">
+<a href="../../index.html" title="Home">E3D Help Centre</a>
+<div class="footer-language-selector">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

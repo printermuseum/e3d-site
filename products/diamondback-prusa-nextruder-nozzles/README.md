@@ -17,7 +17,7 @@ of
 
 # DiamondBack Prusa Nextruder Nozzles
 
-[## DiamondBack Prusa Nextruder Nozzles](index.html)
+[## DiamondBack Prusa Nextruder Nozzles](HOME.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -67,7 +67,7 @@ US
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of DiamondBack Prusa Nextruder Nozzles](../../cdn/shop/files/Prusa_Nozzle_0400.png)
 ![Image of DiamondBack Prusa Nextruder Nozzles](../../cdn/shop/files/Prusa_Nozzle_0600.png)

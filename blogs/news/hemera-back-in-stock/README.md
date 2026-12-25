@@ -51,7 +51,7 @@ Sanjay, who is more excited than anyone to get Hemera back on the shelves, had t
 
 Yes, if you want to, although it isn’t a requirement if your Hemera already works as expected. 
 
-We’re selling [replacement Hemera drive train parts](../../../products/hemera-drivetrain-replacement/index.html) for those who wish to buy them. These parts are pre-lubricated to keep everything running smoothly. If you go down this route, be sure to keep the grease on the gears intact and free of dust or debris - this is required for optimal wear performance.
+We’re selling [replacement Hemera drive train parts](../../../products/hemera-drivetrain-replacement/README.md) for those who wish to buy them. These parts are pre-lubricated to keep everything running smoothly. If you go down this route, be sure to keep the grease on the gears intact and free of dust or debris - this is required for optimal wear performance.
 
 # **“****I've received my Hemera, but the motor still says 'Hermes'. Why?****”**
 
@@ -96,4 +96,4 @@ We hope all your questions have been answered here. If you have more, join the c
 
 # [**Buy Hemera**](https://e3d-online.com/collections/hotends/products/e3d-hemera-direct-kit-1-75mm)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

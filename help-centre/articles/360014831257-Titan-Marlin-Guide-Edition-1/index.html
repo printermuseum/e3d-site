@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>Titan Marlin Guide (Edition 1) – E3D Help Centre</title>
+<meta content="1.  First things first: you're going to need a copy of Marlin. If you are upgrading an existing 3D printer to use a Titan, you should try..." name="description"/><meta content="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="Titan Marlin Guide (Edition 1)" property="og:title"/>
+<meta content="1.  First things first: you're going to need a copy of Marlin.
+If you are upgrading an existing 3D printer to use a Titan, you should try to get a copy of your current firmware from your printer's ..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/360014831257-Titan-Marlin-Guide-Edition-1" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/360014831257-Titan-Marlin-Guide-Edition-1" rel="canonical"/>
+
+
+
+
+
+
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+
+
+
+</head>
+<body class="">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div class="logo">
+<a href="../../index.html" title="Home">
+<img alt="E3D Help Centre Help Center home page" src="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB"/>
+</a>
+</div>
+<div class="nav-wrapper-desktop">
+<nav aria-label="User navigation" class="user-nav" id="user-nav">
+<ul class="user-nav-list">
+<li></li>
+<li><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a></li>
+<li>
+<a class="sign-in" href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F360014831257-Titan-Marlin-Guide-Edition-1" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+</ul>
+</nav>
+</div>
+<div class="nav-wrapper-mobile">
+
+<nav aria-expanded="false" class="menu-list-mobile" id="user-nav-mobile">
+<ul class="menu-list-mobile-items">
+<li class="item">
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F360014831257-Titan-Marlin-Guide-Edition-1" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+<li class="nav-divider"></li>
+<li class="item"></li>
+<li class="item"><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new" role="menuitem">Submit a request</a></li>
+<li class="nav-divider"></li>
+
+</ul>
+</nav>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<div class="sub-nav">
+<nav aria-label="Current location">
+<ol class="breadcrumbs">
+<li>
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li>
+<a href="../../categories/6051540453917-E3D-Classics-Support/index.html">E3D Classics Support</a>
+</li>
+<li>
+<a href="../../sections/6157667943069-Titan/index.html">Titan</a>
+</li>
+</ol>
+</nav>
+<div class="search-container">
+<svg aria-hidden="true" class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+
+</div>
+</div>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="Titan Marlin Guide (Edition 1)">
+          Titan Marlin Guide (Edition 1)
+          
+        </h1>
+
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><p>1.  First things first: you're going to need a copy of Marlin.</p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-pink130">If you are upgrading an existing 3D printer to use a Titan, you should try to get a copy of your current firmware from your printer's manufacturer.</span></p>
+<p class="wysiwyg-indent2">If you're building a new printer, or simply want to upgrade to the latest version of Marlin, download it at<span> </span><a href="http://marlinfw.org/meta/download/" rel="nofollow noopener noreferrer">http://marlinfw.org/meta/download/</a></p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-pink130">If you download a fresh version of Marlin you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.</span></p>
+<p><img alt="Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ghVRYfdpxmocLtPZ.medium"/></p>
+<p><span>2.  Almost all printers use Arduino IDE to upload fresh firmware, so download it                                                at </span><a href="https://www.arduino.cc/en/Main/Software" rel="nofollow noopener noreferrer">https://www.arduino.cc/en/Main/Software</a></p>
+<p> </p>
+<p>3.  Unzip Marlin from the zip file you downloaded and put the resulting folder anywhere on your computer for safekeeping.</p>
+<p> </p>
+<p>4.  Inside this folder, navigate to the Marlin sub-folder and open the file:</p>
+<pre><tt>Marlin.ino</tt></pre>
+<p class="wysiwyg-indent2">This should open every file in Marlin.</p>
+<p class="wysiwyg-indent2">Find the file:</p>
+<pre><tt>Configuration.h</tt></pre>
+<p><img alt="If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards!" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/3dLffpOwxSKFHQFm.medium"/></p>
+<p> </p>
+<p>5.  If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards!</p>
+<p class="wysiwyg-indent2">Flip the following line in the file: </p>
+<pre class="wysiwyg-indent2"><tt>Configuration.h<span> </span></tt></pre>
+<p class="wysiwyg-indent2">from:</p>
+<pre class="wysiwyg-indent2"><tt>true<span> </span></tt></pre>
+<p class="wysiwyg-indent2">to:</p>
+<pre class="wysiwyg-indent2"><tt>false</tt></pre>
+<p class="wysiwyg-indent2">or vice versa:<tt><span> </span></tt></p>
+<pre class="wysiwyg-indent2"><tt>INVERT_E0_DIR</tt></pre>
+<p><img alt="The next thing we'll have to update is your printer's E-steps-per-mm." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/AVNXVpiwHNXwqpvG.medium"/></p>
+<p>6.  The next thing we'll have to update is your printer's E-steps-per-mm.</p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-pink130">Your slicer will generate G-Code for your printer, which will tell it to extrude a certain length (in millimetres) of filament. Your printer takes those lengths of filament and calculates how much it should rotate your Titan's stepper motor to push out the expected amount filament. This number is used to make that conversion.</span></p>
+<p> </p>
+<p>7.  First, we'll start with a ball-park estimate of your E-steps-per-mm, and then we'll fine-tune it.</p>
+<p class="wysiwyg-indent2">If you're using the standard Titan motor, start with:<tt><span> </span></tt></p>
+<pre class="wysiwyg-indent2"><tt>837 Steps-per-mm</tt></pre>
+<p> </p>
+<p>8. To set your new E-steps-per-mm you need to edit your firmware and EEPROM</p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-pink130">EEPROM are special settings that can be changed without re-uploading new firmware to your printer. Steps-per-mm settings for each axis are included in the EEPROM. If you update your firmware, your EEPROM will overwrite any changes your firmware might have tried to make.</span></p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-pink130">Not all printers have EEPROM settings, so if you can't update them, just update your firmware instead.</span></p>
+<p> </p>
+<p><img alt="If you have an LCD Screen:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/6vDoSVIkBRMUqNCr.medium"/></p>
+<p> </p>
+<p>9. If you have an LCD Screen:</p>
+<p class="wysiwyg-indent2">Navigate to:</p>
+<pre><tt>Control → Motion → Steps/mm → Esteps/m<span> </span></tt>and enter your new E-steps-per-mm value.</pre>
+<p class="wysiwyg-indent2">Select:</p>
+<pre><tt>Store Settings<span> </span></tt></pre>
+<p class="wysiwyg-indent2">in the<tt><span> </span></tt></p>
+<pre><tt>Control</tt></pre>
+<p class="wysiwyg-indent2">menu to save your settings.</p>
+<p> </p>
+<p>10. Over USB Connection</p>
+<p class="wysiwyg-indent2">Use a printer control software to connect to your printer.</p>
+<p class="wysiwyg-indent2">Send the command<tt><span> </span></tt></p>
+<pre><tt>M92 E&lt;your number here&gt;</tt></pre>
+<p class="wysiwyg-indent2">to your printer.</p>
+<p class="wysiwyg-indent2">Then, send<tt><span> </span></tt></p>
+<pre><tt>M500<span> </span></tt></pre>
+<p class="wysiwyg-indent2">to store your settings</p>
+<p> </p>
+<p>11. If you don't have EEPROM, or want your firmware to be consistent with your EEPROM:</p>
+<p class="wysiwyg-indent2">Update the following line with your new value in the E-steps spot:</p>
+<pre><tt><span> </span>#define DEFAULT_AXIS_STEPS_PER_UNIT {&lt;X-axis&gt; &lt;Y-steps&gt; &lt;Z-steps&gt; &lt;E-steps&gt;}</tt>. </pre>
+<p> </p>
+<p>12. Upload your firmware as normal.</p>
+<p> </p>
+<p><img alt="To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/F5rTEVcf3IgDqGHV.medium"/></p>
+<p><img alt="Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cpEYV1xf5Mmern1b.medium"/></p>
+<p><img alt="Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker ." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/hIERPrIiWpLb5EGH.medium"/></p>
+<p> </p>
+<p>13. To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.</p>
+<div class="clearer"></div>
+<p>14. Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)</p>
+<div class="clearer"></div>
+<p>15. Mark your filament at the top of the idler arm or PTFE tubing with a pen or permanent marker .</p>
+<div class="clearer"></div>
+<p>16. Tell your printer to extrude 100mm of filament. Use your printer's LCD screen, or send it:</p>
+<pre><tt>G92 E0</tt>, then<tt><span> </span>G1 E100<span> </span></tt></pre>
+<p>via your printer control software.</p>
+<div class="clearer"></div>
+<p>17. You may need to heat your HotEnd before your printer allows you to extrude filament. You can use the:</p>
+<pre><span> </span><tt><a href="http://reprap.org/wiki/G-code#M302:_Allow_cold_extrudes" rel="nofollow noopener noreferrer">M302</a></tt><span> </span></pre>
+<p>command to get around that.</p>
+<div class="clearer"></div>
+<p>18. Mark your filament again at the top of your idler arm or PTFE tubing</p>
+<div class="clearer"></div>
+<p>19. Eject your filament.</p>
+<p><img alt="With a ruler or calipers, measure the distance between the two marks on your filament." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/XvIyAxALoAy4U6xW.medium"/></p>
+<p><img alt="If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/uOWpYYxKE4n1gVNb.medium"/></p>
+<p><img alt="Enter that new value into your firmware or EEPROM as you did before." height="446" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vwZaGwnNllOv3hMY.medium" width="595"/></p>
+<p>20. With a ruler or callipers, measure the distance between the two marks on your filament.</p>
+<p> </p>
+<p>21. If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm            value.</p>
+<p> </p>
+<p>22. Enter that new value into your firmware or EEPROM as you did before.</p>
+<p> </p>
+<p>23. Upload the new firmware to your electronics as you normally would. Typically this means plugging in your printer to your computer, selecting the correct COM port and board type, and pressing the upload button.</p>
+<p><span class="wysiwyg-color-pink130">If you're unsure of how to update your printer's firmware, check with its manufacturer.</span></p></div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+</div>
+
+
+
+</footer>
+
+</article>
+</div>
+</div>
+</main>
+<footer class="footer">
+<div class="footer-inner">
+<a href="../../index.html" title="Home">E3D Help Centre</a>
+<div class="footer-language-selector">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

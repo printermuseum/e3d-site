@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>Titan Rep Rap Guide (Edition 1) – E3D Help Centre</title>
+<meta content="This guide assumes you have a printer already running RepRapFirmware. It will talk through the steps for adjusting the firmware settings..." name="description"/><meta content="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="Titan Rep Rap Guide (Edition 1)" property="og:title"/>
+<meta content="This guide assumes you have a printer already running RepRapFirmware. It will talk through the steps for adjusting the firmware settings for the Titan Extruder.
+ 
+
+If you do not yet have RepRapFirm..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/360015763197-Titan-Rep-Rap-Guide-Edition-1" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/360015763197-Titan-Rep-Rap-Guide-Edition-1" rel="canonical"/>
+
+
+
+
+
+
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+
+
+
+</head>
+<body class="">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div class="logo">
+<a href="../../index.html" title="Home">
+<img alt="E3D Help Centre Help Center home page" src="https://e3d-online.zendesk.com/hc/theming_assets/01HZKV6JTFEH1GTXDNMB371BJB"/>
+</a>
+</div>
+<div class="nav-wrapper-desktop">
+<nav aria-label="User navigation" class="user-nav" id="user-nav">
+<ul class="user-nav-list">
+<li></li>
+<li><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a></li>
+<li>
+<a class="sign-in" href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F360015763197-Titan-Rep-Rap-Guide-Edition-1" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+</ul>
+</nav>
+</div>
+<div class="nav-wrapper-mobile">
+
+<nav aria-expanded="false" class="menu-list-mobile" id="user-nav-mobile">
+<ul class="menu-list-mobile-items">
+<li class="item">
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F360015763197-Titan-Rep-Rap-Guide-Edition-1" rel="nofollow" role="button" title="Opens a dialog">
+              Sign in
+            </a>
+</li>
+<li class="nav-divider"></li>
+<li class="item"></li>
+<li class="item"><a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new" role="menuitem">Submit a request</a></li>
+<li class="nav-divider"></li>
+
+</ul>
+</nav>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<div class="sub-nav">
+<nav aria-label="Current location">
+<ol class="breadcrumbs">
+<li>
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li>
+<a href="../../categories/6051540453917-E3D-Classics-Support/index.html">E3D Classics Support</a>
+</li>
+<li>
+<a href="../../sections/6157667943069-Titan/index.html">Titan</a>
+</li>
+</ol>
+</nav>
+<div class="search-container">
+<svg aria-hidden="true" class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+
+</div>
+</div>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="Titan Rep Rap Guide (Edition 1)">
+          Titan Rep Rap Guide (Edition 1)
+          
+        </h1>
+
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><p><span class="wysiwyg-color-pink130">This guide assumes you have a printer already running RepRapFirmware. It will talk through the steps for adjusting the firmware settings for the Titan Extruder.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="This guide assumes you have a printer already running RepRapFirmware. It will talk through the steps for adjusting the firmware settings for the Titan Extruder." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ZmhYoKitNnAwBEQ6.medium"/></span></p>
+<p>If you do not yet have RepRapFirmware installed on your Duet then see the Duet3d wiki:<span> </span><a href="https://duet3d.com/wiki/Duet_Wiki" rel="nofollow noopener noreferrer">https://duet3d.com/wiki/Duet_Wiki</a></p>
+<p><span class="wysiwyg-color-pink130">You can edit your existing firmware either through the <a href="https://configurator.reprapfirmware.org/" rel="nofollow noopener noreferrer">online configuration tool</a>, or through DuetWebControl</span></p>
+<p><span class="wysiwyg-color-pink120">If you download a fresh version of RepRap Firmware you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.</span></p>
+<p><span class="wysiwyg-color-black"><img alt="Flip the corresponding line in your config.g file from S1 to S0 or vice versa: M569" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/N24pMP3CCA4bdw5U.medium"/></span></p>
+<p> </p>
+<p>1. Flip the corresponding line in the file:</p>
+<pre><tt>config.g<span> </span></tt></pre>
+<p class="wysiwyg-indent2">from:</p>
+<pre><tt>S1<span> </span></tt>to<tt><span> </span>S0<span> </span></tt></pre>
+<p class="wysiwyg-indent2">or vice versa:<tt><span> </span></tt></p>
+<pre class="wysiwyg-indent1"><tt>M569</tt></pre>
+<p class="wysiwyg-indent2">You can also simply send the:</p>
+<pre><tt>M569<span> </span></tt></pre>
+<p class="wysiwyg-indent2">command through your favourite printer control software or through Duet Web Control.</p>
+<p> </p>
+<p><img alt="The next thing we'll have to update is your printer's E-steps-per-mm." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/AVNXVpiwHNXwqpvG.medium"/></p>
+<p>2. The next thing we'll have to update is your printer's E-steps-per-mm.</p>
+<p><span class="wysiwyg-color-pink130">Your slicer will generate G-Code for your printer, which will tell it to extrude a certain length (in millimeters) of filament. Your printer takes those lengths of filament and calculates how much it should rotate your Titan's stepper motor to push out the expected amount filament. This number is used to make that conversion</span></p>
+<p class="wysiwyg-indent2">Start with a ball-park estimate of your E-steps-per-mm, and then we'll fine-tune it.</p>
+<p class="wysiwyg-indent2">If you're using the standard Titan Slimline motor, start with:</p>
+<pre><tt>837 Steps-per-mm</tt></pre>
+<p> </p>
+<p><img alt="Over USB Connection or Duet Web Control" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/QWCM4XOZmDKvfxXf.medium"/></p>
+<p> </p>
+<p>3. Over USB Connection or Duet Web Control</p>
+<p class="wysiwyg-indent2">Use a printer control software to connect to your printer. Send the command<tt><span> </span></tt></p>
+<pre><tt>M92 E&lt;your number here&gt;</tt></pre>
+<p class="wysiwyg-indent2">to your printer.</p>
+<p class="wysiwyg-indent2">Then, send:</p>
+<pre><tt>M500<span> </span></tt></pre>
+<p class="wysiwyg-indent2">to store your settings</p>
+<p class="wysiwyg-indent2">Update your:</p>
+<pre><tt>config.g<span> </span></tt></pre>
+<p>file manually:</p>
+<p>Update the following line with your new number:<tt><span> </span></tt></p>
+<pre><tt>M92</tt></pre>
+<p><img alt="To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/F5rTEVcf3IgDqGHV.medium"/></p>
+<p><img alt="Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cpEYV1xf5Mmern1b.medium"/></p>
+<p><img alt="Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker ." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/hIERPrIiWpLb5EGH.medium"/></p>
+<p>4. To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.</p>
+<div class="clearer"></div>
+<p>5. Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)</p>
+<p> </p>
+<p>6. Mark your filament at the top of the idler arm or PTFE tubing with a pen or permanent marker.</p>
+<div class="clearer"></div>
+<p>7. Tell your printer to extrude 100mm of filament. Use your printer's LCD screen, or send:<span> </span></p>
+<pre><tt>G92 E0</tt></pre>
+<p class="wysiwyg-indent2">then:</p>
+<pre><tt>G1 E100<span> </span></tt></pre>
+<p class="wysiwyg-indent2">via your printer control software.</p>
+<div class="clearer"></div>
+<p><span class="wysiwyg-color-pink130">You may need to heat your HotEnd before your printer allows you to extrude filament. You can use <tt><a href="http://reprap.org/wiki/G-code#M302:_Allow_cold_extrudes" rel="nofollow noopener noreferrer">M302</a></tt> command to get around that.</span></p>
+<div class="clearer"></div>
+<p>8. Mark your filament again at the top of your idler arm or PTFE tubing</p>
+<div class="clearer"></div>
+<p>9. Eject your filament.</p>
+<p><img alt="With a ruler or calipers, measure the distance between the two marks on your filament." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/XvIyAxALoAy4U6xW.medium"/></p>
+<p><img alt="If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/uOWpYYxKE4n1gVNb.medium"/></p>
+<p><img alt="Enter that new value into your firmware or EEPROM as you did before." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vwZaGwnNllOv3hMY.medium"/></p>
+<p>10. With a ruler or callipers, measure the distance between the two marks on your filament.</p>
+<p class="wysiwyg-indent2">If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value.</p>
+<p class="wysiwyg-indent2"> </p>
+<p>11. Enter that new value into your firmware or EEPROM as you did before.</p>
+<p> </p>
+<p>12. Once you have established the correct steps per mm then update:</p>
+<pre> config.g </pre>
+<p>with the correct number:</p>
+<pre>(M92 &lt;correct E steps&gt; )</pre>
+<div class="clearer"></div>
+<p><span class="wysiwyg-color-pink130">If you're having issues, check with your printer's manufacturer.</span></p>
+<div class="clearer"></div>
+<p><span class="wysiwyg-color-pink130">If you're unsure of how to update RepRapFirmware, see <a href="https://duet3d.com/wiki/Using_DuetWebControl#System_Editor" rel="nofollow noopener noreferrer" title="https://duet3d.com/wiki/Using_DuetWebControl#System_Editor">https://duet3d.com/wiki/Using_DuetWebCon...</a></span></p></div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+</div>
+
+
+
+</footer>
+
+</article>
+</div>
+</div>
+</main>
+<footer class="footer">
+<div class="footer-inner">
+<a href="../../index.html" title="Home">E3D Help Centre</a>
+<div class="footer-language-selector">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

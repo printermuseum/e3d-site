@@ -50,4 +50,4 @@ We’re confident that when used with any commercially available filaments this 
 
 ![](../../../pictures/v6-multi-600x400_large.jpg)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

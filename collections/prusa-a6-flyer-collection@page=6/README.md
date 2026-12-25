@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../prusa-a6-flyer-collection/index.html)
+[Remove all](../prusa-a6-flyer-collection/README.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Maximum Temperature
 
@@ -592,23 +592,23 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../prusa-a6-flyer-collection/index.html)
+[Clear](../prusa-a6-flyer-collection/README.md)
 
 Sort by:
 
-[Remove all](../prusa-a6-flyer-collection/index.html)
+[Remove all](../prusa-a6-flyer-collection/README.md)
 
-[Remove all](../prusa-a6-flyer-collection/index.html)
+[Remove all](../prusa-a6-flyer-collection/README.md)
 
 ## 169 products
 
 * ![Image of Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink](../../cdn/shop/products/TMC2208-hero.jpg)
 
-  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/index.html)
+  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/README.md)
 
   Sold out
 
-  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/index.html)
+  ### [Genuine Watterott TMC2208 Stepper Motor Driver & Heatsink.](../../products/genuine-watterott-tmc2208-stepper-motor-driver-heatsink/README.md)
 
   Regular price
 
@@ -629,9 +629,9 @@ Sort by:
 * ![Image of Hemera XS Extruder](../../cdn/shop/files/HEMERA-XS-175-COLD-D-12V24V_V2.png)
   ![](../../cdn/shop/files/HEMERA-XS-175-COLD-B.png)
 
-  ### [Hemera XS Extruder](../../products/revo-hemera-xs-coldside-kits/index.html)
+  ### [Hemera XS Extruder](../../products/revo-hemera-xs-coldside-kits/README.md)
 
-  ### [Hemera XS Extruder](../../products/revo-hemera-xs-coldside-kits/index.html)
+  ### [Hemera XS Extruder](../../products/revo-hemera-xs-coldside-kits/README.md)
 
   Regular price
 
@@ -650,9 +650,9 @@ Sort by:
 * ![Image of PZ Probe](../../cdn/shop/files/bedcloseup.189.png)
   ![](../../cdn/shop/files/PZWasherKit_V2.png)
 
-  ### [PZ Probe™](../../products/pz-probe/index.html)
+  ### [PZ Probe™](../../products/pz-probe/README.md)
 
-  ### [PZ Probe™](../../products/pz-probe/index.html)
+  ### [PZ Probe™](../../products/pz-probe/README.md)
 
   Regular price
 
@@ -671,9 +671,9 @@ Sort by:
 * ![Image of Revo ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0800OBD_d57e1287-45f2-41bc-8fe2-6c36c94a1e34.png)
   ![](../../cdn/shop/files/Revo0400OBD_f5ac936a-e916-47d2-a710-edcc4700b8a7.png)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
   Regular price
 
@@ -691,9 +691,9 @@ Sort by:
    per
 * ![Image of E3D Volcano Hardened Steel Nozzles 1.75mm](../../cdn/shop/files/nozzle-Volcano-HS.webp)
 
-  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/index.html)
+  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/README.md)
 
-  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/index.html)
+  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/README.md)
 
   Regular price
 
@@ -712,9 +712,9 @@ Sort by:
 * ![Image of DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.675.png)
   ![](../../cdn/shop/files/Bambu_A1_DB_04.684.png)
 
-  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/README.md)
 
-  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/diamondback-a1/README.md)
 
   Regular price
 
@@ -733,11 +733,11 @@ Sort by:
 * ![Image of V6 Hemera XS Direct Kit](../../cdn/shop/products/V6HemeraXS2.0.png)
   ![](../../cdn/shop/products/V6HemeraXS3.0.png)
 
-  ### [V6 Hemera XS Direct Kit](../../products/hemera-xs-direct-kit/index.html)
+  ### [V6 Hemera XS Direct Kit](../../products/hemera-xs-direct-kit/README.md)
 
   Sold out
 
-  ### [V6 Hemera XS Direct Kit](../../products/hemera-xs-direct-kit/index.html)
+  ### [V6 Hemera XS Direct Kit](../../products/hemera-xs-direct-kit/README.md)
 
   Regular price
 
@@ -758,9 +758,9 @@ Sort by:
 * ![Image of Revo Genius Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-GEN-PT1K-24V.png)
   ![](../../cdn/shop/files/REVO-HOT-KIT-GEN-PT100-24V.png)
 
-  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/index.html)
+  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/README.md)
 
-  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/index.html)
+  ### [Revo Genius Hotside Packs](../../products/revo-genius-packs/README.md)
 
   Regular price
 
@@ -778,11 +778,11 @@ Sort by:
    per
 * ![Image of External Thermocouple Board](../../cdn/shop/products/thermocouple-boards-hero_b42695b2-5251-4597-b87d-b6b1514ddbee.jpg)
 
-  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/index.html)
+  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/README.md)
 
   Sold out
 
-  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/index.html)
+  ### [External Thermocouple Board v1.0](../../products/external-thermocouple-board-v1-0/README.md)
 
   Regular price
 
@@ -802,11 +802,11 @@ Sort by:
   Sold out
 * ![Image of GT2 Pulley (16 Tooth)](../../cdn/shop/products/16tooth-pulley_10_1_1_f636d25b-7e5a-4505-8d0a-f0a3128f1fa9.jpg)
 
-  ### [GT2 Pulley (16 Tooth)](../../products/gt2-pulley-16-tooth/index.html)
+  ### [GT2 Pulley (16 Tooth)](../../products/gt2-pulley-16-tooth/README.md)
 
   Sold out
 
-  ### [GT2 Pulley (16 Tooth)](../../products/gt2-pulley-16-tooth/index.html)
+  ### [GT2 Pulley (16 Tooth)](../../products/gt2-pulley-16-tooth/README.md)
 
   Regular price
 
@@ -826,11 +826,11 @@ Sort by:
   Sold out
 * ![Image of ColorFabb Carbon Fibre XT-CF20 Filament](../../cdn/shop/products/xt-cf20-300_16_1_3ec8611a-d65e-460c-8d65-c09d8f0b894e.jpg)
 
-  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/index.html)
+  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/README.md)
 
   Sold out
 
-  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/index.html)
+  ### [ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../../products/colorfabb-carbon-fibre-xt-cf20/README.md)
 
   Regular price
 
@@ -851,9 +851,9 @@ Sort by:
 * ![Image of Standard Heater Cartridge 40W](../../cdn/shop/files/Red_Heater.jpg)
   ![](../../cdn/shop/files/Yellow_Heater.jpg)
 
-  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/README.md)
 
-  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/index.html)
+  ### [Standard Heater Cartridge 40W](../../products/standard-heater-cartridge-40w/README.md)
 
   Regular price
 
@@ -872,9 +872,9 @@ Sort by:
 * ![Image of Revo Micro HeatSink](../../cdn/shop/products/Microsink.jpg)
   ![](../../cdn/shop/products/microsink2.jpg)
 
-  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/index.html)
+  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/README.md)
 
-  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/index.html)
+  ### [Revo™ Micro HeatSink](../../products/revo-micro-heatsink/README.md)
 
   Regular price
 
@@ -893,9 +893,9 @@ Sort by:
 * ![Image of Revo Hemera Heatsink](../../cdn/shop/products/HemeraSpring1_1.png)
   ![](../../cdn/shop/products/HemeraSpring2_1.png)
 
-  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/README.md)
 
-  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/index.html)
+  ### [Revo™ Hemera Heatsink](../../products/revo-hemera-sink/README.md)
 
   Regular price
 
@@ -913,11 +913,11 @@ Sort by:
    per
 * ![Image of Heatsink with Coupling](../../cdn/shop/products/MicrosoftTeams-image_335.png)
 
-  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/index.html)
+  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/README.md)
 
   Sold out
 
-  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/index.html)
+  ### [Hemera Tool Upgrade Kit](../../products/hemera-tool-upgrade-kit/README.md)
 
   Regular price
 

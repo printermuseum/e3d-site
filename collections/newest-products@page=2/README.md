@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Maximum Temperature
 
@@ -592,22 +592,22 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Sort by:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 ## 172 products
 
 * ![Image of Creality High Flow Brass Unicorn Nozzles](../../cdn/shop/files/HF_Brass_0.6mm_1.png)
   ![](../../cdn/shop/files/HFBrassCutaway.png)
 
-  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/index.html)
+  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/README.md)
 
-  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/index.html)
+  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -626,9 +626,9 @@ Sort by:
 * ![Image of Creality High Flow ObXidian®  Unicorn Nozzles](../../cdn/shop/files/Creality_K1_Nozzle.299.png)
   ![](../../cdn/shop/files/HFObXCutaway.png)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -647,9 +647,9 @@ Sort by:
 * ![Image of Roto Vitamins](../../cdn/shop/files/rotovitaminssetup.244.png)
   ![](../../cdn/shop/files/rotovitaminssetup.241.png)
 
-  ### [Roto Vitamins](../../products/roto-vitamins/index.html)
+  ### [Roto Vitamins](../../products/roto-vitamins/README.md)
 
-  ### [Roto Vitamins](../../products/roto-vitamins/index.html)
+  ### [Roto Vitamins](../../products/roto-vitamins/README.md)
 
   Regular price
 
@@ -668,9 +668,9 @@ Sort by:
 * ![Image of Brass High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/BRA-0600.323.png)
   ![](../../cdn/shop/files/BRA-0800.325.png)
 
-  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/index.html)
+  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/README.md)
 
-  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/index.html)
+  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/README.md)
 
   Regular price
 
@@ -689,9 +689,9 @@ Sort by:
 * ![Image of PZ Probe](../../cdn/shop/files/bedcloseup.189.png)
   ![](../../cdn/shop/files/PZWasherKit_V2.png)
 
-  ### [PZ Probe™](../../products/pz-probe/index.html)
+  ### [PZ Probe™](../../products/pz-probe/README.md)
 
-  ### [PZ Probe™](../../products/pz-probe/index.html)
+  ### [PZ Probe™](../../products/pz-probe/README.md)
 
   Regular price
 
@@ -710,9 +710,9 @@ Sort by:
 * ![Image of Revo Voron PZ Probe™ Coldside](../../cdn/shop/files/bedcloseup.161.png)
   ![](../../cdn/shop/files/RevoPZProbeVoronColdsideKit.webp)
 
-  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/index.html)
+  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/README.md)
 
-  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/index.html)
+  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/README.md)
 
   Regular price
 
@@ -731,9 +731,9 @@ Sort by:
 * ![Image of DiamondBack MK8 Nozzles](../../cdn/shop/files/1_d06dffc2-353c-45ab-b76a-03daa6abf1b8.png)
   ![](../../cdn/shop/files/2_d77815a2-b426-486f-9b49-dbd3d6b0fe7d.png)
 
-  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/index.html)
+  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/README.md)
 
-  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/index.html)
+  ### [DiamondBack MK8 Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles-copy/README.md)
 
   Regular price
 
@@ -752,9 +752,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For UltiMaker S5](../../cdn/shop/files/UM_S5_0.25mm.jpg)
   ![](../../cdn/shop/files/UM_S5_0.4mm.jpg)
 
-  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/index.html)
+  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/README.md)
 
-  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/index.html)
+  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/README.md)
 
   Regular price
 
@@ -773,9 +773,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For Creality Spider](../../cdn/shop/files/Spider_0.25mm_542aecaf-23c7-4fa2-8448-fdad45c0e0fa.jpg)
   ![](../../cdn/shop/files/Spider_0.4mm_1baa8347-1f71-44b7-8a3c-916721a29a9c.jpg)
 
-  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/README.md)
 
-  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/README.md)
 
   Regular price
 
@@ -794,9 +794,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For Creality K1](../../cdn/shop/files/DB_25_K1.png)
   ![](../../cdn/shop/files/DB_04_K1.png)
 
-  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/README.md)
 
-  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/README.md)
 
   Regular price
 
@@ -815,9 +815,9 @@ Sort by:
 * ![Image of DiamondBack AnkerMake M5/M5C Nozzles](../../cdn/shop/files/AnkerMake_0.25mm_f5ca67f5-9b90-4704-bd1f-508f03d322bb.jpg)
   ![](../../cdn/shop/files/AnkerMake_0.4mm_5f5d80f3-ee19-4455-b5bb-72ca617700a7.jpg)
 
-  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/index.html)
+  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/README.md)
 
-  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/index.html)
+  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/README.md)
 
   Regular price
 
@@ -836,11 +836,11 @@ Sort by:
 * ![Image of Duet3D Roto Filament Monitor](../../cdn/shop/files/Duet_3_RFM_01.png)
   ![](../../cdn/shop/files/Duet_3_RFM_02.png)
 
-  ### [Duet3D Roto Filament Monitor](../../products/duet3d-roto-filament-monitor/index.html)
+  ### [Duet3D Roto Filament Monitor](../../products/duet3d-roto-filament-monitor/README.md)
 
   Sold out
 
-  ### [Duet3D Roto Filament Monitor](../../products/duet3d-roto-filament-monitor/index.html)
+  ### [Duet3D Roto Filament Monitor](../../products/duet3d-roto-filament-monitor/README.md)
 
   Regular price
 
@@ -861,9 +861,9 @@ Sort by:
 * ![Image of DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../cdn/shop/files/Untitled_design_19_bde1979e-d93b-4ad8-82e5-1d8f553f384d.png)
   ![](../../cdn/shop/files/BambuDiamondBack.311.png)
 
-  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/README.md)
 
-  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/README.md)
 
   Regular price
 
@@ -879,9 +879,9 @@ Sort by:
 
   /
    per
-* ### [Metal Collet Clip 1.75mm](../../products/custom-duet-metal-collet-1-75mm/index.html)
+* ### [Metal Collet Clip 1.75mm](../../products/custom-duet-metal-collet-1-75mm/README.md)
 
-  ### [Metal Collet Clip 1.75mm](../../products/custom-duet-metal-collet-1-75mm/index.html)
+  ### [Metal Collet Clip 1.75mm](../../products/custom-duet-metal-collet-1-75mm/README.md)
 
   Regular price
 
@@ -900,11 +900,11 @@ Sort by:
 * ![Image of Klipper ToolBoard for Roto Extruder](../../cdn/shop/files/Roto_Klipper_ToolBoard_Context.jpg)
   ![](../../cdn/shop/files/Roto_Klipper_ToolBoard.jpg)
 
-  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/index.html)
+  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/README.md)
 
   Sold out
 
-  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/index.html)
+  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/README.md)
 
   Regular price
 
@@ -925,9 +925,9 @@ Sort by:
 * ![Image of High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/Bambu_Lab_HotEnd_For_X1C.jpg)
   ![](../../cdn/shop/files/0.6_Bambu_Lab_HotEnd_for_P1P_P1S.jpg)
 
-  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/README.md)
 
-  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/README.md)
 
   Regular price
 

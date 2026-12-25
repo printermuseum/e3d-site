@@ -15,7 +15,7 @@ of
 
 # Roto Extruder Prusa MK3 Edition
 
-[## Roto Extruder Prusa MK3 Edition](index.html)
+[## Roto Extruder Prusa MK3 Edition](HOME.md)
 
 ## Product Features
 
@@ -47,7 +47,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -62,7 +62,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image pf Roto Extruder Prusa MK3 Edition](../../cdn/shop/files/RotoMK3.327.png)
 ![Image pf Roto Extruder Prusa MK3 Edition](../../cdn/shop/files/RotoMK3Coldside.323.png)

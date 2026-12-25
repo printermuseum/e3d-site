@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>Cyclops RepRap Firmware Configuration (Edition 1) – E3D Help Centre</title>
+<meta content="1. First things first: you're going to need a copy of RepRap Firmware. Either download a fresh version from GitHub, or edit your existing..." name="description"/><meta content="https://theme.zdassets.com/theme_assets/1210792/c1d502e5c50bb809160d37941cda23410ae3ea58.png" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="Cyclops RepRap Firmware Configuration (Edition 1)" property="og:title"/>
+<meta content="1. First things first: you're going to need a copy of RepRap Firmware.
+Either download a fresh version from GitHub, or edit your existing one.
+You can edit your existing firmware either through the..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/360014665438-Cyclops-RepRap-Firmware-Configuration-Edition-1-" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/360014665438-Cyclops-RepRap-Firmware-Configuration-Edition-1-" rel="canonical"/>
+
+
+
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+</head>
+<body class="community-enabled">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div class="logo-img">
+<a href="../../index.html" title="Home">
+<img alt="E3D Help Centre Help Center home page" src="https://theme.zdassets.com/theme_assets/1210792/c1d502e5c50bb809160d37941cda23410ae3ea58.png"/>
+</a>
+</div>
+<div class="nav-wrapper">
+
+<nav class="user-nav" id="user-nav">
+<a href="https://e3d-online.zendesk.com/hc/en-us/community/topics">Community</a>
+<a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a>
+</nav>
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F360014665438-Cyclops-RepRap-Firmware-Configuration-Edition-1-" rel="nofollow" role="button" title="Opens a dialog">
+        Sign in
+      </a>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<nav class="sub-nav">
+<ol class="breadcrumbs">
+<li title="E3D Help Centre">
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li title="Cyclops+">
+<a href="../../categories/360002692217-Cyclops/index.html">Cyclops+</a>
+</li>
+<li title="Cyclops+ Firmware Guides">
+<a href="../../sections/360004773177-Cyclops-Firmware-Guides/index.html">Cyclops+ Firmware Guides</a>
+</li>
+</ol>
+<div class="search-container">
+<svg class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+
+</div>
+</nav>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="Cyclops RepRap Firmware Configuration (Edition 1)">
+          Cyclops RepRap Firmware Configuration (Edition 1)
+          
+        </h1>
+
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><p>1. First things first: you're going to need a copy of RepRap Firmware.</p>
+<p class="wysiwyg-indent2">Either download a fresh version from GitHub, or edit your existing one.</p>
+<p class="wysiwyg-indent2">You can edit your existing firmware either through the online<span> </span><a href="https://configurator.reprapfirmware.org/" rel="nofollow noopener noreferrer">configuration tool</a>, or through G-Code.</p>
+<p class="wysiwyg-indent2">If you download a fresh version of firmware you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.</p>
+<p> </p>
+<p><img alt="Manual Editing:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vshH6MpiPRrYQW5H.medium"/></p>
+<p><img alt="Use M563" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/qvgtlLRLyjvhbbip.medium"/></p>
+<p><img alt="Online Editing:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/n5vtCZAHhJsX4N5r.medium"/></p>
+<p>2. Manual Editing:</p>
+<pre class="wysiwyg-indent1">Use<span> </span><a href="http://reprap.org/wiki/G-code#M563:_Define_or_remove_a_tool" rel="nofollow noopener noreferrer">M563</a></pre>
+<p> </p>
+<p>3. Online Editing:</p>
+<p class="wysiwyg-indent2">Go to the:</p>
+<pre class="wysiwyg-indent1"><tt>Motors<span> </span></tt>tab </pre>
+<p class="wysiwyg-indent2">and set the number of extruder drives to<tt><span> </span><strong>2</strong></tt><strong>.</strong></p>
+<p class="wysiwyg-indent2">Go to the:</p>
+<pre class="wysiwyg-indent1"><tt>Heaters<span> </span></tt>tab </pre>
+<p class="wysiwyg-indent2">and set the number of:<tt><span> </span></tt></p>
+<pre class="wysiwyg-indent1"><tt>nozzle heaters</tt></pre>
+<p class="wysiwyg-indent1"><tt><span> </span></tt>to <strong>1.</strong></p>
+<p class="wysiwyg-indent2">Go to the:<tt><span> </span></tt></p>
+<pre class="wysiwyg-indent1"><tt>Tools<span> </span></tt>tab </pre>
+<p class="wysiwyg-indent2">and assign your tools so that each tool has one extruder (motor) and shares a heater.</p>
+<p><img alt="Manual Editing:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/I6obaNjMQuUJxIK4.medium"/></p>
+<p><img alt="For firmware versions 1.16 and earlier, send the folowing G-Code commands to your printer: M305 P1 B4388 and M305 P2 B4388" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/uSZIIdtAa62Ji2ME.medium"/></p>
+<p><img alt="For firmware versions 1.17 and later, send the following command instead: M305 P1 B4725 C7.060000e-8 and M305 P2 B4725 C7.060000e-8" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/deDheTHljP4wQoT6.medium"/></p>
+<p>4. Manual Editing:</p>
+<p class="wysiwyg-indent2">For firmware versions 1.16 and earlier, send the following G-Code commands to your printer:<tt><span> </span></tt></p>
+<pre><tt>M305 P1 B4388<span> </span></tt>and<tt><span> </span>M305 P2 B4388</tt></pre>
+<div class="clearer"></div>
+<p class="wysiwyg-indent2">For firmware versions 1.17 and later, send the following command instead:<tt><span> </span></tt></p>
+<pre><tt>M305 P1 B4725 C7.060000e-8<span> </span></tt>and<tt><span> </span>M305 P2 B4725 C7.060000e-8</tt></pre>
+<div class="clearer"></div>
+<p>5. Online Tool:</p>
+<p class="wysiwyg-indent2">Click on the Calculate Thermistor Coefficients button in the Heaters tab, and select:<tt><span> </span></tt></p>
+<pre><tt>Semitec 104-GT2 (used by E3D)</tt><span> <br/><br/></span>from the drop-down menu.<tt><span> </span>Do this for both HotEnds (E0 and E1)</tt></pre>
+<p> </p>
+<p><img alt="Manual editing:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/YOCPPgSE6MN6G15T.medium"/></p>
+<p class="wysiwyg-indent1"> </p>
+<p>6. Manual editing:</p>
+<p class="wysiwyg-indent2">Update your maximum temperature by sending the following G-Code command to your printer:<tt><span> </span></tt></p>
+<pre><tt>M143 S285</tt></pre>
+<div class="clearer"></div>
+<p class="wysiwyg-indent2">While the V6's metal components can handle very high temperatures, the included thermistor cartridge will struggle with temperatures over <strong>285°C</strong> (if you want to go higher, get a PT100).</p>
+<div class="clearer wysiwyg-indent1"></div>
+<p>7. Online Editing:</p>
+<p class="wysiwyg-indent2">Update your maximum temperature by going to the heaters tab and changing the option to<tt><span> </span><strong>285</strong></tt>.</p>
+<p> </p>
+<p>8. Simply restart your printer for your new values to come into effect.</p>
+<p class="wysiwyg-indent2">If you're unsure of how to update your printer's firmware, check with its manufacturer.</p></div>
+<div class="article-attachments">
+<ul class="attachments">
+</ul>
+</div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+<div class="article-share">
+
+</div>
+</div>
+
+
+
+</footer>
+
+
+</article>
+</div>
+</div>
+</main>
+<footer class="footer-1">
+<div class="footer-1">
+<div class="contain-1">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

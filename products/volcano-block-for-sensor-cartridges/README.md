@@ -14,7 +14,7 @@ of
 
 # Volcano Block for Sensor Cartridges
 
-[## Volcano Block for Sensor Cartridges](index.html)
+[## Volcano Block for Sensor Cartridges](HOME.md)
 
 ## Product Features
 
@@ -37,7 +37,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Vocano Block for Sensor Cartridges](../../cdn/shop/products/heaterblock-volcano_a657d1bf-1f24-40ee-b60f-7b36a2b362a2.jpg)
 

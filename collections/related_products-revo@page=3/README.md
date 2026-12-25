@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../related_products-revo/index.html)
+[Remove all](../related_products-revo/README.md)
 
 Printer Compatibility
 (0)
@@ -215,7 +215,7 @@ Printer Compatibility
 * Voron 2.4 (2)
   Voron 2.4 (2 products)
 
-[Clear](../related_products-revo/index.html)
+[Clear](../related_products-revo/README.md)
 
 Parent Product
 
@@ -238,7 +238,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../related_products-revo/index.html)
+[Clear](../related_products-revo/README.md)
 
 Price
 
@@ -252,14 +252,14 @@ From
 
 To
 
-[Clear](../related_products-revo/index.html)
+[Clear](../related_products-revo/README.md)
 
 Filament Diameter
 
 * 1.75mm (1)
   1.75mm (1 products)
 
-[Clear](../related_products-revo/index.html)
+[Clear](../related_products-revo/README.md)
 
 Voltage
 
@@ -268,7 +268,7 @@ Voltage
 * 24V (4)
   24V (4 products)
 
-[Clear](../related_products-revo/index.html)
+[Clear](../related_products-revo/README.md)
 
 Compatible filament
 
@@ -289,7 +289,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../related_products-revo/index.html)
+[Clear](../related_products-revo/README.md)
 
 Maximum Temperature
 
@@ -298,22 +298,22 @@ Maximum Temperature
 * 500°C (5)
   500°C (5 products)
 
-[Clear](../related_products-revo/index.html)
+[Clear](../related_products-revo/README.md)
 
 Sort by:
 
-[Remove all](../related_products-revo/index.html)
+[Remove all](../related_products-revo/README.md)
 
-[Remove all](../related_products-revo/index.html)
+[Remove all](../related_products-revo/README.md)
 
 ## 34 products
 
 * ![Image of Revo High Flow ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0400OBD.png)
   ![](../../cdn/shop/files/Revo0600OBD.png)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
   Regular price
 
@@ -332,9 +332,9 @@ Sort by:
 * ![Image of Revo ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0800OBD_d57e1287-45f2-41bc-8fe2-6c36c94a1e34.png)
   ![](../../cdn/shop/files/Revo0400OBD_f5ac936a-e916-47d2-a710-edcc4700b8a7.png)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
   Regular price
 

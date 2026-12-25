@@ -33,4 +33,4 @@ If you’ve *not* got an E3D account then simply  and you’ll be automatically
 
 You can find out all there is to know about how to earn coins, how to cash coins in for exclusive discounts, and more, [here](../../../pages/e3d-rewards/index.html "E3D Rewards Landing Page"). But as always, please don’t hesitate to reach out to support@e3d-online.com if you need any further help.
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

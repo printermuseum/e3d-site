@@ -73,8 +73,8 @@ With the finalised design, approved by Bambu Lab; we moved onto production: We b
 
 We are delighted to bring you this product, and hope it delights you as much as it does E3D and Bambu Lab.
 
-We are very grateful for Bambu Lab's support and are proud that we have been able to make meaningful improvements to their already excellent products. A huge thank you to the team at Bambu Lab, it's been great working with you, and I look forward to our next collaboration along with the DiamondBack team for - [Bambu Lab DiamondBack](../../../products/diamondback-bambu-lab/index.html).
+We are very grateful for Bambu Lab's support and are proud that we have been able to make meaningful improvements to their already excellent products. A huge thank you to the team at Bambu Lab, it's been great working with you, and I look forward to our next collaboration along with the DiamondBack team for - [Bambu Lab DiamondBack](../../../products/diamondback-bambu-lab/README.md).
 
 Josh
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

@@ -15,7 +15,7 @@ The full range of nozzles from E3D. V6, Volcano, SuperVolcano, Cyclops, Revo, Zo
 
 ## Filter:
 
-[Remove all](../nozzles/index.html)
+[Remove all](../nozzles/README.md)
 
 Printer Brand
 (0)
@@ -345,7 +345,7 @@ Printer Brand
 * Bambu Lab (1)
   Bambu Lab (1 products)
 
-[Clear](../nozzles/index.html)
+[Clear](../nozzles/README.md)
 
 Printer Compatibility
 
@@ -428,7 +428,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../nozzles/index.html)
+[Clear](../nozzles/README.md)
 
 Parent Product
 
@@ -461,7 +461,7 @@ Parent Product
 * Revo Voron (7)
   Revo Voron (7 products)
 
-[Clear](../nozzles/index.html)
+[Clear](../nozzles/README.md)
 
 Price
 
@@ -475,14 +475,14 @@ From
 
 To
 
-[Clear](../nozzles/index.html)
+[Clear](../nozzles/README.md)
 
 Filament Diameter
 
 * 1.75mm (8)
   1.75mm (8 products)
 
-[Clear](../nozzles/index.html)
+[Clear](../nozzles/README.md)
 
 Compatible filament
 
@@ -503,7 +503,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../nozzles/index.html)
+[Clear](../nozzles/README.md)
 
 Maximum Temperature
 
@@ -512,22 +512,22 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../nozzles/index.html)
+[Clear](../nozzles/README.md)
 
 Sort by:
 
-[Remove all](../nozzles/index.html)
+[Remove all](../nozzles/README.md)
 
-[Remove all](../nozzles/index.html)
+[Remove all](../nozzles/README.md)
 
 ## 45 products
 
 * ![Image of DiamondBack Prusa Nextruder Nozzles](../../cdn/shop/files/Prusa_Nozzle_0400.png)
   ![](../../cdn/shop/files/Prusa_Nozzle_0600.png)
 
-  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/index.html)
+  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/README.md)
 
-  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/index.html)
+  ### [DiamondBack Prusa Nextruder Nozzles](../../products/diamondback-prusa-nextruder-nozzles/README.md)
 
   Regular price
 
@@ -546,9 +546,9 @@ Sort by:
 * ![Image of High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.678.png)
   ![](../../cdn/shop/files/Bambu_A1_DB_04.668.png)
 
-  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/index.html)
+  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/README.md)
 
-  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/index.html)
+  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/README.md)
 
   Regular price
 
@@ -567,9 +567,9 @@ Sort by:
 * ![Image of Revo® HTA Nozzles](../../cdn/shop/files/0800_HT.80.png)
   ![](../../cdn/shop/files/0400_HT.78.png)
 
-  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/index.html)
+  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/README.md)
 
-  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/index.html)
+  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/README.md)
 
   Regular price
 
@@ -587,9 +587,9 @@ Sort by:
    per
 * ![Image of Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../cdn/shop/files/PrusaV6Adaptor.png)
 
-  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/index.html)
+  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/README.md)
 
-  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/index.html)
+  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/README.md)
 
   Regular price
 
@@ -607,9 +607,9 @@ Sort by:
    per
 * ![Image of E3D V6 ObXidian Nozzles](../../cdn/shop/files/Nozzlecollection.113.png)
 
-  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/index.html)
+  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/README.md)
 
-  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/index.html)
+  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/README.md)
 
   Regular price
 
@@ -628,9 +628,9 @@ Sort by:
 * ![Image of Revo® Belt & Non Planar Nozzles](../../cdn/shop/files/0400_SF_Brass_Belt.53.png)
   ![](../../cdn/shop/files/0600_SF_Brass_Belt.54.png)
 
-  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/index.html)
+  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/README.md)
 
-  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/index.html)
+  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/README.md)
 
   Regular price
 
@@ -649,9 +649,9 @@ Sort by:
 * ![Image of High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/Allinone.808.png)
   ![](../../cdn/shop/files/Allinone.802.png)
 
-  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/index.html)
+  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/README.md)
 
-  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/index.html)
+  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/README.md)
 
   Regular price
 
@@ -670,9 +670,9 @@ Sort by:
 * ![Image of Revo® High Flow HTA Nozzles](../../cdn/shop/files/1400_HFHTX.89.png)
   ![](../../cdn/shop/files/1200_HFHTX.88.png)
 
-  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/index.html)
+  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/README.md)
 
-  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/index.html)
+  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/README.md)
 
   Regular price
 
@@ -691,9 +691,9 @@ Sort by:
 * ![Image of ObXiDian® 500 Prusa Nextruder Nozzles](../../cdn/shop/files/0600_OBD_PRUSA_SF.851.png)
   ![](../../cdn/shop/files/0400_OBD_PRUSA_SF.850.png)
 
-  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/index.html)
+  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/README.md)
 
-  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/index.html)
+  ### [ObXiDian® 500 Prusa Nextruder Nozzles](../../products/obxidian-500-prusa-nextruder-nozzles/README.md)
 
   Regular price
 
@@ -711,9 +711,9 @@ Sort by:
    per
 * ![Image of E3D Volcano Nozzle X 1.75mm Nozzle](../../cdn/shop/files/nozzle-Volcano-NozX.webp)
 
-  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/index.html)
+  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/README.md)
 
-  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/index.html)
+  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/README.md)
 
   Regular price
 
@@ -732,9 +732,9 @@ Sort by:
 * ![Image of E3D V6 Nozzle X Nozzles 1.75mm](../../cdn/shop/files/Nozzlecollection.114.png)
   ![](../../cdn/shop/files/V6-NozzleX-Hero.webp)
 
-  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/index.html)
+  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/README.md)
 
-  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/index.html)
+  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/README.md)
 
   Regular price
 
@@ -753,9 +753,9 @@ Sort by:
 * ![Image of Revo High Flow ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0400OBD.png)
   ![](../../cdn/shop/files/Revo0600OBD.png)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
   Regular price
 
@@ -774,9 +774,9 @@ Sort by:
 * ![Image of High Flow ObXidian® Creality K2 Plus Nozzles](../../cdn/shop/files/0.4mm.png)
   ![](../../cdn/shop/files/HeroImage.png)
 
-  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/index.html)
+  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/README.md)
 
-  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/index.html)
+  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/README.md)
 
   Regular price
 
@@ -795,9 +795,9 @@ Sort by:
 * ![Image of MK8 Nozzles](../../cdn/shop/products/MK81.png)
   ![](../../cdn/shop/products/MK8.6.png)
 
-  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/index.html)
+  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/README.md)
 
-  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/index.html)
+  ### [E3D Brass MK8 Nozzles for Creality Ender & CR10 Printers](../../products/mk8-nozzles/README.md)
 
   Regular price
 
@@ -816,9 +816,9 @@ Sort by:
 * ![Image of Revo ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0800OBD_d57e1287-45f2-41bc-8fe2-6c36c94a1e34.png)
   ![](../../cdn/shop/files/Revo0400OBD_f5ac936a-e916-47d2-a710-edcc4700b8a7.png)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
   Regular price
 
@@ -836,9 +836,9 @@ Sort by:
    per
 * ![Image of E3D Volcano Hardened Steel Nozzles 1.75mm](../../cdn/shop/files/nozzle-Volcano-HS.webp)
 
-  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/index.html)
+  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/README.md)
 
-  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/index.html)
+  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/README.md)
 
   Regular price
 

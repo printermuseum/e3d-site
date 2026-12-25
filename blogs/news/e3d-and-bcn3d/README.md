@@ -82,8 +82,8 @@ Every FDM machine BCN3D produces now contains E3D technology, and we look forwar
 
 We have plenty of experience developing high quality extrusion systems for FDM 3D printing, and we can help you, too.
 
-We can assist with extrusion system design, validation, quality assurance, marketing, and lots of other things. Explore [our case studies](../../../pages/case-studies/index.html) to find out more, or get in touch with us for a no-obligation quote.
+We can assist with extrusion system design, validation, quality assurance, marketing, and lots of other things. Explore [our case studies](../../../pages/case-studies/README.md) to find out more, or get in touch with us for a no-obligation quote.
 
-[Explore partnership options](https://e3d-online.zendesk.com/hc/en-us/articles/5439246975133-How-can-I-become-a-reseller-)
+[Explore partnership options](../../../help-centre/articles/5439246975133-How-can-I-become-a-reseller/README.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

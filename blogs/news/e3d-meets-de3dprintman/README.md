@@ -83,7 +83,7 @@ To be honest there are so many amazing projects but the larger ones that consist
 
 *Bart’s 3D printed McLaren F1 steering wheel*
 
-**Have you tried using Revo with an MMU yet?** This was one of the first things I tried after receiving [Revo Six](../../../products/revo-six/index.html). I already did a couple of large multi-color prints and the MMU seems to work better so far. Normally I had to set the cooling moves before retraction to 2 or 3. With Revo, it’s set to just 1. I already used a bunch of different materials and they all worked fine with this one cooling move, which saves a bunch of time.
+**Have you tried using Revo with an MMU yet?** This was one of the first things I tried after receiving [Revo Six](../../../products/revo-six/README.md). I already did a couple of large multi-color prints and the MMU seems to work better so far. Normally I had to set the cooling moves before retraction to 2 or 3. With Revo, it’s set to just 1. I already used a bunch of different materials and they all worked fine with this one cooling move, which saves a bunch of time.
 
 **What’s your favourite 3D printing story?** I love the Josef Prusa story. Like Jo, I am also a DJ and producer, so it was extremely cool for me to read that he started making 3D printers to make improvements for his DJ gear when he was a student. After that, he joined the RepRap project started by Dr Adrian Bowyer, and we all know what came next.
 
@@ -144,6 +144,6 @@ Maybe you’re a 3D printing community champion who wants to get featured on our
 
 Don’t forget to read about other 3D printing community champions on the E3D blog!
 
-[Explore E3D blog](../index.html)
+[Explore E3D blog](../HOME.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

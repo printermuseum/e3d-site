@@ -49,4 +49,4 @@ We’d like to thank you all for helping us get to where we are today and hope�
 
 Team E3D xo
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

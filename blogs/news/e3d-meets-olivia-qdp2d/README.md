@@ -49,7 +49,7 @@ Oh that is pretty simple actually: whenever someone comes up with a design reque
 
 # What is your favourite 3D printer at the moment?
 
-At the moment, my favorite printer is the [Bambu X1 Carbon](https://uk.store.bambulab.com/products/x1-carbon-combo). Although, to be fair, it does have an unusual advantage: I recently started an [Etsy shop](https://www.etsy.com/shop/karmakeyboards), and the X1 Carbon is the only printer I have that can print the products on it. So, the Bambu X1 Carbon gets the favorite spot, simply because it is enabling me to buy even more machines… like my brand new E3D [Toolchanger](../../../pages/toolchanger/index.html)! That one should also be able to print for my shop and then some, so it might dethrone the X1 Carbon soon.
+At the moment, my favorite printer is the [Bambu X1 Carbon](https://uk.store.bambulab.com/products/x1-carbon-combo). Although, to be fair, it does have an unusual advantage: I recently started an [Etsy shop](https://www.etsy.com/shop/karmakeyboards), and the X1 Carbon is the only printer I have that can print the products on it. So, the Bambu X1 Carbon gets the favorite spot, simply because it is enabling me to buy even more machines… like my brand new E3D [Toolchanger](../../../pages/toolchanger/README.md)! That one should also be able to print for my shop and then some, so it might dethrone the X1 Carbon soon.
 
 # What’s the best 3D printer that you’ve ever used?
 
@@ -89,6 +89,6 @@ For some reason, I have heard a lot of new printing enthusiasts shunning the glu
 
 We'd like to thank Olivia for taking the time out to share her work and so much more with us. If you want to stay up to date with her latest designs make sure to follow all her socials, you can find me @QDP2D on [Twitter](https://twitter.com/QDP2D), [Instagram](https://www.instagram.com/qdp2d/), and [YouTube](https://www.youtube.com/@qdp2d). Don't forget to check out her Etsy store [here](https://www.etsy.com/shop/karmakeyboards)! 
 
-Find lots of other hints and tips from other 3D printing enthusiasts to make your 3D prints better! Join the conversation on [Discord](https://discord.com/invite/Y3YEe5j), follow our [blog](../index.html), and keep in touch on our [socials](https://linktr.ee/e3donline). Do you have an impressive 3D printing project you’d like us to highlight? [Get in touch](../../../pages/contact-us/index.html) and we can feature you!
+Find lots of other hints and tips from other 3D printing enthusiasts to make your 3D prints better! Join the conversation on [Discord](https://discord.com/invite/Y3YEe5j), follow our [blog](../HOME.md), and keep in touch on our [socials](https://linktr.ee/e3donline). Do you have an impressive 3D printing project you’d like us to highlight? [Get in touch](../../../pages/contact-us/README.md) and we can feature you!
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

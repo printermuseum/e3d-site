@@ -9,8 +9,8 @@ Help Centre
 
 [![Bambu Lab Support: X1C, X1E, P1P, P1S HotEnds](../../cdn/shop/files/Bambu_DiamondBack.257.png)
 
-### Bambu Lab Support: X1C, X1E, P1P, P1S HotEnds](../bambu-lab-x1c-x1e-p1p-p1s-hotend-support/index.html)[![Bambu Lab Support: A1 HotEnds](../../cdn/shop/files/Bambu_A1_DB_04.730.png)
+### Bambu Lab Support: X1C, X1E, P1P, P1S HotEnds](../bambu-lab-x1c-x1e-p1p-p1s-hotend-support/README.md)[![Bambu Lab Support: A1 HotEnds](../../cdn/shop/files/Bambu_A1_DB_04.730.png)
 
-### Bambu Lab Support: A1 HotEnds](../bambu-lab-a1-support/index.html)[![Bambu Lab Support: H2/P2 HotEnds](../../cdn/shop/files/Bambu_A1_DB_04.730.webp)
+### Bambu Lab Support: A1 HotEnds](../bambu-lab-a1-support/README.md)[![Bambu Lab Support: H2/P2 HotEnds](../../cdn/shop/files/Bambu_A1_DB_04.730.webp)
 
-### Bambu Lab Support: H2/P2 HotEnds](../bambu-lab-support-h2-p2-hotends/index.html)
+### Bambu Lab Support: H2/P2 HotEnds](../bambu-lab-support-h2-p2-hotends/README.md)

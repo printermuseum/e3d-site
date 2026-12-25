@@ -14,7 +14,7 @@ of
 
 # E3D Volcano ObXidian
 
-[## E3D Volcano ObXidian](index.html)
+[## E3D Volcano ObXidian](HOME.md)
 
 ## Product Features
 
@@ -45,7 +45,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -60,7 +60,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of E3D Volcano ObXidian](../../cdn/shop/files/nozzle-Volcano-HS_73b38b55-1a83-4a54-8ce7-601a10627752.webp)
 

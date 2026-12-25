@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Price
 
@@ -46,22 +46,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 1 product
 
 * ![Image of V6 1.75mm All-Metal HotEnd](../../cdn/shop/products/v6-hero.jpg)
   ![](../../cdn/shop/products/v6-Context.jpg)
 
-  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/index.html)
+  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/README.md)
 
-  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/index.html)
+  ### [V6 1.75mm All-Metal HotEnd](../../products/v6-all-metal-hotend/README.md)
 
   Regular price
 

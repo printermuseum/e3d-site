@@ -11,9 +11,9 @@ Link
 
 # **TLDR:**
 
-[E3D Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/index.html) is the best extrusion system we’ve ever made. It combines our market leading V6 hotend with an all new filament drive to form a highly responsive direct drive extrusion system - providing unrivaled performance with flexible filaments. Hemera is also available as a bowden extruder.
+[E3D Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/README.md) is the best extrusion system we’ve ever made. It combines our market leading V6 hotend with an all new filament drive to form a highly responsive direct drive extrusion system - providing unrivaled performance with flexible filaments. Hemera is also available as a bowden extruder.
 
-Featuring a dual-drive, hardened stainless steel drive train with a fully constrained, super-short filament path and an E3D-V6 Hot-Side, E3D [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/index.html) provides an **unrivalled precision extrusion experience**: excellent control over stops and starts; greatly reduced stringing and blobbing; and greater filament traction means slipping and grinding are a thing of the past. We print flexibles at 50mm/s.
+Featuring a dual-drive, hardened stainless steel drive train with a fully constrained, super-short filament path and an E3D-V6 Hot-Side, E3D [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/README.md) provides an **unrivalled precision extrusion experience**: excellent control over stops and starts; greatly reduced stringing and blobbing; and greater filament traction means slipping and grinding are a thing of the past. We print flexibles at 50mm/s.
 
 [Video](https://www.youtube.com/embed/yV4bd_d5FAI)
 
@@ -27,7 +27,7 @@ Please do excuse us if some of the content is slightly less polished than usual,
 
 # Dual Drive - Push Harder
 
-For E3D [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/index.html), we opted for a dual-drive arrangement which provides a huge boost in grip over single drive systems. We are able to push filament with up to 10kg of force. The secondary gear shaft is on a moveable, sprung idler which allows the user to adjust filament tension. All the gears are hardened stainless steel.
+For E3D [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/README.md), we opted for a dual-drive arrangement which provides a huge boost in grip over single drive systems. We are able to push filament with up to 10kg of force. The secondary gear shaft is on a moveable, sprung idler which allows the user to adjust filament tension. All the gears are hardened stainless steel.
 
 Sharp teeth - with a round bottomed profile - provide excellent grip and strongly resist filament debris wedging into the drive gear and in almost all cases it’s self-cleaning as any debris simply falls off the teeth. (Look familiar? You may remember this self-cleaning tooth profile in the Titan extruder.)
 
@@ -58,7 +58,7 @@ The custom motor for E3D Hemera: not just a pretty faceplate, but useful too
 
 # Unparalleled Flexible Performance
 
-[Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/index.html) constrains your filament like no other extrusion system. You won’t truly ‘get’ the impact of the optimised constraint that Hemera provides until you’ve printed flexibles with it. But trust us - the performance is second to none and also has a significant impact on printing normal materials such as PLA or PETG.
+[Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/README.md) constrains your filament like no other extrusion system. You won’t truly ‘get’ the impact of the optimised constraint that Hemera provides until you’ve printed flexibles with it. But trust us - the performance is second to none and also has a significant impact on printing normal materials such as PLA or PETG.
 
 ![](../../../pictures/Dragon.gif)
 
@@ -84,7 +84,7 @@ If you were impressed, then wait until we tell you that we printed the TPU print
 *Benchies - PLA vs. TPU - printed with same settings
 Model:*<https://www.thingiverse.com/thing:763622>
 
-How did we achieve this wizardry? Firstly, [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/index.html) was designed to be compact which allows us to attain a very short distance from drive-wheels to melt-zone. This has a number of benefits, primarily reducing the length of filament under compression when being pushed into the melt zone, improving responsiveness.
+How did we achieve this wizardry? Firstly, [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/README.md) was designed to be compact which allows us to attain a very short distance from drive-wheels to melt-zone. This has a number of benefits, primarily reducing the length of filament under compression when being pushed into the melt zone, improving responsiveness.
 
 ![](../../../pictures/fixed-1024x576_large.jpg)![](https://e3d-online.com/wp/wp-content/uploads/2019/11/fixed-1024x576.jpg)
 
@@ -118,7 +118,7 @@ The heatsink isn’t just a visually striking aspect of Hemera (or inspired by 
 
 # User-centered design
 
-All interaction with [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/index.html) is from the top. To set filament tension the user simply twists a thumbscrew and a cam slider mechanism with a captive nut compresses a spring and loads the idler. Filament tension is increased by rotating clockwise and decreased by rotating counterclockwise.
+All interaction with [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/README.md) is from the top. To set filament tension the user simply twists a thumbscrew and a cam slider mechanism with a captive nut compresses a spring and loads the idler. Filament tension is increased by rotating clockwise and decreased by rotating counterclockwise.
 
 Hemera is designed to [auto-load](https://e3d-online.dozuki.com/Guide/Hemera+Filament+Loading/148?lang=en) filament exceptionally reliably, no matter what you throw at it. With the drive wheels turning, you can literally drop filament onto the hobbs and it will be sucked in, and you will be ready to print.
 
@@ -172,7 +172,7 @@ With Hemera our goal was to raise the performance bar of extrusion and hotend sy
 
 # E3D ecosystem compatibility
 
-[Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/index.html) features a new heatbreak with an M4 thread on the coldside to improve heat transfer.
+[Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/README.md) features a new heatbreak with an M4 thread on the coldside to improve heat transfer.
 
 The flange on the heatbreak ensures a precise mate between the heatbreak and the heatsink. This guarantees perfect positioning of the break between the drive gears, giving that fantastic constraint.
 
@@ -207,4 +207,4 @@ We’ve spent a huge amount of time ensuring that this product is as compatible,
 
 ### Have we missed your favourite printer? Let us know via [facebook](https://www.facebook.com/e3donline/), [twitter](https://twitter.com/E3DOnline) or email us at support@e3d-online.com.
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

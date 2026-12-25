@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../mega-menu-featured-products/index.html)
+[Remove all](../mega-menu-featured-products/README.md)
 
 Printer Compatibility
 (0)
@@ -371,7 +371,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Parent Product
 
@@ -410,7 +410,7 @@ Parent Product
 * Revo Voron (9)
   Revo Voron (9 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Price
 
@@ -424,14 +424,14 @@ From
 
 To
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Filament Diameter
 
 * 1.75mm (7)
   1.75mm (7 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Voltage
 
@@ -442,7 +442,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Compatible filament
 
@@ -463,7 +463,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Maximum Temperature
 
@@ -472,24 +472,24 @@ Maximum Temperature
 * 500°C (5)
   500°C (5 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Sort by:
 
-[Remove all](../mega-menu-featured-products/index.html)
+[Remove all](../mega-menu-featured-products/README.md)
 
-[Remove all](../mega-menu-featured-products/index.html)
+[Remove all](../mega-menu-featured-products/README.md)
 
 ## 66 products
 
 * ![Image of Klipper ToolBoard for Roto Extruder](../../cdn/shop/files/Roto_Klipper_ToolBoard_Context.jpg)
   ![](../../cdn/shop/files/Roto_Klipper_ToolBoard.jpg)
 
-  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/index.html)
+  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/README.md)
 
   Sold out
 
-  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/index.html)
+  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/README.md)
 
   Regular price
 
@@ -510,11 +510,11 @@ Sort by:
 * ![Image of Duet 3 ToolBoard for Roto Extruder](../../cdn/shop/files/Duet3RotoToolboardv1.0_3.png)
   ![](../../cdn/shop/files/Duet3RotoToolboardv1.0_2.png)
 
-  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/index.html)
+  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/README.md)
 
   Sold out
 
-  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/index.html)
+  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/README.md)
 
   Regular price
 

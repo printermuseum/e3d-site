@@ -11,7 +11,7 @@ Case study
 
 Discover how E3D helped Ultimaker enhance performance, robustness, and longevity of their print cores.
 
-[Get in touch](../contact-us/index.html)
+[Get in touch](../contact-us/README.md)
 
 ![](../../cdn/shop/files/Ultimaker_photo.png)
 
@@ -68,4 +68,4 @@ The new print core CC we’ve engineered doesn’t have a ruby tip – it’s ma
 
 Partner with E3D to develop extrusion systems that unlock new possibilities.
 
-[Get in touch](../contact-us/index.html)
+[Get in touch](../contact-us/README.md)

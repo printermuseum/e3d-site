@@ -14,7 +14,7 @@ of
 
 # Revo™ Hemera Upgrade Kit
 
-[## Revo™ Hemera Upgrade Kit](index.html)
+[## Revo™ Hemera Upgrade Kit](HOME.md)
 
 ## Product Features
 
@@ -49,7 +49,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -64,7 +64,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo Hemera Upgrade Kit](../../cdn/shop/products/hemeraupgradekit.jpg)
 
@@ -99,11 +99,11 @@ This kit includes a Hemera heatsink with a revised design that’s compatible wi
 
 - You may need to adjust your Z offset when changing nozzles.
 
-- This kit comes in 12V or 24V options. Not sure which one you need? [Read our explainer blog](../../blogs/news/12v-vs-24v/index.html)!
+- This kit comes in 12V or 24V options. Not sure which one you need? [Read our explainer blog](../../blogs/news/12v-vs-24v/README.md)!
 
 ## Documentation
 
-* [Revo Hemera XS assembly guide](https://e3d-online.zendesk.com/hc/en-us/articles/4984720792349-Revo-Hemera-XS-Assembly-Guide "E3D Revo Hemera XS assembly guide ")
+* [Revo Hemera XS assembly guide](../../help-centre/articles/4984720792349-Revo-Hemera-XS-Assembly-Guide/index.html "E3D Revo Hemera XS assembly guide ")
 
 ## What's In The Box
 

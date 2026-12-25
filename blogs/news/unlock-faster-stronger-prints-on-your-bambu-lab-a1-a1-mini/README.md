@@ -97,4 +97,4 @@ Either way, upgrade to this new range to enjoy faster, stronger, and more reliab
 
 ## **[BROWSE ALL A1 UPGRADES](../../../collections/bambu-lab-a1-hotends/index.html "BambuLab A1 Upgrades")**
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

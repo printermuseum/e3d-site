@@ -17,7 +17,7 @@ of
 
 # Revo Voron PZ Probe™ Coldside
 
-[## Revo Voron PZ Probe™ Coldside](../revo-pz-probe-voron-edition/index.html)
+[## Revo Voron PZ Probe™ Coldside](../revo-pz-probe-voron-edition/README.md)
 
 ## Product Features
 
@@ -47,7 +47,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -62,7 +62,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](../revo-pz-probe-voron-edition/index.html)
+[View full details](../revo-pz-probe-voron-edition/README.md)
 
 ![Image of Revo Voron PZ Probe™ Coldside](../../cdn/shop/files/bedcloseup.161.png)
 ![Image of Revo Voron PZ Probe™ Coldside](../../cdn/shop/files/RevoPZProbeVoronColdsideKit.webp)
@@ -107,15 +107,15 @@ Read more technical information in our [blog](../../blogs/news/index.html "PZ Pr
 
 Pair your Revo Voron Coldside with one of our carefully curated Hotside packs to ensure your printing needs are met, straight out of the box. All Hotside packs come with your heating and sensing elements plus a variety of nozzles for you to start quick swapping with. Select from the following options:
 
-[Starter](../revo-starter-packs/index.html) - Ideal for users printing at standard speeds with PLA, PETG and ASA
+[Starter](../revo-starter-packs/README.md) - Ideal for users printing at standard speeds with PLA, PETG and ASA
 
-[High Flow](../revo-high-flow-packs/index.html) - Perfect if you're looking to push your Voron printer's print speed capabilities to the limit
+[High Flow](../revo-high-flow-packs/README.md) - Perfect if you're looking to push your Voron printer's print speed capabilities to the limit
 
-[High Flow X](../revo-high-flow-packs/index.html) - All the benefits of the High Flow pack with the bonus of abrasive resistance for printing with fibre filled materials
+[High Flow X](../revo-high-flow-packs/README.md) - All the benefits of the High Flow pack with the bonus of abrasive resistance for printing with fibre filled materials
 
-[Genius 400](../revo-genius-packs/index.html) - A hobbyist’s playground: high temperature, high flow and abrasive printing in one kit
+[Genius 400](../revo-genius-packs/README.md) - A hobbyist’s playground: high temperature, high flow and abrasive printing in one kit
 
-[Genius Metal](../revo-genius-packs/index.html)- The ultimate hobbyist’s playground
+[Genius Metal](../revo-genius-packs/README.md)- The ultimate hobbyist’s playground
 
 **Please note:** The PZ Probe is an experimental device and may require additional configuration, fine-tuning and troubleshooting. The PZ Washer is sensitive to damage from excessive force, or damage to the FFC. Care should be taken at all times. Do not disassemble the PZ Voron Heatsink.
 

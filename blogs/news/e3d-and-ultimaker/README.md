@@ -63,6 +63,6 @@ We’ve enjoyed developing the new print core CC with Ultimaker and we’re look
 
 Are you a 3D printer OEM? E3D are here to help. We supply premium components and engineering know-how to top names in the 3D printing industry. Partner with us and set your customers up for success.
 
-# [Explore partnership options](https://e3d-online.zendesk.com/hc/en-us/categories/360002673037-Sales-Enquiry "Explore partnership options")
+# [Explore partnership options](../../../help-centre/categories/360002673037-Sales-Enquiry/index.html "Explore partnership options")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

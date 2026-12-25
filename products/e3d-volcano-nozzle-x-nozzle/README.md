@@ -14,7 +14,7 @@ of
 
 # E3D Volcano Nozzle X 1.75mm Nozzle
 
-[## E3D Volcano Nozzle X 1.75mm Nozzle](index.html)
+[## E3D Volcano Nozzle X 1.75mm Nozzle](HOME.md)
 
 ## Product Features
 
@@ -52,7 +52,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -67,7 +67,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of E3D Volcano Nozzle X 1.75mm Nozzle](../../cdn/shop/files/nozzle-Volcano-NozX.webp)
 

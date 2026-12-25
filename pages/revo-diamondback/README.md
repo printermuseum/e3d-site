@@ -7,7 +7,7 @@
 
 This collaboration combines E3D's decade of extrusion expertise with the hardest material on Earth, delivering the ultimate nozzle solutions on the market. Unlock the possibility of metal and ceramic printing on your desktop FDM printer.
 
-[Shop Now](../../collections/diamondback-nozzles/index.html)
+[Shop Now](../../collections/diamondback-nozzles/README.md)
 
 ![](../../cdn/shop/files/Diamondback_logo_color.webp)
 
@@ -75,19 +75,19 @@ PCD Diamond’s exceptionally low coefficient of friction, combined with a highl
 
   DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2
 
-  £126.00](../../products/diamondback-hotend-for-bambu-lab-h2d-h2c-h2s-p2s/index.html)
+  £126.00](../../products/diamondback-hotend-for-bambu-lab-h2d-h2c-h2s-p2s/README.md)
 * [![Image of DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.675.png)
 
   DiamondBack HotEnd for Bambu Lab A1, A1 Mini & A2L
 
-  £79.30](../../products/diamondback-a1/index.html)
+  £79.30](../../products/diamondback-a1/README.md)
 * [![Image of DiamondBack Prusa Nextruder Nozzles](../../cdn/shop/files/Prusa_Nozzle_0400.png)
 
   DiamondBack Prusa Nextruder Nozzles
 
-  £104.50](../../products/diamondback-prusa-nextruder-nozzles/index.html)
+  £104.50](../../products/diamondback-prusa-nextruder-nozzles/README.md)
 * [![Image of DiamondBack Creality Unicorn Nozzles](../../cdn/shop/files/OBXHFCUTAWAYACCURATE.351.png)
 
   DiamondBack Creality Unicorn Nozzles
 
-  £104.50](../../products/diamondback-creality-unicorn-nozzles/index.html)
+  £104.50](../../products/diamondback-creality-unicorn-nozzles/README.md)

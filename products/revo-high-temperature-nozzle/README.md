@@ -19,7 +19,7 @@ of
 
 # Revo® High-Temperature Nozzles
 
-[## Revo® High-Temperature Nozzles](index.html)
+[## Revo® High-Temperature Nozzles](HOME.md)
 
 ## Product Features
 
@@ -57,7 +57,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -72,7 +72,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo High-Temperature Nozzles](../../cdn/shop/files/0400_HT.78_27bfba01-9092-4457-9636-c947bb55d9e9.png)
 ![Image of Revo High-Temperature Nozzles](../../cdn/shop/files/0800_HT.80_1ebd872f-e9b2-4cd5-8587-111eb4109e02.png)
@@ -111,7 +111,7 @@ HT nozzles are grey in colour and have their sizes engraved into them with easy-
 
 **Please note:**
 
-> Whilst HT nozzles can be used with 40W & 60W [HeaterCores](../revo-heatercore/index.html), they will be temperature limited to 300°C. To print up to 500°C, we advise that you upgrade to one of our [Revo High Temperature Hotside kits](../revo-high-temperature-hotside/index.html "HT Hotside Kits").
+> Whilst HT nozzles can be used with 40W & 60W [HeaterCores](../revo-heatercore/README.md), they will be temperature limited to 300°C. To print up to 500°C, we advise that you upgrade to one of our [Revo High Temperature Hotside kits](../revo-high-temperature-hotside/index.html "HT Hotside Kits").
 
 ### Buying Outside the UK?
 

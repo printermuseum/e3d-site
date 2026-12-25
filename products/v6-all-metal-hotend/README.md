@@ -16,7 +16,7 @@ of
 
 # V6 1.75mm All-Metal HotEnd
 
-[## V6 1.75mm All-Metal HotEnd](index.html)
+[## V6 1.75mm All-Metal HotEnd](HOME.md)
 
 ## Product Features
 
@@ -58,7 +58,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -72,7 +72,7 @@ Country of Origin:
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of V6 1.75mm All-Metal HotEnd](../../cdn/shop/products/v6-hero.jpg)
 ![Image of V6 1.75mm All-Metal HotEnd](../../cdn/shop/products/v6-Context.jpg)
@@ -114,7 +114,7 @@ Our all-metal HeatBreak maintains a sharp thermal break to provide better contro
 
 ## Documentation
 
-* [V6 Documentation](https://e3d-online.zendesk.com/hc/en-us/sections/6157539579037-V6)
+* [V6 Documentation](../../help-centre/sections/6157539579037-V6/README.md)
 * [V6 UKCA Compliance](../../pictures/V6_-_DoC_-_UKCA_signed.pdf "E3D V6 UKCA Compliance")
 * [V6 1.75mm EC Compliance](../../pictures/V6_-_DoC_-_EC_signed.pdf "E3D V6 1.75mm EC Compliance")
 * [V6 2.85mm EC Compliance](../../pictures/V6_-_300_-_DoC_-_EC_signed.pdf "E3D V6 2.85mm EC Compliance")

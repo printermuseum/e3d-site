@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>Titan Aero Repetier Guide (Edition 1) – E3D Help Centre</title>
+<meta content="1. First things first: you're going to need a copy of Repetier. If you are upgrading an existing 3D printer to use a Titan, you should..." name="description"/><meta content="https://theme.zdassets.com/theme_assets/1210792/c1d502e5c50bb809160d37941cda23410ae3ea58.png" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="Titan Aero Repetier Guide (Edition 1)" property="og:title"/>
+<meta content="1. First things first: you're going to need a copy of Repetier.
+If you are upgrading an existing 3D printer to use a Titan, you should try to get a copy of your current firmware from your printer's..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/360015952858-Titan-Aero-Repetier-Guide-Edition-1-" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/360015952858-Titan-Aero-Repetier-Guide-Edition-1-" rel="canonical"/>
+
+
+
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+</head>
+<body class="community-enabled">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div class="logo-img">
+<a href="../../index.html" title="Home">
+<img alt="E3D Help Centre Help Center home page" src="https://theme.zdassets.com/theme_assets/1210792/c1d502e5c50bb809160d37941cda23410ae3ea58.png"/>
+</a>
+</div>
+<div class="nav-wrapper">
+
+<nav class="user-nav" id="user-nav">
+<a href="https://e3d-online.zendesk.com/hc/en-us/community/topics">Community</a>
+<a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a>
+</nav>
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F360015952858-Titan-Aero-Repetier-Guide-Edition-1-" rel="nofollow" role="button" title="Opens a dialog">
+        Sign in
+      </a>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<nav class="sub-nav">
+<ol class="breadcrumbs">
+<li title="E3D Help Centre">
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li title="Titan Aero ">
+<a href="../../categories/360002685618-Titan-Aero/index.html">Titan Aero </a>
+</li>
+<li title="Titan Aero Firmware Guides">
+<a href="../../sections/360004772157-Titan-Aero-Firmware-Guides/index.html">Titan Aero Firmware Guides</a>
+</li>
+</ol>
+<div class="search-container">
+<svg class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+
+</div>
+</nav>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="Titan Aero Repetier Guide (Edition 1)">
+          Titan Aero Repetier Guide (Edition 1)
+          
+        </h1>
+
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><p>1. First things first: you're going to need a copy of Repetier.</p>
+<p><span class="wysiwyg-color-pink130">If you are upgrading an existing 3D printer to use a Titan, you should try to get a copy of your current firmware from your printer's manufacturer.</span></p>
+<p class="wysiwyg-indent2">If you're building a new printer, or simply want to upgrade to the latest version of Repetier, download it at<span> </span><a href="https://www.repetier.com/download-now/" rel="nofollow noopener noreferrer" target="_blank">https://www.repetier.com/download-now/</a></p>
+<p><span class="wysiwyg-color-pink130">If you download a fresh version of Repetier you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ghVRYfdpxmocLtPZ.medium"/></span></p>
+<p class="wysiwyg-text-align-center"><span class="wysiwyg-color-black"><span>Almost all printers use Arduino IDE to upload fresh firmware, it can be downloaded at: </span></span><br/><span class="wysiwyg-color-black"></span></p>
+<p class="wysiwyg-text-align-left"> </p>
+<pre class="wysiwyg-text-align-center"><span class="wysiwyg-color-black"><a href="https://www.arduino.cc/en/Main/Software" rel="nofollow noopener noreferrer">https://www.arduino.cc/en/Main/Software</a></span></pre>
+<p class="wysiwyg-text-align-center"> </p>
+<p> </p>
+<p>2. Unzip Repetier from the zip file you downloaded and put the resulting folder anywhere on your computer for safekeeping.</p>
+<p> </p>
+<p> </p>
+<p>3. Inside this folder, navigate to the Repetier sub-folder, and open the file: </p>
+<pre><tt><span> </span>Repetier.ino</tt></pre>
+<p class="wysiwyg-indent2">This should open every file in Marlin.</p>
+<p class="wysiwyg-indent2">Find the file:</p>
+<pre><tt>Configuration.h</tt></pre>
+<p> </p>
+<p><span class="wysiwyg-color-pink130">Rather than manually editing the configuration file, you can also upload it to the <a href="https://www.repetier.com/firmware/v092/" rel="nofollow noopener noreferrer">online configurator</a>.</span></p>
+<p><span class="wysiwyg-color-black"><img alt="If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards!" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/MQd3cZpLFuat2EMF.medium"/></span></p>
+<p><span class="wysiwyg-color-black"><img alt="Flip the folowing line in the Configuration.h file from 0 to 1, or vice versa: EXT0_INVERSE" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/emuZxia5dbVtZVDM.medium"/></span></p>
+<p> </p>
+<p><span class="wysiwyg-color-pink130">If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards.</span></p>
+<p> </p>
+<p> </p>
+<p>4. Flip the following line in the file:</p>
+<pre><tt><span> </span>Configuration.h</tt></pre>
+<p class="wysiwyg-indent2"><tt><span> </span></tt>file from:</p>
+<pre><tt>0<span> </span></tt>to<tt><span> </span>1</tt></pre>
+<p class="wysiwyg-indent2">or vice versa:</p>
+<pre><tt>EXT0_INVERSE</tt></pre>
+<p class="wysiwyg-indent2">If you're using the online configuration tool, navigate to the</p>
+<pre><tt>Tools<span> </span></tt></pre>
+<p class="wysiwyg-indent2">tab and toggle the box labelled<tt><span> </span></tt></p>
+<pre><tt>Invert Motor Direction</tt>.</pre>
+<p> </p>
+<p><img alt="The next thing we'll have to update is your printer's E-steps-per-mm." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/AVNXVpiwHNXwqpvG.medium"/></p>
+<p>5. The next thing we'll have to update is your printer's E-steps-per-mm.</p>
+<p><span class="wysiwyg-color-pink130">Your slicer will generate G-Code for your printer, which will tell it to extrude a certain length (in millimetres) of filament. Your printer takes those lengths of filament and calculates how much it should rotate your Titan's stepper motor to push out the expected amount filament. This number is used to make that conversion</span></p>
+<p class="wysiwyg-indent2">Start with a ball-park estimate of your E-steps-per-mm, and then fine-tune it.</p>
+<p class="wysiwyg-indent2">If you're using the standard Titan motor, start with:</p>
+<pre><tt>837 Steps-per-mm</tt></pre>
+<p> </p>
+<p><span class="wysiwyg-color-pink130">To set your new E-steps-per-mm you need to edit your firmware and EEPROM. EEPROM are special settings that can be changed without re-uploading new firmware to your printer. Steps-per-mm settings for each axis are included in the EEPROM. If you update your firmware, your EEPROM will overwrite any changes your firmware might have tried to make.</span></p>
+<p><span class="wysiwyg-color-pink130">Not all printers have EEPROM settings, so if you can't update them, just update your firmware instead.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="With Repetier Host:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/6ggPr4yKOELqOjUb.medium"/></span></p>
+<p><span class="wysiwyg-color-black"><img alt="Connect to your printer and go to Config → Firmware EEPROM Configuration  and edit the E-steps setting. Make sure to save afterwards." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/n5ZxebyWXgF1ci4d.medium"/></span></p>
+<p><span class="wysiwyg-color-black"><img alt="Over USB Connection without Repetier Host:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/tb5vImaLHamlDJeq.medium"/></span></p>
+<p> </p>
+<p>6. With Repetier Host:</p>
+<p class="wysiwyg-indent2">Connect to your printer and go to:</p>
+<pre><tt>Config → Firmware EEPROM Configuration </tt></pre>
+<p class="wysiwyg-indent2">and edit the E-steps setting. Make sure to save afterwards.</p>
+<div class="clearer"></div>
+<div class="fa fa-circle bullet bullet_black"></div>
+<p>6.1 Over USB Connection without Repetier Host:</p>
+<p class="wysiwyg-indent4">Use a printer control software to connect to your printer. Send the command:</p>
+<pre class="wysiwyg-indent2"><tt>M92 E&lt;your number here&gt;</tt></pre>
+<p class="wysiwyg-indent4">to your printer. Then, send:</p>
+<pre class="wysiwyg-indent2"><tt>M500</tt></pre>
+<p class="wysiwyg-indent4">to store your settings</p>
+<div class="clearer"></div>
+<div class="fa fa-circle bullet bullet_orange"></div>
+<p>6.2. In the Online Configuration tool:</p>
+<p>In the tab:</p>
+<pre><tt>Tools</tt></pre>
+<p>scroll down to<tt><span> </span></tt></p>
+<pre><tt>Extruder<span> </span></tt></pre>
+<p>and update the<tt><span> </span></tt></p>
+<pre><tt>Resolution<span> </span></tt></pre>
+<p>number. If you have EEPROM, go to the:</p>
+<pre><tt>General<span> </span></tt></pre>
+<p>tab and switch the</p>
+<pre><tt>EEPROM usage<span> </span></tt></pre>
+<p>to a different EEPROM Set to overwrite your printer's settings.</p>
+<div class="clearer"></div>
+<p> </p>
+<p>6.3. If you don't have EEPROM, or want your firmware to be consistent with your EEPROM:</p>
+<p class="wysiwyg-indent2">Update the following line with your new value:<tt><span> </span></tt></p>
+<pre><tt>#define EXT0_STEPS_PER_MM &lt;your number here&gt;</tt></pre>
+<p class="wysiwyg-indent2">Upload your firmware as normal.</p>
+<p class="wysiwyg-indent2"> </p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-black"><img alt="To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/F5rTEVcf3IgDqGHV.medium"/></span></p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-black"><img alt="Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cpEYV1xf5Mmern1b.medium"/></span></p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-black"><img alt="Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker ." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/hIERPrIiWpLb5EGH.medium"/></span></p>
+<p> </p>
+<p>7. To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.</p>
+<p> </p>
+<p>8. Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)</p>
+<p> </p>
+<p>9. Mark your filament at the top of the idler arm or PTFE tubing with a pen or permanent marker.</p>
+<p> </p>
+<p>10. Tell your printer to extrude 100mm of filament. Use your printer's LCD screen, or send:<span> </span></p>
+<pre><tt>G92 E0</tt>, then<tt><span> </span>G1 E100<span> </span></tt></pre>
+<p>via your printer control software.</p>
+<p> </p>
+<p><span class="wysiwyg-color-pink130">You may need to heat your HotEnd before your printer allows you to extrude filament. You can use <tt><a href="http://reprap.org/wiki/G-code#M302:_Allow_cold_extrudes" rel="nofollow noopener noreferrer">M302</a></tt> command to get around that.</span></p>
+<p> </p>
+<p>11. Mark your filament again at the top of your idler arm or PTFE tubing</p>
+<p> </p>
+<p>12. Eject your filament.</p>
+<p> </p>
+<p><img alt="With a ruler or calipers, measure the distance between the two marks on your filament." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/XvIyAxALoAy4U6xW.medium"/></p>
+<p><img alt="If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/uOWpYYxKE4n1gVNb.medium"/></p>
+<p><img alt="Enter that new value into your firmware or EEPROM as you did before." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vwZaGwnNllOv3hMY.medium"/></p>
+<p>13. With a ruler or callipers, measure the distance between the two marks on your filament.</p>
+<p class="wysiwyg-indent2">If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value.</p>
+<p> </p>
+<p>14. Enter that new value into your firmware or EEPROM as you did before.</p>
+<p> </p>
+<p><img alt="Manual Editing:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/kfDIhfhs1RF5uxQf.medium"/></p>
+<p><img alt="In the configuration.h file, find the highlighted line and update it to: #define EXT0_TEMPSENSOR_TYPE 8." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/tHux4UYriSgcTMAJ.medium"/></p>
+<p> </p>
+<p>15.1 Manual Editing:</p>
+<p class="wysiwyg-indent2">In the<span> file:</span></p>
+<pre><tt>configuration.h</tt><span> </span></pre>
+<p class="wysiwyg-indent2">find the highlighted line and update it to:<span> </span></p>
+<pre><tt>#define EXT0_TEMPSENSOR_TYPE 8</tt>.</pre>
+<p> </p>
+<div class="clearer"></div>
+<p>15.2 Online Tool:</p>
+<p class="wysiwyg-indent2">Navigate to the tab:</p>
+<pre>Tools</pre>
+<p class="wysiwyg-indent2">and scroll down to the</p>
+<pre> Extruder Section.</pre>
+<p class="wysiwyg-indent2">Select:</p>
+<pre><tt>ATC Semitec 104-GT2</tt><span> </span></pre>
+<p class="wysiwyg-indent2">from the list of temperature sensors.</p>
+<p class="wysiwyg-indent2"> </p>
+<p class="wysiwyg-indent2"><img alt="Manual editing:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/GTBCuGnc5F3rURLQ.medium"/></p>
+<p class="wysiwyg-indent2"><img alt="Change: #define MIN_DEFECT_TEMPERATURE 5 To detect a detached thermistor" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ljar26mZeRYgLvGZ.medium"/></p>
+<p> </p>
+<p>16.1 Manual editing:</p>
+<p>Change:<span> </span></p>
+<pre><tt>#define MIN_DEFECT_TEMPERATURE 5</tt><span> </span></pre>
+<p>To detect a detached thermistor</p>
+<p>Change:<span> </span></p>
+<pre><tt>#define MAXTEMP 285</tt><span> </span></pre>
+<p>to prevent your hotend from overheating.</p>
+<p>Change:<span> </span></p>
+<pre><tt>#define MAX_DEFECT_TEMPERATURE 300</tt><span> </span></pre>
+<p>To shut off your printer if overheated.</p>
+<div class="clearer"></div>
+<div class="fa fa-circle bullet bullet_black"></div>
+<p>16.2 Online Editing:</p>
+<p class="wysiwyg-indent2">Change:<span> </span></p>
+<pre><tt>Maximum extruder temperature 285</tt><span> </span></pre>
+<p class="wysiwyg-indent2">to prevent your HotEnd from overheating.</p>
+<p class="wysiwyg-indent2">Change:<span> </span></p>
+<pre><tt>Minimum defect temperature 5</tt><span> </span></pre>
+<p class="wysiwyg-indent2">To detect if the thermistor is detached.</p>
+<p class="wysiwyg-indent2">Change:<span> </span></p>
+<pre><tt>Maximum defect temperature 290</tt><span> </span></pre>
+<p class="wysiwyg-indent2">To shut off your printer if overheated.</p>
+<p class="wysiwyg-indent2"> </p>
+<p> </p>
+<p>17. Upload the new firmware to your electronics as you normally would. Typically this means plugging in your printer to your computer, selecting the correct COM port and board type, and pressing the upload button.</p>
+<div class="clearer"></div>
+<p><span class="wysiwyg-color-pink130">If you're unsure of how to update your printer's firmware, check with its manufacturer.</span></p></div>
+<div class="article-attachments">
+<ul class="attachments">
+</ul>
+</div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+<div class="article-share">
+
+</div>
+</div>
+
+
+
+</footer>
+
+
+</article>
+</div>
+</div>
+</main>
+<footer class="footer-1">
+<div class="footer-1">
+<div class="contain-1">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

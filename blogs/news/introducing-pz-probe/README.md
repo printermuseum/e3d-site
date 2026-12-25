@@ -79,4 +79,4 @@ In conclusion, the PZ Probe™ by E3D marks a significant advancement in bed lev
 
 [Buy now!](../../../products/revo-pz-probe%E2%84%A2-voron-edition/index.html "E3D Voron PZ Probe")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

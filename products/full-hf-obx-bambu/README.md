@@ -15,7 +15,7 @@ of
 
 # High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1
 
-[## High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](index.html)
+[## High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](HOME.md)
 
 ## Product Features
 
@@ -56,7 +56,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -71,7 +71,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/Bambu_Lab_HotEnd_For_X1C.jpg)
 ![Image of High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/0.6_Bambu_Lab_HotEnd_for_P1P_P1S.jpg)
@@ -140,7 +140,7 @@ Avoid additional charges and lead time by ordering from [your local E3D Reseller
 
 ## Documentation
 
-[Bambu Lab High Flow ObXidian HotEnd Datasheet](../../pages/help-centre-bambu-obxidian-high-flow-hotend-home/index.html)
+[Bambu Lab High Flow ObXidian HotEnd Datasheet](../../pages/help-centre-bambu-obxidian-high-flow-hotend-home/README.md)
 
 ## What's In The Box
 

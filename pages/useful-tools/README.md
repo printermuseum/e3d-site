@@ -9,8 +9,8 @@ Help Centre
 
 [![Vector3D Volumetric Flow Rate Calculator](../../cdn/shop/files/untitled.836.png)
 
-### Vector3D Volumetric Flow Rate Calculator](../vector3d-volumetric-flow-rate-calculator/index.html)[![Vector3D Actual Print Speed Calculator](../../cdn/shop/files/untitled.836.png)
+### Vector3D Volumetric Flow Rate Calculator](../vector3d-volumetric-flow-rate-calculator/README.md)[![Vector3D Actual Print Speed Calculator](../../cdn/shop/files/untitled.836.png)
 
-### Vector3D Actual Print Speed Calculator](../vector3d-actual-print-speed-calculator/index.html)[![Vector3D Extrusion Speed to Flow Rate Calculator](../../cdn/shop/files/untitled.836.png)
+### Vector3D Actual Print Speed Calculator](../vector3d-actual-print-speed-calculator/README.md)[![Vector3D Extrusion Speed to Flow Rate Calculator](../../cdn/shop/files/untitled.836.png)
 
-### Vector3D Extrusion Speed to Flow Rate Calculator](../vector3d-extrusion-speed-to-flow-rate-calculator/index.html)
+### Vector3D Extrusion Speed to Flow Rate Calculator](../vector3d-extrusion-speed-to-flow-rate-calculator/README.md)

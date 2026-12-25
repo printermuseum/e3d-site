@@ -13,7 +13,7 @@ Link
 
 ## **New hotness**
 
-Have you heard? Throughout 2020 and 2021 we’ve been busy developing a completely new heating and sensing architecture for our brand new [Revo ecosystem](../rapidchangerevo/index.html). We’ve called it ‘the Revo HeaterCore’, and it’s designed to improve on existing 3D printing heating and sensing technology in a number of ways – including rapid heat-up times, better safety, and the end of hot tightening!
+Have you heard? Throughout 2020 and 2021 we’ve been busy developing a completely new heating and sensing architecture for our brand new [Revo ecosystem](../rapidchangerevo/README.md). We’ve called it ‘the Revo HeaterCore’, and it’s designed to improve on existing 3D printing heating and sensing technology in a number of ways – including rapid heat-up times, better safety, and the end of hot tightening!
 
 Strap yourselves in: this blog discusses the thinking behind Revo, and an exploration of the Revo HeaterCore – what it is, how it works, and how it fits in with our plans.
 
@@ -27,7 +27,7 @@ Strap yourselves in: this blog discusses the thinking behind Revo, and an explo
 
 At E3D we want to produce technology that will have the biggest impact on human progress. That’s why we target improving things like the accessibility and user experience of extrusion systems.
 
-We refer to [E3D V6](../../../products/v6-all-metal-hotend/index.html) as an ecosystem because we’ve made different compatible [nozzles](../../../products/v6-nozzles/index.html), [heaterblocks](../../../products/plated-copper-volcano-block/index.html), and [heatbreaks](../../../products/v6-titanium-heat-break/index.html) available for it over time. However, V6 wasn’t originally designed as an ecosystem – it developed into one, with compatible parts added later that had to accommodate the original design.
+We refer to [E3D V6](../../../products/v6-all-metal-hotend/README.md) as an ecosystem because we’ve made different compatible [nozzles](../../../products/v6-nozzles/README.md), [heaterblocks](../../../products/plated-copper-volcano-block/README.md), and [heatbreaks](../../../products/v6-titanium-heat-break/README.md) available for it over time. However, V6 wasn’t originally designed as an ecosystem – it developed into one, with compatible parts added later that had to accommodate the original design.
 
 Revo is different. It’s been designed and developed as an ecosystem from the very beginning. This puts us in a better position to solve the hang-ups and limitations we noticed with maintaining the V6 ecosystem. (Don’t worry, V6 isn’t going anywhere – we’ll continue to support and sell the V6 ecosystem as long as people want it. We even have a [new V6 nozzle](https://www.youtube.com/watch?v=ShpLnIFpAhw) in the works.)
 
@@ -37,7 +37,7 @@ Besides faster heat up times, another big advantage of the new Revo system is ho
 
 Brass Revo Nozzles will be available at [launch](../join-the-revolution/index.html "Revo launch plans"), and we’re already working on a wear-resistant ‘[ObXidian](https://www.youtube.com/watch?v=ShpLnIFpAhw "ObXidian")’ Revo Nozzle that will release later this year, so you can print advanced composites without causing any wear.
 
-All Revo products are compatible with 1.75mm filament and come with [12V or 24V](../12v-vs-24v/index.html "12 or 24V?") power ratings, as these are the dominant specs in the market. Of course, if you’re an OEM looking to bulk-buy custom Revo parts to integrate into your machine, [we can always talk](https://e3d-online.zendesk.com/hc/en-us/categories/360002673037-Sales-Enquiry).
+All Revo products are compatible with 1.75mm filament and come with [12V or 24V](../12v-vs-24v/index.html "12 or 24V?") power ratings, as these are the dominant specs in the market. Of course, if you’re an OEM looking to bulk-buy custom Revo parts to integrate into your machine, [we can always talk](../../../help-centre/categories/360002673037-Sales-Enquiry/README.md).
 
 ## **Common 3D printing problems solved by Revo**
 
@@ -45,7 +45,7 @@ All Revo products are compatible with 1.75mm filament and come with [12V or 24V]
 
 **No more tools**
 
-How many people reading this have workbenches cluttered with custom nozzle-changing wrenches or M6 hex bits? You won’t need these with Revo – you can do everything using your fingers! Even if you have [limited dexterity](../rapidchange-revo-accessibility-for-everyone/index.html).
+How many people reading this have workbenches cluttered with custom nozzle-changing wrenches or M6 hex bits? You won’t need these with Revo – you can do everything using your fingers! Even if you have [limited dexterity](../rapidchange-revo-accessibility-for-everyone/README.md).
 
 ![Hot tightening tools](../../../pictures/messy-nozzle-changing-desk2_4b516a64-68fb-43ae-af01-6fad21fdda7f.jpg)
 
@@ -67,7 +67,7 @@ If the joint between the heatbreak and the nozzle isn’t completely sealed, fil
 
 **Improved compatibility for manufacturers**
 
-[We sell to manufacturers](../../../pages/case-studies/index.html) who embed E3D tech in their machines. There have been instances where companies who partner with us won’t mention or support nozzle changing – even when it’s technically possible to do – because they consider the hot tightening process too complex and hazardous for their customers.
+[We sell to manufacturers](../../../pages/case-studies/README.md) who embed E3D tech in their machines. There have been instances where companies who partner with us won’t mention or support nozzle changing – even when it’s technically possible to do – because they consider the hot tightening process too complex and hazardous for their customers.
 
 ### **Reducing hazards with thermal runaways**
 
@@ -98,7 +98,7 @@ If a Revo Nozzle should clog, just swap out for a new one in seconds. We’re se
 
 ### **Intuitive use**
 
-Cold nozzle changes without tools or hot tightening. [The use of Revo is so intuitive](../revo-nozzle-features/index.html), documentation is minimal. (It's already available in the [E3D Help Center](https://e3d-online.zendesk.com/hc/en-us)!)
+Cold nozzle changes without tools or hot tightening. [The use of Revo is so intuitive](../revo-nozzle-features/README.md), documentation is minimal. (It's already available in the [E3D Help Center](../../../help-centre/README.md)!)
 
 [**Explore the RapidChange Revo ecosystem**](https://e3d-online.com/pages/revo)
 
@@ -120,7 +120,7 @@ Revo has taken a classic HotEnd assembly and rebuilt it from the ground up. Here
 
 **A Revo HeaterCore.** This replaces the heaterblock, heater, sensor, and fasteners altogether. It’s more compact, it’s easier to manufacture (we do it in-house!) and it’s wrapped in a silicone sock to keep the temperature consistent, keep residue out, and protect you from burns.
 
-**A Revo Nozzle.** A Revo Nozzle slides through the middle of the HeaterCore and up into the heatsink. It screws into place and the retaining spring keeps the HeaterCore under tension for good thermal conductivity. A Revo Nozzle is a nozzle and heatbreak in a single factory-sealed assembly, so the user is no longer responsible for hot tightening. This means you can get up and running with fewer setup hassles and better reliability than a conventional nozzle – hooray! You can read more about Revo nozzles [here](../revo-nozzle-features/index.html).
+**A Revo Nozzle.** A Revo Nozzle slides through the middle of the HeaterCore and up into the heatsink. It screws into place and the retaining spring keeps the HeaterCore under tension for good thermal conductivity. A Revo Nozzle is a nozzle and heatbreak in a single factory-sealed assembly, so the user is no longer responsible for hot tightening. This means you can get up and running with fewer setup hassles and better reliability than a conventional nozzle – hooray! You can read more about Revo nozzles [here](../revo-nozzle-features/README.md).
 
 [Video](https://www.youtube.com/embed/GrRt2DvHoNg)
 
@@ -152,7 +152,7 @@ A capping layer of ceramic material is added to protect the printed traces, whic
 
 **Assembly and testing**
 
-We produce all the main subassemblies for the Revo product family at our HQ near Oxford, UK. Thanks to all your [pre-orders](../../../collections/revo-hotends/index.html), our team are busy working overtime to ensure we get them shipped to you ASAP.
+We produce all the main subassemblies for the Revo product family at our HQ near Oxford, UK. Thanks to all your [pre-orders](../../../collections/revo-hotends/README.md), our team are busy working overtime to ensure we get them shipped to you ASAP.
 
 ![Crimping machine](../../../pictures/Crimping-terminals.jpg)
 
@@ -174,7 +174,7 @@ When all channels of the test machine are occupied, the machine starts a test cy
 
 Because we’ve serialised each HeaterCore, we can trace test data to a specific unit.
 
-If you do have an issue, it’s simple to quote the serial number on the label to our [customer service team](../../../pages/contact-us/index.html) so they can get to the bottom of things quickly.
+If you do have an issue, it’s simple to quote the serial number on the label to our [customer service team](../../../pages/contact-us/README.md) so they can get to the bottom of things quickly.
 
 Everything that passes QA is fitted with a slick black silicone sock with an embossed E3D logo. We then do a final assembly of the HotEnd – add the heatsinks, fan, fan ducts, pack the products, label them, and store them ready for dispatch all over the world!
 
@@ -202,6 +202,6 @@ Sanjay lived and breathed HotEnds, and Revo was one of the recent projects he an
 
 Pre-orders for Revo are now open and we expect to ship in March 2022. Pre-order yours today!
 
-[**Pre-order Revo here**](../../../collections/revo/index.html)
+[**Pre-order Revo here**](../../../collections/revo/README.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

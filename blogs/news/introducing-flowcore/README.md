@@ -40,4 +40,4 @@ to formally recognise intellectual property in the desktop market. More work nee
 done across the industry to recognise the work of others, which in turn builds consistent
 quality rather than stifling innovation – and we intend to set a precedent with FlowCore™.
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

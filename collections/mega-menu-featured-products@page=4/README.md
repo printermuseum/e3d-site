@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../mega-menu-featured-products/index.html)
+[Remove all](../mega-menu-featured-products/README.md)
 
 Printer Compatibility
 (0)
@@ -371,7 +371,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Parent Product
 
@@ -410,7 +410,7 @@ Parent Product
 * Revo Voron (9)
   Revo Voron (9 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Price
 
@@ -424,14 +424,14 @@ From
 
 To
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Filament Diameter
 
 * 1.75mm (7)
   1.75mm (7 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Voltage
 
@@ -442,7 +442,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Compatible filament
 
@@ -463,7 +463,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Maximum Temperature
 
@@ -472,22 +472,22 @@ Maximum Temperature
 * 500°C (5)
   500°C (5 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Sort by:
 
-[Remove all](../mega-menu-featured-products/index.html)
+[Remove all](../mega-menu-featured-products/README.md)
 
-[Remove all](../mega-menu-featured-products/index.html)
+[Remove all](../mega-menu-featured-products/README.md)
 
 ## 66 products
 
 * ![Image of Hemera XS Motor](../../cdn/shop/products/XSMotor1.png)
   ![](../../cdn/shop/products/XSMotor2.png)
 
-  ### [Hemera XS Motor](../../products/hemera-xs-motor/index.html)
+  ### [Hemera XS Motor](../../products/hemera-xs-motor/README.md)
 
-  ### [Hemera XS Motor](../../products/hemera-xs-motor/index.html)
+  ### [Hemera XS Motor](../../products/hemera-xs-motor/README.md)
 
   Regular price
 
@@ -506,9 +506,9 @@ Sort by:
 * ![Image of Roto Vitamins](../../cdn/shop/files/rotovitaminssetup.244.png)
   ![](../../cdn/shop/files/rotovitaminssetup.241.png)
 
-  ### [Roto Vitamins](../../products/roto-vitamins/index.html)
+  ### [Roto Vitamins](../../products/roto-vitamins/README.md)
 
-  ### [Roto Vitamins](../../products/roto-vitamins/index.html)
+  ### [Roto Vitamins](../../products/roto-vitamins/README.md)
 
   Regular price
 
@@ -526,9 +526,9 @@ Sort by:
    per
 * ![Image of DiamondBack Volcano Nozzles](../../cdn/shop/files/Untitled_design_36_5fbef8d2-f660-48c8-a415-daae440709b6.png)
 
-  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/index.html)
+  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/README.md)
 
-  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/index.html)
+  ### [DiamondBack Volcano Nozzles](../../products/diamondback-volcano-nozzles/README.md)
 
   Regular price
 
@@ -546,9 +546,9 @@ Sort by:
    per
 * ![Image of E3D Volcano Hardened Steel Nozzles 1.75mm](../../cdn/shop/files/nozzle-Volcano-HS.webp)
 
-  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/index.html)
+  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/README.md)
 
-  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/index.html)
+  ### [E3D Volcano Hardened Steel Nozzles 1.75mm](../../products/e3d-volcano-hardened-steel-nozzles/README.md)
 
   Regular price
 
@@ -566,9 +566,9 @@ Sort by:
    per
 * ![Image of Motion System Z-Axis Motor](../../cdn/shop/files/Untitled-1_6ea6fe9a-129a-4a38-92a3-d992f9687998.png)
 
-  ### [Motion System Z-Axis Motor](../../products/motion-system-z-axis-motor/index.html)
+  ### [Motion System Z-Axis Motor](../../products/motion-system-z-axis-motor/README.md)
 
-  ### [Motion System Z-Axis Motor](../../products/motion-system-z-axis-motor/index.html)
+  ### [Motion System Z-Axis Motor](../../products/motion-system-z-axis-motor/README.md)
 
   Regular price
 
@@ -586,9 +586,9 @@ Sort by:
    per
 * ![Image of Revo Micro Fan](../../cdn/shop/products/microfan_63dc1ef4-734a-4bb1-b829-639a6c5687d8.jpg)
 
-  ### [Revo™ Micro Fan](../../products/revo-micro-fan/index.html)
+  ### [Revo™ Micro Fan](../../products/revo-micro-fan/README.md)
 
-  ### [Revo™ Micro Fan](../../products/revo-micro-fan/index.html)
+  ### [Revo™ Micro Fan](../../products/revo-micro-fan/README.md)
 
   Regular price
 
@@ -607,9 +607,9 @@ Sort by:
 * ![Image of 3 Wire Roto Fan Kit](../../cdn/shop/files/Untitled-1_fcee98b2-a9ad-4b6f-8f42-b0257090dd10.jpg)
   ![](../../cdn/shop/files/14_3fc2dfa5-1a4a-4300-8990-b0e882b66623.png)
 
-  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/index.html)
+  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/README.md)
 
-  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/index.html)
+  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/README.md)
 
   Regular price
 
@@ -627,9 +627,9 @@ Sort by:
    per
 * ![Image of Roto Filament Sensor](../../cdn/shop/files/prusarotofilamentsensorandcable.jpg)
 
-  ### [Roto Filament Sensor](../../products/roto-filament-sensor/index.html)
+  ### [Roto Filament Sensor](../../products/roto-filament-sensor/README.md)
 
-  ### [Roto Filament Sensor](../../products/roto-filament-sensor/index.html)
+  ### [Roto Filament Sensor](../../products/roto-filament-sensor/README.md)
 
   Regular price
 
@@ -647,9 +647,9 @@ Sort by:
    per
 * ![Image oF Revo Micro Fan Duct](../../cdn/shop/products/MicroFanDuct.jpg)
 
-  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/index.html)
+  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/README.md)
 
-  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/index.html)
+  ### [Revo™ Micro Fan Duct](../../products/revo-micro-fan-duct/README.md)
 
   Regular price
 
@@ -668,9 +668,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For Creality Spider](../../cdn/shop/files/Spider_0.25mm_542aecaf-23c7-4fa2-8448-fdad45c0e0fa.jpg)
   ![](../../cdn/shop/files/Spider_0.4mm_1baa8347-1f71-44b7-8a3c-916721a29a9c.jpg)
 
-  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/README.md)
 
-  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality Spider](../../products/diamondback-creality-spider-nozzles/README.md)
 
   Regular price
 
@@ -689,9 +689,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For Creality K1](../../cdn/shop/files/DB_25_K1.png)
   ![](../../cdn/shop/files/DB_04_K1.png)
 
-  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/README.md)
 
-  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/index.html)
+  ### [DiamondBack Nozzles For Creality K1](../../products/diamondback-creality-k1-nozzles/README.md)
 
   Regular price
 
@@ -709,9 +709,9 @@ Sort by:
    per
 * ![Image of Roto Heatsink Temperature Sensor Kit](../../cdn/shop/files/2_ca71dfe7-c716-44a7-a268-4c31a14b1a02.png)
 
-  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/index.html)
+  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/README.md)
 
-  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/index.html)
+  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/README.md)
 
   Regular price
 
@@ -730,9 +730,9 @@ Sort by:
 * ![Image of 2 Wire Roto Fan Kit](../../cdn/shop/files/Untitled-1_4fae39c4-2316-4229-a63e-45b4d1c43cab.jpg)
   ![](../../cdn/shop/files/12_366a1885-ee90-4838-b3ea-c8ab992b7a64.png)
 
-  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/index.html)
+  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/README.md)
 
-  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/index.html)
+  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/README.md)
 
   Regular price
 
@@ -751,11 +751,11 @@ Sort by:
 * ![Image of V6 Hemera XS Direct Kit](../../cdn/shop/products/V6HemeraXS2.0.png)
   ![](../../cdn/shop/products/V6HemeraXS3.0.png)
 
-  ### [V6 Hemera XS Direct Kit](../../products/hemera-xs-direct-kit/index.html)
+  ### [V6 Hemera XS Direct Kit](../../products/hemera-xs-direct-kit/README.md)
 
   Sold out
 
-  ### [V6 Hemera XS Direct Kit](../../products/hemera-xs-direct-kit/index.html)
+  ### [V6 Hemera XS Direct Kit](../../products/hemera-xs-direct-kit/README.md)
 
   Regular price
 
@@ -776,9 +776,9 @@ Sort by:
 * ![Image of DiamondBack Nozzles For UltiMaker S5](../../cdn/shop/files/UM_S5_0.25mm.jpg)
   ![](../../cdn/shop/files/UM_S5_0.4mm.jpg)
 
-  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/index.html)
+  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/README.md)
 
-  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/index.html)
+  ### [DiamondBack Nozzles For UltiMaker S5](../../products/diamondback-nozzles-for-ultimaker-s5/README.md)
 
   Regular price
 
@@ -797,9 +797,9 @@ Sort by:
 * ![Image of DiamondBack AnkerMake M5/M5C Nozzles](../../cdn/shop/files/AnkerMake_0.25mm_f5ca67f5-9b90-4704-bd1f-508f03d322bb.jpg)
   ![](../../cdn/shop/files/AnkerMake_0.4mm_5f5d80f3-ee19-4455-b5bb-72ca617700a7.jpg)
 
-  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/index.html)
+  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/README.md)
 
-  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/index.html)
+  ### [DiamondBack AnkerMake M5/M5C Nozzles](../../products/diamondback-ankermake-m5-m5c-nozzles/README.md)
 
   Regular price
 

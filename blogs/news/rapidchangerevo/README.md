@@ -110,7 +110,7 @@ The Revo Micro is suitable for Bowden and Direct Drive setups, and is compatible
 
 ## Licensing
 
-If you’ve been following our blog, you’ll have seen we recently announced a [new strategy on IP](../e3d-s-no-nonsense-to-the-point-approach-to-ip/index.html). We’ve thought long and hard about what we protect, and our rationale for doing so. Here is what that means for RapidChange™ Revo™:
+If you’ve been following our blog, you’ll have seen we recently announced a [new strategy on IP](../e3d-s-no-nonsense-to-the-point-approach-to-ip/README.md). We’ve thought long and hard about what we protect, and our rationale for doing so. Here is what that means for RapidChange™ Revo™:
 
 ### Open source is not dead at E3D
 
@@ -118,7 +118,7 @@ The RapidChange Revo cold side interface is open source, so you can design
 
 ### ...But patents are also alive
 
-The RapidChange Revo system itself is patent pending. As soon as the patent is published, or when the product is fully launched (whichever is sooner) we will share the detail on our [E3D IP blog](../e3d-s-no-nonsense-to-the-point-approach-to-ip/index.html).
+The RapidChange Revo system itself is patent pending. As soon as the patent is published, or when the product is fully launched (whichever is sooner) we will share the detail on our [E3D IP blog](../e3d-s-no-nonsense-to-the-point-approach-to-ip/README.md).
 
 Sorry - but given the system that we're forced to operate within, it is not sensible for us to share more right now.
 
@@ -134,7 +134,7 @@ We plan to open for pre-orders around November 2021 and you'll be able to order
 
 [Register your interest here](https://mailchi.mp/e1bed6f4740e/rapidchange-interest) and we’ll let you know as soon as pre-orders are live.
 
-If you're a [3D printer manufacturer](../../../pages/case-studies/index.html "E3D case studies") excited about integrating Revo into your printer, we'd be delighted to hear from you. Contact the sales team to [share your requirements.](https://e3d-online.zendesk.com/hc/en-us/categories/360002673037-Sales-Enquiry)
+If you're a [3D printer manufacturer](../../../pages/case-studies/index.html "E3D case studies") excited about integrating Revo into your printer, we'd be delighted to hear from you. Contact the sales team to [share your requirements.](../../../help-centre/categories/360002673037-Sales-Enquiry/README.md)
 
 ## Find out more
 
@@ -152,4 +152,4 @@ We’re just as excited as you are about this new ecosystem of 3D printing produ
 
 # [Be the first to know more](https://mailchi.mp/e1bed6f4740e/rapidchange-interest "RapidChange register interest")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

@@ -27,7 +27,7 @@ I’ve always been passionate about technical developments and additive manufact
 
 ## **How did you discover E3D? Which E3D products are most popular with your customers?**
 
-If you’re involved in the 3D printing industry, there’s no way around E3D. Their [high-quality products](https://e3d-online.com/collections/extruders-hotends) help customers get maximum performance out of their machines. My personal favourite E3D product is [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/index.html) or the [V6 HotEnd](../../../products/v6-all-metal-hotend/index.html). Both are bestsellers in our shop.
+If you’re involved in the 3D printing industry, there’s no way around E3D. Their [high-quality products](https://e3d-online.com/collections/extruders-hotends) help customers get maximum performance out of their machines. My personal favourite E3D product is [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/README.md) or the [V6 HotEnd](../../../products/v6-all-metal-hotend/README.md). Both are bestsellers in our shop.
 
 ![E3D Hemera](../../../pictures/HermesHeroReflection2_large_4093ab50-eabf-4726-b6e8-b5cfcde85b1d.jpg)
 
@@ -37,7 +37,7 @@ If you’re involved in the 3D printing industry, there’s no way around E3D. T
 
 ## **What makes you recommend E3D over similar products/clones?**
 
-We willingly recommend E3D products a lot because of the durability and diversity of the product portfolio. E3D is a [reliable business partner](https://e3d-online.zendesk.com/hc/en-us/categories/360002673037-Sales-Enquiry) and an important progress-driver in the 3D printing industry. Each product conforms to the same high-quality standards we want to provide in our shop.
+We willingly recommend E3D products a lot because of the durability and diversity of the product portfolio. E3D is a [reliable business partner](../../../help-centre/categories/360002673037-Sales-Enquiry/README.md) and an important progress-driver in the 3D printing industry. Each product conforms to the same high-quality standards we want to provide in our shop.
 
 # *“If you’re involved in the 3D printing industry, there’s no way around E3D. Their high-quality products help customers get maximum performance out of their machines.”*
 
@@ -55,6 +55,6 @@ When things are back to normal – and hopefully they are soon – I’d love to
 
 At E3D, we pride ourselves on making reliable, high-performance extrusion systems for FFF 3D printing. E3D products are world-famous for their quality and performance, and we work with resellers all over the globe. Partner with us and set your customers up for 3D printing success.
 
-# [**Partnership options**](https://e3d-online.zendesk.com/hc/en-us/sections/6157821271325-Sales-Enquiry)
+# [**Partnership options**](../../../help-centre/sections/6157821271325-Sales-Enquiry/README.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

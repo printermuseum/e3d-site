@@ -55,7 +55,7 @@ We provide full customer support – from design and implementation help, to sup
 
 ## **Do you have all the documentation you need for our products?**
 
-E3D has made great strides with [documentation](https://e3d-online.zendesk.com/hc/en-us) in the last few years. Their [printer-specific guides](https://e3d-online.zendesk.com/hc/en-us/sections/360004103918-Hemera-Printer-Upgrade-Guides-) and product [datasheets](https://e3d-online.zendesk.com/hc/en-us/articles/360014528838-Hemera-Datasheet) are great, and we’d love to see more of both!
+E3D has made great strides with [documentation](../../../help-centre/README.md) in the last few years. Their [printer-specific guides](../../../help-centre/sections/360004103918-Hemera-Printer-Upgrade-Guides/README.md) and product [datasheets](../../../help-centre/articles/360014528838-Hemera-Datasheet/README.md) are great, and we’d love to see more of both!
 
 # ***“Everyone I’ve worked with at E3D is passionate about 3D printing, receptive to feedback, and interested in doing things well.”***
 
@@ -65,7 +65,7 @@ I can’t think of anyone I wouldn’t recommend E3D products to. E3D stands beh
 
 ## **In your opinion, what’s the best thing about working in the 3D printing industry?**
 
-The best thing is the 3D printing industry is constantly moving forward. Less than a decade ago, 3D printers were made from [threaded rod and wood](../history-of-reprap/index.html) – we’ve come a long way from that. Being part of an industry experiencing such rapid technological advancement is exciting to be part of.
+The best thing is the 3D printing industry is constantly moving forward. Less than a decade ago, 3D printers were made from [threaded rod and wood](../history-of-reprap/README.md) – we’ve come a long way from that. Being part of an industry experiencing such rapid technological advancement is exciting to be part of.
 
 ## **Most important question: when things are back to normal, when can you visit us and what drink can we get you?**
 
@@ -79,6 +79,6 @@ I’d love to visit! It’s been too long. The only correct answer is tea, right
 
 E3D are here to help. We supply high-quality 3D printing extrusion systems and engineering know-how to top names in the 3D printing industry. Partner with us and set your customers up for success.
 
-# [**Partnership options**](https://e3d-online.zendesk.com/hc/en-us/categories/360002673037-Sales-Enquiry)
+# [**Partnership options**](../../../help-centre/categories/360002673037-Sales-Enquiry/README.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

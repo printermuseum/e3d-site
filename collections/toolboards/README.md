@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Parent Product
 (0)
@@ -50,7 +50,7 @@ Parent Product
 * Roto (1)
   Roto (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -64,24 +64,24 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 2 products
 
 * ![Image of Duet 3 ToolBoard for Roto Extruder](../../cdn/shop/files/Duet3RotoToolboardv1.0_3.png)
   ![](../../cdn/shop/files/Duet3RotoToolboardv1.0_2.png)
 
-  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/index.html)
+  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/README.md)
 
   Sold out
 
-  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/index.html)
+  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/README.md)
 
   Regular price
 
@@ -102,11 +102,11 @@ Sort by:
 * ![Image of Klipper ToolBoard for Roto Extruder](../../cdn/shop/files/Roto_Klipper_ToolBoard_Context.jpg)
   ![](../../cdn/shop/files/Roto_Klipper_ToolBoard.jpg)
 
-  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/index.html)
+  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/README.md)
 
   Sold out
 
-  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/index.html)
+  ### [Klipper ToolBoard for Roto Extruder](../../products/klipper-toolboard-for-roto-extruder/README.md)
 
   Regular price
 

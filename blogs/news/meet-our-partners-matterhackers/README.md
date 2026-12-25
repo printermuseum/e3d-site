@@ -39,7 +39,7 @@ I became aware of E3D because in those days, all HotEnds were terrible, and I fo
 
 ## **Which E3D products are most popular with your customers?**
 
-The most popular E3D products with MatterHackers customers include the [E3D V6](../../../products/v6-all-metal-hotend/index.html): something that’s amazingly reliable and needs very little tuning, and easy to slap on almost any machine. Beyond that there’s the extrusion systems themselves: [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/index.html) is a great way to improve your printing and performance out of *any* 3D printer.![Hemera by E3D](../../../pictures/Hemera_Proper.111.png)
+The most popular E3D products with MatterHackers customers include the [E3D V6](../../../products/v6-all-metal-hotend/README.md): something that’s amazingly reliable and needs very little tuning, and easy to slap on almost any machine. Beyond that there’s the extrusion systems themselves: [Hemera](../../../products/e3d-hemera-direct-kit-1-75mm/README.md) is a great way to improve your printing and performance out of *any* 3D printer.![Hemera by E3D](../../../pictures/Hemera_Proper.111.png)
 
 *Hemera by E3D – An integrated extruder HotEnd*
 
@@ -65,6 +65,6 @@ When things open, which they’re beginning to in Southern California anyhow, I 
 
 E3D develop advanced, cost-effective, user-focused extrusion system hardware for FFF 3D printing, and we know the fundamental physics of extrusion systems better than anyone. Want to resell our products? Partner with us and set your customers up for 3D printing success.
 
-# [Explore partnership options](https://e3d-online.zendesk.com/hc/en-us/categories/360002673037-Sales-Enquiry "E3D partnership options")
+# [Explore partnership options](../../../help-centre/categories/360002673037-Sales-Enquiry/index.html "E3D partnership options")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

@@ -69,13 +69,13 @@ Version 1.3 of the Duet toolboard has matching mounting holes for the shorter He
 
 **Will Revo Hemera XS work with my Creality/Prusa/ANet/Generic Chinese 3D printer?**
 
-Yes! Revo Hemera XS is designed to work with a wide range of consumer-level 3D printers. We’re selling them with 12V and 24V heaters, so just pick the one that corresponds to your [3D printer’s power supply](../12v-vs-24v/index.html), and it will work with your machine. All you need to do is mount it and wire it in.
+Yes! Revo Hemera XS is designed to work with a wide range of consumer-level 3D printers. We’re selling them with 12V and 24V heaters, so just pick the one that corresponds to your [3D printer’s power supply](../12v-vs-24v/README.md), and it will work with your machine. All you need to do is mount it and wire it in.
 
 If you’re still unsure, tell us which 3D printers you’re using in our [survey](https://www.surveymonkey.co.uk/r/RevoUpgrades) so we can make sure we’re covering what you need. And if you have questions not covered here, you can always ask us on [Discord](https://discord.com/invite/Y3YEe5j "E3D Discord").
 
 **Are datasheets for the Revo Hemera XS available now?**
 
-Yes! You can find datasheets on the [E3D Help Centre](https://e3d-online.zendesk.com/hc/en-us/articles/4468822180253-Revo-Hemera-XS-Datasheet "Revo Hemera XS datasheet").
+Yes! You can find datasheets on the [E3D Help Centre](../../../help-centre/articles/4468822180253-Revo-Hemera-XS-Datasheet/index.html "Revo Hemera XS datasheet").
 
 **Can I upgrade my Classic Hemera with a smaller Hemera XS motor?**
 
@@ -109,4 +109,4 @@ Revo Hemera XS is available now! Buy from our webstore or from our global resell
 
 [**Buy Revo Hemera XS**](../../../products/revo-hemera-xs/index.html "Buy Revo Hemera XS")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

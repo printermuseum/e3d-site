@@ -14,7 +14,7 @@ of
 
 # Stainless Steel Ruler
 
-[## Stainless Steel Ruler](index.html)
+[## Stainless Steel Ruler](HOME.md)
 
 ## Product Features
 
@@ -37,7 +37,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Stainless Steel Ruler](../../cdn/shop/products/t-150mm-steel-ruler_02_1_d2f43c56-cb04-4e09-b4bb-13c56be0633d.jpg)
 

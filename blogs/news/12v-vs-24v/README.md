@@ -9,7 +9,7 @@ Share
 
 Link
 
-Ever wondered why [Hemera](../../../products/revo-hemera-xs/index.html) comes in 12V and 24V options? It’s all to do with your 3D printer’s power supply. We sell products with 12V or 24V DC standards because these are the most common rated [power supplies](../../../products/24v-power-supply-16-5a-400w/index.html "24V PSU") in FFF 3D printers today – it’s very likely your 3D printer is using one or the other. But how do you know which one is right for you? This blog runs through the key power supply considerations to watch out for when making 3D printer upgrades.
+Ever wondered why [Hemera](../../../products/revo-hemera-xs/README.md) comes in 12V and 24V options? It’s all to do with your 3D printer’s power supply. We sell products with 12V or 24V DC standards because these are the most common rated [power supplies](../../../products/24v-power-supply-16-5a-400w/index.html "24V PSU") in FFF 3D printers today – it’s very likely your 3D printer is using one or the other. But how do you know which one is right for you? This blog runs through the key power supply considerations to watch out for when making 3D printer upgrades.
 
 ![Hemera 12V and 24V variants](../../../pictures/stupid-meme2.png)
 
@@ -76,10 +76,10 @@ This encoding is explained in the LRS series datasheet:
 
 ## **How to get help**
 
-Did we miss anything? Let us know. If you’re stuck or would like further advice, we also offer lots of ways to get help. The E3D Official [Discord](https://discord.com/invite/Y3YEe5j) is full of 3D printing experts who can assist you with general 3D printing queries. Our [customer service agents](../../../pages/contact-us/index.html "Customer service") are available to answer any questions you have about E3D products. You can also find a wealth of helpful technical info at the [E3D Help Center](https://e3d-online.zendesk.com/hc/en-us/categories/360002673037-Sales-Enquiry "E3D Help Center"), including datasheets and detailed Hemera upgrade guides.
+Did we miss anything? Let us know. If you’re stuck or would like further advice, we also offer lots of ways to get help. The E3D Official [Discord](https://discord.com/invite/Y3YEe5j) is full of 3D printing experts who can assist you with general 3D printing queries. Our [customer service agents](../../../pages/contact-us/index.html "Customer service") are available to answer any questions you have about E3D products. You can also find a wealth of helpful technical info at the [E3D Help Center](../../../help-centre/categories/360002673037-Sales-Enquiry/index.html "E3D Help Center"), including datasheets and detailed Hemera upgrade guides.
 
 P.S. If you’re poking about inside your 3D printer, don’t forget to unplug it.
 
-# [**Explore E3D Help Center**](https://e3d-online.zendesk.com/hc/en-us "E3D Help Center")
+# [**Explore E3D Help Center**](../../../help-centre/index.html "E3D Help Center")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

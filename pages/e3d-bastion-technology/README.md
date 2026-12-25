@@ -9,7 +9,7 @@
 
 Bastion™ is a specialist coating for gears and hobbs. Purpose built for sliding wear, it delivers smoother extrusion, lower maintenance, longer life, and exceptional performance with abrasive materials.
 
-[Shop Upgrades](../../products/bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/index.html)[Read The Blog](../../blogs/news/introducing-bastion-coated-gears-your-printers-best-defence-against-wear/index.html)[Contact Sales](../contact-us/index.html)
+[Shop Upgrades](../../products/bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/README.md)[Read The Blog](../../blogs/news/introducing-bastion-coated-gears-your-printers-best-defence-against-wear/README.md)[Contact Sales](../contact-us/README.md)
 
 ![](../../cdn/shop/files/Bambu_Gear_Setup.934.png)
 
@@ -91,7 +91,7 @@ Bastion drivetrain upgrades are already available for selected Bambu Lab 3D prin
 
 X1C, P1P, P1S, X1E Upgrade
 
-[Buy now](../../products/bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/index.html)[View datasheet](../bambu-lab-support-bastion-gears/index.html)
+[Buy now](../../products/bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/README.md)[View datasheet](../bambu-lab-support-bastion-gears/README.md)
 
 For OEMs
 
@@ -106,4 +106,4 @@ Bastion is a factory fit opportunity for printer manufacturers and hardware part
 * Provide long term durability and better user experience
 * Leverage E3D's expertise in extrusion and coatings
 
-[Contact OEM sales](../contact-us/index.html)[Contact Print Farm Sales](../contact-us/index.html)
+[Contact OEM sales](../contact-us/README.md)[Contact Print Farm Sales](../contact-us/README.md)

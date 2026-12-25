@@ -15,7 +15,7 @@ Unlock**next-level extrusion performance** and **impressive flow rate boosts*
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Compatibility
 (0)
@@ -262,7 +262,7 @@ Printer Compatibility
 * Bambu Lab X2D (1)
   Bambu Lab X2D (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Parent Product
 
@@ -285,7 +285,7 @@ Parent Product
 * Revo Voron (3)
   Revo Voron (3 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -299,7 +299,7 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Maximum Temperature
 
@@ -308,22 +308,22 @@ Maximum Temperature
 * 500°C (3)
   500°C (3 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 15 products
 
 * ![Image of High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../cdn/shop/files/ObXiDian_500_H2P2X2A2_Black_0.6mm_1.png)
   ![](../../cdn/shop/files/ObXiDian_500_H2P2X2A2_Black_0.6mm_2.png)
 
-  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/index.html)
+  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/README.md)
 
-  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/index.html)
+  ### [High Flow ObXiDian® 500 HotEnd for Bambu Lab H2, P2, X2 & A2](../../products/high-flow-obxidian-500-h2/README.md)
 
   Regular price
 
@@ -342,9 +342,9 @@ Sort by:
 * ![Image of High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/Allinone.808.png)
   ![](../../cdn/shop/files/Allinone.802.png)
 
-  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/index.html)
+  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/README.md)
 
-  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/index.html)
+  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/README.md)
 
   Regular price
 
@@ -363,9 +363,9 @@ Sort by:
 * ![Image of Revo High Flow ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0400OBD.png)
   ![](../../cdn/shop/files/Revo0600OBD.png)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
-  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/index.html)
+  ### [Revo High Flow ObXiDian® 500 Nozzles](../../products/revo-high-flow-obxidian-500-nozzles/README.md)
 
   Regular price
 
@@ -384,9 +384,9 @@ Sort by:
 * ![Image of High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../cdn/shop/files/Bambu_A1_DB_04.678.png)
   ![](../../cdn/shop/files/Bambu_A1_DB_04.668.png)
 
-  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/index.html)
+  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/README.md)
 
-  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/index.html)
+  ### [High Flow ObXidian® HotEnd for Bambu Lab A1, A1 Mini & A2L](../../products/high-flow-obxidian-a1/README.md)
 
   Regular price
 
@@ -405,9 +405,9 @@ Sort by:
 * ![Image of High Flow ObXidian® Creality K2 Plus Nozzles](../../cdn/shop/files/0.4mm.png)
   ![](../../cdn/shop/files/HeroImage.png)
 
-  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/index.html)
+  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/README.md)
 
-  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/index.html)
+  ### [High Flow ObXidian® Creality K2 Plus Nozzles](../../products/high-flow-obxidian-creality-k2-plus-nozzles/README.md)
 
   Regular price
 
@@ -426,9 +426,9 @@ Sort by:
 * ![Image of Creality High Flow Brass Unicorn Nozzles](../../cdn/shop/files/HF_Brass_0.6mm_1.png)
   ![](../../cdn/shop/files/HFBrassCutaway.png)
 
-  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/index.html)
+  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/README.md)
 
-  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/index.html)
+  ### [Creality High Flow Brass Unicorn Nozzles](../../products/e3d-creality-high-flow-brass-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -447,9 +447,9 @@ Sort by:
 * ![Image of Creality High Flow ObXidian®  Unicorn Nozzles](../../cdn/shop/files/Creality_K1_Nozzle.299.png)
   ![](../../cdn/shop/files/HFObXCutaway.png)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
-  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/index.html)
+  ### [Creality High Flow ObXidian® Unicorn Nozzles](../../products/e3d-creality-high-flow-obxidian-unicorn-nozzles/README.md)
 
   Regular price
 
@@ -468,9 +468,9 @@ Sort by:
 * ![Image of Brass High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/BRA-0600.323.png)
   ![](../../cdn/shop/files/BRA-0800.325.png)
 
-  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/index.html)
+  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/README.md)
 
-  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/index.html)
+  ### [Brass High Flow Prusa Nextruder Nozzles](../../products/e3d-high-flow-nextruder-nozzles/README.md)
 
   Regular price
 
@@ -489,9 +489,9 @@ Sort by:
 * ![Image of High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/Bambu_Lab_HotEnd_For_X1C.jpg)
   ![](../../cdn/shop/files/0.6_Bambu_Lab_HotEnd_for_P1P_P1S.jpg)
 
-  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/README.md)
 
-  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® Complete HotEnd for Bambu Lab X1 & P1](../../products/full-hf-obx-bambu/README.md)
 
   Regular price
 
@@ -510,9 +510,9 @@ Sort by:
 * ![Image of ObXidian® High Flow Prusa Nextruder Nozzles](../../cdn/shop/files/OBX-0400.319_18bc6d94-2db2-419a-8d19-b7b290e33ef9.png)
   ![](../../cdn/shop/files/OBX-0800.321.png)
 
-  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/index.html)
+  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/README.md)
 
-  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/index.html)
+  ### [ObXidian® High Flow Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-high-flow-prusa-nozzles/README.md)
 
   Regular price
 
@@ -531,9 +531,9 @@ Sort by:
 * ![Image of Revo High Flow Hotside Packs](../../cdn/shop/files/Revo_HotSide_Pack_Bags.165.png)
   ![](../../cdn/shop/files/Revo_HotSide_Pack_Bags.164.png)
 
-  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/index.html)
+  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/README.md)
 
-  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/index.html)
+  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/README.md)
 
   Regular price
 
@@ -552,9 +552,9 @@ Sort by:
 * ![Image of Revo® High Flow HTA Nozzles](../../cdn/shop/files/1400_HFHTX.89.png)
   ![](../../cdn/shop/files/1200_HFHTX.88.png)
 
-  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/index.html)
+  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/README.md)
 
-  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/index.html)
+  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/README.md)
 
   Regular price
 
@@ -573,9 +573,9 @@ Sort by:
 * ![Image of High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../cdn/shop/files/bambu_hotend_hero.jpg)
   ![](../../cdn/shop/files/E3D_Bambu_hero2.jpg)
 
-  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/README.md)
 
-  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/README.md)
 
   Regular price
 
@@ -594,9 +594,9 @@ Sort by:
 * ![Image of Revo High Flow ObXidian® Nozzles](../../cdn/shop/files/0400_HF_OBX.71.png)
   ![](../../cdn/shop/files/0600_HF_OBX.72.png)
 
-  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/index.html)
+  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/README.md)
 
-  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/index.html)
+  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/README.md)
 
   Regular price
 
@@ -615,9 +615,9 @@ Sort by:
 * ![Image of Revo High Flow Nozzles](../../cdn/shop/files/0400_HF_Brass.56.png)
   ![](../../cdn/shop/files/0600_HF_Brass.57.png)
 
-  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/index.html)
+  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/README.md)
 
-  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/index.html)
+  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/README.md)
 
   Regular price
 

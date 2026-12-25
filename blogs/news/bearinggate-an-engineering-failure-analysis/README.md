@@ -80,4 +80,4 @@ However as soon as we have the new Tritan lids and optimally lubricated bearings
 
 ![](https://e3d-online.com/wp/wp-content/uploads/2018/01/46489559_edited.jpg)Check for rust around the bearing.
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

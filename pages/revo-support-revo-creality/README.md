@@ -56,7 +56,7 @@ Help Centre
 
 ## Assembly Guide
 
-![Kit_Includes.svg](https://e3d-online.zendesk.com/hc/article_attachments/4790090572701/Kit_Includes.svg)
+![Kit_Includes.svg](../../help-centre/pictures-and-files/4790090572701-Kit_Includes.svg)
 
 |  |  |  |
 | --- | --- | --- |
@@ -64,27 +64,27 @@ Help Centre
 | B. 1x Collet clip | E. 1x HeaterCore | H. 1x Heater extension cable |
 | C. 1x Revo CR Heatsink | F. 1x Revo Nozzle | I. 4x Butt Splice connector |
 
-![Spring_attach_to_HeaterCore_with_close_up-01.svg](https://e3d-online.zendesk.com/hc/article_attachments/4790307766813/Spring_attach_to_HeaterCore_with_close_up-01.svg)
+![Spring_attach_to_HeaterCore_with_close_up-01.svg](../../help-centre/pictures-and-files/4790307766813-Spring_attach_to_HeaterCore_with_close_up-01.svg)
 
 * Attach the spring to the groove on the bottom of the Heatsink.
 
-![HeaterCore_attached-01.svg](https://e3d-online.zendesk.com/hc/article_attachments/4790404203933/HeaterCore_attached-01.svg)
+![HeaterCore_attached-01.svg](../../help-centre/pictures-and-files/4790404203933-HeaterCore_attached-01.svg)
 
 * Attach the HeaterCore to the HeatSink and spring assembly. (A slight twisting motion may be required.)
 
 [Video](https://www.youtube.com/embed/jQRYMIz-Fww)
 
-![Insert_Nozzle.svg](https://e3d-online.zendesk.com/hc/article_attachments/4790560139293/Insert_Nozzle.svg)
+![Insert_Nozzle.svg](../../help-centre/pictures-and-files/4790560139293-Insert_Nozzle.svg)
 
 * Screw the Nozzle into Heatsink, it should slide freely through the HeaterCore.
 * There is no need to use tools, this step should be done using your hands only. Hot-tightening is also not required.
 * If you are following this guide to change nozzles after use ensure the assembly has cooled down to below 50°C before attempting this step!
 
-![Add_Collet_and_Clip.svg](https://e3d-online.zendesk.com/hc/article_attachments/4790664152093/Add_Collet_and_Clip.svg)
+![Add_Collet_and_Clip.svg](../../help-centre/pictures-and-files/4790664152093-Add_Collet_and_Clip.svg)
 
 * Insert collet and collet clip into the top of the HeatSink.
 
-![3D_Connectors_illustration_creality.svg](https://e3d-online.zendesk.com/hc/article_attachments/5978720827165/3D_Connectors_illustration_creality.svg)
+![3D_Connectors_illustration_creality.svg](../../help-centre/pictures-and-files/5978720827165-3D_Connectors_illustration_creality.svg)
 
 * Attach the Heater and Thermistor extension cables.
 

@@ -16,7 +16,7 @@ of
 
 # Hemera XS Motor
 
-[## Hemera XS Motor](index.html)
+[## Hemera XS Motor](HOME.md)
 
 ## Product Features
 
@@ -39,7 +39,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -54,7 +54,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Hemera XS Motor](../../cdn/shop/products/XSMotor1.png)
 ![Image of Hemera XS Motor](../../cdn/shop/products/XSMotor2.png)
@@ -66,4 +66,4 @@ CN
 
 ## Description
 
-If you are upgrading from Hemera to Hemera XS, please read this documentation: [Hemera XS motor swap guide](../../pages/revo-support-hemera-xs/index.html)
+If you are upgrading from Hemera to Hemera XS, please read this documentation: [Hemera XS motor swap guide](../../pages/revo-support-hemera-xs/README.md)

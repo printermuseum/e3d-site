@@ -21,7 +21,7 @@ of
 
 # DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2
 
-[## DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2](index.html)
+[## DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2](HOME.md)
 
 ## Product Features
 
@@ -60,7 +60,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -75,7 +75,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2](../../cdn/shop/files/DB_H2_Web_Angle_02.1004_22487202-620a-44e7-90ac-d0df8738a85b.png)
 ![Image of DiamondBack HotEnd for Bambu Lab H2, P2, X2 & A2](../../cdn/shop/files/DB_H2_Web_Front_04.1016.png)

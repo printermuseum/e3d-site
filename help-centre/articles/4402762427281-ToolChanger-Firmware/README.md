@@ -1,0 +1,6 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20250730184320/https://e3d-online.zendesk.com/hc/en-us/articles/4402762427281-ToolChanger-Firmware from 2025-07-30. Text and pictures belong to E3D-Online Ltd.
+
+# ToolChanger Firmware – E3D Help Centre
+
+* [RepRapFirmware-SD-master.zip](https://e3d-online.zendesk.com/hc/en-us/article_attachments/4402755211153)

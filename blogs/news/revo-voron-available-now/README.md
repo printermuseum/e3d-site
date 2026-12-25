@@ -21,7 +21,7 @@ Link
 
 ## **About Voron Design**
 
-Voron Design is a little different to other [3D printer manufacturers](../../../pages/case-studies/index.html) we’ve designed extrusion systems for: they’re a hive mind community of engineers around the world who share a common design ethos. They don’t sell a product to customers; they produce designs for production-quality printers that you can assemble in your kitchen out of parts you can source online. As they put it on [their website](https://vorondesign.com/): *“We build space shuttles with gardening tools so anyone can have a space shuttle of their own.”*
+Voron Design is a little different to other [3D printer manufacturers](../../../pages/case-studies/README.md) we’ve designed extrusion systems for: they’re a hive mind community of engineers around the world who share a common design ethos. They don’t sell a product to customers; they produce designs for production-quality printers that you can assemble in your kitchen out of parts you can source online. As they put it on [their website](https://vorondesign.com/): *“We build space shuttles with gardening tools so anyone can have a space shuttle of their own.”*
 
 ## **What’s special about Revo Voron?**
 
@@ -33,23 +33,23 @@ Because it’s compatible with our expanding [Revo ecosystem](../../../products/
 
 Revo Voron will work with our upcoming 0.15mm Revo Nozzle, high flow variants, and Revo ObXidian for abrasive and composite filaments.
 
-A [Revo HeaterCore](../revo-heatercore-features/index.html) is at the heart of Revo Voron, enabling the HotEnd to heat up much faster than other heaterblock-style HotEnds on the market. This is designed with a positive temperature co-efficient so power decreases as it gets hotter, reducing hazards if a thermal runaway should happen.
+A [Revo HeaterCore](../revo-heatercore-features/README.md) is at the heart of Revo Voron, enabling the HotEnd to heat up much faster than other heaterblock-style HotEnds on the market. This is designed with a positive temperature co-efficient so power decreases as it gets hotter, reducing hazards if a thermal runaway should happen.
 
-In keeping with our open source roots, the hardware designs for the heatsink are released under the LGPLv3. You can view them right now on the [E3D Help Centre](https://e3d-online.zendesk.com/hc/en-us/categories/4417190456209-Revo-Voron-).
+In keeping with our open source roots, the hardware designs for the heatsink are released under the LGPLv3. You can view them right now on the [E3D Help Centre](../../../help-centre/categories/4417190456209-Revo-Voron/README.md).
 
 ![Revo Voron from E3D](../../../pictures/Edit-2.jpg)
 
-Revo Voron is intended to work with Voron 3D printers, and used with the [Voron Stealthburner](https://vorondesign.com/voron_stealthburner) in particular. Thermal performance is comparable to [Revo Micro](../../../products/revo-micro/index.html), but Revo Voron has slightly less area available for heat transfer. This is compensated for by the Voron Stealthburner's larger integrated fan.
+Revo Voron is intended to work with Voron 3D printers, and used with the [Voron Stealthburner](https://vorondesign.com/voron_stealthburner) in particular. Thermal performance is comparable to [Revo Micro](../../../products/revo-micro/README.md), but Revo Voron has slightly less area available for heat transfer. This is compensated for by the Voron Stealthburner's larger integrated fan.
 
-It’s quite possible to use Revo Voron with a non-Voron 3D printer if you’d like to take advantage of a small, lightweight HotEnd with quick and easy nozzle swaps. Unlike [other HotEnds in the Revo ecosystem](https://e3d-online.com/search?q=revo), a standard fan isn’t included with this one, so you’ll need to make sure a fan is directed to the heatsink to [prevent heat creep](../revo-cold-sides/index.html).
+It’s quite possible to use Revo Voron with a non-Voron 3D printer if you’d like to take advantage of a small, lightweight HotEnd with quick and easy nozzle swaps. Unlike [other HotEnds in the Revo ecosystem](https://e3d-online.com/search?q=revo), a standard fan isn’t included with this one, so you’ll need to make sure a fan is directed to the heatsink to [prevent heat creep](../revo-cold-sides/README.md).
 
 [Video](https://www.youtube.com/embed/bLsBjfE5DY4)
 
-[*Our friend Nero 3D*](../e3d-meets-nero-3d/index.html) *is also part of the Voron community and was involved in this project*
+[*Our friend Nero 3D*](../e3d-meets-nero-3d/README.md) *is also part of the Voron community and was involved in this project*
 
 ## **The story behind Revo Voron**
 
-The Revo Voron project started off with Doc from the Voron community joking with [Tim Elmore at Filastruder](../meet-our-partners-filastruder/index.html) if he could talk to someone at E3D about building a Voron HotEnd. Doc remembers:
+The Revo Voron project started off with Doc from the Voron community joking with [Tim Elmore at Filastruder](../meet-our-partners-filastruder/README.md) if he could talk to someone at E3D about building a Voron HotEnd. Doc remembers:
 
 “Suddenly I got an email from Tim introducing me to Sanjay and asking if we could find some time to all hop on a call.”
 
@@ -135,12 +135,12 @@ The heatsink’s snazzy red colour is a decorative oxide finish that’s fully i
 
 ## **Where to buy**
 
-Revo Voron ships today. Buying outside the UK? Avoid additional charges and lead times by ordering from your local [E3D Reseller](https://e3d-online.zendesk.com/hc/en-us/sections/4585858101661-E3D-Approved-Resellers-Dealers).
+Revo Voron ships today. Buying outside the UK? Avoid additional charges and lead times by ordering from your local [E3D Reseller](../../../help-centre/sections/4585858101661-E3D-Approved-Resellers-Dealers/README.md).
 
-Want to research before buying? Technical documentation for Revo Voron is already available on the [E3D Help Centre](https://e3d-online.zendesk.com/hc/en-us/categories/4417190456209-Revo-Voron-).
+Want to research before buying? Technical documentation for Revo Voron is already available on the [E3D Help Centre](../../../help-centre/categories/4417190456209-Revo-Voron/README.md).
 
-If you have further questions, we’re available to chat on [Discord](https://discord.com/invite/Y3YEe5j) or [social media](https://linktr.ee/e3donline). Don’t forget to [follow our blog](../index.html) for the latest E3D news and updates!
+If you have further questions, we’re available to chat on [Discord](https://discord.com/invite/Y3YEe5j) or [social media](https://linktr.ee/e3donline). Don’t forget to [follow our blog](../HOME.md) for the latest E3D news and updates!
 
-[**Buy Revo Voron**](../../../products/revo-voron/index.html)
+[**Buy Revo Voron**](../../../products/revo-voron/README.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

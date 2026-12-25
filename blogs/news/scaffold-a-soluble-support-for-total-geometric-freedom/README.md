@@ -123,10 +123,10 @@ If you’re using a ram-purge oozeless extrusion technique we find that Lite6 ca
 6. Clean off the remaining Scaffold with scourer pads or scrubbing brushes (for easily accessible areas) bottle brushes (for small openings)
 7. Dry the part - take note that there may be some water incursion into the model from soaking that can leak out over time
 
-***Scaffold opens up new possibilities in design freedom. Large overhangs, protruding features and complex models are now all possible thanks to Scaffold. We're incredibly proud of it and hope that you enjoy creating with it as much as we do. Try Scaffold for yourself as part of our [spoolWorks](../../../SpoolWorks/index.html) range, available directly from [E3D-Online](../../../SpoolWorks/E3D-300-SCAFFOLD-GREY/index.html)***
+***Scaffold opens up new possibilities in design freedom. Large overhangs, protruding features and complex models are now all possible thanks to Scaffold. We're incredibly proud of it and hope that you enjoy creating with it as much as we do. Try Scaffold for yourself as part of our [spoolWorks](../../../SpoolWorks/README.md) range, available directly from [E3D-Online](../../../SpoolWorks/E3D-300-SCAFFOLD-GREY/README.md)***
 
 ![](../../../pictures/Scaffold7_large.jpg)
 
 Models: ['Fennec Fox'](https://www.thingiverse.com/thing:20748) by Physics\_Dude | ['Knotted Orbit'](https://www.thingiverse.com/thing:512210) by emmett | ['Right Leg Long Bones'](https://www.thingiverse.com/thing:157696) by Mooselake |['Customizable balls in cage'](https://www.thingiverse.com/thing:649898) by rpural | ['Spiral Chess Set'](https://www.thingiverse.com/thing:470700) by BigBadBison
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

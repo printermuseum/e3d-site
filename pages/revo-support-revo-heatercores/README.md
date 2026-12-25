@@ -7,7 +7,7 @@
 
 Enter a keyword and press search
 
-[### Revo Support: 40W 104NT HeaterCore](../revo-support-40w-104nt-heatercore/index.html)
-[### Revo Support: 40W Creality HeaterCore](../revo-support-40w-creality-heatercore/index.html)
-[### Revo Support: 40W Sprite HeaterCore](../revo-support-40w-sprite-heatercore/index.html)
-[### Revo Support: 60W 104NT HeaterCore](../revo-support-60w-104nt-heatercore/index.html)
+[### Revo Support: 40W 104NT HeaterCore](../revo-support-40w-104nt-heatercore/README.md)
+[### Revo Support: 40W Creality HeaterCore](../revo-support-40w-creality-heatercore/README.md)
+[### Revo Support: 40W Sprite HeaterCore](../revo-support-40w-sprite-heatercore/README.md)
+[### Revo Support: 60W 104NT HeaterCore](../revo-support-60w-104nt-heatercore/README.md)

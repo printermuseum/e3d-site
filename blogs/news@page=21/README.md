@@ -9,13 +9,13 @@
 
 ![Hi, E3D here. We need to talk to you about groovemount.](../../cdn/shop/articles/threaded-heatsink-Context.JPG)
 
-### [Hi, E3D here. We need to talk to you about groo...](../news/hi-e3d-here-we-need-to-talk-to-you-about-groovemount/index.html)
+### [Hi, E3D here. We need to talk to you about groo...](../news/hi-e3d-here-we-need-to-talk-to-you-about-groovemount/README.md)
 
 February 23, 2018Adam Thomas
 
 Groovemount is okay, but it's a hangover from when 3D printers were made in sheds. They aren’t any more, so we’re offering an alternative, using screw threads.
 
-### [Hi, E3D here. We need to talk to you about groo...](../news/hi-e3d-here-we-need-to-talk-to-you-about-groovemount/index.html)
+### [Hi, E3D here. We need to talk to you about groo...](../news/hi-e3d-here-we-need-to-talk-to-you-about-groovemount/README.md)
 
 February 23, 2018Adam Thomas
 
@@ -23,13 +23,13 @@ Groovemount is okay, but it's a hangover from when 3D printers were made in shed
 
 ![Taking Cyclops and Chimera to the Next Level](../../cdn/shop/articles/chimera-cyclops-Context.jpg)
 
-### [Taking Cyclops and Chimera to the Next Level](../news/taking-cyclops-and-chimera-to-the-next-level/index.html)
+### [Taking Cyclops and Chimera to the Next Level](../news/taking-cyclops-and-chimera-to-the-next-level/README.md)
 
 February 16, 2018Adam Thomas
 
 We're proud to announce new and improved dual extrusion from E3D. Chimera+ and Cyclops+ are swappable HotEnds designed specifically for both air- and water-cooled dual extrusion.
 
-### [Taking Cyclops and Chimera to the Next Level](../news/taking-cyclops-and-chimera-to-the-next-level/index.html)
+### [Taking Cyclops and Chimera to the Next Level](../news/taking-cyclops-and-chimera-to-the-next-level/README.md)
 
 February 16, 2018Adam Thomas
 
@@ -37,13 +37,13 @@ We're proud to announce new and improved dual extrusion from E3D. Chimera+ and C
 
 ![Bringing an end to BearingGate: Improving Titan and Titan Aero](../../cdn/shop/articles/bearing_gate.jpg)
 
-### [Bringing an end to BearingGate: Improving Titan...](../news/bringing-an-end-to-bearinggate-improving-titan-and-titan-aero/index.html)
+### [Bringing an end to BearingGate: Improving Titan...](../news/bringing-an-end-to-bearinggate-improving-titan-and-titan-aero/README.md)
 
 February 5, 2018Clare Difazio
 
 After the unfortunate sequence of events which led to Bearing-Gate and following some serious stress-testing by the engineering team here at E3D, we're happy to announce that all Titan Extruder...
 
-### [Bringing an end to BearingGate: Improving Titan...](../news/bringing-an-end-to-bearinggate-improving-titan-and-titan-aero/index.html)
+### [Bringing an end to BearingGate: Improving Titan...](../news/bringing-an-end-to-bearinggate-improving-titan-and-titan-aero/README.md)
 
 February 5, 2018Clare Difazio
 
@@ -51,13 +51,13 @@ After the unfortunate sequence of events which led to Bearing-Gate and following
 
 ![BearingGate: An engineering Failure Analysis](../../cdn/shop/articles/8075_bearing_in_pieces.jpg)
 
-### [BearingGate: An engineering Failure Analysis](../news/bearinggate-an-engineering-failure-analysis/index.html)
+### [BearingGate: An engineering Failure Analysis](../news/bearinggate-an-engineering-failure-analysis/README.md)
 
 January 22, 2018ryan smith
 
 Some of our bearings in the Titan Extruder and Titan Aero have been failing due to a series of unfortunate events and we're really sorry about that. We have a...
 
-### [BearingGate: An engineering Failure Analysis](../news/bearinggate-an-engineering-failure-analysis/index.html)
+### [BearingGate: An engineering Failure Analysis](../news/bearinggate-an-engineering-failure-analysis/README.md)
 
 January 22, 2018ryan smith
 
@@ -65,13 +65,13 @@ Some of our bearings in the Titan Extruder and Titan Aero have been failing due 
 
 ![Water is Cool.](../../cdn/shop/articles/Blog_Header_Images_6.png)
 
-### [Water is Cool.](../news/water-is-cool-1/index.html)
+### [Water is Cool.](../news/water-is-cool-1/README.md)
 
 October 29, 2017Clare Difazio
 
 Titan Aqua is our latest water-cooled HotEnd/Extruder. Being cut from the same cloth as Titan Aero, Aqua also maintains the same compatibility with V6 hot-side parts.  NB: We use the...
 
-### [Water is Cool.](../news/water-is-cool-1/index.html)
+### [Water is Cool.](../news/water-is-cool-1/README.md)
 
 October 29, 2017Clare Difazio
 
@@ -79,13 +79,13 @@ Titan Aqua is our latest water-cooled HotEnd/Extruder. Being cut from the same c
 
 ![Battling Bowden Tube Physics](../../cdn/shop/articles/bowden_tube.jpg)
 
-### [Battling Bowden Tube Physics](../news/battling-bowden-tube-physics/index.html)
+### [Battling Bowden Tube Physics](../news/battling-bowden-tube-physics/README.md)
 
 October 27, 2017Adam Thomas
 
 We have a new high-performance bowden tube, and ways of making our tube couplings grip the tube more securely using a pre-tensioning clip. These will make your bowden system more...
 
-### [Battling Bowden Tube Physics](../news/battling-bowden-tube-physics/index.html)
+### [Battling Bowden Tube Physics](../news/battling-bowden-tube-physics/README.md)
 
 October 27, 2017Adam Thomas
 

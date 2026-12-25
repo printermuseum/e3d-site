@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Maximum Temperature
 
@@ -592,21 +592,21 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Sort by:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 ## 172 products
 
 * ![Image of Roto Heatsink Temperature Sensor Kit](../../cdn/shop/files/2_ca71dfe7-c716-44a7-a268-4c31a14b1a02.png)
 
-  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/index.html)
+  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/README.md)
 
-  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/index.html)
+  ### [Roto Heatsink Temperature Sensor Kit](../../products/roto-heatsink-temperature-sensor-kit/README.md)
 
   Regular price
 
@@ -625,9 +625,9 @@ Sort by:
 * ![Image of Roto Heatsink](../../cdn/shop/files/3_8cf84db9-8518-413b-8671-5bab0867d70f.png)
   ![](../../cdn/shop/files/4_4f0ed673-f37f-4bc3-99c8-2ebad864f497.png)
 
-  ### [Roto Heatsink](../../products/roto-heatsink/index.html)
+  ### [Roto Heatsink](../../products/roto-heatsink/README.md)
 
-  ### [Roto Heatsink](../../products/roto-heatsink/index.html)
+  ### [Roto Heatsink](../../products/roto-heatsink/README.md)
 
   Regular price
 
@@ -643,9 +643,9 @@ Sort by:
 
   /
    per
-* ### [Roto Fixings Kit](../../products/roto-fixings-kit/index.html)
+* ### [Roto Fixings Kit](../../products/roto-fixings-kit/README.md)
 
-  ### [Roto Fixings Kit](../../products/roto-fixings-kit/index.html)
+  ### [Roto Fixings Kit](../../products/roto-fixings-kit/README.md)
 
   Regular price
 
@@ -664,9 +664,9 @@ Sort by:
 * ![Image of Roto Motor](../../cdn/shop/files/5_68a9e8fb-aaad-4f2b-bb4c-64e9f2f0a5a8.png)
   ![](../../cdn/shop/files/6_54456ec1-089c-4c29-bdb1-23cea0fa363a.png)
 
-  ### [Roto Motor](../../products/roto-motor/index.html)
+  ### [Roto Motor](../../products/roto-motor/README.md)
 
-  ### [Roto Motor](../../products/roto-motor/index.html)
+  ### [Roto Motor](../../products/roto-motor/README.md)
 
   Regular price
 
@@ -685,9 +685,9 @@ Sort by:
 * ![Image of Revo High Flow ObXidian® Nozzles](../../cdn/shop/files/0400_HF_OBX.71.png)
   ![](../../cdn/shop/files/0600_HF_OBX.72.png)
 
-  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/index.html)
+  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/README.md)
 
-  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/index.html)
+  ### [Revo High Flow ObXidian® Nozzles](../../products/revo-obxidian-high-flow-nozzles/README.md)
 
   Regular price
 
@@ -706,9 +706,9 @@ Sort by:
 * ![Image of Revo DiamondBack Nozzles](../../cdn/shop/files/0250_Diamond.90.png)
   ![](../../cdn/shop/files/0400_Diamond.91.png)
 
-  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/index.html)
+  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/README.md)
 
-  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/index.html)
+  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/README.md)
 
   Regular price
 
@@ -726,9 +726,9 @@ Sort by:
    per
 * ![Image of Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../cdn/shop/files/PrusaV6Adaptor.png)
 
-  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/index.html)
+  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/README.md)
 
-  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/index.html)
+  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/README.md)
 
   Regular price
 
@@ -747,9 +747,9 @@ Sort by:
 * ![Image of Brass Prusa Nextruder Nozzles](../../cdn/shop/products/MK4Website_1.png)
   ![](../../cdn/shop/products/MK4Website_2.png)
 
-  ### [Brass Prusa Nextruder Nozzles](../../products/genuine-e3d-prusa-nozzles/index.html)
+  ### [Brass Prusa Nextruder Nozzles](../../products/genuine-e3d-prusa-nozzles/README.md)
 
-  ### [Brass Prusa Nextruder Nozzles](../../products/genuine-e3d-prusa-nozzles/index.html)
+  ### [Brass Prusa Nextruder Nozzles](../../products/genuine-e3d-prusa-nozzles/README.md)
 
   Regular price
 
@@ -767,9 +767,9 @@ Sort by:
    per
 * ![Image of Revo High Temperature HeaterBlock](../../cdn/shop/files/RevoHTHeaterCartridge.png)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
-  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/index.html)
+  ### [Revo™ High-Temperature Heater Cartridge](../../products/revo-high-temperature-heater-cartridge/README.md)
 
   Regular price
 
@@ -788,9 +788,9 @@ Sort by:
 * ![Image of Revo High Temperature HeaterBlock](../../cdn/shop/files/HTHeaterBlock2.png)
   ![](../../cdn/shop/files/HTHeaterBlock1.png)
 
-  ### [Revo™ High-Temperature HeaterBlock](../../products/revo-high-temperature-heaterblock/index.html)
+  ### [Revo™ High-Temperature HeaterBlock](../../products/revo-high-temperature-heaterblock/README.md)
 
-  ### [Revo™ High-Temperature HeaterBlock](../../products/revo-high-temperature-heaterblock/index.html)
+  ### [Revo™ High-Temperature HeaterBlock](../../products/revo-high-temperature-heaterblock/README.md)
 
   Regular price
 
@@ -809,9 +809,9 @@ Sort by:
 * ![Image of Revo® HTA Nozzles](../../cdn/shop/files/0800_HT.80.png)
   ![](../../cdn/shop/files/0400_HT.78.png)
 
-  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/index.html)
+  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/README.md)
 
-  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/index.html)
+  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/README.md)
 
   Regular price
 
@@ -830,9 +830,9 @@ Sort by:
 * ![Image of Revo High-Temperatre Hotside](../../cdn/shop/files/PT100HT.png)
   ![](../../cdn/shop/files/PT100UHT.png)
 
-  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/index.html)
+  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/README.md)
 
-  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/index.html)
+  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/README.md)
 
   Regular price
 
@@ -850,11 +850,11 @@ Sort by:
    per
 * ![Image of Hemera XS Bowden Cover](../../cdn/shop/files/HemeraXSCover-spare.jpg)
 
-  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/index.html)
+  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/README.md)
 
   Sold out
 
-  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/index.html)
+  ### [Hemera XS Bowden Cover](../../products/hemera-xs-bowden-cover/README.md)
 
   Regular price
 
@@ -875,9 +875,9 @@ Sort by:
 * ![Image of Revo® Belt & Non Planar Nozzles](../../cdn/shop/files/0400_SF_Brass_Belt.53.png)
   ![](../../cdn/shop/files/0600_SF_Brass_Belt.54.png)
 
-  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/index.html)
+  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/README.md)
 
-  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/index.html)
+  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/README.md)
 
   Regular price
 
@@ -896,9 +896,9 @@ Sort by:
 * ![Image of Revo High Flow Nozzles](../../cdn/shop/files/0400_HF_Brass.56.png)
   ![](../../cdn/shop/files/0600_HF_Brass.57.png)
 
-  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/index.html)
+  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/README.md)
 
-  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/index.html)
+  ### [Revo® High Flow Nozzles](../../products/revo-high-flow-nozzles/README.md)
 
   Regular price
 
@@ -917,9 +917,9 @@ Sort by:
 * ![Image of Revo ObXidian® Nozzles](../../cdn/shop/files/0400_SF_OBX.68.png)
   ![](../../cdn/shop/files/Untitled_design_87.png)
 
-  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/index.html)
+  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/README.md)
 
-  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/index.html)
+  ### [Revo ObXidian® Nozzles](../../products/revo-obxidian-nozzles/README.md)
 
   Regular price
 

@@ -33,7 +33,7 @@ That’s why we’ve released our Revo Hemera upgrade kit. It includes a [Revo H
 
 To get it set up, all you need to do is swap out the old Hemera heatsink and put the new one on. Clip on the HeaterCore to the lip on the bottom, insert your favourite Revo Nozzle, and you’re ready for greater extrusion force, a tight filament path, and excellent performance with flexible materials with the added convenience of quick nozzle changes without tools or hot tightening. This updated heatsink keeps compatibility with older V6 nozzles, too. If you want to use your old V6 nozzle collection, just fit your old Hemera heatbreak!
 
-Need extra help? We’ve prepared an [upgrade guide](https://e3d-online.zendesk.com/hc/en-us/articles/4413910025489-Classic-Hemera-to-Revo-Hemera-Conversion) to walk you through it.
+Need extra help? We’ve prepared an [upgrade guide](../../../help-centre/articles/4413910025489-Classic-Hemera-to-Revo-Hemera-Conversion/README.md) to walk you through it.
 
 ![Hemera conversion](../../../pictures/hemeraupgradekit.jpg)
 
@@ -101,7 +101,7 @@ If you've blown out a Micro fan, you won't need a whole new fan duct – it's si
 
 ## **6.****Revo Fully Loaded Sock Pack**
 
-Just like real socks, Revo silicone socks sometimes get worn or misplaced. That's why we're selling spare socks in colour-coded packs. Each kit includes ten socks: that's two socks for each [Revo Nozzle](../../../products/revo-nozzles/index.html) size, and an additional two for the [Revo HeaterCore](../../../products/revo-heatercore/index.html).
+Just like real socks, Revo silicone socks sometimes get worn or misplaced. That's why we're selling spare socks in colour-coded packs. Each kit includes ten socks: that's two socks for each [Revo Nozzle](../../../products/revo-nozzles/README.md) size, and an additional two for the [Revo HeaterCore](../../../products/revo-heatercore/README.md).
 
 ![](../../../pictures/sockpackwhitespace.jpg)
 
@@ -113,4 +113,4 @@ We have more exciting Revo spares planned as the Revo ecosystem grows! Keep up t
 
 [Shop Revo](../../../collections/revo/index.html "Revo")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

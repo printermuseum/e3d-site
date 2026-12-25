@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../classic-spares/index.html)
+[Remove all](../classic-spares/README.md)
 
 Printer Compatibility
 (0)
@@ -131,7 +131,7 @@ Printer Compatibility
 * Prusa Mini (1)
   Prusa Mini (1 products)
 
-[Clear](../classic-spares/index.html)
+[Clear](../classic-spares/README.md)
 
 Parent Product
 
@@ -154,7 +154,7 @@ Parent Product
 * SuperVolcano (2)
   SuperVolcano (2 products)
 
-[Clear](../classic-spares/index.html)
+[Clear](../classic-spares/README.md)
 
 Price
 
@@ -168,14 +168,14 @@ From
 
 To
 
-[Clear](../classic-spares/index.html)
+[Clear](../classic-spares/README.md)
 
 Filament Diameter
 
 * 1.75mm (3)
   1.75mm (3 products)
 
-[Clear](../classic-spares/index.html)
+[Clear](../classic-spares/README.md)
 
 Voltage
 
@@ -184,22 +184,22 @@ Voltage
 * 24V (1)
   24V (1 products)
 
-[Clear](../classic-spares/index.html)
+[Clear](../classic-spares/README.md)
 
 Sort by:
 
-[Remove all](../classic-spares/index.html)
+[Remove all](../classic-spares/README.md)
 
-[Remove all](../classic-spares/index.html)
+[Remove all](../classic-spares/README.md)
 
 ## 29 products
 
 * ![Image of Pack of 3 V6 Silicone Socks](../../cdn/shop/products/silicone-sock-standard-hero.jpg)
   ![](../../cdn/shop/products/silicone-sock-standard-detail.jpg)
 
-  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/index.html)
+  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/README.md)
 
-  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/index.html)
+  ### [V6 Silicone Socks (Pack of 3)](../../products/v6-silicone-socks-pack-of-3/README.md)
 
   Regular price
 
@@ -218,9 +218,9 @@ Sort by:
 * ![Image of V6 Heatbreak](../../cdn/shop/products/heatbreak-Prusa-Hero_d4ce1eef-7566-4583-8868-182de6db0b4f.jpg)
   ![](../../cdn/shop/products/Heatbreak-SS-Hero2.jpg)
 
-  ### [V6 HeatBreak](../../products/v6-heat-break/index.html)
+  ### [V6 HeatBreak](../../products/v6-heat-break/README.md)
 
-  ### [V6 HeatBreak](../../products/v6-heat-break/index.html)
+  ### [V6 HeatBreak](../../products/v6-heat-break/README.md)
 
   Regular price
 
@@ -239,9 +239,9 @@ Sort by:
 * ![Image of Thermistor Cartridge](../../cdn/shop/products/thermistor-Hero.jpg)
   ![](../../cdn/shop/products/thermistor-Detail.jpg)
 
-  ### [Thermistor Cartridge](../../products/thermistor-cartridge/index.html)
+  ### [Thermistor Cartridge](../../products/thermistor-cartridge/README.md)
 
-  ### [Thermistor Cartridge](../../products/thermistor-cartridge/index.html)
+  ### [Thermistor Cartridge](../../products/thermistor-cartridge/README.md)
 
   Regular price
 
@@ -259,9 +259,9 @@ Sort by:
    per
 * ![Image of PTFE Bowden Tubing](../../cdn/shop/products/PTFE-Tubing_28_71898b12-f8d1-4f47-bf16-01fb84aea13b.jpg)
 
-  ### [PTFE Bowden Tubing (100mm) (1.75mm Filament)](../../products/ptfe-bowden-tubing-100mm-1-75mm-filament/index.html)
+  ### [PTFE Bowden Tubing (100mm) (1.75mm Filament)](../../products/ptfe-bowden-tubing-100mm-1-75mm-filament/README.md)
 
-  ### [PTFE Bowden Tubing (100mm) (1.75mm Filament)](../../products/ptfe-bowden-tubing-100mm-1-75mm-filament/index.html)
+  ### [PTFE Bowden Tubing (100mm) (1.75mm Filament)](../../products/ptfe-bowden-tubing-100mm-1-75mm-filament/README.md)
 
   Regular price
 
@@ -280,9 +280,9 @@ Sort by:
 * ![Image of Collet Clips 1.75mm](../../cdn/shop/products/collet-clip-175-hero_1.jpg)
   ![](../../cdn/shop/products/collet-clip-Context.jpg)
 
-  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/index.html)
+  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/README.md)
 
-  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/index.html)
+  ### [Collet Clips 1.75mm](../../products/collet-clips-pack-of-2/README.md)
 
   Regular price
 
@@ -301,9 +301,9 @@ Sort by:
 * ![Image of Pack of 3 V6 Socks Pro](../../cdn/shop/products/Pro-Socks-hero.jpg)
   ![](../../cdn/shop/products/Pro-Socks-detail.jpg)
 
-  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/index.html)
+  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/README.md)
 
-  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/index.html)
+  ### [V6 Socks - Pro (Pack of 3)](../../products/v6-socks-pro-pack-of-3/README.md)
 
   Regular price
 
@@ -322,9 +322,9 @@ Sort by:
 * ![Image of V6 Nozzle Fun Pack 1.75mm](../../cdn/shop/products/funpack-Hero.jpg)
   ![](../../cdn/shop/products/funpack-Detail.jpg)
 
-  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/index.html)
+  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/README.md)
 
-  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/index.html)
+  ### [V6 Nozzle Fun Pack 1.75mm](../../products/nozzle-fun-pack/README.md)
 
   Regular price
 
@@ -342,9 +342,9 @@ Sort by:
    per
 * ![Image of V6 Plated Copper HeaterBlock](../../cdn/shop/products/heaterblock-v6-PC.jpg)
 
-  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/index.html)
+  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/README.md)
 
-  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/index.html)
+  ### [V6 Plated Copper HeaterBlock](../../products/v6-plated-copper-heater-block/README.md)
 
   Regular price
 
@@ -363,9 +363,9 @@ Sort by:
 * ![Image of 3 pack of Silicone Socks for Volcano](../../cdn/shop/products/Volcano-Sock-Hero.jpg)
   ![](../../cdn/shop/products/Volcano-Sock-Detail.jpg)
 
-  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/index.html)
+  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/README.md)
 
-  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/index.html)
+  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/README.md)
 
   Regular price
 
@@ -384,9 +384,9 @@ Sort by:
 * ![Image of a PT100 Temperature Sensor](../../cdn/shop/products/pt-100-Hero.jpg)
   ![](../../cdn/shop/products/pt-100-Context.jpg)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
   Regular price
 
@@ -404,9 +404,9 @@ Sort by:
    per
 * ![Image of Embedded Bowden Coupling for Metal](../../cdn/shop/products/Embedded-Bowden-ColletHero.jpg)
 
-  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/index.html)
+  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/README.md)
 
-  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/index.html)
+  ### [Embedded Bowden Coupling Clip for Metal](../../products/embedded-bowden-coupling-for-metal/README.md)
 
   Regular price
 
@@ -424,9 +424,9 @@ Sort by:
    per
 * ![Image of V6 Aluminium HeaterBlock for Sensor Cartridges](../../cdn/shop/products/heaterblock-v6_86ae9b2b-d3dd-47f1-a0aa-273d3118d8e9.jpg)
 
-  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/index.html)
+  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/README.md)
 
-  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/index.html)
+  ### [V6 Aluminium HeaterBlock](../../products/v6-heaterblock-for-sensor-cartridges/README.md)
 
   Regular price
 
@@ -444,9 +444,9 @@ Sort by:
    per
 * ![Image of Vocano Block for Sensor Cartridges](../../cdn/shop/products/heaterblock-volcano_a657d1bf-1f24-40ee-b60f-7b36a2b362a2.jpg)
 
-  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/index.html)
+  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/README.md)
 
-  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/index.html)
+  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/README.md)
 
   Regular price
 
@@ -464,9 +464,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/files/Prusa-Thermsitor.jpg)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
   Regular price
 
@@ -484,9 +484,9 @@ Sort by:
    per
 * ![Image of Hemera Heatbreak](../../cdn/shop/products/Heatbreak2.jpg)
 
-  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/index.html)
+  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/README.md)
 
-  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/index.html)
+  ### [Hemera HeatBreak](../../products/e3d-hemera-heatbreak/README.md)
 
   Regular price
 
@@ -505,9 +505,9 @@ Sort by:
 * ![Image of V6 Fan Duct](../../cdn/shop/products/fan-shroud-hero.jpg)
   ![](../../cdn/shop/products/fan-shroud-context.jpg)
 
-  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/index.html)
+  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/README.md)
 
-  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/index.html)
+  ### [V6 Clear Fan Duct](../../products/v6-fan-duct/README.md)
 
   Regular price
 

@@ -11,7 +11,7 @@ Case study
 
 Discover how the ongoing technical collaboration between E3D and Bondtech gave users more options for printing with abrasive and filled materials.
 
-[Get in touch](../contact-us/index.html)
+[Get in touch](../contact-us/README.md)
 
 ![](../../cdn/shop/files/ac5d996a-3121-1567-66bb-ddc81a2e8d03.jpg)
 
@@ -68,4 +68,4 @@ The partnership grew from a unique collaboration to bring high flow products to 
 
 Partner with E3D to develop extrusion systems that unlock new possibilities.
 
-[Get in touch](../contact-us/index.html)
+[Get in touch](../contact-us/README.md)

@@ -44,7 +44,7 @@ VR controllers are firmly seated in controller ‘cups’ – the customer speci
 The bulk of ProTubeVR’s manufacturing takes place in-house. They use:
 
 * 25 x Prusa MK3s (5 fitted with [E3D Hemera](https://e3d-online.com/collections/hotends/products/e3d-hemera-direct-kit-1-75mm))
-* 31 x E3D 0.5mm [hardened steel nozzles](../../../products/v6-nozzles/index.html) with [pro silicone socks](../../../products/v6-socks-pro-pack-of-3/index.html) and [heatbreaks](../../../products/prusa-specific-heatbreak-mk2-mk3/index.html)
+* 31 x E3D 0.5mm [hardened steel nozzles](../../../products/v6-nozzles/README.md) with [pro silicone socks](../../../products/v6-socks-pro-pack-of-3/README.md) and [heatbreaks](../../../products/prusa-specific-heatbreak-mk2-mk3/README.md)
 * 2 x Prusa MK2s fitted with E3D Hemera
 * 4 x Prusa MMUv2 (2 fitted with E3D Hemera)
 * 50kg of filament per week
@@ -79,7 +79,7 @@ The team often use carbon fibre material for robust, slick-looking end-use parts
 
 **Challenge.** Carbon fibre filament will wear away the internals of any standard brass nozzle in a short amount of time, making it useless.
 
-**Solution.**[E3D hardened steel nozzles](../../../products/v6-nozzles/index.html) don’t degrade when used with composites.
+**Solution.**[E3D hardened steel nozzles](../../../products/v6-nozzles/README.md) don’t degrade when used with composites.
 
 Prusa Mk2 and Mk3 hotends are already made by E3D, so are directly compatible. A simple screw-in upgrade means machines are ready to perform with carbon fibre filament, plus lots of other engineering-grade materials.
 
@@ -89,7 +89,7 @@ Prusa Mk2 and Mk3 hotends are already made by E3D, so are directly compatible. A
 
 **Challenge.** Carbon fibre filament tends to stick to the printer’s nozzle and heaterblock, accumulating around the hotend until it becomes engulfed in a giant blob of carbon fibre. When this happens, the hotend is beyond repair and needs replacement. Wasted time, wasted material, *and* machine downtime. No!
 
-**Solution.** An [E3D pro silicone sock](../../../products/v6-socks-pro-pack-of-3/index.html) fits snugly around the nozzle and heater block. Non-stick properties mean material doesn’t collect on the nozzle and heater block - instead, it’s placed on the build plate where it’s needed. “If we didn't have silicone socks, we wouldn’t be able to sell carbon fibre parts.” says Romain.
+**Solution.** An [E3D pro silicone sock](../../../products/v6-socks-pro-pack-of-3/README.md) fits snugly around the nozzle and heater block. Non-stick properties mean material doesn’t collect on the nozzle and heater block - instead, it’s placed on the build plate where it’s needed. “If we didn't have silicone socks, we wouldn’t be able to sell carbon fibre parts.” says Romain.
 
 As a bonus, the silicone’s heat resistant properties act as a thermal barrier, protecting operators from burning themselves if they should touch the heater block at temperature.
 
@@ -113,4 +113,4 @@ We’re proud to support growing businesses with their 3D printing needs. Visit 
 
 # [**Visit store**](https://e3d-online.com/pages/prusa-spares)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

@@ -90,7 +90,7 @@ We also wanted to allow people who are starting out at a lower budget to have th
 
 The Lite6 is the latest addition to the v6 ecosystem and because it shares core components and key dimensions with the E3D-v6 you know that your investment is for the long term.
 
-The full range of replaceable [v6 nozzles](../../../Extra-Nozzles/index.html) are available to Lite6 allowing you to keep a selection of nozzles in your printing arsenal which you can easily swap in and out depending on the application.
+The full range of replaceable [v6 nozzles](../../../Extra-Nozzles/README.md) are available to Lite6 allowing you to keep a selection of nozzles in your printing arsenal which you can easily swap in and out depending on the application.
 
 As well as being able to use standard v6 nozzles, you can also upgrade to Volcano giving you unprecedentedly fast printing capabilities with exceptionally high strength.
 
@@ -108,4 +108,4 @@ We are also offering significant discounts for bulk purchasers and those wishing
 
 You can find documentation for the E3D-Lite6 on our [wiki](http://wiki.e3d-online.com/wiki/E3D-Lite6_Documentation).
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

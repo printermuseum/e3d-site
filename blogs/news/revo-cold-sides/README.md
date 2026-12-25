@@ -50,7 +50,7 @@ A small lip at the base of each Revo cold side allows you to clip on a [Revo Hea
 
 [Video](https://www.youtube.com/embed/jQRYMIz-Fww)
 
-Our older V6 ecosystem used a separate nozzle and HeatBreak, which would screw into either side of a heaterblock to form a hot side. Revo works differently: [the HeatBreak has been integrated into the nozzle](../revo-nozzle-features/index.html), so you can avoid hot tightening completely. This means you can make nozzle changes using just your fingers – a huge advantage!
+Our older V6 ecosystem used a separate nozzle and HeatBreak, which would screw into either side of a heaterblock to form a hot side. Revo works differently: [the HeatBreak has been integrated into the nozzle](../revo-nozzle-features/README.md), so you can avoid hot tightening completely. This means you can make nozzle changes using just your fingers – a huge advantage!
 
 ![Revo Six vs V6](../../../pictures/RevoSixBeforeAfter.jpg)
 
@@ -89,7 +89,7 @@ Following this thread spec, you can easily add a thread directly into your print
 
 Revo Micro’s heatsink is aluminium construction with a cool black anodised finish. A smaller heatsink needs a smaller fan, so we provide a tiny 5V fan that clips on to the heatsink to keep it cool. 3D printer fans often run off 12V or 24V, so we’ve included a tiny regulator board to step-down voltage so you don’t blow up your fan from overvoltage. Don’t forget to use it!
 
-[Pre-order Revo Micro](../../../products/revo-micro/index.html)
+[Pre-order Revo Micro](../../../products/revo-micro/README.md)
 
 ## **Revo Six**
 
@@ -115,7 +115,7 @@ Of course, you can use your old fan duct when you do your drop-in upgrade, BUT w
 
 *Revo Six review by [Andrew Sink](https://3dwithus.com/e3d-rapidchange-revo-six-review-quick-nozzle-change "3Dwithus Revo Six review")*
 
-[Pre-order Revo Six](../../../products/revo-six/index.html)
+[Pre-order Revo Six](../../../products/revo-six/README.md)
 
 ## **Revo Hemera**
 
@@ -138,7 +138,7 @@ If you already own a Classic Hemera and want to bring it into the Revo era, all 
 
 Hemera is a top choice for flexible filaments. A tight filament path prevents filament flexing and warping on the way to the HotEnd. With a Revo setup to add to this, it’s easy to 3D print advanced materials and swap nozzles to adapt your extrusion system to different 3D printing use cases.
 
-[Pre-order Revo Hemera](../../../products/revo-hemera/index.html)
+[Pre-order Revo Hemera](../../../products/revo-hemera/README.md)
 
 ## **Revo Voron**
 
@@ -165,8 +165,8 @@ Guess what? More secret Revo cold sides beyond these are in the works for some o
 
 ## **Learn all about Revo**
 
-You can already review Revo documentation in the [E3D Help Centre](https://e3d-online.zendesk.com/hc/en-us "E3D Help Centre"). Follow our [blog](../index.html), join the conversation on [Discord](https://discord.com/invite/Y3YEe5j), or [follow our socials](https://linktr.ee/e3donline) to be the first to know about Revo announcements!
+You can already review Revo documentation in the [E3D Help Centre](../../../help-centre/index.html "E3D Help Centre"). Follow our [blog](../HOME.md), join the conversation on [Discord](https://discord.com/invite/Y3YEe5j), or [follow our socials](https://linktr.ee/e3donline) to be the first to know about Revo announcements!
 
 [Explore Revo](https://e3d-online.com/search?q=revo)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

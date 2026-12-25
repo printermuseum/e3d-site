@@ -15,7 +15,7 @@ of
 
 # Revo™ Micro HeatSink
 
-[## Revo™ Micro HeatSink](index.html)
+[## Revo™ Micro HeatSink](HOME.md)
 
 ## Product Features
 
@@ -38,7 +38,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -53,7 +53,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo Micro HeatSink](../../cdn/shop/products/Microsink.jpg)
 ![Image of Revo Micro HeatSink](../../cdn/shop/products/microsink2.jpg)
@@ -66,7 +66,7 @@ GB
 
 Revo Micro’s small size is made possible by a manufacturing process that gives it titanium like performance – the strength and low thermal conductivity of titanium, without being titanium. Lightweight construction makes it ideal for squeezing extra motion system speed performance from your machine.
 
-- Works with [Revo HeaterCore](../revo-heatercore/index.html) and [Revo Nozzles](../revo-nozzles/index.html) – change nozzles without tools and hot tightening!
+- Works with [Revo HeaterCore](../revo-heatercore/README.md) and [Revo Nozzles](../revo-nozzles/README.md) – change nozzles without tools and hot tightening!
 
 - Titanium like performance – the strength and low thermal conductivity of titanium, without being titanium!
 
@@ -74,4 +74,4 @@ Revo Micro’s small size is made possible by a manufacturing process that gives
 
 - Lightweight construction takes the strain off your motion system for greater speed performance
 
-Learn all about RapidChange Revo™ in [the blog](../../blogs/news/rapidchangerevo/index.html).
+Learn all about RapidChange Revo™ in [the blog](../../blogs/news/rapidchangerevo/README.md).

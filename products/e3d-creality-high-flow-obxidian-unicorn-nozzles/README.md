@@ -16,7 +16,7 @@ of
 
 # Creality High Flow ObXidian® Unicorn Nozzles
 
-[## Creality High Flow ObXidian® Unicorn Nozzles](index.html)
+[## Creality High Flow ObXidian® Unicorn Nozzles](HOME.md)
 
 ## Product Features
 
@@ -59,7 +59,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -74,7 +74,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Creality High Flow ObXidian®  Unicorn Nozzles](../../cdn/shop/files/Creality_K1_Nozzle.299.png)
 ![Image of Creality High Flow ObXidian®  Unicorn Nozzles](../../cdn/shop/files/HFObXCutaway.png)
@@ -130,7 +130,7 @@ Avoid additional charges and lead time by ordering from [your local E3D Reseller
 
 ## Documentation
 
-* [Datasheet](../../pages/creality-support-high-flow-obxidian-unicorn-nozzles/index.html)
+* [Datasheet](../../pages/creality-support-high-flow-obxidian-unicorn-nozzles/README.md)
 
 ## What's In The Box
 

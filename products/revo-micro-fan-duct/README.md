@@ -14,7 +14,7 @@ of
 
 # Revo™ Micro Fan Duct
 
-[## Revo™ Micro Fan Duct](index.html)
+[## Revo™ Micro Fan Duct](HOME.md)
 
 ## Product Features
 
@@ -37,7 +37,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -52,7 +52,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image oF Revo Micro Fan Duct](../../cdn/shop/products/MicroFanDuct.jpg)
 
@@ -62,7 +62,7 @@ CN
 
 ## Description
 
-A black injection moulded fan duct for your [Revo Micro](../revo-micro/index.html). This replacement fan duct clips snugly around the [Revo Micro heatsink](../revo-hemera-sink/index.html), and a [Revo Micro fan](../revo-micro-fan/index.html) clips into the other side.
+A black injection moulded fan duct for your [Revo Micro](../revo-micro/README.md). This replacement fan duct clips snugly around the [Revo Micro heatsink](../revo-hemera-sink/README.md), and a [Revo Micro fan](../revo-micro-fan/README.md) clips into the other side.
 
 - Injection moulded polycarbonate design
 

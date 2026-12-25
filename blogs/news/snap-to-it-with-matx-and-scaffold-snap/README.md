@@ -82,4 +82,4 @@ As an added extra-special bonus, our tests reveal that Scaffold Snap even works 
 
 **The proof is in the Yoda.**
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

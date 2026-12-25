@@ -25,7 +25,7 @@ of
 
 # Revo® High Flow HTA Nozzles
 
-[## Revo® High Flow HTA Nozzles](index.html)
+[## Revo® High Flow HTA Nozzles](HOME.md)
 
 ## Product Features
 
@@ -66,7 +66,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -81,7 +81,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo® High Flow HTA Nozzles](../../cdn/shop/files/0400_HFHTX.84.png)
 ![Image of Revo® High Flow HTA Nozzles](../../cdn/shop/files/1400_HFHTX.89.png)
@@ -117,7 +117,7 @@ High Flow HTA nozzles are high-temperature, high flow, abrasion-resistant nozzle
 
 **Please note:**
 
-Whilst HF HTA nozzles can be used with 40W & 60W [HeaterCores](../revo-heatercore/index.html), they will be temperature limited to 300°C. To print up to 500°C, we advise that you upgrade to one of our [Revo High Temperature Hotside kits](../revo-high-temperature-hotside/index.html).
+Whilst HF HTA nozzles can be used with 40W & 60W [HeaterCores](../revo-heatercore/README.md), they will be temperature limited to 300°C. To print up to 500°C, we advise that you upgrade to one of our [Revo High Temperature Hotside kits](../revo-high-temperature-hotside/README.md).
 
 ### Higher Flow
 
@@ -125,7 +125,7 @@ Revo® HF HTA increases your setup's volumetric flow rate, enabling you to print
 
 ### How Does This Work?
 
-Revo HF HTA maintains the exact same form factor as standard Revo HotEnds; this means there is no need to adjust your pre-existing mount and fan duct setups! These [High Flow nozzles](../../blogs/news/revo-high-flow/index.html) use a unique custom internal geometry to increase the surface area for improved thermal transfer to the filament.
+Revo HF HTA maintains the exact same form factor as standard Revo HotEnds; this means there is no need to adjust your pre-existing mount and fan duct setups! These [High Flow nozzles](../../blogs/news/revo-high-flow/README.md) use a unique custom internal geometry to increase the surface area for improved thermal transfer to the filament.
 
 ### More Nozzle Sizes
 
@@ -161,7 +161,7 @@ Avoid additional charges and lead time by ordering from [your local E3D Reseller
 
 [Revo Nozzle Maximum Flow Rates](../../pages/revo-nozzle-maximum-flow-rates/index.html "E3D Revo Nozzle Maximum Flow Rates")
 
-[Revo Nozzle Starter Slicer Settings](https://e3d-online.zendesk.com/hc/en-us/articles/4777443097757-Filament-Starter-Settings)
+[Revo Nozzle Starter Slicer Settings](../../help-centre/articles/4777443097757-Filament-Starter-Settings/README.md)
 
 ## Frequently Asked Questions
 

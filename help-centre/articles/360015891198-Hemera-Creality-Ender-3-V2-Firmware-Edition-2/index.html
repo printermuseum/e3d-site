@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>Hemera Creality Ender-3 V2 Firmware (Edition 2) – E3D Help Centre</title>
+<meta content="Preparation  At the time of writing the Creality Ender-3 V2 comes with the Creality 4.2.2 board (TMC) In theory if you are upgrading an..." name="description"/><meta content="https://theme.zdassets.com/theme_assets/1210792/c6f96ec97823be0d3d979c8f0d365bfe4284ec93.png" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="Hemera Creality Ender-3 V2 Firmware (Edition 2)" property="og:title"/>
+<meta content="Preparation 
+At the time of writing the Creality Ender-3 V2 comes with the Creality 4.2.2 board (TMC) In theory if you are upgrading an existing Creality Ender 3 with the 4.2.7 board the same proce..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/360015891198-Hemera-Creality-Ender-3-V2-Firmware-Edition-2-" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/360015891198-Hemera-Creality-Ender-3-V2-Firmware-Edition-2-" rel="canonical"/>
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="community-enabled">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div>
+<img alt="E3D Help Centre Help Center home page" src="https://e3dsvgtest.github.io/CategoryImages/E3D_logo_white.svg"/>
+</div>
+<div class="nav-wrapper">
+
+<nav class="user-nav" id="user-nav">
+<a href="https://e3d-online.zendesk.com/hc/en-us/community/topics">Community</a>
+<a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a>
+</nav>
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F360015891198-Hemera-Creality-Ender-3-V2-Firmware-Edition-2-" rel="nofollow" role="button" title="Opens a dialog">
+        Sign in
+      </a>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<nav class="sub-nav">
+<ol class="breadcrumbs">
+<li title="E3D Help Centre">
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li title="E3D Classics Support">
+<a href="../../categories/6051540453917-E3D-Classics-Support/index.html">E3D Classics Support</a>
+</li>
+<li title="Hemera/Hemera XS">
+<a href="../../sections/6157569994909-Hemera-Hemera-XS/index.html">Hemera/Hemera XS</a>
+</li>
+</ol>
+<div class="search-container">
+<svg class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+</div>
+</nav>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="Hemera Creality Ender-3 V2 Firmware (Edition 2)">
+          Hemera Creality Ender-3 V2 Firmware (Edition 2)
+          
+        </h1>
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><h1 id="h_01F08TTRTDESDBS3F81BYH76GX"><span class="wysiwyg-color-black"><a href="#h_01F08TTRTDESDBS3F81BYH76GX" target="_self">Preparation</a> </span></h1>
+<p id="h_01F08TSNVD5TM5D56BB3CC66FG"><span class="wysiwyg-color-black"></span><span class="wysiwyg-color-pink130">At the time of writing the Creality Ender-3 V2 comes with the Creality 4.2.2 board (TMC) In theory if you are upgrading an existing Creality Ender 3 with the 4.2.7 board the same process will apply other than a board version definition later on in the guide. However, the guide has currently only been tested on a Creality Ender- 3 V2.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-pink130">The Creality Ender-3 V2 uses a 32-bit board this means there are some changes to the typical workflow that you were used to using with 8-bit boards. Instead of the Arduino IDE we recommend the use of Visual studio code - Don't worry it's still free!</span></p>
+<p> </p>
+<p><img alt="mceclip1.png" src="../../pictures-and-files/360014112637-mceclip1.png"/></p>
+<p> </p>
+<p>1. Download and install Visual studio code:</p>
+<pre class="wysiwyg-text-align-center"> <a href="https://code.visualstudio.com/">https://code.visualstudio.com/</a> </pre>
+<p> </p>
+<p><span class="wysiwyg-color-pink130">In order to use Visual studio code you will also need to install PlatformIO.</span></p>
+<p> </p>
+<p><img alt="Check_side_panel_is_visible.jpg" src="../../pictures-and-files/360014123157-Check_side_panel_is_visible.jpg"/></p>
+<p><img alt="mceclip3.png" src="../../pictures-and-files/360014198918-mceclip3.png"/></p>
+<p> </p>
+<p>2. Check to see if the icons on the left-hand side are visible. If they are not you will need to toggle the visibility by selecting:</p>
+<pre> view - appearance - show status bar</pre>
+<p> </p>
+<p><img alt="plugins_icon.jpg" src="../../pictures-and-files/360014124617-plugins_icon.jpg"/></p>
+<p><img alt="mceclip4.png" src="../../pictures-and-files/360014201438-mceclip4.png"/></p>
+<p> </p>
+<p>3. Select the extension's icon, this should open up a list of potential extensions.</p>
+<p> </p>
+<p><img alt="Select_the_install_icon.jpg" src="../../pictures-and-files/360014128357-Select_the_install_icon.jpg"/></p>
+<p><img alt="cog_visible.jpg" src="../../pictures-and-files/360014204358-cog_visible.jpg"/></p>
+<p>4. Type PlatformIO into the search bar, then select install. </p>
+<p class="wysiwyg-indent2"><span class="wysiwyg-color-pink130">Once the extension is installed you will notice the install icon changes to a cog.</span></p>
+<p class="wysiwyg-indent2"> </p>
+<h1 id="h_01F08TVQ9AH12XACSPB8BV574K"><a href="#h_01F08TVQ9AH12XACSPB8BV574K" target="_self">Source Firmware</a></h1>
+<p> </p>
+<p><span class="wysiwyg-color-black">5. Go to the Marlin downloads page.</span></p>
+<p> </p>
+<pre class="wysiwyg-text-align-center"><span class="wysiwyg-color-black"><a href="https://marlinfw.org/meta/download/">https://marlinfw.org/meta/download/</a></span></pre>
+<p><span class="wysiwyg-color-black"><a href="https://marlinfw.org/meta/download/"><img alt="Marlin_2_download.jpg" src="../../pictures-and-files/360014367138-Marlin_2_download.jpg"/></a></span></p>
+<p><span class="wysiwyg-color-black"><img alt="Download_marlin_2.0.jpg" src="../../pictures-and-files/360017072097-Download_marlin_2.0.jpg"/></span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">6. Download the base Marlin 2.0 firmware.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-pink130">This guide demonstrates the latest (stable) build. You may consider using the nightly bugfix for the most up to date version of marlin, there is also a bugfix variant of the configurations files. The process should be the same., the file name, however, being slightly different.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="additional_info_download.jpg" src="../../pictures-and-files/360017139498-additional_info_download.jpg"/></span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">7.  Before closing the window under configurations click View/ Download.</span><span class="wysiwyg-color-black"></span></p>
+<p><span class="wysiwyg-color-pink130">This should take you to their GitHub page containing printer-specific configuration options.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="mceclip6.png" src="../../pictures-and-files/360014277057-mceclip6.png"/></span></p>
+<p> </p>
+<p> </p>
+<p>8. This will take you to the GitHub page, Select:</p>
+<pre>Code - Download zip </pre>
+<p> </p>
+<p><img alt="downloads_folder.jpg" src="../../pictures-and-files/360017099337-downloads_folder.jpg"/></p>
+<p><img alt="extracted_redacted.jpg" src="../../pictures-and-files/360017167538-extracted_redacted.jpg"/></p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p>9. At this stage there should be two new files in your downloads folder:</p>
+<pre>Configurations-release-x</pre>
+<p>and:</p>
+<pre>Marlin-2.0.x</pre>
+<p>extract these into a new folder for safekeeping.</p>
+<p> </p>
+<p><img alt="config_redacted.jpg" src="../../pictures-and-files/360017168118-config_redacted.jpg"/></p>
+<p><img alt="examples_redacted.jpg" src="../../pictures-and-files/360017100537-examples_redacted.jpg"/></p>
+<p><img alt="open_creality_redacted.jpg" src="../../pictures-and-files/360017101697-open_creality_redacted.jpg"/></p>
+<p> </p>
+<p>10. Open the folder:</p>
+<pre>Configurations-release-x</pre>
+<p>then:</p>
+<pre>config</pre>
+<p>then:</p>
+<pre>examples</pre>
+<p>then:</p>
+<pre>Creality</pre>
+<p>then:</p>
+<pre>Ender-3 V2</pre>
+<p> </p>
+<p><img alt="Ender-3_correct_folder.jpg" src="../../pictures-and-files/360017170638-Ender-3_correct_folder.jpg"/></p>
+<p> </p>
+<p> </p>
+<p>11. You should now have the Ender-3 V2 specific configuration options visible in the finder window.</p>
+<p> </p>
+<p><img alt="copy_contents.jpg" src="../../pictures-and-files/360017174298-copy_contents.jpg"/></p>
+<p> </p>
+<p>12. Copy all the files (ignoring DWIN_SET file as this is for the screen firmware)</p>
+<p> </p>
+<p><img alt="back_to_home_folder.jpg" src="../../pictures-and-files/360017176358-back_to_home_folder.jpg"/></p>
+<p><img alt="just_before_paste.jpg" src="../../pictures-and-files/360017178138-just_before_paste.jpg"/></p>
+<p> </p>
+<p>13. Navigate back to the Home folder (where you moved the extracted folder to initially)</p>
+<p>now open:</p>
+<pre>Marlin-2.0.x</pre>
+<p>then:</p>
+<pre>Marlin</pre>
+<p> </p>
+<p><img alt="paste_config_files.jpg" src="../../pictures-and-files/360017112397-paste_config_files.jpg"/></p>
+<p> </p>
+<p>14. Paste the files, when prompted select replace files in this destination.</p>
+<p> </p>
+<p><img alt="platform_io_open.jpg" src="../../pictures-and-files/360017181898-platform_io_open.jpg"/></p>
+<p> </p>
+<p>15. Back in Visual studio code click the platform io icon on the left toolbar, select:</p>
+<pre>open </pre>
+<p>then:</p>
+<pre>home </pre>
+<p>then:</p>
+<pre>open project</pre>
+<p> </p>
+<p><img alt="platofrm_io_navigate_to_folder.jpg" src="../../pictures-and-files/360017182478-platofrm_io_navigate_to_folder.jpg"/></p>
+<p><img alt="platform_ini_open.jpg" src="../../pictures-and-files/360017116897-platform_ini_open.jpg"/></p>
+<p> </p>
+<p>16. Navigate to the location of the two folders you unzipped open:</p>
+<pre>Marlin-2.0.x </pre>
+<p>look for the file:</p>
+<pre>platformio.ini</pre>
+<p>you won't be able to select it, but as long as it's in the folder structure select:</p>
+<pre>Open "Marlin-2.0.x"</pre>
+<p> </p>
+<p><img alt="default_environment_before.jpg" src="../../pictures-and-files/360017244258-default_environment_before.jpg"/></p>
+<p><img alt="default_enviroment_after.jpg" src="../../pictures-and-files/360017177677-default_enviroment_after.jpg"/></p>
+<p> </p>
+<p>17. Before making changes to the firmware you will need to make sure PlatformIO is using the correct settings, change:</p>
+<pre>default_envs - mega2560</pre>
+<p>to:</p>
+<pre>default_envs -  <span>STM32F103RET6_creality</span></pre>
+<p> </p>
+<p><img alt="save_platformio.jpg" src="../../pictures-and-files/360017257798-save_platformio.jpg"/></p>
+<p> </p>
+<p>18. whilst still in the tab:</p>
+<pre>platformio.ini</pre>
+<p>press:</p>
+<pre>File </pre>
+<p>then:</p>
+<pre>Save</pre>
+<p> </p>
+<p><span class="wysiwyg-color-pink120">If you do not hit save before moving on it will cause errors when compiling later on!</span></p>
+<p> </p>
+<p><img alt="configurationh_temp_sensors.jpg" src="../../pictures-and-files/360017232038-configurationh_temp_sensors.jpg"/></p>
+<p> </p>
+<p>19.  locate the tab:</p>
+<pre>configuration.h</pre>
+<p> </p>
+<p> </p>
+<p>20. scroll down until you find the section that defines the temperature sensors. </p>
+<p>or</p>
+<p>Press:</p>
+<pre>Ctrl F </pre>
+<p>then type:</p>
+<pre> #define TEMP</pre>
+<p><span class="wysiwyg-color-pink130">Using the CTRL  F function help speed up the navigation, unfortunately, the line numbers won't always match up depending on the version of marlin you are using. This same process applies for all the navigation steps.</span></p>
+<p> </p>
+<p><img alt="temp_before.jpg" src="../../pictures-and-files/360017166397-temp_before.jpg"/></p>
+<p><img alt="temp_after.jpg" src="../../pictures-and-files/360017232238-temp_after.jpg"/></p>
+<p> </p>
+<p>21. Change:</p>
+<pre>#define TEMP_Sensor_0 1</pre>
+<p>to:</p>
+<pre>#define TEMP_Sensor_0 5</pre>
+<p><span class="wysiwyg-color-pink130">Changing the definition here changes the type of thermistor that the board is expecting input from.</span></p>
+<p><span class="wysiwyg-color-pink120">Failure to change the temperature sensor definition will result in incorrect temperature readings.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="Max_temp_before.jpg" src="../../pictures-and-files/360017166677-Max_temp_before.jpg"/></span></p>
+<p><span class="wysiwyg-color-black"><img alt="max_temp_after.jpg" src="../../pictures-and-files/360017232678-max_temp_after.jpg"/></span></p>
+<p><span class="wysiwyg-color-black"><img alt="Min_temp_configuration.jpg" src="../../pictures-and-files/360017306597-Min_temp_configuration.jpg"/></span></p>
+<p><span class="wysiwyg-color-black">22. Scroll down further and you will come across the MAXTEMP values, in order to hot tighten correctly at 285°C you will need to set this value to 300.</span></p>
+<p>change:</p>
+<pre>#define HEATER_0_MAXTEMP 275</pre>
+<p>to:</p>
+<pre>#define HEATER_0_MAXTEMP 300</pre>
+<p><span class="wysiwyg-color-pink130">The reason you need to set it to 300 in order for this to happen is due to a -15°C limit on max settable temperature via the LCD.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">23. To ensure the safety triggers work properly also change: </span></p>
+<p><span class="wysiwyg-color-black">#define HEATER_0_MINTEMP 0</span></p>
+<p><span class="wysiwyg-color-black">to:</span></p>
+<p><span class="wysiwyg-color-black">#define HEATER_0_MINTEMP 5</span></p>
+<p><span class="wysiwyg-color-pink130">If you are printing in a particularly cold environment such as a garage or shed and are finding min temp errors occur with a reliable thermistor then you may want to decrease this value or heat the environment you will be printing in prior to printing.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="spm_before.jpg" src="../../pictures-and-files/360017174997-spm_before.jpg"/></span></p>
+<p><span class="wysiwyg-color-black"><img alt="spm_after.jpg" src="../../pictures-and-files/360017241718-spm_after.jpg"/></span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">24. Scroll Down some more until you find the movement settings.</span></p>
+<p>look for:</p>
+<div>
+<pre><span>#define</span><span> </span><span>DEFAULT_AXIS_STEPS_PER_UNIT</span><span>   { </span><span>80</span><span>, </span><span>80</span><span>, </span><span>400</span><span>, 93</span><span> }</span></pre>
+<p>change it to:</p>
+<div>
+<pre><span>#define</span><span> </span><span>DEFAULT_AXIS_STEPS_PER_UNIT</span><span>   { </span><span>80</span><span>, </span><span>80</span><span>, </span><span>400</span><span>, </span><span>409</span><span> }</span></pre>
+<p> </p>
+<p><span class="wysiwyg-color-pink130">This changes the Steps per mm value from 92 to 409 and is the primary method of ensuring when you tell the extruder to extrude 100mm of filament that there is actual movement of 100mm. This can be fine-tuned later on to optimise your setup.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-pink130"><img alt="Board_setup.jpg" src="../../pictures-and-files/360017310457-Board_setup.jpg"/></span></p>
+<p><span class="wysiwyg-color-black">25.  Locate the motherboard definition section.</span></p>
+<p><span class="wysiwyg-color-pink130">At the time of writing the Creality Ender-3 V2 uses the Creality 4.2.2 board double check your board type (this will be written on the board). </span></p>
+<p><span class="wysiwyg-color-pink130">If you have upgraded an older Ender 3 with the new 'silent' board it will most likely be V.2.7</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">For the 4.2.2 board:</span></p>
+<pre><span class="wysiwyg-color-black">#define MOTHERBOARD BOARD_CREALITY_V4</span></pre>
+<p> </p>
+<p><span class="wysiwyg-color-black">For the 4.2.7 board:</span></p>
+<pre><span class="wysiwyg-color-black">#define MOTHERBOARD BOARD_CREALITY_V427</span></pre>
+<p> </p>
+<p><img alt="Manual_home_position.jpg" src="../../pictures-and-files/360017385758-Manual_home_position.jpg"/></p>
+<p> </p>
+<p>26. Because Hemera is a different size and shape from the standard Bowden configuration you need to set up a manual home position to ensure the best use of the build area.</p>
+<p>Locate:</p>
+<pre>#define MANUAL_X_HOME_POS 0<br/><br/>#define MANUAL_Y_HOME_POS 0</pre>
+<p>change them to:</p>
+<pre>#define MANUAL_X_HOME_POS -40<br/><br/>#define MANUAL_Y_HOME_POS -10</pre>
+<p> </p>
+<p><img alt="successful_compile.jpg" src="../../pictures-and-files/360017204077-successful_compile.jpg"/></p>
+<p> </p>
+<p>Once you have made the changes to the firmware click the tick at the bottom right, if all goes well you should see:</p>
+<pre>Environment                Status       Duration<br/>----------------------     --------     ------------<br/>STM32F103RET6_creality     SUCCESS      00:00:07.564</pre>
+<p> </p>
+<h1 id="h_01F08TY40H77XBENP4TT47N1R5"><a href="#h_01F08TY40H77XBENP4TT47N1R5" target="_self">Upload Firmware</a></h1>
+<p> </p>
+<p><img alt="open_pio.jpg" src="../../pictures-and-files/360017204297-open_pio.jpg"/></p>
+<p><img alt="pio-build.jpg" src="../../pictures-and-files/360017276538-pio-build.jpg"/></p>
+<p><img alt="pio-build-longname.jpg" src="../../pictures-and-files/360017276918-pio-build-longname.jpg"/></p>
+<p> </p>
+<p>27.  Go back to the folder that you have the firmware folders saved to then </p>
+<p>open:</p>
+<pre>.pio</pre>
+<p>then:</p>
+<pre>Build</pre>
+<p>then:</p>
+<pre>STM32F103RET6_creality</pre>
+<p> </p>
+<p><img alt="firmware_bin.jpg" src="../../pictures-and-files/360017207437-firmware_bin.jpg"/></p>
+<p> </p>
+<p>28. Locate the .bin file.</p>
+<p> </p>
+<p><span class="wysiwyg-color-pink130">There are a few versions of firmware bins in the above example because of some prior testing, if in any doubt choose the file with the latest timestamp (that corresponds to when you compiled the firmware)</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-pink130">VLC media player is installed on the computer being used and is viewing the file as a video file, to make sure it is a  .bin file right click and check the file properties.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="copy_bin.jpg" src="../../pictures-and-files/360017277318-copy_bin.jpg"/></span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="save_to_SD.jpg" src="../../pictures-and-files/360017207977-save_to_SD.jpg"/></span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">29. Copy and paste the file onto a Micro SD card.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-pink120">the "randomness" (timestamp) of the file name is required here, if you are tempted to rename the file make sure that you use a unique file name for each firmware flash you attempt. If you reuse an old name the screen will remain blank when restarting.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">30. Make sure the printer is turned off, insert the SD card into the printer, then power on. the screen will remain black for a few seconds and then should boot up with the new firmware. </span></p>
+<p> </p>
+<p><span class="wysiwyg-color-pink130">If you are unsure about how to upload the firmware Via SD card watch this <a href="https://www.youtube.com/watch?v=3KvEMiZFWBc&amp;list=PL5UfhdgCEfhPn9Zdz-yabItZjDmqB9uK6&amp;index=8" rel="noopener" target="_blank">video from Creality </a></span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black">31. To ensure the changes have been made navigate the LCD to:</span></p>
+<pre><span class="wysiwyg-color-black">Control</span></pre>
+<p><span class="wysiwyg-color-black">then:</span></p>
+<pre><span class="wysiwyg-color-black">motion </span></pre>
+<p><span class="wysiwyg-color-black">then:</span></p>
+<pre><span class="wysiwyg-color-black">steps per mm </span></pre>
+<p><span class="wysiwyg-color-black">If the firmware has flashed correctly you should see 409 next to E.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-pink130">If you are using a bugfix version steps per mm may be labelled:</span></p>
+<pre><span class="wysiwyg-color-black"> Transmission Ra</span></pre>
+<p> </p>
+<p> </p>
+<p>32. </p>
+<h1 class="wysiwyg-text-align-left" id="h_01F08VB1HYYZM59CF91Y25625G"><a href="#h_01F08VB1HYYZM59CF91Y25625G" target="_self"> Cura Slicer Start Gcode</a></h1>
+<pre>M201 X500.00 Y500.00 Z100.00 E5000.00 ;Setup machine max acceleration<br/><br/>M203 X500.00 Y500.00 Z10.00 E50.00 ;Setup machine max feedrate<br/><br/>M204 P500.00 R1000.00 T500.00 ;Setup Print/Retract/Travel acceleration<br/><br/>M205 X8.00 Y8.00 Z0.40 E5.00 ;Setup Jerk<br/><br/>M220 S100 ;Reset Feedrate<br/><br/>M221 S100 ;Reset Flowrate<br/><br/><br/><br/><br/>G28 ;Home<br/><br/><br/><br/><br/>G92 E0 ;Reset Extruder<br/><br/>G1 Z2.0 F3000 ;Move Z Axis up<br/><br/>G1 X1.1 Y20 Z0.28 F5000.0 ;Move to start position<br/><br/>G1 X1.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line<br/><br/>G1 X1.4 Y200.0 Z0.28 F5000.0 ;Move to side a little<br/><br/>G1 X1.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line<br/><br/>G92 E0 ;Reset Extruder<br/><br/>G1 Z2.0 F3000 ;Move Z Axis up</pre>
+<p> </p>
+</div>
+</div></div>
+<div class="article-attachments">
+<ul class="attachments">
+</ul>
+</div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+<div class="article-share">
+
+</div>
+</div>
+
+
+</footer>
+</article></div></div></main>
+<footer class="footer">
+<div class="footer-inner">
+<a href="../../index.html" title="Home">E3D Help Centre</a>
+<div class="footer-language-selector">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

@@ -15,7 +15,7 @@ of
 
 # ObXidian® Prusa Nextruder Nozzles
 
-[## ObXidian® Prusa Nextruder Nozzles](index.html)
+[## ObXidian® Prusa Nextruder Nozzles](HOME.md)
 
 ## Product Features
 
@@ -48,7 +48,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -63,7 +63,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of ObXidian® Prusa Nextruder Nozzles](../../cdn/shop/files/Prusa_MK4_XL_OBX_0400.jpg)
 ![Image of ObXidian® Prusa Nextruder Nozzles](../../cdn/shop/files/Prusa_MK4_XL_OBX_0600_2.jpg)

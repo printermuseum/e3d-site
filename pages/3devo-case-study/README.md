@@ -11,7 +11,7 @@ Case study
 
 How E3D helped 3devo reduce heat loss, improve extrusion reliability, and unlock additional materials for their Filament Maker X10.
 
-[Get in touch](../contact-us/index.html)
+[Get in touch](../contact-us/README.md)
 
 ![](../../cdn/shop/files/Untitled_design_79_213a7147-f01b-42fd-b5ac-c664762977fa.png)
 
@@ -67,4 +67,4 @@ In addition to this, the nozzle has become a material-matched component instead 
 
 Partner with E3D to develop extrusion systems that unlock new possibilities.
 
-[Get in touch](../contact-us/index.html)
+[Get in touch](../contact-us/README.md)

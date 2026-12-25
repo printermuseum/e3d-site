@@ -45,19 +45,19 @@ I work a full-time job and do my YouTube content nights and weekends, so I don�
 
 **What’s your favourite E3D product?**
 
-That’s a *hard* question. I *REALLY* like the [Hemera](../../../products/revo-hemera-xs/index.html), it works really well and it’s a game changer as an all in HotEnd/extruder setup. On the other hand, you don’t get much cooler than the [ToolChanger](../../../pages/toolchanger/index.html). It was a challenge to get the ToolChanger set up and working correctly, but the endless possibilities of it still blows my mind.
+That’s a *hard* question. I *REALLY* like the [Hemera](../../../products/revo-hemera-xs/README.md), it works really well and it’s a game changer as an all in HotEnd/extruder setup. On the other hand, you don’t get much cooler than the [ToolChanger](../../../pages/toolchanger/README.md). It was a challenge to get the ToolChanger set up and working correctly, but the endless possibilities of it still blows my mind.
 
 **Which [Revo HotEnd](https://e3d-online.com/pages/revo "Revo") are you most interested in getting your hands on?**
 
-Well, I have a *LOT* of [V6](../../../products/v6-all-metal-hotend/index.html)’s around the basement. So, I guess I would say [Revo Six](../../../products/revo-six/index.html). I'm looking forward to doing a side by side with the V6 and getting some of my machines upgraded.
+Well, I have a *LOT* of [V6](../../../products/v6-all-metal-hotend/README.md)’s around the basement. So, I guess I would say [Revo Six](../../../products/revo-six/README.md). I'm looking forward to doing a side by side with the V6 and getting some of my machines upgraded.
 
 **We’re doing our best to get them out soon! What’s your go-to 3D printer when you need a part quickly?**
 
-I have a handful of [Prusa](../prusaupgrades/index.html) MK2s and MK3s that never let me down. I send them files, prints complete and they very rarely complain.
+I have a handful of [Prusa](../prusaupgrades/README.md) MK2s and MK3s that never let me down. I send them files, prints complete and they very rarely complain.
 
 ![Chris's Basement Prusa 3D printers with E3D V6](../../../pictures/chris-basement-prusa-fleet.jpg)
 
-*Chris’s fleet of Prusa 3D printers, each with a [E3D V6](../../../products/v6-all-metal-hotend/index.html) inside!*
+*Chris’s fleet of Prusa 3D printers, each with a [E3D V6](../../../products/v6-all-metal-hotend/README.md) inside!*
 
 **What’s the best 3D printer you’ve ever used?**
 
@@ -85,10 +85,10 @@ As soon as it is humanly possible haha! I hope to see all you wonderful folks at
 
 It’s always a pleasure to meet some of the key contributors in the 3D printing community. Check out the [Chris’s Basement YouTube channel](https://www.youtube.com/c/ChrisRiley/search?query=e3d) for some of the most helpful guides and walkthroughs out there.
 
-You can find plenty more HotEnd-related help in the [E3D Help Centre](https://e3d-online.zendesk.com/hc/en-us), ask us questions in real-time on the [E3D Discord](https://discord.com/invite/Y3YEe5j), and [customer service](https://e3d-online.zendesk.com/hc/en-us/requests/new) are on hand if you need any extra help. Not all manufacturers in our field offer this much support 😉
+You can find plenty more HotEnd-related help in the [E3D Help Centre](../../../help-centre/README.md), ask us questions in real-time on the [E3D Discord](https://discord.com/invite/Y3YEe5j), and [customer service](https://e3d-online.zendesk.com/hc/en-us/requests/new) are on hand if you need any extra help. Not all manufacturers in our field offer this much support 😉
 
 Don’t forget to follow us on [Twitter](https://twitter.com/E3DOnline), [Instagram](https://www.instagram.com/e3donline/), [TikTok](https://www.tiktok.com/@e3dofficial), [Facebook](https://www.facebook.com/e3donline/), and the E3D blog for more quality content about your favourite community champions.
 
-[**Explore E3D Blog**](../index.html)
+[**Explore E3D Blog**](../HOME.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

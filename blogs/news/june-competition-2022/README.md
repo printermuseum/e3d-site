@@ -62,4 +62,4 @@ Send a photo or video of your print on  [Twitter](https://twitter.com/E3DOnl
 
 [Download the model here!](https://www.printables.com/model/214727-win-a-revo-hotend-e3ds-june-competition "Download link for the competition model")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

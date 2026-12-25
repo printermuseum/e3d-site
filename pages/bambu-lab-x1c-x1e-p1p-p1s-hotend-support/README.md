@@ -7,8 +7,8 @@
 
 Help Centre
 
-[### Bastion Gears](../bambu-lab-support-bastion-gears/index.html)[![ObXidian High Flow HotEnd](../../cdn/shop/files/All_in_one.395.png)
+[### Bastion Gears](../bambu-lab-support-bastion-gears/README.md)[![ObXidian High Flow HotEnd](../../cdn/shop/files/All_in_one.395.png)
 
-### ObXidian High Flow HotEnd](../bambu-lab-support-obxidian-high-flow-hotend/index.html)[![DiamondBack Bambu HotEnd](../../cdn/shop/files/All_in_one.397.png)
+### ObXidian High Flow HotEnd](../bambu-lab-support-obxidian-high-flow-hotend/README.md)[![DiamondBack Bambu HotEnd](../../cdn/shop/files/All_in_one.397.png)
 
-### DiamondBack Bambu HotEnd](../bambu-lab-support-diamondback-bambu-hotend/index.html)
+### DiamondBack Bambu HotEnd](../bambu-lab-support-diamondback-bambu-hotend/README.md)

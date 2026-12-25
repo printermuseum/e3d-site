@@ -15,7 +15,7 @@ Upgrade your Bambu Lab X1E with a range of Bambu Lab-approved premium HotEnds.�
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Printer Brand
 (0)
@@ -77,7 +77,7 @@ Printer Brand
 * Bambu Lab (1)
   Bambu Lab (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Printer Compatibility
 
@@ -90,7 +90,7 @@ Printer Compatibility
 * Bambu Lab P1S (3)
   Bambu Lab P1S (3 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -104,22 +104,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 3 products
 
 * ![Image of DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../cdn/shop/files/Untitled_design_19_bde1979e-d93b-4ad8-82e5-1d8f553f384d.png)
   ![](../../cdn/shop/files/BambuDiamondBack.311.png)
 
-  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/README.md)
 
-  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/index.html)
+  ### [DiamondBack HotEnd for Bambu Lab X1C, X1E, P1P & P1S](../../products/diamondback-bambu-lab/README.md)
 
   Regular price
 
@@ -138,9 +138,9 @@ Sort by:
 * ![Image of High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../cdn/shop/files/Allinone.808.png)
   ![](../../cdn/shop/files/Allinone.802.png)
 
-  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/index.html)
+  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/README.md)
 
-  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/index.html)
+  ### [High Flow ObXiDian® 500 Complete HotEnd for Bambu Lab X1 & P1](../../products/high-flow-obxidian-500-complete-hotend-for-bambu-lab-x1c-p1p-p1s-x1e/README.md)
 
   Regular price
 
@@ -159,11 +159,11 @@ Sort by:
 * ![Image of Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P](../../cdn/shop/files/untitled.922_1.png)
   ![](../../cdn/shop/files/Bambu_Gear_Setup.1110.png)
 
-  ### [Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P & P1S](../../products/bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/index.html)
+  ### [Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P & P1S](../../products/bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/README.md)
 
   Sold out
 
-  ### [Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P & P1S](../../products/bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/index.html)
+  ### [Bastion Coated Extruder Gears for Bambu Lab X1C, X1E, P1P & P1S](../../products/bastion-gears-for-bambu-lab-x1c-x1e-p1p-p1s/README.md)
 
   Regular price
 

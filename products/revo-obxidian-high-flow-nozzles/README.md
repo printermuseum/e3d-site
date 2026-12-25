@@ -25,7 +25,7 @@ of
 
 # Revo High Flow ObXidian® Nozzles
 
-[## Revo High Flow ObXidian® Nozzles](index.html)
+[## Revo High Flow ObXidian® Nozzles](HOME.md)
 
 ## Product Features
 
@@ -67,7 +67,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -82,7 +82,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo High Flow ObXidian® Nozzles](../../cdn/shop/files/0800_HF_OBX.73.png)
 ![Image of Revo High Flow ObXidian® Nozzles](../../cdn/shop/files/0400_HF_OBX.71.png)
@@ -125,7 +125,7 @@ Revo ObXidian® High Flow increases your setup's volumetric flow rate, enabling 
 
 ### How does this work?
 
-Revo® High Flow maintains the exact same form factor as standard Revo HotEnds; this means there is no need to adjust your pre-existing mount and fan duct setups! These [High Flow nozzles](../../blogs/news/revo-high-flow/index.html) use a unique custom internal geometry to increase the surface area for improved thermal transfer to the filament.
+Revo® High Flow maintains the exact same form factor as standard Revo HotEnds; this means there is no need to adjust your pre-existing mount and fan duct setups! These [High Flow nozzles](../../blogs/news/revo-high-flow/README.md) use a unique custom internal geometry to increase the surface area for improved thermal transfer to the filament.
 
 ### More nozzle sizes
 

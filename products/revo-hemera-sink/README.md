@@ -16,7 +16,7 @@ of
 
 # Revo™ Hemera Heatsink
 
-[## Revo™ Hemera Heatsink](index.html)
+[## Revo™ Hemera Heatsink](HOME.md)
 
 ## Product Features
 
@@ -39,7 +39,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -54,7 +54,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo Hemera Heatsink](../../cdn/shop/products/HemeraSpring1_1.png)
 ![Image of Revo Hemera Heatsink](../../cdn/shop/products/HemeraSpring2_1.png)
@@ -66,13 +66,13 @@ GB
 
 ## Description
 
-This Hemera heatsink has a revised design to add compatibility with [Revo Nozzles](../revo-nozzles/index.html) and a [Revo HeaterCore](../revo-heatercore/index.html).
+This Hemera heatsink has a revised design to add compatibility with [Revo Nozzles](../revo-nozzles/README.md) and a [Revo HeaterCore](../revo-heatercore/README.md).
 
-A milled lip at the bottom of the sink is designed to receive a [Revo HeaterCore spring](../revo-spring-triple-pack/index.html), and an extended hole allows you to screw in a [Revo Nozzle](../revo-nozzles/index.html) of your choice so you can change nozzles without tools or hot tightening!
+A milled lip at the bottom of the sink is designed to receive a [Revo HeaterCore spring](../revo-spring-triple-pack/README.md), and an extended hole allows you to screw in a [Revo Nozzle](../revo-nozzles/README.md) of your choice so you can change nozzles without tools or hot tightening!
 
 - Compatible with 1.75mm filaments
 
-- Updated heatsink design - compatible with [Revo HeaterCore](../revo-heatercore/index.html) and [Revo Nozzles](../revo-nozzles/index.html) (sold separately)
+- Updated heatsink design - compatible with [Revo HeaterCore](../revo-heatercore/README.md) and [Revo Nozzles](../revo-nozzles/README.md) (sold separately)
 
 - Prevent part warping with specially designed fins direct air up and away from your 3D print to prevent part warping
 

@@ -129,7 +129,7 @@ Once you have 1,000 coins or more (which you can check by clicking on the Reward
 
 ### How do I get my exclusive discount code?
 
-Once you have 1,000 coins or more (which you can check by clicking on the Rewards pop-up on [www.e3d-online.com](../../index.html))  you can click on the Rewards pop-up again and
+Once you have 1,000 coins or more (which you can check by clicking on the Rewards pop-up on [www.e3d-online.com](../../HOME.md))  you can click on the Rewards pop-up again and
 click into ‘Your rewards’. This will bring up the discount coupons you have available and you can click into them to get your exclusive discount code for use at the checkout.
 
 ### Can I earn coins for buying E3D products through third parties/resellers?

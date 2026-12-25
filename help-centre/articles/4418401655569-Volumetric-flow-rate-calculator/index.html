@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>Volumetric Flow Rate Calculator  – E3D Help Centre</title>
+<meta content="Definitions Volumetric flow rate (mm³/s) is the throughput of filament out of a HotEnd. The max volumetric flow rate is the limit at..." name="description"/><meta content="https://theme.zdassets.com/theme_assets/1210792/c6f96ec97823be0d3d979c8f0d365bfe4284ec93.png" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="Volumetric Flow Rate Calculator" property="og:title"/>
+<meta content="Definitions
+Volumetric flow rate (mm³/s) is the throughput of filament out of a HotEnd. The max volumetric flow rate is the limit at which the requested volume of filament is able to be reliably ex..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/4418401655569-Volumetric-Flow-Rate-Calculator-" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/4418401655569-Volumetric-Flow-Rate-Calculator-" rel="canonical"/>
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="community-enabled">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div>
+<img alt="E3D Help Centre Help Center home page" src="https://e3dsvgtest.github.io/CategoryImages/E3D_logo_white.svg"/>
+</div>
+<div class="nav-wrapper">
+
+<nav class="user-nav" id="user-nav">
+<a href="https://e3d-online.zendesk.com/hc/en-us/community/topics">Community</a>
+<a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a>
+</nav>
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F4418401655569-Volumetric-flow-rate-calculator-" rel="nofollow" role="button" title="Opens a dialog">
+        Sign in
+      </a>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<nav class="sub-nav">
+<ol class="breadcrumbs">
+<li title="E3D Help Centre">
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li title="Revo_Support">
+<a href="../../categories/6439191603357-Revo-Support/index.html">Revo_Support</a>
+</li>
+<li title="Revo_Nozzles">
+<a href="../../sections/6453444765213-Revo-Nozzles/index.html">Revo_Nozzles</a>
+</li>
+</ol>
+<div class="search-container">
+<svg class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+</div>
+</nav>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="Volumetric Flow Rate Calculator ">
+          Volumetric Flow Rate Calculator 
+          
+        </h1>
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><h1 id="h_01FTDKRRGBWBRW2S0AHTZ2SFZ0"><a href="#h_01FTDKRRGBWBRW2S0AHTZ2SFZ0" target="_self">Definitions</a></h1>
+<p>Volumetric flow rate (mm³/s) is the throughput of filament out of a HotEnd. The max volumetric flow rate is the limit at which the requested volume of filament is able to be reliably extruded. Beyond this point under extrusion occurs, resulting in compromised/ failed prints.</p>
+<p><span class="wysiwyg-color-pink130">Volumetric flow rate is filament and temperature-dependent. Generally speaking, the lower the viscosity of the material the higher the possible flow rate. On a related note, most materials used in FDM 3D printing become less viscous the higher the printing temperature you are using.</span></p>
+<p><span class="wysiwyg-color-pink120">Just because a hot end is advertised with a specific flow rate, it doesn't mean your setup will be able to fully utilise that figure! - part cooling, motion system rigidity, and electronics will all impact the final result. </span></p>
+<p> </p>
+<h1 id="h_01FTTVFTEEQN6GV5FCSFS63PXM"><a href="#h_01FTTVFTEEQN6GV5FCSFS63PXM" target="_self">1. Calculating the Area</a></h1>
+<p><span class="wysiwyg-color-pink130">When comparing flow rate data from different manufacturers pay attention to how they have calculated their flow rate value. We look at the same calculation that slicers commonly use, however, there is a simpler (less realistic) value that is often used.</span><br/><span class="wysiwyg-color-pink120">Beware of manufacturers who use the following: Volumetric flow rate <em>(mm³/s)</em> = speed <em>(mm/s)</em> x Extrusion width <em>(mm)</em> x Layer height <em>(mm)</em></span></p>
+<p class="wysiwyg-text-align-center"> </p>
+<p class="wysiwyg-text-align-left">The most accurate theoretical calculation for volumetric flow rate assumes the cross-section of the track is a stadium. - Below is the calculation we recommend.</p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p><img alt="Area_of_a_stadium_3-01.svg" src="../../pictures-and-files/4419299620753-Area_of_a_stadium_3-01.svg"/></p>
+<pre class="wysiwyg-text-align-center"><span class="GoodCalcsData">Area of a stadium = π × r<sup>2</sup> + 2 × r × a</span></pre>
+<p class="wysiwyg-text-align-left"> </p>
+<p>a = w - h</p>
+<p>r= layer height / 2</p>
+<p>w= track width</p>
+<p>h= layer height</p>
+<p> </p>
+<h1 id="h_01FTTWBZRE7SAJ7YYQNBW94YGX"><a href="#h_01FTTWBZRE7SAJ7YYQNBW94YGX" target="_self">Volumetric flow rate calculator</a></h1>
+<p>Select your nozzle size and filament type from the drop-down.</p>
+<p><ul><li>0.25 PLA</li><li>0.40 PLA</li><li>0.60 PLA</li><li>0.80 PLA</li><li>0.25 PETG</li><li>0.40 PETG</li><li>0.60 PETG</li><li>0.80 PETG</li><li>0.25 ASA/ABS</li><li>0.40 ASA/ABS</li><li>0.60 ASA/ABS</li><li>0.80 ASA/ABS</li></ul></p>
+<p> speed</p>
+<p> width</p>
+<p> height</p>
+<div>Volumetric flow rate
+<div id="volumeout">0</div>
+<div>Percentage
+<div id="percentageout">0</div>
+</div>
+<p>
+
+</p>
+</div></div>
+<div class="article-attachments">
+<ul class="attachments">
+</ul>
+</div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+<div class="article-share">
+
+</div>
+</div>
+
+
+</footer>
+</article></div></div></main>
+<footer class="footer">
+<div class="footer-inner">
+<a href="../../index.html" title="Home">E3D Help Centre</a>
+<div class="footer-language-selector">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

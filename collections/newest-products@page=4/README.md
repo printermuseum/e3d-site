@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 Printer Brand
 (0)
@@ -396,7 +396,7 @@ Printer Brand
 * Bambu Lab (2)
   Bambu Lab (2 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Printer Compatibility
 
@@ -489,7 +489,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Parent Product
 
@@ -530,7 +530,7 @@ Parent Product
 * Revo Voron (11)
   Revo Voron (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Price
 
@@ -544,14 +544,14 @@ From
 
 To
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Filament Diameter
 
 * 1.75mm (11)
   1.75mm (11 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Voltage
 
@@ -562,7 +562,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Compatible filament
 
@@ -583,7 +583,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Maximum Temperature
 
@@ -592,22 +592,22 @@ Maximum Temperature
 * 500°C (6)
   500°C (6 products)
 
-[Clear](../newest-products/index.html)
+[Clear](../newest-products/README.md)
 
 Sort by:
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
-[Remove all](../newest-products/index.html)
+[Remove all](../newest-products/README.md)
 
 ## 172 products
 
 * ![Image of Revo High Flow Hotside Packs](../../cdn/shop/files/Revo_HotSide_Pack_Bags.165.png)
   ![](../../cdn/shop/files/Revo_HotSide_Pack_Bags.164.png)
 
-  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/index.html)
+  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/README.md)
 
-  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/index.html)
+  ### [Revo High Flow Hotside Packs](../../products/revo-high-flow-packs/README.md)
 
   Regular price
 
@@ -626,9 +626,9 @@ Sort by:
 * ![Image of Revo Starter Hotside Packs](../../cdn/shop/files/REVO-HOT-KIT-12V24V.png)
   ![](../../cdn/shop/files/REVO-HOT-KIT-CR-12V24V.png)
 
-  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/index.html)
+  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/README.md)
 
-  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/index.html)
+  ### [Revo Starter Hotside Packs](../../products/revo-starter-packs/README.md)
 
   Regular price
 
@@ -647,9 +647,9 @@ Sort by:
 * ![Image of Revo® High Flow HTA Nozzles](../../cdn/shop/files/1400_HFHTX.89.png)
   ![](../../cdn/shop/files/1200_HFHTX.88.png)
 
-  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/index.html)
+  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/README.md)
 
-  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/index.html)
+  ### [Revo® High Flow HTA Nozzles](../../products/high-flow-high-temperature-abrasive-nozzles/README.md)
 
   Regular price
 
@@ -667,11 +667,11 @@ Sort by:
    per
 * ![Image of Sanjay Mortimer Foundation Cotton Tote Bag](../../cdn/shop/files/Untitleddesign_16.png)
 
-  ### [Sanjay Mortimer Foundation Cotton Tote Bag](../../products/sanjay-mortimer-foundation-tote-bag/index.html)
+  ### [Sanjay Mortimer Foundation Cotton Tote Bag](../../products/sanjay-mortimer-foundation-tote-bag/README.md)
 
   Sold out
 
-  ### [Sanjay Mortimer Foundation Cotton Tote Bag](../../products/sanjay-mortimer-foundation-tote-bag/index.html)
+  ### [Sanjay Mortimer Foundation Cotton Tote Bag](../../products/sanjay-mortimer-foundation-tote-bag/README.md)
 
   Regular price
 
@@ -692,9 +692,9 @@ Sort by:
 * ![Image of ObXidian® Prusa Nextruder Nozzles](../../cdn/shop/files/Prusa_MK4_XL_OBX_0600_2.jpg)
   ![](../../cdn/shop/files/Prusa_MK4_XL_OBX_0400.jpg)
 
-  ### [ObXidian® Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-prusa-nozzles-for-mk4-xl/index.html)
+  ### [ObXidian® Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-prusa-nozzles-for-mk4-xl/README.md)
 
-  ### [ObXidian® Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-prusa-nozzles-for-mk4-xl/index.html)
+  ### [ObXidian® Prusa Nextruder Nozzles](../../products/genuine-e3d-obxidian-prusa-nozzles-for-mk4-xl/README.md)
 
   Regular price
 
@@ -713,9 +713,9 @@ Sort by:
 * ![Image of High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../cdn/shop/files/bambu_hotend_hero.jpg)
   ![](../../cdn/shop/files/E3D_Bambu_hero2.jpg)
 
-  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/README.md)
 
-  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/index.html)
+  ### [High Flow ObXidian® HotEnd With Nozzle for Bambu Lab X1 & P1](../../products/hf-obx-bambu/README.md)
 
   Regular price
 
@@ -734,11 +734,11 @@ Sort by:
 * ![Image of Duet 3 ToolBoard for Roto Extruder](../../cdn/shop/files/Duet3RotoToolboardv1.0_3.png)
   ![](../../cdn/shop/files/Duet3RotoToolboardv1.0_2.png)
 
-  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/index.html)
+  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/README.md)
 
   Sold out
 
-  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/index.html)
+  ### [Duet 3 ToolBoard for Roto Extruder](../../products/duet-3-toolboard-roto/README.md)
 
   Regular price
 
@@ -756,9 +756,9 @@ Sort by:
    per
 
   Sold out
-* ### [5V Regulator Board](../../products/5v-regulator-board/index.html)
+* ### [5V Regulator Board](../../products/5v-regulator-board/README.md)
 
-  ### [5V Regulator Board](../../products/5v-regulator-board/index.html)
+  ### [5V Regulator Board](../../products/5v-regulator-board/README.md)
 
   Regular price
 
@@ -777,9 +777,9 @@ Sort by:
 * ![Image of Roto Extruder](../../cdn/shop/files/rotoforborochure.522.png)
   ![](../../cdn/shop/files/RotoSensored.jpg)
 
-  ### [Roto Extruder](../../products/roto-extruder/index.html)
+  ### [Roto Extruder](../../products/roto-extruder/README.md)
 
-  ### [Roto Extruder](../../products/roto-extruder/index.html)
+  ### [Roto Extruder](../../products/roto-extruder/README.md)
 
   Regular price
 
@@ -797,9 +797,9 @@ Sort by:
    per
 * ![Image of Revo Creality Sprite Adaptor](../../cdn/shop/files/RevoCrealitySpriteAdaptor.png)
 
-  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/index.html)
+  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/README.md)
 
-  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/index.html)
+  ### [Revo Creality Sprite Adaptor](../../products/revo-creality-sprite-adaptor/README.md)
 
   Regular price
 
@@ -818,9 +818,9 @@ Sort by:
 * ![Image of Revo High-Temperature Nozzles](../../cdn/shop/files/0800_HT.80_1ebd872f-e9b2-4cd5-8587-111eb4109e02.png)
   ![](../../cdn/shop/files/0600_HT.79_4dd2b739-857a-47ee-a653-a8cc44cce09a.png)
 
-  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/index.html)
+  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/README.md)
 
-  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/index.html)
+  ### [Revo® High-Temperature Nozzles](../../products/revo-high-temperature-nozzle/README.md)
 
   Regular price
 
@@ -838,9 +838,9 @@ Sort by:
    per
 * ![Image of Roto Hobb & Idler Kit](../../cdn/shop/files/11.png)
 
-  ### [Roto Hobb & Idler Kit](../../products/roto-hobb-idler-kit/index.html)
+  ### [Roto Hobb & Idler Kit](../../products/roto-hobb-idler-kit/README.md)
 
-  ### [Roto Hobb & Idler Kit](../../products/roto-hobb-idler-kit/index.html)
+  ### [Roto Hobb & Idler Kit](../../products/roto-hobb-idler-kit/README.md)
 
   Regular price
 
@@ -859,9 +859,9 @@ Sort by:
 * ![Image of 3 Wire Roto Fan Kit](../../cdn/shop/files/Untitled-1_fcee98b2-a9ad-4b6f-8f42-b0257090dd10.jpg)
   ![](../../cdn/shop/files/14_3fc2dfa5-1a4a-4300-8990-b0e882b66623.png)
 
-  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/index.html)
+  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/README.md)
 
-  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/index.html)
+  ### [3 Wire Roto Fan Kit](../../products/3-wire-roto-fan-kit/README.md)
 
   Regular price
 
@@ -880,9 +880,9 @@ Sort by:
 * ![Image of 2 Wire Roto Fan Kit](../../cdn/shop/files/Untitled-1_4fae39c4-2316-4229-a63e-45b4d1c43cab.jpg)
   ![](../../cdn/shop/files/12_366a1885-ee90-4838-b3ea-c8ab992b7a64.png)
 
-  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/index.html)
+  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/README.md)
 
-  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/index.html)
+  ### [2 Wire Roto Fan Kit](../../products/2-wire-roto-fan-kit/README.md)
 
   Regular price
 
@@ -900,9 +900,9 @@ Sort by:
    per
 * ![Image of Roto Filament Sensor Cable](../../cdn/shop/files/rotofilamentsensorcable.jpg)
 
-  ### [Roto Filament Sensor Cable](../../products/roto-filament-sensor-cable/index.html)
+  ### [Roto Filament Sensor Cable](../../products/roto-filament-sensor-cable/README.md)
 
-  ### [Roto Filament Sensor Cable](../../products/roto-filament-sensor-cable/index.html)
+  ### [Roto Filament Sensor Cable](../../products/roto-filament-sensor-cable/README.md)
 
   Regular price
 
@@ -920,9 +920,9 @@ Sort by:
    per
 * ![Image of Roto Filament Sensor](../../cdn/shop/files/prusarotofilamentsensorandcable.jpg)
 
-  ### [Roto Filament Sensor](../../products/roto-filament-sensor/index.html)
+  ### [Roto Filament Sensor](../../products/roto-filament-sensor/README.md)
 
-  ### [Roto Filament Sensor](../../products/roto-filament-sensor/index.html)
+  ### [Roto Filament Sensor](../../products/roto-filament-sensor/README.md)
 
   Regular price
 

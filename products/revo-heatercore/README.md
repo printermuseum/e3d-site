@@ -20,7 +20,7 @@ of
 
 # Revo™ HeaterCores
 
-[## Revo™ HeaterCores](index.html)
+[## Revo™ HeaterCores](HOME.md)
 
 ## Product Features
 
@@ -66,7 +66,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -81,7 +81,7 @@ GB
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Revo HeaterCores](../../cdn/shop/products/P1630421.jpg)
 ![Image of Revo HeaterCores](../../cdn/shop/files/allheatercores.jpg)
@@ -116,15 +116,15 @@ Power
 
 ## Description
 
-The HeaterCore secures onto a Revo-compatible cold side using a [Revo HeaterCore spring](../revo-spring-triple-pack/index.html) (included). After it’s attached, just screw in a [Revo Nozzle](../revo-nozzles/index.html), and you’re ready for simple, tool-free nozzle swaps that don’t need hot tightening.
+The HeaterCore secures onto a Revo-compatible cold side using a [Revo HeaterCore spring](../revo-spring-triple-pack/README.md) (included). After it’s attached, just screw in a [Revo Nozzle](../revo-nozzles/README.md), and you’re ready for simple, tool-free nozzle swaps that don’t need hot tightening.
 
 Heats up much faster than a typical heater block. It’s also designed to be much safer – a positive temperature coefficient (PTC) means power reduces as it gets hotter, reducing hazards in the event of a thermal runaway
 
-Learn everything you need to know about the Revo HeaterCore in [our blog](../../blogs/news/revo-heatercore-features/index.html).
+Learn everything you need to know about the Revo HeaterCore in [our blog](../../blogs/news/revo-heatercore-features/README.md).
 
 **Please note:**
 
-Check your 3D printer’s power supply to get the correct rated components before purchasing. If you need help, check out this [blog](../../blogs/news/12v-vs-24v/index.html).Make sure you select the appropriate thermistor type for the firmware you are currently using. For example, typical E3D setups use the 104-NT thermistor (number 5 in marlin). For Creality machines, you should select the 100k option (number 1 in Marlin).
+Check your 3D printer’s power supply to get the correct rated components before purchasing. If you need help, check out this [blog](../../blogs/news/12v-vs-24v/README.md).Make sure you select the appropriate thermistor type for the firmware you are currently using. For example, typical E3D setups use the 104-NT thermistor (number 5 in marlin). For Creality machines, you should select the 100k option (number 1 in Marlin).
 
 ## Documentation
 

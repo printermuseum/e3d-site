@@ -13,7 +13,7 @@ Andy Fordham is a visual effects artist based in Essex, UK. His studio, [East Ef
 
 Andy’s creations range from small hand props to large-scale set pieces. 3D printing is a vital tool for his work, and E3D components help make it happen. He uses a **Modix BIG-60** and a **Creality CR-10 S5**, each fitted with **[Titan Extruders](https://e3d-online.com/collections/extruders/products/titan-extruder)** and **[Volcano HotEnds](https://e3d-online.com/collections/hotends/products/volcano-hotend)**. He explains:
 
->  *“E3D products are great to use because they’re reliable and they work well. Each product is competitively priced and easy to order online, and products are thoughtfully designed and well-made. I'm impressed with the clear, published* **[*specifications and instructions*](https://e3d-online.zendesk.com/hc/en-us)** *which make them easy to install and use. This transparency makes E3D stand out against their competitors.”*
+>  *“E3D products are great to use because they’re reliable and they work well. Each product is competitively priced and easy to order online, and products are thoughtfully designed and well-made. I'm impressed with the clear, published* **[*specifications and instructions*](../../../help-centre/README.md)** *which make them easy to install and use. This transparency makes E3D stand out against their competitors.”*
 
 Let’s look at some of Andy’s work in detail…
 
@@ -109,4 +109,4 @@ Do you have 3D printing questions? We have all the knowledge, experience, and pa
 
 *Have E3D products helped your business in some way?* **[*Get in touch with us*](https://e3d-online.zendesk.com/hc/en-us/requests/new)** *and get featured in a case study like this!*
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

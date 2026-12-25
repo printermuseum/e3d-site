@@ -47,4 +47,4 @@ Tweet your entries with #BradComp. Please note, Twitter entries will require th
 
 # **Get involved on [Discord](https://discord.com/invite/MeGCf4fAa5), [Facebook,](https://www.facebook.com/groups/E3DElite) or [Twitter](https://twitter.com/E3DOnline)**
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

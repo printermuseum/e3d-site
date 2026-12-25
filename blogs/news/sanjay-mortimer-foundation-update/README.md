@@ -73,4 +73,4 @@ There are so many [ways you can personally](https://www.sanjaymortimerfoundation
 
 [**Find out how you can donate to the charity here.**](https://www.sanjaymortimerfoundation.org/donate "Donate to the Sanjay Mortimer Foundation")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

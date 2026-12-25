@@ -15,7 +15,7 @@ of
 
 # DiamondBack Creality Unicorn Nozzles
 
-[## DiamondBack Creality Unicorn Nozzles](index.html)
+[## DiamondBack Creality Unicorn Nozzles](HOME.md)
 
 ## Product Features
 
@@ -58,7 +58,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -73,7 +73,7 @@ US
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of DiamondBack Creality Unicorn Nozzles](../../cdn/shop/files/OBXHFCUTAWAYACCURATE.351.png)
 ![Image of DiamondBack Creality Unicorn Nozzles](../../cdn/shop/files/untitled.421_69d35ca7-f57f-4175-a17e-2641ae6f19ea.png)

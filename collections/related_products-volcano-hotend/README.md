@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 Parent Product
 (0)
@@ -68,7 +68,7 @@ Parent Product
 * Volcano (1)
   Volcano (1 products)
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Price
 
@@ -82,22 +82,22 @@ From
 
 To
 
-[Clear](index.html)
+[Clear](HOME.md)
 
 Sort by:
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
-[Remove all](index.html)
+[Remove all](HOME.md)
 
 ## 3 products
 
 * ![Image of 3 pack of Silicone Socks for Volcano](../../cdn/shop/products/Volcano-Sock-Hero.jpg)
   ![](../../cdn/shop/products/Volcano-Sock-Detail.jpg)
 
-  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/index.html)
+  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/README.md)
 
-  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/index.html)
+  ### [Silicone Socks for Volcano (3Pack)](../../products/silicone-socks-for-volcano-3pack/README.md)
 
   Regular price
 
@@ -115,9 +115,9 @@ Sort by:
    per
 * ![Image of Vocano Block for Sensor Cartridges](../../cdn/shop/products/heaterblock-volcano_a657d1bf-1f24-40ee-b60f-7b36a2b362a2.jpg)
 
-  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/index.html)
+  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/README.md)
 
-  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/index.html)
+  ### [Volcano Block for Sensor Cartridges](../../products/volcano-block-for-sensor-cartridges/README.md)
 
   Regular price
 
@@ -135,9 +135,9 @@ Sort by:
    per
 * ![Image of  Plated Copper Volcano Block](../../cdn/shop/products/heaterblock-volcano-PC_a08ca50c-f957-4259-9216-004a8ffc9b88.jpg)
 
-  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/index.html)
+  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/README.md)
 
-  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/index.html)
+  ### [Volcano Plated Copper HeaterBlock](../../products/plated-copper-volcano-block/README.md)
 
   Regular price
 

@@ -14,7 +14,7 @@ of
 
 # ColorFabb Carbon Fibre XT-CF20 1.75mm Filament
 
-[## ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../products/colorfabb-carbon-fibre-xt-cf20/index.html)
+[## ColorFabb Carbon Fibre XT-CF20 1.75mm Filament](../products/colorfabb-carbon-fibre-xt-cf20/README.md)
 
 ## Product Features
 
@@ -41,7 +41,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -56,7 +56,7 @@ NL
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](../products/colorfabb-carbon-fibre-xt-cf20/index.html)
+[View full details](../products/colorfabb-carbon-fibre-xt-cf20/README.md)
 
 ![Image of ColorFabb Carbon Fibre XT-CF20 Filament](../cdn/shop/products/xt-cf20-300_16_1_3ec8611a-d65e-460c-8d65-c09d8f0b894e.jpg)
 

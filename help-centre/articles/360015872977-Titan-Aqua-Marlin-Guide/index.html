@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+
+<title>Titan Aqua Marlin Guide – E3D Help Centre</title>
+<meta content="1. First things first: you're going to need a copy of Marlin. If you are upgrading an existing 3D printer to use a Titan, you should try..." name="description"/><meta content="https://theme.zdassets.com/theme_assets/1210792/c6f96ec97823be0d3d979c8f0d365bfe4284ec93.png" property="og:image"/>
+<meta content="website" property="og:type"/>
+
+<meta content="Titan Aqua Marlin Guide" property="og:title"/>
+<meta content=" 
+1. First things first: you're going to need a copy of Marlin.
+If you are upgrading an existing 3D printer to use a Titan, you should try to get a copy of your current firmware from your printer's..." property="og:description"/>
+<meta content="https://e3d-online.zendesk.com/hc/en-us/articles/360015872977-Titan-Aqua-Marlin-Guide" property="og:url"/>
+<link href="https://e3d-online.zendesk.com/hc/en-us/articles/360015872977-Titan-Aqua-Marlin-Guide" rel="canonical"/>
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="community-enabled">
+<a class="skip-navigation" href="#main-content" tabindex="1">Skip to main content</a>
+<header class="header">
+<div>
+<img alt="E3D Help Centre Help Center home page" src="https://e3dsvgtest.github.io/CategoryImages/E3D_logo_white.svg"/>
+</div>
+<div class="nav-wrapper">
+
+<nav class="user-nav" id="user-nav">
+<a href="https://e3d-online.zendesk.com/hc/en-us/community/topics">Community</a>
+<a class="submit-a-request" href="https://e3d-online.zendesk.com/hc/en-us/requests/new">Submit a request</a>
+</nav>
+<a href="https://e3d-online.zendesk.com/hc/en-us/signin?return_to=https%3A%2F%2Fe3d-online.zendesk.com%2Fhc%2Fen-us%2Farticles%2F360015872977-Titan-Aqua-Marlin-Guide" rel="nofollow" role="button" title="Opens a dialog">
+        Sign in
+      </a>
+</div>
+</header>
+<main role="main">
+<div class="container-divider"></div>
+<div class="container">
+<nav class="sub-nav">
+<ol class="breadcrumbs">
+<li title="E3D Help Centre">
+<a href="../../index.html">E3D Help Centre</a>
+</li>
+<li title="E3D Classics Support">
+<a href="../../categories/6051540453917-E3D-Classics-Support/index.html">E3D Classics Support</a>
+</li>
+<li title="Titan Aqua">
+<a href="../../sections/6157587297181-Titan-Aqua/index.html">Titan Aqua</a>
+</li>
+</ol>
+<div class="search-container">
+<svg class="search-icon" focusable="false" height="12" viewbox="0 0 12 12" width="12" xmlns="http://www.w3.org/2000/svg">
+<circle cx="4.5" cy="4.5" fill="none" r="4" stroke="currentColor"></circle>
+<path d="M11 11L7.5 7.5" stroke="currentColor" stroke-linecap="round"></path>
+</svg>
+
+</div>
+</nav>
+<div class="article-container" id="article-container">
+
+<article class="article" id="main-content">
+<header class="article-header">
+<h1 class="article-title" title="Titan Aqua Marlin Guide">
+          Titan Aqua Marlin Guide
+          
+        </h1>
+
+</header>
+<section class="article-info">
+<div class="article-content">
+<div class="article-body"><p> </p>
+<p>1. First things first: you're going to need a copy of Marlin.</p>
+<p><span class="wysiwyg-color-pink130">If you are upgrading an existing 3D printer to use a Titan, you should try to get a copy of your current firmware from your printer's manufacturer.</span></p>
+<p>If you're building a new printer, or simply want to upgrade to the latest version of Marlin, download it at:</p>
+<pre><a href="http://marlinfw.org/meta/download/" rel="nofollow noopener noreferrer">http://marlinfw.org/meta/download/</a></pre>
+<p><span class="wysiwyg-color-pink130">If you download a fresh version of Marlin you'll have to configure more settings than the ones mentioned in this guide so that it will work well with your printer.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="Almost all printers use Arduino IDE to upload fresh firmware, so download it at https://www.arduino.cc/en/Main/Software" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/ghVRYfdpxmocLtPZ.medium"/></span></p>
+<p><span class="wysiwyg-color-black"><span>Almost all printers use Arduino IDE to upload fresh firmware, so download it at </span><a href="https://www.arduino.cc/en/Main/Software" rel="nofollow noopener noreferrer">https://www.arduino.cc/en/Main/Software</a></span></p>
+<p> </p>
+<p>2. Unzip Marlin from the zip file you downloaded and put the resulting folder anywhere on your computer for safekeeping.</p>
+<p class="wysiwyg-indent2">Inside this folder, navigate to the Marlin sub-folder, and open the file:</p>
+<pre><tt>Marlin.ino<span> </span></tt></pre>
+<p class="wysiwyg-indent2">This should open every file in Marlin.</p>
+<p class="wysiwyg-indent2">Find the file :</p>
+<pre><tt>Configuration.h</tt></pre>
+<p> </p>
+<p><img alt="If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards!" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/3dLffpOwxSKFHQFm.medium"/></p>
+<p> </p>
+<p>If your old extruder was ungeared, you'll notice that your new Titan extrudes backwards!</p>
+<p> </p>
+<p>3. Flip the following line in the file:</p>
+<pre><tt>Configuration.h<span> </span></tt></pre>
+<p>file from:</p>
+<pre><tt>true<span> </span></tt>to<tt><span> </span>false</tt></pre>
+<p>or vice versa:<tt><span> </span></tt></p>
+<pre><tt>INVERT_E0_DIR</tt></pre>
+<p> </p>
+<p><img alt="The next thing we'll have to update is your printer's E-steps-per-mm." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/AVNXVpiwHNXwqpvG.medium"/></p>
+<p>4. The next thing we'll have to update is your printer's E-steps-per-mm.</p>
+<p><span class="wysiwyg-color-pink130">Your slicer will generate G-Code for your printer, which will tell it to extrude a certain length (in millimetres) of filament. Your printer takes those lengths of filament and calculates how much it should rotate your Titan's stepper motor to push out the expected amount filament. This number is used to make that conversion.</span></p>
+<div class="clearer"></div>
+<div class="fa fa-circle bullet bullet_black"></div>
+<p>5. Start with a ball-park estimate of your E-steps-per-mm, and then fine-tune it.</p>
+<p>If you're using the standard Titan motor, start with:</p>
+<pre><tt>837 Steps-per-mm</tt></pre>
+<p><span class="wysiwyg-color-pink130">To set your new E-steps-per-mm you need to edit your firmware and EEPROM. EEPROM are special settings that can be changed without re-uploading new firmware to your printer. Steps-per-mm settings for each axis are included in the EEPROM. If you update your firmware, your EEPROM will overwrite any changes your firmware might have tried to make.</span></p>
+<p><span class="wysiwyg-color-pink130">Not all printers have EEPROM settings, so if you can't update them, just update your firmware instead.</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="If you have an LCD Screen:" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/6vDoSVIkBRMUqNCr.medium"/></span></p>
+<p> </p>
+<p>6.1 If you have an LCD Screen:</p>
+<pre>Navigate to<span> </span><tt>Control → Motion → Steps/mm → Esteps/m</tt></pre>
+<p>and enter your new E-steps-per-mm value.</p>
+<p>Select:</p>
+<pre><tt>Store Settings<span> </span></tt></pre>
+<p>in the:<tt><span> </span></tt></p>
+<pre><tt>Control</tt></pre>
+<p>menu to save your settings.</p>
+<div class="clearer"></div>
+<div class="fa fa-circle bullet bullet_black"></div>
+<p>6.2 Over USB Connection</p>
+<p class="wysiwyg-indent2">Use a printer control software to connect to your printer. Send the command:</p>
+<pre><tt>M92 E&lt;your number here&gt;</tt></pre>
+<p class="wysiwyg-indent2">to your printer.</p>
+<p>Then, send:</p>
+<pre><tt>M500<span> </span></tt></pre>
+<p>to store your settings</p>
+<div class="clearer"></div>
+<div class="fa fa-circle bullet bullet_black"></div>
+<p>6.3 If you don't have EEPROM, or want your firmware to be consistent with your EEPROM:</p>
+<p class="wysiwyg-indent2">Update the following line with your new value in the E-steps spot:<tt><span> </span></tt></p>
+<pre class="wysiwyg-indent2"><tt>#define DEFAULT_AXIS_STEPS_PER_UNIT {&lt;X-axis&gt; &lt;Y-steps&gt; &lt;Z-steps&gt; &lt;E-steps&gt;}</tt></pre>
+<p class="wysiwyg-indent2">Upload your firmware as normal.</p>
+<p class="wysiwyg-indent2"> </p>
+<p><img alt="To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/F5rTEVcf3IgDqGHV.medium"/></p>
+<p><img alt="Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/cpEYV1xf5Mmern1b.medium"/></p>
+<p><img alt="Mark your filament at the top of the idler arm or PTFE tubing  with a pen or permanent marker ." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/hIERPrIiWpLb5EGH.medium"/></p>
+<p> </p>
+<p>7. To get a more exact value for your E-steps-per-mm, measure the exact amount of filament that is pushed out of your extruder.</p>
+<p class="wysiwyg-indent2">Load filament into your extruder, just until it is gripped by the drive shaft (you can't pull it out without moving the large gear turning)</p>
+<p class="wysiwyg-indent2">Mark your filament at the top of the idler arm or PTFE tubing with a pen or permanent marker.</p>
+<p class="wysiwyg-indent2">Tell your printer to extrude 100mm of filament. Use your printer's LCD screen, or send it:<span> </span></p>
+<pre><tt>G92 E0</tt>, then<tt><span> </span>G1 E100<span> </span></tt></pre>
+<p class="wysiwyg-indent2">via your printer control software.</p>
+<div class="clearer"></div>
+<div class="bullet bulletIcon ico-step-icon-note"></div>
+<p>8. You may need to heat your HotEnd before your printer allows you to extrude filament. You can use<span> </span><tt><a href="http://reprap.org/wiki/G-code#M302:_Allow_cold_extrudes" rel="nofollow noopener noreferrer">M302</a></tt><span> </span>command to get around that.</p>
+<div class="clearer"></div>
+<p>9. Mark your filament again at the top of your idler arm or PTFE tubing</p>
+<div class="clearer"></div>
+<p>10. Eject your filament.</p>
+<p> </p>
+<p><img alt="With a ruler or calipers, measure the distance between the two marks on your filament." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/XvIyAxALoAy4U6xW.medium"/></p>
+<p><img alt="If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/uOWpYYxKE4n1gVNb.medium"/></p>
+<p><img alt="Enter that new value into your firmware or EEPROM as you did before." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/vwZaGwnNllOv3hMY.medium"/></p>
+<p>11. With a ruler or callipers, measure the distance between the two marks on your filament.</p>
+<p class="wysiwyg-indent2">If the distance wasn't exactly 100mm, use a proportion to calculate a more precise E-steps-per-mm value.</p>
+<p class="wysiwyg-indent2">Enter that new value into your firmware or EEPROM as you did before.</p>
+<p class="wysiwyg-indent2"> </p>
+<p><img alt="In the configuration.h file, find the Thermal Settings section. Below the comments you'll find the settings for the types of thermistors your printer uses. (Typically there will be one per hotend and one more if you have a heated bed.)" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/WGBLHrygR2IxLgQs.medium"/></p>
+<p><img alt="If you're installing your V6 as your only hotend, change the first highlighted line to: #define TEMP_SENSOR_0 5" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/aedWE5Ei4GcdbaBW.medium"/></p>
+<p> </p>
+<p>12. In the file:</p>
+<pre><tt>configuration.h</tt><span> </span></pre>
+<p>find the Thermal Settings section.</p>
+<p><span class="wysiwyg-color-pink130">Below the comments, you'll find the settings for the types of thermistors your printer uses. (Typically there will be one per hotend and one more if you have a heated bed.)</span></p>
+<p>If you're installing your V6 as your only hotend, change the first highlighted line to:<span> </span></p>
+<pre><tt>#define TEMP_SENSOR_0 5</tt></pre>
+<p><span class="wysiwyg-color-pink130">If you're replacing an existing hotend or have multiple hotends, adjust whichever line corresponds to the tool number that you're changing (they start counting from 0)</span></p>
+<p> </p>
+<p><span class="wysiwyg-color-black"><img alt="While the metal of your new V6 hotend can withstand very high temperatures, your thermistor can only go up to around 285°C for extended periods." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/AJmGRr1ZZVtFqNCf.medium"/></span></p>
+<p> </p>
+<p><span class="wysiwyg-color-pink120">While the metal of your new V6 hotend can withstand very high temperatures, your thermistor can only go up to around 285°C for extended periods.</span></p>
+<p> </p>
+<p>13. Set that as your maximum temperature by changing the first highlighted line to:<span> </span></p>
+<pre><tt>#define HEATER_0_MAXTEMP 285</tt><span> </span></pre>
+<p>(or adjust the line corresponding to the hotend you're changing.)</p>
+<p><span class="wysiwyg-color-pink130">The Max settable temperature on the LCD is 15 less than the max temperature, you will need to set the max temperature to 300°C in the firmware in order to hot tighten at 285°C.</span></p>
+<p>Remember to change the max temperature back to 285°C after you have hot tightened.</p>
+<p> </p>
+<p><img alt="For safety it is strongly recommended to make sure that your printer detects if the thermistor stops sending correct temperatures for any reason." src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/eVskHXoNAOyqWFAr.medium"/></p>
+<p> </p>
+<p><span class="wysiwyg-color-pink120">For safety, it is strongly recommended to make sure that your printer detects if the thermistor stops sending correct temperatures for any reason.</span></p>
+<p> </p>
+<p>14. Set the first highlighted line to:<span> </span></p>
+<pre><strong>#define HEATER_0_MINTEMP 5</strong></pre>
+<p><span> </span>(or adjust the line corresponding to the hotend you're changing.)</p>
+<p><span class="wysiwyg-color-pink120">In newer versions of Marlin, there are other features such as Thermal Runaway Protection that might be useful as well, though they are typically on by default.</span></p>
+<p> </p>
+<p> </p>
+<p>15. Upload the new firmware to your electronics as you normally would. Typically this means plugging in your printer to your computer, selecting the correct COM port and board type, and pressing the upload button.</p>
+<div class="clearer"></div>
+<p><span class="wysiwyg-color-pink130">If you're unsure of how to update your printer's firmware, check with its manufacturer.</span></p></div>
+<div class="article-attachments">
+<ul class="attachments">
+</ul>
+</div>
+</div>
+</section>
+<footer>
+<div class="article-footer">
+<div class="article-share">
+
+</div>
+</div>
+
+
+</footer>
+</article></div></div></main>
+<footer class="footer">
+<div class="footer-inner">
+<a href="../../index.html" title="Home">E3D Help Centre</a>
+<div class="footer-language-selector">
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+</body>
+</html>

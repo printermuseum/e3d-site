@@ -105,6 +105,6 @@ Supply chains are necessary, but for time-critical situations they can be a hind
 
 Many useful 3D printing applications are still waiting to be discovered, and we’re here to help you discover them. A reliable 3D printing process starts with a high-quality extrusion system. By hiring the best and brightest engineering talent, we’re able to manufacture top-quality extrusion systems that maximise your print success rate.
 
-# [**Partner with E3D**](../../../pages/case-studies/index.html)
+# [**Partner with E3D**](../../../pages/case-studies/README.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

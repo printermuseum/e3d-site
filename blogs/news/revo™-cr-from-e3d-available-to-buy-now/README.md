@@ -29,7 +29,7 @@ If you’ve not been following the REVOlution, here are some of the improvements
 
 **30-second, toolless nozzle changes**
 Change Nozzles at room temperature using just your fingers. That’s all there is to it really. 
-For even faster Nozzle changes, you can edit your start and end Gcode to retract filament at the end of each print. Follow [this guide](https://e3d-online.zendesk.com/hc/en-us/articles/4406857421213-Start-and-End-G-code-for-faster-nozzle-changes "Faster Nozzle changes with modified Gcode").
+For even faster Nozzle changes, you can edit your start and end Gcode to retract filament at the end of each print. Follow [this guide](../../../help-centre/articles/4406857421213-Start-and-End-G-code-for-faster-nozzle-changes/index.html "Faster Nozzle changes with modified Gcode").
 
 [Video](https://www.youtube.com/embed/GrRt2DvHoNg)
 
@@ -65,14 +65,14 @@ Revo won’t eliminate blobs, but it is better equipped to deal with them! Thank
 
 # Will Revo CR work with my printer?
 
-We have an [up-to-date list of compatible printers on the E3D Helpcentre](https://e3d-online.zendesk.com/hc/en-us/articles/5704294571549 "Revo CR compatibility list"). If your printer is not on our list but you think it might work, you can measure it against your stock HotEnd using the dimensions on [this data sheet](https://e3d-online.zendesk.com/hc/en-us/articles/4463619393565-Revo-CR-Datasheet "Data sheet for Revo CR").
+We have an [up-to-date list of compatible printers on the E3D Helpcentre](../../../help-centre/articles/5704294571549-Revo-CR-compatibility-list/index.html "Revo CR compatibility list"). If your printer is not on our list but you think it might work, you can measure it against your stock HotEnd using the dimensions on [this data sheet](https://e3d-online.zendesk.com/hc/en-us/articles/4463619393565-Revo-CR-Datasheet "Data sheet for Revo CR").
 
 # Where to buy
 
-Revo CR ships today! Buying outside the UK? Avoid additional charges and lead times by ordering from your [local E3D Reseller](https://e3d-online.com/pages/resellers "Local E3D Reseller link"). Want more information before buying? Documentation for Revo Creality is available on the [E3D Help Centre](https://e3d-online.zendesk.com/hc/en-us "E3D Help Centre").
+Revo CR ships today! Buying outside the UK? Avoid additional charges and lead times by ordering from your [local E3D Reseller](https://e3d-online.com/pages/resellers "Local E3D Reseller link"). Want more information before buying? Documentation for Revo Creality is available on the [E3D Help Centre](../../../help-centre/index.html "E3D Help Centre").
 
 If you have further questions, we’re available to chat on [Discord](https://discord.com/invite/bz7axRXhh4 "Discord invite link") or [social media](https://linktr.ee/e3donline "Linktree for E3D"). Don’t forget to follow [our blog](../index.html "Blogs page") for the latest E3D news and updates!
 
 [Buy Revo CR today](../../../products/revo-creality/index.html "Revo CR purchase link")
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

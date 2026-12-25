@@ -16,7 +16,7 @@ of
 
 # V6 Socks - Pro (Pack of 3)
 
-[## V6 Socks - Pro (Pack of 3)](index.html)
+[## V6 Socks - Pro (Pack of 3)](HOME.md)
 
 ## Product Features
 
@@ -39,7 +39,7 @@ Sale
 
 Sold out
 
-Taxes & [Shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes & [Shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
 Quantity
 
@@ -54,7 +54,7 @@ CN
 * 6 Month Guarantee
 * Fast Global Shipping
 
-[View full details](index.html)
+[View full details](HOME.md)
 
 ![Image of Pack of 3 V6 Socks Pro](../../cdn/shop/products/Pro-Socks-hero.jpg)
 ![Image of Pack of 3 V6 Socks Pro](../../cdn/shop/products/Pro-Socks-detail.jpg)

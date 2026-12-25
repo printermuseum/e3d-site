@@ -31,15 +31,15 @@ When I finished design school in 2011, I took some graduation gift money and bou
 
 **How about the first E3D product you ever bought?**
 
-In about 2014, after a couple of years working with my Solidoodle it became obvious the HotEnd had to go. It used a Delrin interface and the nozzles weren’t replaceable. The nozzle was insulated with Kapton tape and fiberglass cloth. A friend told me about the newly-released [E3D V6](../../../products/v6-all-metal-hotend/index.html), and I bought one that day and started 3D printing all the new mounting parts.
+In about 2014, after a couple of years working with my Solidoodle it became obvious the HotEnd had to go. It used a Delrin interface and the nozzles weren’t replaceable. The nozzle was insulated with Kapton tape and fiberglass cloth. A friend told me about the newly-released [E3D V6](../../../products/v6-all-metal-hotend/README.md), and I bought one that day and started 3D printing all the new mounting parts.
 
 ![E3D V6 vs E3D Revo Six](../../../pictures/RevoSix-V6-Likeforlike-comparison.png)
 
 **Nice! Is the V6 your favourite E3D product?**
 
-My favourite is probably the [E3D ToolChanger](../../../pages/toolchanger/index.html). The ability to use so many different materials and add other types of tools like CNC routers is simply amazing and drives the capabilities of FDM forward.
+My favourite is probably the [E3D ToolChanger](../../../pages/toolchanger/README.md). The ability to use so many different materials and add other types of tools like CNC routers is simply amazing and drives the capabilities of FDM forward.
 
-Aside from that, I’d say that my [Hemera extruder](../../../products/revo-hemera-xs/index.html) was a big game changer for me. I’m a big fan of flexible materials, so being able to 3D print them fast without material slipping out of the filament path has been amazing.
+Aside from that, I’d say that my [Hemera extruder](../../../products/revo-hemera-xs/README.md) was a big game changer for me. I’m a big fan of flexible materials, so being able to 3D print them fast without material slipping out of the filament path has been amazing.
 
 **What would you like E3D to make next – and why?**
 
@@ -67,9 +67,9 @@ Of course! I’ll give you the list…
 
 **Creality Ender 3.** This highly modified machine is fitted with an [E3D Hemera extrusion system](../../../products/e3d-hemera-direct-kit-1-75mm/index.html "E3D Hemera"). I’m in the process of fitting a [Revo Hemera upgrade kit](../revo-spares-you-can-buy-today/index.html "6 Revo spares you can buy today") so I’ll be able to easily swap nozzles and optimise the machine for the parts I’m 3D printing, which I’m excited about!
 
-The machine is well calibrated, and I regularly use it to print high resolution parts, especially with flexible materials – the [Hemera is great for flexible filaments](../e3d-hemera-a-3d-printer-extrusion-system/index.html) because of its dual filament drive and constrained filament path.
+The machine is well calibrated, and I regularly use it to print high resolution parts, especially with flexible materials – the [Hemera is great for flexible filaments](../e3d-hemera-a-3d-printer-extrusion-system/README.md) because of its dual filament drive and constrained filament path.
 
-**Adimlab Gantry.** A few years back I designed a lamp with a Voronoi lattice. It was a difficult print that took multiple days due to its size, so I built this [large format 3D printer](../modix/index.html) to experiment with large, fast prints and large layer heights. My Adimlab Gantry is based on a Creality CR-10, but it has a much larger build area. I’ve fitted a [Volcano HotEnd](../../../products/volcano-hotend/index.html) with a [1.2mm nozzle](../../../products/volcano-nozzles/index.html) so it can 3D print thick lines, which shaves a lot of time of the print duration compared to standard nozzle sizes, which are many times smaller.
+**Adimlab Gantry.** A few years back I designed a lamp with a Voronoi lattice. It was a difficult print that took multiple days due to its size, so I built this [large format 3D printer](../modix/README.md) to experiment with large, fast prints and large layer heights. My Adimlab Gantry is based on a Creality CR-10, but it has a much larger build area. I’ve fitted a [Volcano HotEnd](../../../products/volcano-hotend/README.md) with a [1.2mm nozzle](../../../products/volcano-nozzles/README.md) so it can 3D print thick lines, which shaves a lot of time of the print duration compared to standard nozzle sizes, which are many times smaller.
 
 **Tenlog Hands 2 IDEX.** I’ve got a desktop IDEX machine, which has two independent extruders. It can print two parts at the exact same time in ‘copy mode’, or it can be used to print two materials simultaneously. Often people use it to print a support material like PVA. Recently printed a GoPro handle that used PLA for all the structural parts, but used TPU to create a soft handle. I’m working now on taking that idea to the next level and experimenting with more engineering-grade materials like Nylon, carbon fibre, and polypropylene filaments. Someday I’d love to have an E3D ToolChanger so that I can truly take my multi material projects to the next level.
 
@@ -99,6 +99,6 @@ You can see what else Zach is up to on [his YouTube channel](https://www.youtube
 
 We love workshops! Show and tell yours by getting in touch with us on [social media](https://linktr.ee/e3donline "E3D social media") and [Discord](https://discord.com/invite/Y3YEe5j "E3D Discord")! And don’t forget to follow our blog for the next ‘E3D meets’!
 
-[Follow E3D Blog](../index.html)
+[Follow E3D Blog](../HOME.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

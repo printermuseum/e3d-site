@@ -102,4 +102,4 @@ Stringing can be almost entirely tuned away in your retraction settings, however
 
 The 0.15s drop right into the E3D Ecosystem and can be used on a standard V6, although for best results we recommend a 1.75mm direct.
 
-[Back to blog](../../../../../blogs/news/index.html)
+[Back to blog](../../../../../blogs/news/README.md)

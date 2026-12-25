@@ -76,6 +76,6 @@ Are you ready for your next big product launch? We’re relied on by the biggest
 * Dedicated account management
 * Technical support
 
-# [Learn more](https://e3d-online.zendesk.com/hc/en-us/articles/360016429337-How-do-I-become-an-OEM-partner-)
+# [Learn more](../../../help-centre/articles/360016429337-How-do-I-become-an-OEM-partner/README.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

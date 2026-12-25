@@ -7,7 +7,7 @@
 
 ## Your cart is empty
 
-[Continue shopping](../../collections/all/index.html)
+[Continue shopping](../../collections/all/README.md)
 
 Have an account?
 
@@ -25,9 +25,9 @@ Loading...
 
 £0.00 GBP
 
-Taxes, discounts and [shipping](../../policies/shipping-policy/index.html) calculated at checkout.
+Taxes, discounts and [shipping](../../policies/shipping-policy/README.md) calculated at checkout.
 
-[Please note our warehouse will be closed from 23rd December to 4th January for Christmas 🎄](../../policies/shipping-policy/index.html)
+[Please note our warehouse will be closed from 23rd December to 4th January for Christmas 🎄](../../policies/shipping-policy/README.md)
 
 ## Subscribe to our emails
 

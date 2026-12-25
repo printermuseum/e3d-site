@@ -11,7 +11,7 @@ Link
 
 **Our ‘E3D meets…’ blog series shines a light on some of the biggest 3D printing community champions, and then takes a peek inside their workshop. We love workshops!**
 
-At [3D Meetup Sweden](../3d-meetup-sweden-2022/index.html) we bumped into Jón Schone from popular YouTube channel ‘Proper Printing’. We got talking and he showed us his belt extruder, plus a bunch of other things. He also told us he’d love to get featured on the E3D blog, so, let’s learn all about him!
+At [3D Meetup Sweden](../3d-meetup-sweden-2022/README.md) we bumped into Jón Schone from popular YouTube channel ‘Proper Printing’. We got talking and he showed us his belt extruder, plus a bunch of other things. He also told us he’d love to get featured on the E3D blog, so, let’s learn all about him!
 
 ![Jón Schone, AKA Proper Printing on YouTube](../../../pictures/portrait.jpg)
 
@@ -29,7 +29,7 @@ My tinkering has taught me a lot, and to cut a long story short: I ended up beco
 
 In 2013 I worked at Philips in Drachten, where they develop shavers, air fryers, vacuum cleaners, the list goes on. It was very interesting to say the least!
 
-Back then the first wooden [Ultimaker](../e3d-and-ultimaker/index.html) machines were dotted around the building for people to play with. They were mostly used to 3D print trinkety things, like that classic owl model or Eiffel towers. I used it for an actual test setup. I think I might be the first person to use 3D printing in a production environment at Philips – things have come a long way since!
+Back then the first wooden [Ultimaker](../e3d-and-ultimaker/README.md) machines were dotted around the building for people to play with. They were mostly used to 3D print trinkety things, like that classic owl model or Eiffel towers. I used it for an actual test setup. I think I might be the first person to use 3D printing in a production environment at Philips – things have come a long way since!
 
 ###
 
@@ -73,11 +73,11 @@ I still have three FDM 3D printers at home and one in storage, too. I wish I own
 
 **Do you have much E3D stuff?**
 
-Not as much as I would like to have. The [E3D V6](../../../products/v6-all-metal-hotend/index.html) is my actual first full-metal HotEnd, and I have two of them. The first video I made for my channel was about a quick tool change system right before these became popular. Besides the standard HotEnd, I made a tool holder for that E3D V6 which I still use.
+Not as much as I would like to have. The [E3D V6](../../../products/v6-all-metal-hotend/README.md) is my actual first full-metal HotEnd, and I have two of them. The first video I made for my channel was about a quick tool change system right before these became popular. Besides the standard HotEnd, I made a tool holder for that E3D V6 which I still use.
 
 **Any E3D stuff you’d like to try out?**
 
-Well, who wouldn’t want to try out the [Revo Hemera](../../../products/revo-hemera-xs/index.html)? Oh wait, and the [ToolChanger](../../../pages/toolchanger/index.html)! This would be a perfect fit for the project I’m currently working on, the Proper Extruder!
+Well, who wouldn’t want to try out the [Revo Hemera](../../../products/revo-hemera-xs/README.md)? Oh wait, and the [ToolChanger](../../../pages/toolchanger/README.md)! This would be a perfect fit for the project I’m currently working on, the Proper Extruder!
 
 [Video](https://www.youtube.com/embed/CV0sm_t--rg)
 
@@ -131,6 +131,6 @@ Follow Jón‘s [Proper Printing YouTube channel](https://www.youtube.com/c/Prop
 
 We’re always on the look out for community champions to talk to on our blog! If you’re one of them, contact us and we can feature you, your workshop, and your passion projects!!
 
-[Explore E3D blog](../index.html)
+[Explore E3D blog](../HOME.md)
 
-[Back to blog](../index.html)
+[Back to blog](../HOME.md)

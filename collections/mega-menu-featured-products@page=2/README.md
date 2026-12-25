@@ -11,7 +11,7 @@
 
 ## Filter:
 
-[Remove all](../mega-menu-featured-products/index.html)
+[Remove all](../mega-menu-featured-products/README.md)
 
 Printer Compatibility
 (0)
@@ -371,7 +371,7 @@ Printer Compatibility
 * AnkerMake M5C (1)
   AnkerMake M5C (1 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Parent Product
 
@@ -410,7 +410,7 @@ Parent Product
 * Revo Voron (9)
   Revo Voron (9 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Price
 
@@ -424,14 +424,14 @@ From
 
 To
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Filament Diameter
 
 * 1.75mm (7)
   1.75mm (7 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Voltage
 
@@ -442,7 +442,7 @@ Voltage
 * N/A (1)
   N/A (1 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Compatible filament
 
@@ -463,7 +463,7 @@ Compatible filament
 * BVOH (1)
   BVOH (1 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Maximum Temperature
 
@@ -472,22 +472,22 @@ Maximum Temperature
 * 500°C (5)
   500°C (5 products)
 
-[Clear](../mega-menu-featured-products/index.html)
+[Clear](../mega-menu-featured-products/README.md)
 
 Sort by:
 
-[Remove all](../mega-menu-featured-products/index.html)
+[Remove all](../mega-menu-featured-products/README.md)
 
-[Remove all](../mega-menu-featured-products/index.html)
+[Remove all](../mega-menu-featured-products/README.md)
 
 ## 66 products
 
 * ![Image of E3D V6 Nozzle X Nozzles 1.75mm](../../cdn/shop/files/Nozzlecollection.114.png)
   ![](../../cdn/shop/files/V6-NozzleX-Hero.webp)
 
-  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/index.html)
+  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/README.md)
 
-  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/index.html)
+  ### [E3D V6 Nozzle X Nozzles 1.75mm](../../products/e3d-v6-1-5mm-nozzle-x-nozzles-copy/README.md)
 
   Regular price
 
@@ -506,9 +506,9 @@ Sort by:
 * ![Image of Revo ObXiDian® 500 Nozzles](../../cdn/shop/files/Revo0800OBD_d57e1287-45f2-41bc-8fe2-6c36c94a1e34.png)
   ![](../../cdn/shop/files/Revo0400OBD_f5ac936a-e916-47d2-a710-edcc4700b8a7.png)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
-  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/index.html)
+  ### [Revo ObXiDian® 500 Nozzles](../../products/revo-obxidian-500-nozzles/README.md)
 
   Regular price
 
@@ -527,9 +527,9 @@ Sort by:
 * ![Image of Revo Voron PZ Probe™ Coldside](../../cdn/shop/files/bedcloseup.161.png)
   ![](../../cdn/shop/files/RevoPZProbeVoronColdsideKit.webp)
 
-  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/index.html)
+  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/README.md)
 
-  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/index.html)
+  ### [Revo Voron PZ Probe™ Coldside](../../products/revo-pz-probe-voron-edition/README.md)
 
   Regular price
 
@@ -548,9 +548,9 @@ Sort by:
 * ![Image of Revo® HTA Nozzles](../../cdn/shop/files/0800_HT.80.png)
   ![](../../cdn/shop/files/0400_HT.78.png)
 
-  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/index.html)
+  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/README.md)
 
-  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/index.html)
+  ### [Revo® HTA Nozzles](../../products/revo-high-temperature-nozzles/README.md)
 
   Regular price
 
@@ -568,9 +568,9 @@ Sort by:
    per
 * ![Image of Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../cdn/shop/files/PrusaV6Adaptor.png)
 
-  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/index.html)
+  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/README.md)
 
-  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/index.html)
+  ### [Genuine E3D V6 Adaptor for Prusa MK 3.9/MK 3.9S/MK4/MK4S/XL/CORE One/CORE One L](../../products/v6-adaptor-prusa-mk4-xl/README.md)
 
   Regular price
 
@@ -589,9 +589,9 @@ Sort by:
 * ![Image of Revo® Belt & Non Planar Nozzles](../../cdn/shop/files/0400_SF_Brass_Belt.53.png)
   ![](../../cdn/shop/files/0600_SF_Brass_Belt.54.png)
 
-  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/index.html)
+  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/README.md)
 
-  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/index.html)
+  ### [Revo® Belt & Non Planar Nozzles](../../products/revo-belt-nozzles/README.md)
 
   Regular price
 
@@ -609,9 +609,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Heater Cartridge 24V](../../cdn/shop/products/e3d-prusa-heating-cartridge-24v-40w-290309-en.jpg)
 
-  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/index.html)
+  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/README.md)
 
-  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/index.html)
+  ### [Prusa Specific Heater Cartridge 24V 40W (MK3)](../../products/prusa-specific-heater-cartridge-24v-40w-mk3/README.md)
 
   Regular price
 
@@ -629,9 +629,9 @@ Sort by:
    per
 * ![Image of E3D Volcano Nozzle X 1.75mm Nozzle](../../cdn/shop/files/nozzle-Volcano-NozX.webp)
 
-  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/index.html)
+  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/README.md)
 
-  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/index.html)
+  ### [E3D Volcano Nozzle X 1.75mm Nozzle](../../products/e3d-volcano-nozzle-x-nozzle/README.md)
 
   Regular price
 
@@ -649,9 +649,9 @@ Sort by:
    per
 * ![Image of E3D V6 ObXidian Nozzles](../../cdn/shop/files/Nozzlecollection.113.png)
 
-  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/index.html)
+  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/README.md)
 
-  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/index.html)
+  ### [E3D V6 ObXidian Nozzles](../../products/e3d-v6-obxidian-nozzles/README.md)
 
   Regular price
 
@@ -670,9 +670,9 @@ Sort by:
 * ![Image of Revo High-Temperatre Hotside](../../cdn/shop/files/PT100HT.png)
   ![](../../cdn/shop/files/PT100UHT.png)
 
-  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/index.html)
+  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/README.md)
 
-  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/index.html)
+  ### [Revo® High-Temperature Hotside](../../products/revo-high-temperature-hotside/README.md)
 
   Regular price
 
@@ -691,9 +691,9 @@ Sort by:
 * ![Image of Heatsink with Coupling](../../cdn/shop/products/pt1000-Hero.jpg)
   ![](../../cdn/shop/products/pt1000-Detail.jpg)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
-  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/index.html)
+  ### [PT1000 Temperature Sensor](../../products/pt1000-temperature-sensor/README.md)
 
   Regular price
 
@@ -711,9 +711,9 @@ Sort by:
    per
 * ![Image of Prusa Specific Thermistor for MK2 and MK3](../../cdn/shop/files/Prusa-Thermsitor.jpg)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
-  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/index.html)
+  ### [Prusa Specific Thermistor (MK2, MK3)](../../products/prusa-specific-thermistor-mk2-mk3/README.md)
 
   Regular price
 
@@ -732,9 +732,9 @@ Sort by:
 * ![Image of Thermistor Cartridge](../../cdn/shop/products/thermistor-Hero.jpg)
   ![](../../cdn/shop/products/thermistor-Detail.jpg)
 
-  ### [Thermistor Cartridge](../../products/thermistor-cartridge/index.html)
+  ### [Thermistor Cartridge](../../products/thermistor-cartridge/README.md)
 
-  ### [Thermistor Cartridge](../../products/thermistor-cartridge/index.html)
+  ### [Thermistor Cartridge](../../products/thermistor-cartridge/README.md)
 
   Regular price
 
@@ -753,9 +753,9 @@ Sort by:
 * ![Image of Hemera XS Extruder](../../cdn/shop/files/HEMERA-XS-175-COLD-D-12V24V_V2.png)
   ![](../../cdn/shop/files/HEMERA-XS-175-COLD-B.png)
 
-  ### [Hemera XS Extruder](../../products/revo-hemera-xs-coldside-kits/index.html)
+  ### [Hemera XS Extruder](../../products/revo-hemera-xs-coldside-kits/README.md)
 
-  ### [Hemera XS Extruder](../../products/revo-hemera-xs-coldside-kits/index.html)
+  ### [Hemera XS Extruder](../../products/revo-hemera-xs-coldside-kits/README.md)
 
   Regular price
 
@@ -774,9 +774,9 @@ Sort by:
 * ![Image of Revo DiamondBack Nozzles](../../cdn/shop/files/0250_Diamond.90.png)
   ![](../../cdn/shop/files/0400_Diamond.91.png)
 
-  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/index.html)
+  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/README.md)
 
-  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/index.html)
+  ### [Revo® DiamondBack Nozzles](../../products/revo-diamondback-nozzles/README.md)
 
   Regular price
 
@@ -795,9 +795,9 @@ Sort by:
 * ![Image of a PT100 Temperature Sensor](../../cdn/shop/products/pt-100-Hero.jpg)
   ![](../../cdn/shop/products/pt-100-Context.jpg)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
-  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/index.html)
+  ### [PT100 Temperature Sensor](../../products/pt100-temperature-sensor/README.md)
 
   Regular price
 
