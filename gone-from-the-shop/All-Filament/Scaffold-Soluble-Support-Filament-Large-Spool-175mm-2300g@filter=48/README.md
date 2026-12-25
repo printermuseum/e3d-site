@@ -42,7 +42,7 @@ Add to Compare
 
 #### Scaffold offers total design freedom, helping you to create complex geometries and complete functioning mechanisms in a single print (with no worries about overhangs!). Part of E3D’s spoolWorks range, Scaffold works best with our Edge and PLA filaments.
 
-#### For a complete overview of Scaffold and what makes it so special, please see our [blog](http://e3d-online.com/Scaffold-Support-Material).
+#### For a complete overview of Scaffold and what makes it so special, please see our [blog](../../Scaffold-Support-Material/README.md).
 
 ## Features
 
@@ -198,9 +198,9 @@ Add to Compare
 
 Also Bought
 
-[![spoolWorks Scaffold Filament - 1.75mm - 2.3kg](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "spoolWorks Scaffold Filament - 1.75mm - 2.3kg")](http://e3d-online.com/Scaffold-Soluble-Support-Filament-Large-Spool-175mm-2300g)
+[![spoolWorks Scaffold Filament - 1.75mm - 2.3kg](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "spoolWorks Scaffold Filament - 1.75mm - 2.3kg")](../../Scaffold-Soluble-Support-Filament-Large-Spool-175mm-2300g/README.md)
 
-[spoolWorks Scaffold Filament - 1.75mm - 2.3kg](http://e3d-online.com/Scaffold-Soluble-Support-Filament-Large-Spool-175mm-2300g)
+[spoolWorks Scaffold Filament - 1.75mm - 2.3kg](../../Scaffold-Soluble-Support-Filament-Large-Spool-175mm-2300g/README.md)
 
 body {
 font-family: "verdana"

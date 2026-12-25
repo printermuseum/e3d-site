@@ -92,9 +92,9 @@ Add to Compare
 
 Also Bought
 
-[![PolySupport PLA - White - 1.75mm - 0.50Kg](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "PolySupport PLA - White - 1.75mm - 0.50Kg")](http://e3d-online.com/PolySupport-White-175)
+[![PolySupport PLA - White - 1.75mm - 0.50Kg](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "PolySupport PLA - White - 1.75mm - 0.50Kg")](../../../PolySupport-White-175/README.md)
 
-[PolySupport PLA - White - 1.75mm - 0.50Kg](http://e3d-online.com/PolySupport-White-175)
+[PolySupport PLA - White - 1.75mm - 0.50Kg](../../../PolySupport-White-175/README.md)
 
 PolySupport™ is a material designed to solve one of the most intimidating problem in desktop FDM/FFF..
 

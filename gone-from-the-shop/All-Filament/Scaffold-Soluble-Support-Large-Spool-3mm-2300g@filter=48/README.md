@@ -42,7 +42,7 @@ Add to Compare
 
 #### Scaffold offers total design freedom, helping you to create complex geometries and complete functioning mechanisms in a single print (with no worries about overhangs!). Part of E3D’s spoolWorks range, Scaffold works best with our Edge and PLA filaments.
 
-#### For a complete overview of Scaffold and what makes it so special, please see our [blog](http://e3d-online.com/Scaffold-Support-Material).
+#### For a complete overview of Scaffold and what makes it so special, please see our [blog](../../Scaffold-Support-Material/README.md).
 
 ## Features
 

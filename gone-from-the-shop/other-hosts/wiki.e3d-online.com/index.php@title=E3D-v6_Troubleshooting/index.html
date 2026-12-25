@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>E3D-v6 Troubleshooting - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-E3D-v6_Troubleshooting skin-vector action-view vector-animateLayout">
+<div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB"><span dir="auto">E3D-v6 Troubleshooting</span></h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+<div class="mw-jump" id="jump-to-nav">
+					Jump to:					<a href="#mw-navigation">navigation</a>, 					<a href="#p-search">search</a>
+</div>
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB"><p>The most common causes of trouble with extrusion on E3D hotends are as follows
+</p>
+<div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Inadequate_cooling"><span class="tocnumber">1</span> <span class="toctext">Inadequate cooling</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Nozzle_Blockages"><span class="tocnumber">2</span> <span class="toctext">Nozzle Blockages</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Bad_Filament"><span class="tocnumber">3</span> <span class="toctext">Bad Filament</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Misconfigured_thermistor.2Ftemperature"><span class="tocnumber">4</span> <span class="toctext">Misconfigured thermistor/temperature</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#PTFE_tubing_not_properly_inserted_.28where_applicable.29"><span class="tocnumber">5</span> <span class="toctext">PTFE tubing not properly inserted (where applicable)</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Misconfigured_slicer_settings"><span class="tocnumber">6</span> <span class="toctext">Misconfigured slicer settings</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Poor_extruder_design"><span class="tocnumber">7</span> <span class="toctext">Poor extruder design</span></a></li>
+<li class="toclevel-1 tocsection-8"><a href="#Still_having_trouble.3F"><span class="tocnumber">8</span> <span class="toctext">Still having trouble?</span></a></li>
+</ul>
+</div>
+<h2><span class="mw-headline" id="Inadequate_cooling">Inadequate cooling</span></h2>
+<p>This is the most common cause of problems, accounting for nearly half of all issues reported to us. The entirety of the heatsink must be kept cool at all times during printing. For this to happen enough airflow must be directed at the heatsink, and that airflow must be distributed over the whole heatsink.
+</p><p>The use of the supplied 30mm fan and duct is highly recommended, the supplied fan has adequate airflow (4-5 CFM) and the duct is specifically designed to aim that airflow at the fins of the heatsink.
+</p><p>An easy way to check that your hotend is being properly cooled is to simply feel the heatsink with a finger after a print has been running for some time. (Be careful not to touch the heater-block, it will burn you instantly) The entirety of the heatsink should be cool to the touch, including the bottom fins closest to the hot parts.
+</p><p>Common issues are:
+</p>
+<dl><dd><ul><li>Not wiring the fan directly to a 12v power supply.</li>
+<li>Connecting the hotend fan to the “Fan” output on an electronics board, which is software controlled and should be used for print cooling, not for a hotend fan.</li>
+<li>Using a 3rd party designed printed duct that is improperly designed and impedes flow or does not direct flow properly to all fins. This is not to say all ducts other than the supplied one are bad, but that you should be cautious in your selection or design of a duct.</li>
+<li>Having some sort of obstruction in front of the fan or behind the duct which restricts airflow.</li></ul></dd></dl>
+<h2><span class="mw-headline" id="Nozzle_Blockages">Nozzle Blockages</span></h2>
+<p>Debris, dust, scorched carbonised plastic, contaminants in your filament, all of these things can enter and accumulate in the hotend. Debris can then block or partially obstruct the very small hole in the tip of the nozzle. This can be as subtle as high extrusion force, or thin ribbon like extrudate, or it can simply be a complete blockage of the nozzle where no plastic can pass through at all.
+</p><p>There is a fantastic guide to unblocking nozzles present on the Bukobot website which shows a range of techniques and procedures. <a class="external free" href="http://bukobot.com/nozzle-cleaning" rel="nofollow">http://bukobot.com/nozzle-cleaning</a>
+</p>
+<h2><span class="mw-headline" id="Bad_Filament">Bad Filament</span></h2>
+<p>There are a huge number of filament vendors out there, to cater to all needs and budgets. The E3D hotends are designed to cope with and print the vast majority of filaments on the market. 
+​
+Filament must be of an appropriate dimensional tolerance in order to smoothly pass through the hotend. Filament that is too big will have excessive friction in the hotend. Filament that is too thin will buckle or snake inside the hotend and jam. Be aware that just making a couple of measurements on the start of a spool will not reveal if the filament has bulges where the diameter of the filament is too wide, or hard kinks that will not easily pass down the hotend. Filament can also be out-of-round or oval in cross section, this can lead to deceptive measurements if you do not measure your filament at multiple angles.
+</p><p><b>1.75mm Filament:</b>
+</p>
+<dl><dd><dl><dd>Should be within 1.65mm to 1.85mm in diameter. </dd>
+<dd>Significant increases in friction occur once diameter exceeds 1.90mm.</dd></dl></dd></dl>
+<p><b>3mm Filament:</b>
+</p>
+<dl><dd><dl><dd>Usually 2.85mm nominal diameter, but the hotend should handle filament that is 3mm nominal as long as it is accurately 3mm. </dd>
+<dd>Significant increases in friction occur once diameter exceeds 3.05mm.</dd></dl></dd></dl>
+<p>Some particular brands/colours of filament are particularly troublesome despite having good dimensions. This may be due to additives added to bulk-out the filament and reduce costs, particularly in the cheaper filaments. The exact mechanism or cause of why this happens is not clear, but it seems that some of these filament are more “sticky” when partially molten and therefore cause more jams. Ultimately the solution is here is to stick to good quality filament.
+</p><p>Black is often a troublesome colour as unscrupulous manufacturers can easily hide low quality recycled regrind behind lots of black pigment. 
+</p><p>You cannot use 1.75mm filament in a 3mm hotend. Please stop asking. If you think you might be able to use 3mm filament in a 1.75mm hotend you shouldn’t be modifying or building a 3D Printer. Put the screwdriver down.
+​
+</p>
+<h2><span class="mw-headline" id="Misconfigured_thermistor.2Ftemperature">Misconfigured thermistor/temperature</span></h2>
+<p>The supplied thermistor is a Semitec 104-GT2 and your firmware must be configured to use this thermistor. 
+</p><p>In <b>Marlin</b> this means using thermistor definition number 5:
+</p>
+<dl><dd><dl><dd> #define TEMP_SENSOR_0 5</dd></dl></dd></dl>
+<p>In <b>Repetier Firmware</b> use thermistor definition number 8:
+</p>
+<dl><dd><dl><dd> #define EXT0_TEMPSENSOR_TYPE 8</dd></dl></dd></dl>
+<p>In <b>Smoothieware</b> use thermistor definition “Semitec”:
+</p>
+<dl><dd><dl><dd>temperature_control.hotend.thermistor Semitec</dd></dl></dd></dl>
+<p>For <b>RepRapFirmware</b> use the Beta value 4267K.
+</p><p>Using an incorrect thermistor can result in temperatures being too low and increasing extrusion force, as well as producing prints that are poorly bonded. 
+</p><p>You may find that after changing your hotend you may need to use slightly different temperatures, as a guide at E3D we tend to print PLA between 190C and 210C, and ABS at 230C to 240C. Your particular filament may however need different settings.
+</p>
+<h2><span class="mw-headline" id="PTFE_tubing_not_properly_inserted_.28where_applicable.29">PTFE tubing not properly inserted (where applicable)</span></h2>
+<p>In hotends that use PTFE tubing:
+</p>
+<ul><li>E3D-v5 Bowden 1.75mm</li>
+<li>E3D-v5 Bowden 3mm</li>
+<li>E3D-v6 Bowden 1.75mm</li>
+<li>E3D-v6 Bowden 3mm</li>
+<li>E3D-v6 Direct 1.75mm</li></ul>
+<p>The PTFE must be inserted to the fullest extent possible, the hotend is designed to allow the tubing to pass right down into the heatsink, and in v6 1.75mm hotends the tubing passes right down into the HeatBreak. 
+</p><p>Without the tubing the filament has room to bend and slightly buckle inside the hotend, which prevents the extruder being able to exert adequate force through the filament as it acts like a spring when buckled.
+The PTFE tubing is absolutely necessary in the E3D-v6 1.75mm Direct hotend. Some people on the internet say it is not needed. Those people are wrong.
+</p>
+<h2><span class="mw-headline" id="Misconfigured_slicer_settings">Misconfigured slicer settings</span></h2>
+<p>Choosing slicer settings is a bit of an art and everyone has their particular preferences as to how they print. The following guidance is to help people avoid common configuration pitfalls.
+</p><p>A common issue is massively excessive retraction distances. In direct configurations retraction of 0.5 to 2mm is all that should be needed for ooze-free prints. We use around 0.6mm for ABS that oozes very little, and 2mm for the very floppy flexible filaments that like to ooze a great deal and need a good tug to pull back the soft filament from the melt zone. For PLA we stick with retraction settings no higher than 0.8mm. 
+</p><p>Bowden configurations are more tricky as the amount of retraction needed is dependent on factors such as the length of tubing and the stiffness of the filament has more impact on the needed retraction. A good starting place is around the 2mm mark, which you can increase if required.
+</p><p>Retractions of 5mm or more are troublesome as they pull hot filament up into the cold areas of the hotend where they can freeze, adhere and jam.
+You should be able to print at both very high, and very low speeds with your E3D hotend, but you may need to adjust your temperatures. Very high speeds will require higher temperatures in order to melt the filament quickly enough as it passes through the hotend. Very slow prints do not require as high a temperature. 
+</p>
+<h2><span class="mw-headline" id="Poor_extruder_design">Poor extruder design</span></h2>
+<p>There are a lot of great extruder designs out there, freely available and 3D printable. There are also some absolutely terrible extruders too, an extruder needs to be able to produce enough force to push the filament into the hotend, and also have enough grip at the drive gear to apply that force.
+</p><p>Some hobbed bolts and drive gears are better than others. In general most conventional hobbed bolts that are cut with a tap work very well, especially as they are often used in conjunction with a geared extruder. We see quite a few issues arising from poor quality drive gears designed to go right onto a 5mm motor shaft, some of which are simply repurposed spur gears, or worse knurled inserts or similar. 
+</p><p>Airtripper has an excellent analysis of a range of drive gears, and we second his experiences and reccomendations: <a class="external free" href="http://airtripper.com/1676/3d-printer-extruder-filament-drive-gear-review-benchmark/" rel="nofollow">http://airtripper.com/1676/3d-printer-extruder-filament-drive-gear-review-benchmark/</a>
+</p><p>Bad drive gears offer poor grip and can deform the filament so badly that it no longer fits down the hotend without significant friction, if at all. A good drive gear that is designed and manufactured from the ground up for 3D printing is an essential component of your printer, a good one only costs a few pounds, this is not a place to be cheap!
+</p><p>A good extruder should constrain the filament from bending, snaking or buckling once it is past the drive gear or hobbed bolt. Having a wide open space where the filament has room to bend or buckle will have a detrimental effect on reliability and performance, it will also make printing flexible filaments nearly impossible.
+</p><p>Wherever possible when using E3Dv6 1.75mm hotends, or E3Dv6 3mm Bowden hotends you should have the PTFE tubing run as far up into the extruder as possible. This provides the smoothest possible path for the filament to travel down with the least possibility of buckling. On our machines the PTFE tubing runs up into the extruder literally to the point where it is in contact with the hobbed bolt. This gives exceptional ease of filament loading and the best possible performance with flexible filaments.
+</p>
+<h2><span class="mw-headline" id="Still_having_trouble.3F">Still having trouble?</span></h2>
+<p>If you are still having trouble, we are here to help. Please fill out our <a class="external text" href="http://goo.gl/kdNZoC" rel="nofollow">questionnaire</a> and let us know once you have done that via our <a class="external text" href="https://e3d-online.com/ContactUs" rel="nofollow">Contact Us</a> page.
+</p>
+
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="http://wiki.e3d-online.com/index.php?title=E3D-v6_Troubleshooting&amp;oldid=294">http://wiki.e3d-online.com/index.php?title=E3D-v6_Troubleshooting&amp;oldid=294</a>’					</div>
+<div class="catlinks catlinks-allhidden" id="catlinks"></div> <div class="visualClear"></div>
+</div>
+</div>
+<div id="mw-navigation">
+<h2>Navigation menu</h2>
+<div id="mw-head">
+<div aria-labelledby="p-personal-label" class="" id="p-personal" role="navigation">
+<h3 id="p-personal-label">Personal tools</h3>
+<ul>
+<li id="pt-createaccount"><a href="http://wiki.e3d-online.com/index.php?title=Special:UserLogin&amp;returnto=E3D-v6+Troubleshooting&amp;type=signup">Create account</a></li><li id="pt-login"><a accesskey="o" href="http://wiki.e3d-online.com/index.php?title=Special:UserLogin&amp;returnto=E3D-v6+Troubleshooting" title="You are encouraged to log in; however, it is not mandatory [o]">Log in</a></li> </ul>
+</div>
+<div id="left-navigation">
+<div aria-labelledby="p-namespaces-label" class="vectorTabs" id="p-namespaces" role="navigation">
+<h3 id="p-namespaces-label">Namespaces</h3>
+<ul>
+<li class="selected" id="ca-nstab-main"><span><a accesskey="c" href="http://wiki.e3d-online.com/wiki/E3D-v6_Troubleshooting" title="View the content page [c]">Page</a></span></li>
+<li class="new" id="ca-talk"><span><a accesskey="t" href="http://wiki.e3d-online.com/index.php?title=Talk:E3D-v6_Troubleshooting&amp;action=edit&amp;redlink=1" title="Discussion about the content page [t]">Discussion</a></span></li>
+</ul>
+</div>
+<div aria-labelledby="p-variants-label" class="vectorMenu emptyPortlet" id="p-variants" role="navigation">
+<h3 id="p-variants-label"><span>Variants</span><a href="#"></a></h3>
+<div class="menu">
+<ul>
+</ul>
+</div>
+</div>
+</div>
+<div id="right-navigation">
+<div aria-labelledby="p-views-label" class="vectorTabs" id="p-views" role="navigation">
+<h3 id="p-views-label">Views</h3>
+<ul>
+<li class="selected" id="ca-view"><span><a href="http://wiki.e3d-online.com/wiki/E3D-v6_Troubleshooting">Read</a></span></li>
+<li id="ca-viewsource"><span><a accesskey="e" href="http://wiki.e3d-online.com/index.php?title=E3D-v6_Troubleshooting&amp;action=edit" title="This page is protected.
+You can view its source [e]">View source</a></span></li>
+<li class="collapsible" id="ca-history"><span><a accesskey="h" href="http://wiki.e3d-online.com/index.php?title=E3D-v6_Troubleshooting&amp;action=history" title="Past revisions of this page [h]">View history</a></span></li>
+</ul>
+</div>
+<div aria-labelledby="p-cactions-label" class="vectorMenu emptyPortlet" id="p-cactions" role="navigation">
+<h3 id="p-cactions-label"><span>More</span><a href="#"></a></h3>
+<div class="menu">
+<ul>
+</ul>
+</div>
+</div>
+<div id="p-search" role="search">
+<h3>
+<label for="searchInput">Search</label>
+</h3>
+
+<div id="simpleSearch">
+ </div>
+
+</div>
+</div>
+</div>
+<div id="mw-panel">
+<div id="p-logo" role="banner"><a href="http://wiki.e3d-online.com/wiki/Main_Page" title="Visit the main page"></a></div>
+<div aria-labelledby="p-navigation-label" class="portal" id="p-navigation" role="navigation">
+<h3 id="p-navigation-label">Navigation</h3>
+<div class="body">
+<ul>
+<li id="n-mainpage-description"><a accesskey="z" href="http://wiki.e3d-online.com/wiki/Main_Page" title="Visit the main page [z]">Main page</a></li>
+<li id="n-recentchanges"><a accesskey="r" href="http://wiki.e3d-online.com/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]">Recent changes</a></li>
+<li id="n-randompage"><a accesskey="x" href="http://wiki.e3d-online.com/wiki/Special:Random" title="Load a random page [x]">Random page</a></li>
+<li id="n-help"><a href="https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Contents" title="The place to find out">Help</a></li>
+</ul>
+</div>
+</div>
+<div aria-labelledby="p-tb-label" class="portal" id="p-tb" role="navigation">
+<h3 id="p-tb-label">Tools</h3>
+<div class="body">
+<ul>
+<li id="t-whatlinkshere"><a accesskey="j" href="http://wiki.e3d-online.com/wiki/Special:WhatLinksHere/E3D-v6_Troubleshooting" title="A list of all wiki pages that link here [j]">What links here</a></li>
+<li id="t-recentchangeslinked"><a accesskey="k" href="http://wiki.e3d-online.com/wiki/Special:RecentChangesLinked/E3D-v6_Troubleshooting" title="Recent changes in pages linked from this page [k]">Related changes</a></li>
+<li id="t-specialpages"><a accesskey="q" href="http://wiki.e3d-online.com/wiki/Special:SpecialPages" title="A list of all special pages [q]">Special pages</a></li>
+<li id="t-print"><a accesskey="p" href="http://wiki.e3d-online.com/index.php?title=E3D-v6_Troubleshooting&amp;printable=yes" rel="alternate" title="Printable version of this page [p]">Printable version</a></li>
+<li id="t-permalink"><a href="http://wiki.e3d-online.com/index.php?title=E3D-v6_Troubleshooting&amp;oldid=294" title="Permanent link to this revision of the page">Permanent link</a></li>
+<li id="t-info"><a href="http://wiki.e3d-online.com/index.php?title=E3D-v6_Troubleshooting&amp;action=info">Page information</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 22 February 2015, at 15:21.</li>
+<li id="footer-info-viewcount">This page has been accessed 2,224 times.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="http://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="http://wiki.e3d-online.com/wiki/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="http://wiki.e3d-online.com/wiki/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="http://wiki.e3d-online.com/wiki/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="http://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="http://wiki.e3d-online.com/resources/assets/licenses/cc-by.png" width="88"/></a>
+</li>
+<li id="footer-poweredbyico">
+<a href="http://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="http://wiki.e3d-online.com/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a>
+</li>
+</ul>
+<div></div>
+</div>
+
+
+
+
+</body>
+</html>
