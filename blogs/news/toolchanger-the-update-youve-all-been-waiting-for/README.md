@@ -52,7 +52,7 @@ The final significant change that we’ve made is to replace the original motors
 
 At this point it’s important for us to stress that the machine has undergone accelerated wear life testing (thousands of cycles) on the ToolChanger mechanism and has held up superbly well. The only component that we’ve seen wear after all of these cycles is the pin, this is due to the fact that it’s made from a softer metal which prevents it rubbing any metal away and luckily for you guys is mega cheap (we’re talking pennies) and quick to replace.
 
-[The ToolChanger is available to buy now!](https://e3d-online.com/blog/2019/02/05/the-e3d-toolchanger-pricing-breakdown/) 
+[The ToolChanger is available to buy now!](../../../blog/2019/02/05/the-e3d-toolchanger-pricing-breakdown/index.html) 
 
 ### **Remember to check out our Beta Testers' #ToolChanger journeys:**
 

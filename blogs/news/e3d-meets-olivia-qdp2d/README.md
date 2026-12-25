@@ -49,7 +49,7 @@ Oh that is pretty simple actually: whenever someone comes up with a design reque
 
 # What is your favourite 3D printer at the moment?
 
-At the moment, my favorite printer is the [Bambu X1 Carbon](https://uk.store.bambulab.com/products/x1-carbon-combo). Although, to be fair, it does have an unusual advantage: I recently started an [Etsy shop](https://www.etsy.com/shop/karmakeyboards), and the X1 Carbon is the only printer I have that can print the products on it. So, the Bambu X1 Carbon gets the favorite spot, simply because it is enabling me to buy even more machines… like my brand new E3D [Toolchanger](https://e3d-online.com/pages/toolchanger)! That one should also be able to print for my shop and then some, so it might dethrone the X1 Carbon soon.
+At the moment, my favorite printer is the [Bambu X1 Carbon](https://uk.store.bambulab.com/products/x1-carbon-combo). Although, to be fair, it does have an unusual advantage: I recently started an [Etsy shop](https://www.etsy.com/shop/karmakeyboards), and the X1 Carbon is the only printer I have that can print the products on it. So, the Bambu X1 Carbon gets the favorite spot, simply because it is enabling me to buy even more machines… like my brand new E3D [Toolchanger](../../../pages/toolchanger/index.html)! That one should also be able to print for my shop and then some, so it might dethrone the X1 Carbon soon.
 
 # What’s the best 3D printer that you’ve ever used?
 

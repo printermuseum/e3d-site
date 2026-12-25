@@ -31,7 +31,7 @@ Back in 2016 a friend of mine bought a 3D printer and he was telling me all abou
 
 ![Chris's Basement](../../../pictures/chris-basement-2.jpg)
 
-*Where the 3D printing magic happens. Oh look, a [ToolChanger](https://e3d-online.com/pages/toolchanger "E3D ToolChanger")!*
+*Where the 3D printing magic happens. Oh look, a [ToolChanger](../../../pages/toolchanger/index.html "E3D ToolChanger")!*
 
 ## ***“One day I had the need for a part I couldn’t purchase. I drew the part in CAD and then sent it to my friend to 3D print. When I held the part in my hand, I was hooked!”***
 
@@ -45,7 +45,7 @@ I work a full-time job and do my YouTube content nights and weekends, so I don�
 
 **What’s your favourite E3D product?**
 
-That’s a *hard* question. I *REALLY* like the [Hemera](../../../products/revo-hemera-xs/index.html), it works really well and it’s a game changer as an all in HotEnd/extruder setup. On the other hand, you don’t get much cooler than the [ToolChanger](https://e3d-online.com/pages/toolchanger). It was a challenge to get the ToolChanger set up and working correctly, but the endless possibilities of it still blows my mind.
+That’s a *hard* question. I *REALLY* like the [Hemera](../../../products/revo-hemera-xs/index.html), it works really well and it’s a game changer as an all in HotEnd/extruder setup. On the other hand, you don’t get much cooler than the [ToolChanger](../../../pages/toolchanger/index.html). It was a challenge to get the ToolChanger set up and working correctly, but the endless possibilities of it still blows my mind.
 
 **Which [Revo HotEnd](https://e3d-online.com/pages/revo "Revo") are you most interested in getting your hands on?**
 

@@ -77,7 +77,7 @@ Not as much as I would like to have. The [E3D V6](../../../products/v6-all-metal
 
 **Any E3D stuff you’d like to try out?**
 
-Well, who wouldn’t want to try out the [Revo Hemera](../../../products/revo-hemera-xs/index.html)? Oh wait, and the [ToolChanger](https://e3d-online.com/pages/toolchanger)! This would be a perfect fit for the project I’m currently working on, the Proper Extruder!
+Well, who wouldn’t want to try out the [Revo Hemera](../../../products/revo-hemera-xs/index.html)? Oh wait, and the [ToolChanger](../../../pages/toolchanger/index.html)! This would be a perfect fit for the project I’m currently working on, the Proper Extruder!
 
 [Video](https://www.youtube.com/embed/CV0sm_t--rg)
 

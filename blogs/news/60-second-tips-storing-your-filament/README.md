@@ -11,7 +11,7 @@ Link
 
 This is the first episode in the 60 Second Tips series.
 
-Wondering what 60 Second Tips is? Follow this link [here](https://e3d-online.com/blog/2019/01/21/introducing-e3ds-60-second-tips/).
+Wondering what 60 Second Tips is? Follow this link [here](../../../blog/2019/01/21/introducing-e3ds-60-second-tips/index.html).
 
 This episode is about the storing of filament, and what you should do if your filament get's damp
 

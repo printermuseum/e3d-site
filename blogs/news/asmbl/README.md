@@ -17,7 +17,7 @@ Link
 
 #
 
-# Buy your ToolChanger [today](https://e3d-online.com/pages/toolchanger)
+# Buy your ToolChanger [today](../../../pages/toolchanger/index.html)
 
 Throwing back to our first [ToolChanger & Motion System Blog Post](../research-and-development-motion-system-and-tool-changer/index.html) in March 2018, it is fair to say the last few years has seen The ToolChanger & Motion System go through some lengthy research & development, culminating in an invaluable Beta testing program. Production began in 2019 and we have since delivered on the pre-order queue of over six hundred ToolChanger & Motion Systems.
 
@@ -145,7 +145,7 @@ ASMBL Subtractive Tool | <https://www.thingiverse.com/thing:4206827>
 
 Fusion 360 Plug-In | <https://github.com/AndyEveritt/ASMBL>
 
-ToolChanger & Motion System | <https://e3d-online.com/pages/toolchanger>
+ToolChanger & Motion System | [https://e3d-online.com/pages/toolchanger](../../../pages/toolchanger/index.html)
 
 E3D Forum | <https://forum.e3d-online.com/>
 

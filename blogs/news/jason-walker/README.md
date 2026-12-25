@@ -67,7 +67,7 @@ I am currently trying to develop my 3D sculpting skills and would like to recrea
 
 ## **What would your dream printer set-up be?**
 
-An [E3D ToolChanger](https://e3d-online.com/pages/toolchanger) would be number one on my wish list!
+An [E3D ToolChanger](../../../pages/toolchanger/index.html) would be number one on my wish list!
 
 ## **What advances would you like to see in 3D printing in the coming years?**
 

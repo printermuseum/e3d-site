@@ -183,6 +183,6 @@ Thankfully, heatcreep **can be tamed** and prevented; all it takes it a precisel
 
 So in short, HotEnds are complicated - more complicated than they’re given credit for; and they’re difficult to manufacture well. At E3D we’ve spent been designing HotEnds since 2012 and have done all the worrying for you, ensuring ideal functionality with every piece. Keeping you printing and not have you worrying about: what on earth ‘glass transition’ is; whether or not your temperature is properly balanced or if you'll wake up to a failed print and a clogged nozzle the next morning.
 
-Check out our range of [HotEnds](https://e3d-online.com/collections/hotends).
+Check out our range of [HotEnds](../../../collections/hotends/index.html).
 
 [Back to blog](../index.html)

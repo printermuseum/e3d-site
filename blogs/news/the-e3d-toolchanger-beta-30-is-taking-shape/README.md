@@ -9,7 +9,7 @@ Share
 
 Link
 
-# [Available To Buy Now!](https://e3d-online.com/tc-ms)
+# [Available To Buy Now!](../../../tc-ms/index.html)
 
 ### **“Beta30’s are taking over the US”**
 

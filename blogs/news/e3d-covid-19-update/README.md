@@ -136,7 +136,7 @@ Also like many others, we at E3D have also been printing the Prusa visors, on ou
 The first thing you can do to help is to self isolate. Just staying inside where possible is essential to prevent the slowing of the virus. Try and do your shopping online where possible and only meet friends over the internet. Self isolation on the surface sounds boring, but doesn’t need to be. Here’s some fun things E3D recommends you can get up to without leaving the comfort of your home:
 
 * Why not try that ambitious 3D printer modification you’ve always wanted to.
-* If that’s too scary, why not experiment with a new nozzle size you’ve never tried (our [0.15mm](https://e3d-online.com/blog/2016/11/07/tiny-nozzles/) can create impressive and highly detailed models once tuned in)
+* If that’s too scary, why not experiment with a new nozzle size you’ve never tried (our [0.15mm](../../../blog/2016/11/07/tiny-nozzles/index.html) can create impressive and highly detailed models once tuned in)
 * Why not use your 3D printer to fix items in your home or to upgrade your mancave
 * Why not enter our [instagram competition](https://www.instagram.com/p/B99vTNUJkrS/) 😉
 

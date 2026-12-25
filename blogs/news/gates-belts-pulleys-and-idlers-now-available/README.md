@@ -11,7 +11,7 @@ Link
 
 As a community, we need to care more about the rigidity of the belts positioning our printers. As you’re probably aware, one of the most effective methods to increase the stiffness of a belt is to increase its size and width. It’s for this reason, that we at E3D are offering belts in greater sizes than the puny 6mm standard used as the current market standard across 3D printers.
 
-If you just want to go ahead and buy them then click [here](https://e3d-online.com/catalogsearch/result/?q=gates), if you fancy finding out some more then carry on reading!
+If you just want to go ahead and buy them then click [here](../../../catalogsearch/result/index.html), if you fancy finding out some more then carry on reading!
 
 ### **Because who doesn’t like it stiffer, wider and longer?..**
 
@@ -58,7 +58,7 @@ The convex profile is purposely designed to engage the grooves on the pulley wi
 
 ![](../../../pictures/canvas-image-Recovered_large.jpg)
 
-[![](https://e3d-online.com/wp/wp-content/uploads/2018/11/canvas-image-Recovered.jpg)](https://e3d-online.com/catalogsearch/result/?q=Gates)**Design improvements**
+[![](https://e3d-online.com/wp/wp-content/uploads/2018/11/canvas-image-Recovered.jpg)](../../../catalogsearch/result/index.html)**Design improvements**
 
 ### Pulleys & Idlers
 
@@ -66,7 +66,7 @@ But for this system to work properly the Gates belts need to be paired with Gate
 
 #### **Pulleys**
 
-These come in standard 5mm bore, with dual grub-screw holes. Suitable for attaching to most [NEMA17](https://e3d-online.com/catalogsearch/result/index/?cat=317&q=motors) motors with a 5mm shaft.
+These come in standard 5mm bore, with dual grub-screw holes. Suitable for attaching to most [NEMA17](../../../catalogsearch/result/index/index.html) motors with a 5mm shaft.
 
 #### **Toothed Idlers**
 
@@ -78,14 +78,14 @@ Smooth idlers complete our offering by providing idlers with precisely and caref
 
 Not only this, but Gates’ smoothed idlers have correct flanges, clearance and are super concentric, meaning the diameter and positioning of the centreline is precisely aligned to keep the belt straight and true.
 
-![](../../../pictures/IMG_4196-600x478_large.jpg)[![](https://e3d-online.com/wp/wp-content/uploads/2018/11/IMG_4196-600x478.jpg)](https://e3d-online.com/catalogsearch/result/?q=Gates)
+![](../../../pictures/IMG_4196-600x478_large.jpg)[![](https://e3d-online.com/wp/wp-content/uploads/2018/11/IMG_4196-600x478.jpg)](../../../catalogsearch/result/index.html)
 
 ### We Needed These Belts in Our Life
 
-We're sure you’ve heard of our recent endeavours into the magical world of ‘[ToolChanging’](https://e3d-online.com/blog/2018/08/20/e3d-tool-changer-and-motion-system-beta-30-incoming/). Well, when considering which belts (and pulleys) to use in the E3D Tool-Changer all of our engineers were in unanimous agreement that the tool changer needs to have genuine Gates Belts. These belts are widely known to be the finest belts out there- running smoother, and with more accuracy than any other belt on the market. It was then that one of the team jestingly pointed out that we don’t even sell these belts to our customers. Well why the hell don’t we!?
+We're sure you’ve heard of our recent endeavours into the magical world of ‘[ToolChanging’](../../../blog/2018/08/20/e3d-tool-changer-and-motion-system-beta-30-incoming/index.html). Well, when considering which belts (and pulleys) to use in the E3D Tool-Changer all of our engineers were in unanimous agreement that the tool changer needs to have genuine Gates Belts. These belts are widely known to be the finest belts out there- running smoother, and with more accuracy than any other belt on the market. It was then that one of the team jestingly pointed out that we don’t even sell these belts to our customers. Well why the hell don’t we!?
 
 ### Verdict
 
-We at E3D are both delighted and proud to be stocking Genuine Gates belts for our customers at long last. The effort that goes into their production and quality control really pays off. Gates offer a standard other belt providers just can’t reach. If you’re interested in purchasing official Gates Powergrip® belts please [click here.](https://e3d-online.com/catalogsearch/result/?q=Gates)
+We at E3D are both delighted and proud to be stocking Genuine Gates belts for our customers at long last. The effort that goes into their production and quality control really pays off. Gates offer a standard other belt providers just can’t reach. If you’re interested in purchasing official Gates Powergrip® belts please [click here.](../../../catalogsearch/result/index.html)
 
 [Back to blog](../index.html)

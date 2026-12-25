@@ -37,7 +37,7 @@ In about 2014, after a couple of years working with my Solidoodle it became obvi
 
 **Nice! Is the V6 your favourite E3D product?**
 
-My favourite is probably the [E3D ToolChanger](https://e3d-online.com/pages/toolchanger). The ability to use so many different materials and add other types of tools like CNC routers is simply amazing and drives the capabilities of FDM forward.
+My favourite is probably the [E3D ToolChanger](../../../pages/toolchanger/index.html). The ability to use so many different materials and add other types of tools like CNC routers is simply amazing and drives the capabilities of FDM forward.
 
 Aside from that, I’d say that my [Hemera extruder](../../../products/revo-hemera-xs/index.html) was a big game changer for me. I’m a big fan of flexible materials, so being able to 3D print them fast without material slipping out of the filament path has been amazing.
 

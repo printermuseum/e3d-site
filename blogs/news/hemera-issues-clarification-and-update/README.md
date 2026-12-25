@@ -15,9 +15,9 @@ As is sometimes the case with new products, the initial batch had some teething 
 
 There are more details below, however in summary:
 
-* There have been some issues with **misalignment of gears**. If this has happened to you then contact [customer support](https://e3d-online.com/contact), we will replace a couple of components to rectify the issue.
+* There have been some issues with **misalignment of gears**. If this has happened to you then contact [customer support](../../../contact/index.html), we will replace a couple of components to rectify the issue.
   This issue has now been fully resolved by our engineering team.
-* There have been some issues with **cracking gears**. If this has happened to you then contact [customer support](https://e3d-online.com/contact), we will replace the affected shaft to rectify the issue.
+* There have been some issues with **cracking gears**. If this has happened to you then contact [customer support](../../../contact/index.html), we will replace the affected shaft to rectify the issue.
   The issue has now been fully resolved by our engineering team.
 * There is a **cosmetic defect with the heatsink pin** - some Hemera heatsinks have a small cosmetic defect where swarf from pressing in the idler-pivot-pin protrudes through the front of the heatsink. This does not affect functionality.
   We are still exploring solutions for this.

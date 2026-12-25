@@ -38,7 +38,7 @@ The construction and materials used in these [heaters](https://e3d-online.com/h
 
 Naturally, printing at such high temperatures bears several risks. For one, our standard aluminium blocks can soften when used with these heater cartridges, and even our hardened steel nozzles will lose some of their hardness (we’re not kidding when we say these badbois get super hot).
 
-For this reason, we strongly recommend using these heater cartridges with our nickel [plated copper](https://e3d-online.com/high-temperature-range) range of products, and as a bonus this will offer more effective thermal conductivity and increased thermal mass.
+For this reason, we strongly recommend using these heater cartridges with our nickel [plated copper](../../../high-temperature-range/index.html) range of products, and as a bonus this will offer more effective thermal conductivity and increased thermal mass.
 
 Also, in regard to the 12V version, some printers' electronics are not able to withstand the current required by the heaters. If this is your case, and/or you want to eliminate the risk of blowing your board up, please purchase a MOSFET board. 
 
@@ -77,9 +77,9 @@ This caution is also extended due to the fact that unlike most print beds, these
 
 ### We recommend pairing these High Temperature products with our Plated Copper Range
 
-![](../../../pictures/copper_blocks_nozzles_web_1_9-600x400_large.jpg)[![](https://e3d-online.com/wp/wp-content/uploads/2018/10/copper_blocks_nozzles_web_1_9-600x400.jpg)](https://e3d-online.com/high-temperature-range)**Plated Copper Heater Blocks**
+![](../../../pictures/copper_blocks_nozzles_web_1_9-600x400_large.jpg)[![](https://e3d-online.com/wp/wp-content/uploads/2018/10/copper_blocks_nozzles_web_1_9-600x400.jpg)](../../../high-temperature-range/index.html)**Plated Copper Heater Blocks**
 
-Unlike aluminium or hardened steel, [plated copper components](https://e3d-online.com/high-temperature-range) stay strong and don’t soften when operating at higher temperatures. The components also boast a slick ‘plated’ coating reducing build up of molten material on the nozzle.
+Unlike aluminium or hardened steel, [plated copper components](../../../high-temperature-range/index.html) stay strong and don’t soften when operating at higher temperatures. The components also boast a slick ‘plated’ coating reducing build up of molten material on the nozzle.
 
 Whether you’re a maker who’s tired of the basic materials and wants to experiment with printing advanced materials or you've just 'got to have it all' when it comes to upgrading your printer, our high temperature range of components can represent a powerful upgrade to any 3D printer. 
 

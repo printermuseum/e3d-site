@@ -59,7 +59,7 @@ I’m very torn between whether my favourite 3D printing HotEnd is V6 or [Volcan
 
 **Do you have a dream 3D printing setup?**
 
-There are probably quite a few 3D printers that I would love to get my hands on to try, but I think if I had to narrow it down, the [ToolChanger](https://e3d-online.com/pages/toolchanger) is right at the top of the list because it can do SO MANY things, [beyond even additive manufacturing](../hemera-toolchanger/index.html). That would also give me an opportunity to get to try out more different HotEnds, like the [Revo](https://e3d-online.com/pages/revo)!
+There are probably quite a few 3D printers that I would love to get my hands on to try, but I think if I had to narrow it down, the [ToolChanger](../../../pages/toolchanger/index.html) is right at the top of the list because it can do SO MANY things, [beyond even additive manufacturing](../hemera-toolchanger/index.html). That would also give me an opportunity to get to try out more different HotEnds, like the [Revo](https://e3d-online.com/pages/revo)!
 
 **What about 3D printing materials? I bet you’ve seen a few of those in your time.**
 

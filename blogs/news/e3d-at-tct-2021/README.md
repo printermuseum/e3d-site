@@ -75,7 +75,7 @@ We’ll be talking more about this very soon, and don’t worry – there’s a 
 
 ## **5. We got a ToolChanger onto** Linus Tech Tips!
 
-Our [ToolChanger research platform](https://e3d-online.com/pages/toolchanger "E3D ToolChanger Motion System") was featured on our TCT booth, complete with [Hemera toolheads](https://e3d-online.com/products/toolchanger-tools "Hemera ToolChanger tools") and RapidChange nozzles. But what was more exciting to us is YouTube megastar Linus Tech Tips launched his latest video on his channel to millions of viewers all over the world!
+Our [ToolChanger research platform](../../../pages/toolchanger/index.html "E3D ToolChanger Motion System") was featured on our TCT booth, complete with [Hemera toolheads](https://e3d-online.com/products/toolchanger-tools "Hemera ToolChanger tools") and RapidChange nozzles. But what was more exciting to us is YouTube megastar Linus Tech Tips launched his latest video on his channel to millions of viewers all over the world!
 
 See the full video from [Linus Tech Tips](https://youtu.be/C3xeBlEuufw?t=75 "E3D ToolChanger Linux Tech Tips").
 

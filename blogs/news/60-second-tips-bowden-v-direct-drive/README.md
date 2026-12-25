@@ -53,7 +53,7 @@ The printer’s confusion is the direct cause of [ghosting](https://www.youtube
 
 You can lower the risk of your printer getting confused by slowing down the print speed.
 
-If slowing down your print speed fails, it’s likely that you have an issue with the printer’s belts. We at E3D recently started selling a range of high-quality [Gates Belts](https://e3d-online.com/blog/2018/11/29/gates-belts-pulleys-and-idlers-now-available/) which are precisely designed to eliminate these types of inaccuracies and keep your printer from ghosting on you.
+If slowing down your print speed fails, it’s likely that you have an issue with the printer’s belts. We at E3D recently started selling a range of high-quality [Gates Belts](../../../blog/2018/11/29/gates-belts-pulleys-and-idlers-now-available/index.html) which are precisely designed to eliminate these types of inaccuracies and keep your printer from ghosting on you.
 
 ![](../../../pictures/layer-shift-600x450_large.jpg)
 
@@ -87,7 +87,7 @@ Don’t misunderstand, they can be printable with a bowden setup, but they’re 
 
 Some flexible filaments are easier to print with than others. Put bluntly, the more flaccid your filament is, the more tedious it is to print with.
 
-Ultimately, there are plenty of great printers out there, some of them are Bowden, some Direct Drive. Whichever method you choose to feed your filament, make sure you're feeding to the [right place](https://e3d-online.com/v6-all-metal-hotend).
+Ultimately, there are plenty of great printers out there, some of them are Bowden, some Direct Drive. Whichever method you choose to feed your filament, make sure you're feeding to the [right place](../../../v6-all-metal-hotend/index.html).
 
 ![](../../../pictures/v6-hero_large.jpg)
 

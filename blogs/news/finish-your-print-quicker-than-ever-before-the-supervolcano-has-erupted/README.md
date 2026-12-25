@@ -9,7 +9,7 @@ Share
 
 Link
 
-TLDR: The [SuperVolcano](https://e3d-online.com/the-e3d-supervolcano) has up to 11x the volumetric throughput of the V6, boasts a very long heatzone, extra powerful heater, and is now available in our full range of nozzles.
+TLDR: The [SuperVolcano](../../../the-e3d-supervolcano/index.html) has up to 11x the volumetric throughput of the V6, boasts a very long heatzone, extra powerful heater, and is now available in our full range of nozzles.
 
 Let's rewind back to 2014, almost a lifetime ago in 3D printing years, back to when we introduced the Volcano to the E3D ecosystem.
 
@@ -69,7 +69,7 @@ Well our SuperVolcano managed to print a benchy 11.92 times the volume (225% sca
 
 \*These figures are from our internal testing, please note yours may vary.
 
-Taken aback by all the numbers? All you really need to know is that the [SuperVolcano](https://e3d-online.com/the-e3d-supervolcano) has upto 11x the volumetric throughput of the market leading V6 HotEnd.
+Taken aback by all the numbers? All you really need to know is that the [SuperVolcano](../../../the-e3d-supervolcano/index.html) has upto 11x the volumetric throughput of the market leading V6 HotEnd.
 
 To finish the speed tests we went big, REALLY BIG. We printed a 925% benchy which stands at 44cm tall. This was printed with a 1.4mm nozzle on a SuperVolcano with 1.65mm track widths and 1.00mm layer heights and took only 19hrs 45mins. For perspective, a standard 0.4mm V6 took 27hrs 6mins to print a 500% benchy.
 
@@ -109,6 +109,6 @@ First off, the 12V version draws current to a point where a high percentage of p
 
 Secondly, if you were to get thermal runaway with an 80W heater in an aluminium block, the aluminium would get dangerously soft. To overcome this, the SuperVolcano comes as standard with a nickel plated copper block. This has been thoroughly tested and even when glowing red hot due to the heater being plugged directly into an overclocked PSU, the block remains solid. Full health and safety information can be found in the product [Datasheet.](https://e3d-online.zendesk.com/hc/en-us/categories/360002693217-SuperVolcano)
 
-# Get a [SuperVolcano](https://e3d-online.com/the-e3d-supervolcano) today
+# Get a [SuperVolcano](../../../the-e3d-supervolcano/index.html) today
 
 [Back to blog](../index.html)

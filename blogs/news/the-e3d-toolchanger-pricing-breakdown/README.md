@@ -9,7 +9,7 @@ Share
 
 Link
 
-# [Out of Beta and Available to Buy Now!](https://e3d-online.com/pages/toolchanger)
+# [Out of Beta and Available to Buy Now!](../../../pages/toolchanger/index.html)
 
 It seems that we didn't make things totally clear in our last post (sorry), so let us clarify a few things. Maybe you felt duped when you saw that you'd be buying 4 more Titans when you've already got some lying around, well don't panic... Each of the individual items that would make up a full ToolChanger and Motion System kit will be available to purchase as individual items, you do **NOT**have to buy the complete kit. Our price indication in the previous blog was to give you a rough idea of how much it would set you back if you were to buy everything. For those of you that won't need the full kit, here's a price breakdown of the parts (remember these aren't set in stone and **exclude** VAT):
 

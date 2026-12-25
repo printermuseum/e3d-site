@@ -51,7 +51,7 @@ The [PancakeBot](http://www.pancakebot.com/) was really cool - of course - 3D 
 
 ## **ToolChanging > Printing**
 
-Exhibiting at [MRRF](https://e3d-online.com/blog/2019/04/05/experiencing-midwest-reprap-festival-mrrf-for-the-first-time/) last month we observed something interesting with those viewing the ToolChanger at our stand. Individuals would crowd around, intensely watching for minutes on end. As it turns out they were not nearly as fascinated with the fantastic print quality as their behaviour might suggest; they were in fact waiting to see a 'tool change' which made more sense. Makers didn’t want to see a printer, they’d seen that a million times- they wanted to see the [E3D ToolChanger](https://e3d-online.com/blog/2019/02/05/the-e3d-toolchanger-pricing-breakdown/).
+Exhibiting at [MRRF](../../../blog/2019/04/05/experiencing-midwest-reprap-festival-mrrf-for-the-first-time/index.html) last month we observed something interesting with those viewing the ToolChanger at our stand. Individuals would crowd around, intensely watching for minutes on end. As it turns out they were not nearly as fascinated with the fantastic print quality as their behaviour might suggest; they were in fact waiting to see a 'tool change' which made more sense. Makers didn’t want to see a printer, they’d seen that a million times- they wanted to see the [E3D ToolChanger](../../../blog/2019/02/05/the-e3d-toolchanger-pricing-breakdown/index.html).
 
 There's nothing like giving the customers what they want so we set up a 'extrusion-less demo' for the exhibition. Plus if anyone wanted to see the ToolChanger actually printing, Adam Engberg from Uppsala University has his printing on the [Duet3D](https://www.duet3d.com/) stand which was directly next door to us running some neat multi material prints. Our demo consisted of 2 V6's and a SuperVolcano which danced around the build volume at the insane speed of 500mm/s. Then the cherry on top? An inspection camera tool head with a live feed hooked up to a monitor in front of the ToolChanger.
 
@@ -65,7 +65,7 @@ In a similar vein, we thought it'd be nice to have some more interactive pieces.
 
 ## **The Finest of Guests**
 
-We were blessed with fantastic company during our time in Sweden and took the opportunity to take both Joe Casha ([3DMN](https://www.youtube.com/channel/UC2Tc0TsvFxC83zF1w5x1PWQ)) and *Torbjörn* Ludvigsen ([Hang Printer Project](https://e3d-online.com/blog/2018/06/28/my-month-as-a-special-guest-at-e3d/)) out for meals to catch up. 
+We were blessed with fantastic company during our time in Sweden and took the opportunity to take both Joe Casha ([3DMN](https://www.youtube.com/channel/UC2Tc0TsvFxC83zF1w5x1PWQ)) and *Torbjörn* Ludvigsen ([Hang Printer Project](../../../blog/2018/06/28/my-month-as-a-special-guest-at-e3d/index.html)) out for meals to catch up. 
 
 ![](../../../pictures/torbjorn-475x600_large.jpg)
 

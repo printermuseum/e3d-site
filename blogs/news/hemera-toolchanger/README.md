@@ -25,7 +25,7 @@ A [Hemera Direct Drive](../e3d-hemera-a-3d-printer-extrusion-system/index.html "
 
 # **Four tools, one printer**
 
-A [ToolChanger](https://e3d-online.com/pages/toolchanger "ToolChanger") is more than just another 3D printer – it can be fitted with a variety of custom tools to enhance your additive manufacturing process in different ways:
+A [ToolChanger](../../../pages/toolchanger/index.html "ToolChanger") is more than just another 3D printer – it can be fitted with a variety of custom tools to enhance your additive manufacturing process in different ways:
 
 * Combine the 3D printing extrusion systems we sell with [community-developed rotary milling tools](../asmbl/index.html "E3D ToolChanger ASMBL") for in-process subtractive manufacturing
 * Add custom auxiliary tools like cameras or microscopes for in-process print inspection
@@ -51,7 +51,7 @@ A [ToolChanger](https://e3d-online.com/pages/toolchanger "ToolChanger") is more 
 
 *Filament Frenzy*
 
- “I’m passionate about multicolour 3D printing, and I believe the [ToolChanger](https://e3d-online.com/pages/toolchanger "ToolChanger") is revolutionary for this. The ability to change tools removes many of the current multicolour restrictions and opens a great deal of possibilities.
+ “I’m passionate about multicolour 3D printing, and I believe the [ToolChanger](../../../pages/toolchanger/index.html "ToolChanger") is revolutionary for this. The ability to change tools removes many of the current multicolour restrictions and opens a great deal of possibilities.
 
 ![E3D ToolChanger, Hemera](../../../pictures/mask_thing.jpg)
 

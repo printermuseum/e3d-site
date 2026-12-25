@@ -29,7 +29,7 @@ I’ve been involved in 3D printing since 2008 while I was living in San Francis
 
 Partnering with E3D means I can supply my customers with E3D products, which is a cornerstone of what makes Printed Solid what it is today. We’re known for giving the right answers and right solutions for 3D printing and I don’t think we can do that without E3D.
 
-We also get to help out with [community competitions](https://e3d-online.com/blogs/news/brad-s-community-competition-show-off-your-comic-related-builds)!
+We also get to help out with [community competitions](../brad-s-community-competition-show-off-your-comic-related-builds/index.html)!
 
 ## **Which E3D products are most popular with your customers?**
 
