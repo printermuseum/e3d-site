@@ -13,9 +13,9 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 * [File history](#filehistory)
 * [File usage](#filelinks)
 
-[![](http://wiki.e3d-online.com:80/resources/assets/file-type-icons/fileicon-pdf.png)](http://wiki.e3d-online.com:80/images/3/3a/V6-NOZZLE-ALL.pdf)
+[![](http://wiki.e3d-online.com:80/resources/assets/file-type-icons/fileicon-pdf.png)](../../images/3/3a/V6-NOZZLE-ALL.pdf)
 
-[V6-NOZZLE-ALL.pdf](http://wiki.e3d-online.com:80/images/3/3a/V6-NOZZLE-ALL.pdf "V6-NOZZLE-ALL.pdf") ‎(file size: 107 KB, MIME type: application/pdf)
+[V6-NOZZLE-ALL.pdf](../../images/3/3a/V6-NOZZLE-ALL.pdf "V6-NOZZLE-ALL.pdf") ‎(file size: 107 KB, MIME type: application/pdf)
 
 ## File history
 
@@ -24,7 +24,7 @@ Click on a date/time to view the file as it appeared at that time.
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 |  | Date/Time | Dimensions | User | Comment |
-| current | [15:22, 5 July 2016](http://wiki.e3d-online.com:80/images/3/3a/V6-NOZZLE-ALL.pdf) | (107 KB) | [Alden](http://wiki.e3d-online.com:80/wiki/User:Alden "User:Alden")  ([Talk](http://wiki.e3d-online.com:80/wiki/User_talk:Alden "User talk:Alden") | [contribs](http://wiki.e3d-online.com:80/wiki/Special:Contributions/Alden "Special:Contributions/Alden")) |  |
+| current | [15:22, 5 July 2016](../../images/3/3a/V6-NOZZLE-ALL.pdf) | (107 KB) | [Alden](http://wiki.e3d-online.com:80/wiki/User:Alden "User:Alden")  ([Talk](http://wiki.e3d-online.com:80/wiki/User_talk:Alden "User talk:Alden") | [contribs](http://wiki.e3d-online.com:80/wiki/Special:Contributions/Alden "Special:Contributions/Alden")) |  |
 
 * You cannot overwrite this file.
 

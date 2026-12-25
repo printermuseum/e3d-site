@@ -13,9 +13,9 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 * [File history](#filehistory)
 * [File usage](#filelinks)
 
-[![](http://wiki.e3d-online.com:80/resources/assets/file-type-icons/fileicon-pdf.png)](http://wiki.e3d-online.com:80/images/a/ad/Volcano_Nozzle.pdf)
+[![](http://wiki.e3d-online.com:80/resources/assets/file-type-icons/fileicon-pdf.png)](../../images/a/ad/Volcano_Nozzle.pdf)
 
-[Volcano\_Nozzle.pdf](http://wiki.e3d-online.com:80/images/a/ad/Volcano_Nozzle.pdf "Volcano Nozzle.pdf") ‎(file size: 103 KB, MIME type: application/pdf)
+[Volcano\_Nozzle.pdf](../../images/a/ad/Volcano_Nozzle.pdf "Volcano Nozzle.pdf") ‎(file size: 103 KB, MIME type: application/pdf)
 
 ## File history
 
@@ -24,7 +24,7 @@ Click on a date/time to view the file as it appeared at that time.
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 |  | Date/Time | Dimensions | User | Comment |
-| current | [12:11, 5 July 2016](http://wiki.e3d-online.com:80/images/a/ad/Volcano_Nozzle.pdf) | (103 KB) | [Alden](http://wiki.e3d-online.com:80/wiki/User:Alden "User:Alden")  ([Talk](http://wiki.e3d-online.com:80/wiki/User_talk:Alden "User talk:Alden") | [contribs](http://wiki.e3d-online.com:80/wiki/Special:Contributions/Alden "Special:Contributions/Alden")) |  |
+| current | [12:11, 5 July 2016](../../images/a/ad/Volcano_Nozzle.pdf) | (103 KB) | [Alden](http://wiki.e3d-online.com:80/wiki/User:Alden "User:Alden")  ([Talk](http://wiki.e3d-online.com:80/wiki/User_talk:Alden "User talk:Alden") | [contribs](http://wiki.e3d-online.com:80/wiki/Special:Contributions/Alden "Special:Contributions/Alden")) |  |
 |  | [12:11, 5 July 2016](http://wiki.e3d-online.com:80/images/archive/a/ad/20160705111143%21Volcano_Nozzle.pdf) | (103 KB) | [Alden](http://wiki.e3d-online.com:80/wiki/User:Alden "User:Alden")  ([Talk](http://wiki.e3d-online.com:80/wiki/User_talk:Alden "User talk:Alden") | [contribs](http://wiki.e3d-online.com:80/wiki/Special:Contributions/Alden "Special:Contributions/Alden")) |  |
 
 * You cannot overwrite this file.
