@@ -2,7 +2,7 @@
 
 **This is not the shop.** It is a copy of [e3d-online.com](https://e3d-online.com/), made by the [Printer Museum Archives](https://printermuseum.xyz)
 so that manuals, drawings and product information stay available if they ever go offline. Last updated
-24 December 2026; still growing: more pages are added as they are copied.
+25 December 2026; still growing: more pages are added as they are copied.
 
 - **Buy there:** [https://e3d-online.com/](https://e3d-online.com/). Prices and stock shown here are old.
 - **Rights:** the text, photos, drawings and trademarks belong to E3D-Online Ltd or to whoever is named beside them. Files with
