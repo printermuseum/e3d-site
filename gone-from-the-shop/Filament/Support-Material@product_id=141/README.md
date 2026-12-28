@@ -7,7 +7,7 @@
 
 [![PVA - Nautural Colour - 1.75mm - 500g](http://e3d-online.com/image/cache/data/P2P/pva-filament-228x228.jpg "PVA - Nautural Colour - 1.75mm - 500g")](http://e3d-online.com/image/cache/data/P2P/pva-filament-500x500.jpg "PVA - Nautural Colour - 1.75mm - 500g")
 
-Brand: [E3D Filament](http://e3d-online.com/E3D-Filament)
+Brand: [E3D Filament](../../E3D-Filament/README.md)
 Availability: In Stock
 
 Price: £30.00 (Excludes VAT for UK/EU customers)

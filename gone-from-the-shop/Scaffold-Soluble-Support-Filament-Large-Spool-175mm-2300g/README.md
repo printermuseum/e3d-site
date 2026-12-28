@@ -122,9 +122,9 @@ Continue
 
 Related Products
 
-[![spoolWorks Edge Filament - 'Oxford' Blue](http://e3d-online.com/image/cache/data/spoolWorks/sw-OxfordBlue22-Edge-web-250x250.png "spoolWorks Edge Filament - 'Oxford' Blue")](http://e3d-online.com/Spoolworks-Oxford-Blue22-3D-Printer-Filament)
+[![spoolWorks Edge Filament - 'Oxford' Blue](http://e3d-online.com/image/cache/data/spoolWorks/sw-OxfordBlue22-Edge-web-250x250.png "spoolWorks Edge Filament - 'Oxford' Blue")](../Spoolworks-Oxford-Blue22-3D-Printer-Filament/README.md)
 
-[spoolWorks Edge Filament - 'Oxford' Blue](http://e3d-online.com/Spoolworks-Oxford-Blue22-3D-Printer-Filament)
+[spoolWorks Edge Filament - 'Oxford' Blue](../Spoolworks-Oxford-Blue22-3D-Printer-Filament/README.md)
 
 £27.50
 
@@ -240,9 +240,9 @@ Add to Wish List
 
 Add to Compare
 
-[![spoolWorks Scaffold Filament - 1.75mm - 500g](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "spoolWorks Scaffold Filament - 1.75mm - 500g")](http://e3d-online.com/E3D-175-SCAFFOLD-GREY)
+[![spoolWorks Scaffold Filament - 1.75mm - 500g](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "spoolWorks Scaffold Filament - 1.75mm - 500g")](../E3D-175-SCAFFOLD-GREY/README.md)
 
-[spoolWorks Scaffold Filament - 1.75mm - 500g](http://e3d-online.com/E3D-175-SCAFFOLD-GREY)
+[spoolWorks Scaffold Filament - 1.75mm - 500g](../E3D-175-SCAFFOLD-GREY/README.md)
 
 body {
 font-family: "verdana"

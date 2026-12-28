@@ -1,0 +1,213 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20151001065248/http://e3d-online.com:80/By-Property/Engineering-Plastics/F-E3D-175-PMMA-GREEN from 2015-10-01. Text and pictures belong to E3D-Online Ltd.
+
+# E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg
+
+# E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg
+
+[![E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg](http://e3d-online.com/image/cache/data/filament/E3DEveryday/Premium/PMMA-green-edited-500x500.png "E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg")](http://e3d-online.com/image/cache/data/filament/E3DEveryday/Premium/PMMA-green-edited-1000x1000.png "E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg")
+
+Click Image for Gallery
+
+[![E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg](http://e3d-online.com/image/cache/data/filament/E3DEveryday/Premium/PMMA-green-edited-250x250.png "E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg")](http://e3d-online.com/image/cache/data/filament/E3DEveryday/Premium/PMMA-green-edited-1000x1000.png "E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg")
+[![E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg](http://e3d-online.com/image/cache/data/filament/E3DEveryday/Premium/PMMA-green-edited-closeup-250x250.png "E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg")](http://e3d-online.com/image/cache/data/filament/E3DEveryday/Premium/PMMA-green-edited-closeup-1000x1000.png "E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg")
+
+[![E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg](http://e3d-online.com/image/cache/data/filament/E3DEveryday/Premium/PMMA-green-edited-500x500.png "E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg")](http://e3d-online.com/image/cache/data/filament/E3DEveryday/Premium/PMMA-green-edited-1000x1000.png "E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg")
+[![E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg](http://e3d-online.com/image/cache/data/filament/E3DEveryday/Premium/PMMA-green-edited-closeup-250x250.png "E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg")](http://e3d-online.com/image/cache/data/filament/E3DEveryday/Premium/PMMA-green-edited-closeup-1000x1000.png "E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg")
+
+Brand: [E3D Filament](../../../../index.php/README.md)
+Product Code: All
+Availability: In Stock
+
+£25.00
+
+(Excludes VAT for UK/EU customers)
+
+Add to Wish List
+Add to Compare
+
+[Description](#tab-description)
+[Reviews (0)](#tab-review)
+[Related Products (5)](#tab-related)
+
+Acrylic or PMMA is a highly transparent material that is also very rigid.
+
+Widely used by hobbyists and industry for objects that need to be transparent and rigid. Often used in toys, for window panes, and light diffusers. This material is extruded from premium Altuglas resin and exhibits exceptional clarity.
+
+PMMA prints at similar settings to ABS filaments. Prints beautifully onto a UHU-Stic coated heated bed at 120C, with the hotend at 240C.
+
+Manufactured inside the EU at a facility with which we work closely. Guaranteed to be ±0.05mm in tolerance, but is usually ±0.02mm or better.
+
+| **Property** | **Value** |
+| --- | --- |
+| Diameter | 1.75mm ± 0.05 |
+| Minimum Weight | 1kg |
+| Processing Temp. | 235- 250ºC |
+| Bed Temp | 120ºC+ |
+|  |  |
+
+**Your Name:**
+
+**Your Review:**Note: HTML is not translated!
+
+**Rating:** Bad 
+ 
+ 
+ 
+ 
+ Good
+
+**Enter the code in the box below:**
+
+![](http://e3d-online.com:80/By-Property/Engineering-Plastics/index.php?route=product/product/captcha)
+
+Continue
+
+**Tags:**
+[ABS](../../../../index.php/README.md),
+[MG94](../../../../index.php/README.md),
+[Filament](../../../../index.php/README.md),
+[RepRap](../../../../index.php/README.md),
+[Strong](../../../../index.php/README.md),
+[Engineering](../../../../index.php/README.md),
+[Quality](../../../../index.php/README.md),
+[Premium](../../../../index.php/README.md),
+[PMMA](../../../../index.php/README.md),
+[Acrylic](../../../../index.php/README.md),
+[Green](../../../../index.php/README.md),
+[Transparent](../../../../index.php/README.md),
+[Translucent](../../../../index.php/README.md),
+
+Related Products
+
+[![E3D Premium - Flex-PolyEster (Shore 45D) - Black - 1.75mm - 500g](http://e3d-online.com/image/cache/data/filament/P2P/filament_black_1_2-250x250.jpg "E3D Premium - Flex-PolyEster (Shore 45D) - Black - 1.75mm - 500g")](http://e3d-online.com/Flex-PolyEster-Shore-45D-Black-1.75mm-500g)
+
+[E3D Premium - Flex-PolyEster (Shore 45D) - Black - 1.75mm - 500g](http://e3d-online.com/Flex-PolyEster-Shore-45D-Black-1.75mm-500g)
+
+£28.00
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![E3D Everyday - ABS - Black - 1.75mm - 750g](http://e3d-online.com/image/cache/data/filament/E3DEveryday/E3D_Everday/BlackDetail-250x250.jpg "E3D Everyday - ABS - Black - 1.75mm - 750g")](../../../E3D-Everyday-ABS-175-Black/README.md)
+
+[E3D Everyday - ABS - Black - 1.75mm - 750g](../../../E3D-Everyday-ABS-175-Black/README.md)
+
+£12.50
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![E3D Premium - Nylon PA12 - White - 1.75mm - 500g](http://e3d-online.com/image/cache/data/filament/E3DEveryday/Premium/PA12-250x250.jpg "E3D Premium - Nylon PA12 - White - 1.75mm - 500g")](http://e3d-online.com/PA12-1.75mm-White)
+
+[E3D Premium - Nylon PA12 - White - 1.75mm - 500g](http://e3d-online.com/PA12-1.75mm-White)
+
+£29.00
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![E3D Premium - ABS MG94 - Red - 1.75mm - 1kg](http://e3d-online.com/image/cache/data/Premium/mg94/red-mg94-web-250x250.gif "E3D Premium - ABS MG94 - Red - 1.75mm - 1kg")](../../../E3D-Premium-MG94-175-Red/README.md)
+
+[E3D Premium - ABS MG94 - Red - 1.75mm - 1kg](../../../E3D-Premium-MG94-175-Red/README.md)
+
+£25.00
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![E3D Premium - Acrylic PMMA - Clear - 1.75mm - 1kg](http://e3d-online.com/image/cache/data/filament/E3DEveryday/Premium/PMMA-clear-edited-250x250.png "E3D Premium - Acrylic PMMA - Clear - 1.75mm - 1kg")](../../../F-E3D-175-PMMA-CLEAR/README.md)
+
+[E3D Premium - Acrylic PMMA - Clear - 1.75mm - 1kg](../../../F-E3D-175-PMMA-CLEAR/README.md)
+
+£25.00
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+Also Bought
+
+[![E3D Premium - ABS MG94 - Blue - 1.75mm - 1kg](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "E3D Premium - ABS MG94 - Blue - 1.75mm - 1kg")](http://e3d-online.com/E3D-Premium-MG94-175-Blue)
+
+[E3D Premium - ABS MG94 - Blue - 1.75mm - 1kg](http://e3d-online.com/E3D-Premium-MG94-175-Blue)
+
+This is a super-premium grade of ABS for 3D printers, manufactured from Sabic MG94 high flow AB..
+
+£25.00
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![E3D Premium - ABS MG94 - White - 1.75mm - 1kg](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "E3D Premium - ABS MG94 - White - 1.75mm - 1kg")](../../../E3D-Premium-MG94-175-White/README.md)
+
+[E3D Premium - ABS MG94 - White - 1.75mm - 1kg](../../../E3D-Premium-MG94-175-White/README.md)
+
+This is a super-premium grade of ABS for 3D printers, manufactured from Sabic MG94 high flow AB..
+
+£25.00
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg")](http://e3d-online.com/F-E3D-175-PMMA-GREEN)
+
+[E3D Premium - Acrylic PMMA - Green - 1.75mm - 1kg](http://e3d-online.com/F-E3D-175-PMMA-GREEN)
+
+Acrylic or PMMA is a highly transparent material that is also very rigid.Widely used by hobbyist..
+
+£25.00
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![PET - Clear - 1.75mm - 750g](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "PET - Clear - 1.75mm - 750g")](http://e3d-online.com/PET-Clear-1.75mm-750g)
+
+[PET - Clear - 1.75mm - 750g](http://e3d-online.com/PET-Clear-1.75mm-750g)
+
+PET, 1.75mm filament for 3D Printers.PET is a relative newcomer to the 3D printing scene, b..
+
+£24.00
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![E3D Everyday - PLA - Yellow - 1.75mm - 750g](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "E3D Everyday - PLA - Yellow - 1.75mm - 750g")](../../../E3D-Everyday-PLA-175-Yellow/README.md)
+
+[E3D Everyday - PLA - Yellow - 1.75mm - 750g](../../../E3D-Everyday-PLA-175-Yellow/README.md)
+
+This is an awesome quality filament - produces exceptionally beautiful prints, on an easy-..
+
+£12.50
+
+---
+
+Add to Wish List
+
+Add to Compare

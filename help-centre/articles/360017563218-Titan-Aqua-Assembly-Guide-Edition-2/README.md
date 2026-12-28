@@ -22,7 +22,7 @@ Document ID:AG000XX
 |  |  |  |
 | --- | --- | --- |
 | [A. 1x Thermistor cartridge](../../../products/thermistor-cartridge/README.md) | [J. 1x Silicone sock](../../../products/v6-silicone-socks-pack-of-3/README.md) | [S. 1x Idler lever](https://e3d-online.com/products/titan-aqua-coldside-3mm) |
-| [B. 1x Heater cartridge](https://e3d-online.com/products/standard-heater-cartridge?_pos=2&_sid=255d94b31&_ss=r) | [K. 1x M3 x sockethead screw](https://e3d-online.com/products/titan-aqua-fixings-kit) | [T. 1x Filament guide](https://e3d-online.com/products/titan-aqua-guide-2-85mm-standard) |
+| [B. 1x Heater cartridge](https://e3d-online.com/products/standard-heater-cartridge?_pos=2&_sid=255d94b31&_ss=r) | [K. 1x M3 x sockethead screw](https://e3d-online.com/products/titan-aqua-fixings-kit) | [T. 1x Filament guide](../../../gone-from-the-shop/products/titan-aqua-guide-2-85mm-standard/README.md) |
 | [C. 2x Extension cable](https://e3d-online.com/products/fan-thermistor-molex-connector-cable?_pos=1&_sid=1991f4db7&_ss=r) | [L. 1x M3 x domehead screw](https://e3d-online.com/products/titan-aqua-fixings-kit) | [U. 1x Circlip](https://e3d-online.com/products/titan-aqua-fixings-kit) |
 | [D. 1x V6 Heatbreak](../../../products/v6-heat-break/README.md) | [M. 1 x M3 x socket head screw](https://e3d-online.com/products/titan-aqua-fixings-kit) | [V. 2x Collet clip](../../../products/collet-clips-pack-of-2/README.md) |
 | [E. 1x V6 nozzle](https://e3d-online.com/collections/nozzles/products/v6-nozzles) | [N. 1x M3x4 grubscrew](https://e3d-online.com/products/titan-aqua-fixings-kit) | [W. 1x Hobb gear](https://e3d-online.com/products/titan-aqua-hobb-drive) |

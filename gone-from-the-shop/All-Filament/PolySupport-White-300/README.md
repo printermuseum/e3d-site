@@ -134,9 +134,9 @@ Add to Wish List
 
 Add to Compare
 
-[![Fibreglass Sleeving for Insulating Thermistors (100mm)](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "Fibreglass Sleeving for Insulating Thermistors (100mm)")](http://e3d-online.com/Fibreglass-Sleeving)
+[![Fibreglass Sleeving for Insulating Thermistors (100mm)](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "Fibreglass Sleeving for Insulating Thermistors (100mm)")](../../Fibreglass-Sleeving/README.md)
 
-[Fibreglass Sleeving for Insulating Thermistors (100mm)](http://e3d-online.com/Fibreglass-Sleeving)
+[Fibreglass Sleeving for Insulating Thermistors (100mm)](../../Fibreglass-Sleeving/README.md)
 
 Fibreglass sleeving is used in our new v6 HotEnds for easy, neat, and super high temperature insulat..
 

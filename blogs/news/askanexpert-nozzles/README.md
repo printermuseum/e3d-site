@@ -69,7 +69,7 @@ Originally this hole was made at 2mm because that’s the drill size that the te
 
 **Which specific drills are used for the 2mm hole, and what's the point angle**? 
 
-When E3D started the 2mm hole was machined with a standard 118° point drill as this is what they access to. As the company grew they were able to justify custom form drills to create more optimised geometry for flow. As you can see [here](https://e3d-online.dozuki.com/c/V6_Nozzle_Drawings), the point angle is now 60°. 
+When E3D started the 2mm hole was machined with a standard 118° point drill as this is what they access to. As the company grew they were able to justify custom form drills to create more optimised geometry for flow. As you can see [here](../../../gone-from-the-shop/other-hosts/e3d-online.dozuki.com/c/V6_Nozzle_Drawings/README.md), the point angle is now 60°. 
 
  ![](../../../pictures/3.jpg)
 

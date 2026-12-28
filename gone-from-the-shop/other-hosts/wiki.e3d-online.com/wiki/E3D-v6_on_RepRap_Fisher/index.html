@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>E3D-v6 on RepRap Fisher - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-E3D-v6_on_RepRap_Fisher skin-vector action-view vector-animateLayout">
+<div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB"><span dir="auto">E3D-v6 on RepRap Fisher</span></h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB"><div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Tools_Needed"><span class="tocnumber">1</span> <span class="toctext">Tools Needed</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Things_to_Print"><span class="tocnumber">2</span> <span class="toctext">Things to Print</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Things_to_Buy"><span class="tocnumber">3</span> <span class="toctext">Things to Buy</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Assembly_steps"><span class="tocnumber">4</span> <span class="toctext">Assembly steps</span></a>
+<ul>
+<li class="toclevel-2 tocsection-5"><a href="#Effector_Bottom"><span class="tocnumber">4.1</span> <span class="toctext">Effector Bottom</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Fan_Cover_and_Effector_Top"><span class="tocnumber">4.2</span> <span class="toctext">Fan Cover and Effector Top</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-7"><a href="#Config_File_Changes"><span class="tocnumber">5</span> <span class="toctext">Config File Changes</span></a></li>
+</ul>
+</div>
+<h2><span class="mw-headline" id="Tools_Needed">Tools Needed</span></h2>
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherTools.jpg"><img alt="" class="thumbimage" height="225" src="http://wiki.e3d-online.com:80/images/thumb/4/49/ReprapFisherTools.jpg/300px-ReprapFisherTools.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherTools.jpg" title="Enlarge"></a></div>Tools needed for the assembly of the effector.</div></div></div>
+<ul><li> Kapton tape (optional)</li>
+<li> Threadlock,</li>
+<li> A spanner for tightening the nozzles</li>
+<li> A hex screwdriver or allen key for tightening M3 hex bolts. One with a ball end is particularly useful.</li>
+<li> Some pliers or medical forceps for gripping things</li>
+<li> A scalpel might be needed if you cannot get the heatsink through the hole in the fan shroud.</li></ul>
+<p><br clear="all"/>
+</p>
+<h2><span class="mw-headline" id="Things_to_Print">Things to Print</span></h2>
+<ul><li> <a class="external text" href="http://www.thingiverse.com/thing:1503175" rel="nofollow">The effector plate and fan cover</a> Downloadable on thingiverse. </li>
+<li> Optional <a class="external text" href="https://github.com/reprappro/Fisher/blob/master/stl/1247-nozzle-duct.STL" rel="nofollow">Fisher nozzle duct</a> from the official RepRap Fisher github repo. You can use your existing fisher one if you wish.</li></ul>
+<p>The flat bottom effector plate can either be printed or cut out in MDF. I printed it in Formfutura CarbonFill at 240 Degrees using the original Fisher hotend. If you intend on printing high temperature filaments like polycarbonate, then I would recommend getting it laser cut in MDF.
+</p>
+<h2><span class="mw-headline" id="Things_to_Buy">Things to Buy</span></h2>
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherToBuy.jpg"><img alt="" class="thumbimage" height="400" src="http://wiki.e3d-online.com:80/images/thumb/2/20/ReprapFisherToBuy.jpg/300px-ReprapFisherToBuy.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherToBuy.jpg" title="Enlarge"></a></div>Things to buy to build the effector.</div></div></div>
+<ul><li> An E3D v6 kit, 24V or 12V, the duet electronics will support both. Either way you will need to replace the standard 19V power supply supplied with the fisher with either a 12V or a 24V one.</li>
+<li> Some zip ties, available from all good hardware stores, or Amazon, eBay etc. I had some left over from my original fisher kit.</li>
+<li> 10x 16mm M3 Socket Cap Hex Bolts - these can be found on eBay or Amazon, <a class="external text" href="https://www.amazon.co.uk/AHC-K-10018-Stainless-Washers-1270-Piece/dp/B00WMNMIMG/ref=sr_1_13?ie=UTF8&amp;qid=1463340009&amp;sr=8-13&amp;keywords=m3+hex+socket+cap%7C" rel="nofollow">I got one of these sets a while back, as it contains a number of useful sized bolts with nuts.</a></li>
+<li> 3x 6mm M3 Socket Cap Hex Bolts available on eBay or <a class="external text" href="https://www.amazon.co.uk/Bolt-Base-Stainless-Steel-Socket/dp/B00B3RKNQK/ref=sr_1_5?ie=UTF8&amp;qid=1463340263&amp;sr=8-5&amp;keywords=m3+hex+socket+cap+6mm" rel="nofollow">Amazon</a></li>
+<li> 16x Washers - Amazon or eBay, or part of the set mentioned above</li>
+<li> 3x M3 nuts, non nyloc, Amazon or eBay, or part of the set mentioned above</li>
+<li> 6x M3 Nyloc nuts,  Amazon or eBay, or part of the set mentioned above</li>
+<li> 6x M3 threaded 6mm ball joints, <a class="external text" href="https://emaker.io/product/threaded-steel-balls/" rel="nofollow">Available from emaker.io shop</a> <a class="external text" href="http://www.aliexpress.com/item/Carbon-steel-balls-with-thread-hole-6-M3-balls-diameter-thread-size-balls-with-holes-balls/32588853190.html?spm=2114.01010208.3.2.ehf9wp&amp;ws_ab_test=searchweb201556_8,searchweb201602_2_10017_10021_507_10022_10032_10020_10009_10008_10018_10019,searchweb201603_2&amp;btsid=5f50ad11-b7ae-44e5-b8d9-9e0684ec9c87" rel="nofollow">or available on Aliexpress</a></li>
+<li> 1x hotend connector kit, available from <a class="external text" href="http://www.emaker.io" rel="nofollow">emaker.io</a> but not currently listed on their shop, should be available if you send them an email. The other option is to replace the connectors that connect the fan, thermistor and hotend with <a class="external text" href="https://www.amazon.co.uk/Terminal-Female-Connector-Cable-200mm/dp/B019JQ3SAY/ref=sr_1_7?ie=UTF8&amp;qid=1463341226&amp;sr=8-7&amp;keywords=jst+sm+4" rel="nofollow">a JST SM 4 way connector</a> which is the approach I went for.</li>
+<li> Some heatshrink, available from Amazon or eBay.</li></ul>
+<p><br clear="all"/>
+</p>
+<h2><span class="mw-headline" id="Assembly_steps">Assembly steps</span></h2>
+<h3><span class="mw-headline" id="Effector_Bottom">Effector Bottom</span></h3>
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep1.jpg"><img alt="" class="thumbimage" height="400" src="http://wiki.e3d-online.com:80/images/thumb/3/36/ReprapFisherStep1.jpg/300px-ReprapFisherStep1.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep1.jpg" title="Enlarge"></a></div>Step 1</div></div></div> The heatsink is attached to the bottom effector plate using the 3x M3 6mm hex bolts, and the 3x non nyloc nuts.  There should be a washer on the top between the effector and the bolt, and another washer on the bottom between the effector and the nut. The washers top and bottom overlap the fins on the heatsink, and grip it to the effector plate. It is easiest to slide the washer in, and then push the bolt through. make sure they are they are screwed together nice and tight, and then repeat for the other two bolts.
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep2.jpg"><img alt="" class="thumbimage" height="400" src="http://wiki.e3d-online.com:80/images/thumb/6/66/ReprapFisherStep2.jpg/300px-ReprapFisherStep2.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep2.jpg" title="Enlarge"></a></div>Underside view</div></div></div> View from the underside.
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep3.jpg"><img alt="" class="thumbimage" height="400" src="http://wiki.e3d-online.com:80/images/thumb/9/96/ReprapFisherStep3.jpg/300px-ReprapFisherStep3.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep3.jpg" title="Enlarge"></a></div>Electric wiring</div></div></div> Wire the hotend, thermistor and fan to the connector. If you are using the standard emaker connector, then you can follow the <a class="external text" href="https://reprappro.com/documentation/fisher-1/hot-end-assembly/" rel="nofollow">wiring diagram</a> on the official reprap documentation. If you are using the JST-SM connectors, then I would recommend using a female connector for the fan (red and black wire) and thermistor, (blue and green wires), and using a male connector for the hot end, Red and black to one of the hotend wires, and blue and green to the other. This way it is impossible to accidentally connect the fan to the hotend connector and vice-versa. Make sure the joints are covered with heatshrink.
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep4.jpg"><img alt="" class="thumbimage" height="400" src="http://wiki.e3d-online.com:80/images/thumb/2/25/ReprapFisherStep4.jpg/300px-ReprapFisherStep4.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep4.jpg" title="Enlarge"></a></div>As per standard e3d assembly instructions</div></div></div> The rest of the underside of the hotend is assembled as per the standard E3D v6 instructions, <a class="external text" href="../E3D-v6_Assembly/index.html#HotSide" rel="nofollow">Hotside</a>, <a class="external text" href="../E3D-v6_Assembly/index.html#Thermistor" rel="nofollow">Thermistor</a>, <a class="external text" href="../E3D-v6_Assembly/index.html#Heater_Cartridge" rel="nofollow">Heater Cartridge</a>, <a class="external text" href="../E3D-v6_Assembly/index.html#Thermistor_Wire" rel="nofollow">Thermistor Wire</a> and <a class="external text" href="../E3D-v6_Assembly/index.html#Thermal_Compound" rel="nofollow">Thermal Compound</a>. The heatblock should point away from the two holes that are used for the airflow to the nozzle.
+<p><br clear="all"/>
+</p>
+<h3><span class="mw-headline" id="Fan_Cover_and_Effector_Top">Fan Cover and Effector Top</span></h3>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep5.jpg"><img alt="" class="thumbimage" height="400" src="http://wiki.e3d-online.com:80/images/thumb/9/96/ReprapFisherStep5.jpg/300px-ReprapFisherStep5.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep5.jpg" title="Enlarge"></a></div>Top fan cover</div></div></div> The connecting rod joints are assembled <a class="external text" href="https://reprappro.com/documentation/fisher-1/effector-assembly/#Connecting_rod_joints" rel="nofollow">as per the official reprap instructions</a>. Don't forget to threadlock the balls!
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep6.jpg"><img alt="" class="thumbimage" height="400" src="http://wiki.e3d-online.com:80/images/thumb/5/53/ReprapFisherStep6.jpg/300px-ReprapFisherStep6.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep6.jpg" title="Enlarge"></a></div>Top fan cover 2</div></div></div> Add 3x M3 16mm bolts to the holes that go through the top effector to connect to the bottom effector.
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep7.jpg"><img alt="" class="thumbimage" height="400" src="http://wiki.e3d-online.com:80/images/thumb/5/57/ReprapFisherStep7.jpg/300px-ReprapFisherStep7.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep7.jpg" title="Enlarge"></a></div>Top fan cover 3</div></div></div> The top and bottom effectors can now be screwed together. If you struggle to get the top of the heatsink through the hole in the fan shroud, then a little material can be gently reamaed out with a scalpel. the nozzle duct is screwed on through the top bolt in the picture.
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep8.jpg"><img alt="" class="thumbimage" height="400" src="http://wiki.e3d-online.com:80/images/thumb/4/43/ReprapFisherStep8.jpg/300px-ReprapFisherStep8.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep8.jpg" title="Enlarge"></a></div>Top fan cover 4</div></div></div> The wiring can be tidied using zip ties.
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep9.jpg"><img alt="" class="thumbimage" height="400" src="http://wiki.e3d-online.com:80/images/thumb/1/1e/ReprapFisherStep9.jpg/300px-ReprapFisherStep9.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep9.jpg" title="Enlarge"></a></div>Fan attachment 1</div></div></div> The fan can now be screwed to the effector assembly, I found that the best clearance was given by screwing the bottom ones in from the outside, and the top ones in from the inside.
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep10.jpg"><img alt="" class="thumbimage" height="400" src="http://wiki.e3d-online.com:80/images/thumb/1/14/ReprapFisherStep10.jpg/300px-ReprapFisherStep10.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep10.jpg" title="Enlarge"></a></div>Fan attachment 2</div></div></div> The cable holder from the original effector can also be used here, to provide a little strain relief
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep11.jpg"><img alt="" class="thumbimage" height="400" src="http://wiki.e3d-online.com:80/images/thumb/9/97/ReprapFisherStep11.jpg/300px-ReprapFisherStep11.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:ReprapFisherStep11.jpg" title="Enlarge"></a></div>Fan attachment 3</div></div></div> Finally all that is required is to connect the bowden tube, the arms, and the wire connectors.
+<p><br clear="all"/>
+</p>
+<h2><span class="mw-headline" id="Config_File_Changes">Config File Changes</span></h2>
+<p>The first time you try it, I would subtract 5mm from the homed height, by setting replacing the M665 line in config.g with the following:
+</p><p>M665 R81.0 L160.0 B75 H164			; set delta radius, diagonal rod length, printable radius and homed height
+</p><p>Once this is done, you can work out if you have lost any useable height by using the autohome, and then adjusting the H value in the command above. I didn't lose any height but I am using home made carbon fibre arms, rather than the stock acrylic ones.
+</p><p>The thermistor beta value will also need changing, as the e3d uses a different thermistor to that of the stock fisher. This can be done by adding
+B4267   to the M305 parameter in config.g
+</p>
+
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="http://wiki.e3d-online.com/index.php?title=E3D-v6_on_RepRap_Fisher&amp;oldid=6009">http://wiki.e3d-online.com/index.php?title=E3D-v6_on_RepRap_Fisher&amp;oldid=6009</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 21 May 2016, at 18:51.</li>
+<li id="footer-info-viewcount">This page has been accessed 119 times.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="http://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="http://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="http://wiki.e3d-online.com:80/resources/assets/licenses/cc-by.png" width="88"/></a>
+</li>
+<li id="footer-poweredbyico">
+<a href="http://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="http://wiki.e3d-online.com:80/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a>
+</li>
+</ul>
+<div></div>
+</div>
+
+
+
+
+</body>
+</html>

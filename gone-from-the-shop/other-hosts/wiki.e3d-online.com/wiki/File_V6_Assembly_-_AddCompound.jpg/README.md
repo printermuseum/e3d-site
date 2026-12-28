@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 * [File](#file)
 * [File history](#filehistory)
 * [File usage](#filelinks)
@@ -20,22 +18,13 @@ No higher resolution available.
 
 [V6\_Assembly\_-\_AddCompound.jpg](http://wiki.e3d-online.com/images/7/7d/V6_Assembly_-_AddCompound.jpg "V6 Assembly - AddCompound.jpg") ‎(600 × 480 pixels, file size: 140 KB, MIME type: image/jpeg)
 
-## File history
-
-Click on a date/time to view the file as it appeared at that time.
-
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  | Date/Time | Thumbnail | Dimensions | User | Comment |
-| current | [11:03, 9 September 2015](http://wiki.e3d-online.com/images/7/7d/V6_Assembly_-_AddCompound.jpg) | [![Thumbnail for version as of 11:03, 9 September 2015](http://wiki.e3d-online.com/images/thumb/7/7d/V6_Assembly_-_AddCompound.jpg/120px-V6_Assembly_-_AddCompound.jpg)](http://wiki.e3d-online.com/images/7/7d/V6_Assembly_-_AddCompound.jpg) | 600 × 480 (140 KB) | [Sanjay](http://wiki.e3d-online.com/index.php?title=User:Sanjay&action=edit&redlink=1 "User:Sanjay (page does not exist)")  ([Talk](http://wiki.e3d-online.com/index.php?title=User_talk:Sanjay&action=edit&redlink=1 "User talk:Sanjay (page does not exist)") | [contribs](http://wiki.e3d-online.com/wiki/Special:Contributions/Sanjay "Special:Contributions/Sanjay")) |  |
-
 * You cannot overwrite this file.
 
 ## File usage
 
 The following page links to this file:
 
-* [E3D-v6 Assembly](http://wiki.e3d-online.com/wiki/E3D-v6_Assembly "E3D-v6 Assembly")
+* [E3D-v6 Assembly](../E3D-v6_Assembly/index.html "E3D-v6 Assembly")
 
 ## Metadata
 

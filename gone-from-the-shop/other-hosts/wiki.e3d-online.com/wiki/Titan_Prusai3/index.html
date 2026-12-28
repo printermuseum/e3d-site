@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>Titan Prusai3 - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Titan_Prusai3 rootpage-Titan_Prusai3 skin-vector action-view"> <div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<div class="mw-indicators">
+</div>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB">Titan Prusai3</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB"><p>A guide to upgrading your Prusa i3 3D printer to use the E3D-Extruder and a V6 HotEnd.
+</p><p>This guide was originally written by Steve Wood of Gyrobot, many thanks for his contribution. 
+</p><p><br/>
+</p>
+<div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Compatibility"><span class="tocnumber">2</span> <span class="toctext">Compatibility</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#You_Will_Need_.28Links_.26_Downloads.29"><span class="tocnumber">3</span> <span class="toctext">You Will Need (Links &amp; Downloads)</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Required_Tools"><span class="tocnumber">4</span> <span class="toctext">Required Tools</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Leftovers"><span class="tocnumber">5</span> <span class="toctext">Leftovers</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Disassembly"><span class="tocnumber">6</span> <span class="toctext">Disassembly</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Assembly"><span class="tocnumber">7</span> <span class="toctext">Assembly</span></a>
+<ul>
+<li class="toclevel-2 tocsection-8"><a href="#E3D-v6_Assembly"><span class="tocnumber">7.1</span> <span class="toctext">E3D-v6 Assembly</span></a></li>
+<li class="toclevel-2 tocsection-9"><a href="#E3D_Titan_Assembly"><span class="tocnumber">7.2</span> <span class="toctext">E3D Titan Assembly</span></a></li>
+<li class="toclevel-2 tocsection-10"><a href="#Assembling_X-Carriage_onto_Printer"><span class="tocnumber">7.3</span> <span class="toctext">Assembling X-Carriage onto Printer</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-11"><a href="#Electronics"><span class="tocnumber">8</span> <span class="toctext">Electronics</span></a></li>
+<li class="toclevel-1 tocsection-12"><a href="#Firmware"><span class="tocnumber">9</span> <span class="toctext">Firmware</span></a>
+<ul>
+<li class="toclevel-2 tocsection-13"><a href="#For_the_HotEnd"><span class="tocnumber">9.1</span> <span class="toctext">For the HotEnd</span></a></li>
+<li class="toclevel-2 tocsection-14"><a href="#For_the_Extruder."><span class="tocnumber">9.2</span> <span class="toctext">For the Extruder.</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-15"><a href="#Optional_Part_Cooling_Fan_Upgrade"><span class="tocnumber">10</span> <span class="toctext">Optional Part Cooling Fan Upgrade</span></a>
+<ul>
+<li class="toclevel-2 tocsection-16"><a href="#Fan_Electronics"><span class="tocnumber">10.1</span> <span class="toctext">Fan Electronics</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-17"><a href="#Gallery_of_Finished_Conversion."><span class="tocnumber">11</span> <span class="toctext">Gallery of Finished Conversion.</span></a></li>
+</ul>
+</div>
+<h1><span class="mw-headline" id="Introduction">Introduction</span></h1>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Wades-E3D_Comparison.jpg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/b/b5/Wades-E3D_Comparison.jpg/300px-Wades-E3D_Comparison.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:Wades-E3D_Comparison.jpg" title="Enlarge"></a></div>Greg's Wade on the left, E3D on the right.</div></div></div>
+<p>There are many incarnations of the Prusa i3, the one used in this example is but one of them, accordingly there may additional or redundant steps in this guide. Please familiarise yourself with the steps in the guide and establish if it is relevant and possible on your printer before choosing to continue. 
+</p><p>The Titan, V6 combo gives you a compact extrusion system with a 3:1 reduction giving you the correct balance of power and speed. The assembly can be easily fitted to your Prusa i3 with minimum effort and skill required. Here is a quick side by side comparison showing the size difference between the common Greg's Wade extruder and the E3D geared extruder:
+</p><p><br/>
+</p>
+<h1><span class="mw-headline" id="Compatibility">Compatibility</span></h1>
+<p>As briefly mentioned earlier, the plethora of Prusa i3's available makes assuring compatibility hard. 
+</p><p>This guide assumes the following:
+</p>
+<ul><li> 8mm Rods using LM8UU Bearings (or similar).</li>
+<li> 45mm Rod Spacing, ~15mm Belt Spacing. </li>
+<li> One bearing on the top rod, two on the bottom, or the other way around.</li></ul>
+<h1><span class="mw-headline" id="You_Will_Need_.28Links_.26_Downloads.29">You Will Need (Links &amp; Downloads)</span></h1>
+<ul><li> 1 x Prusa i3</li>
+<li> 1 x NEMA17 Motor (Shaft - 5mm D x 19mm Long (MIN))</li>
+<li> 1 x <a class="external text" href="http://e3d-online.com/Prusa-i3-Upgrade-Kit" rel="nofollow">E3D Prusa i3 Upgrade Kit</a>
+<ul><li> 1 x <a class="external text" href="http://e3d-online.com/Titan-Extruder" rel="nofollow">E3D Titan Extruder</a></li>
+<li> 1 x <a class="external text" href="../../../../E3D-v6/index.html" rel="nofollow">E3D-v6 HotEnd (1.75mm Direct 12v)</a></li>
+<li> 1 x <a class="external text" href="http://www.thingiverse.com/thing:1310161" rel="nofollow">Printed X Carriage</a></li>
+<li> 6 x 2.5mm Cable Ties</li></ul></li>
+<li> 1 x E3D Prusa i3 Cooling Fan Upgrade (Optional)
+<ul><li> 1 x 50mm 12V Radial Fan</li>
+<li> 1 x <a class="external text" href="http://www.thingiverse.com/thing:1310161" rel="nofollow">Printed Fan Mount</a></li>
+<li> 2 x M3 x 40 Machine Screws</li></ul></li></ul>
+<h1><span class="mw-headline" id="Required_Tools">Required Tools</span></h1>
+<ul class="gallery mw-gallery-traditional">
+<li class="gallerybox"><div>
+<div class="thumb"><div><a class="image" href="https://wiki.e3d-online.com/wiki/File:Craft_knife.jpg"><img alt="" height="120" src="https://wiki.e3d-online.com/images/thumb/f/f8/Craft_knife.jpg/120px-Craft_knife.jpg" width="120"/></a></div></div>
+<div class="gallerytext">
+<p>Craft knife or scalpel.
+</p>
+</div>
+</div></li>
+<li class="gallerybox"><div>
+<div class="thumb"><div><a class="image" href="https://wiki.e3d-online.com/wiki/File:Wire_Cutters.jpeg"><img alt="" height="120" src="https://wiki.e3d-online.com/images/thumb/d/d6/Wire_Cutters.jpeg/120px-Wire_Cutters.jpeg" width="120"/></a></div></div>
+<div class="gallerytext">
+<p>Wire cutters for cutting cable ties. Could use craft knife etc.
+</p>
+</div>
+</div></li>
+</ul>
+<p><br/>
+</p>
+<h1><span class="mw-headline" id="Leftovers">Leftovers</span></h1>
+<p>You may find that you can reuse some of your old fixings, this depends on your current printer setup. 
+</p><p>This is what we had left over: 
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Left_Over_Parts.jpg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/9/95/Left_Over_Parts.jpg/300px-Left_Over_Parts.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:Left_Over_Parts.jpg" title="Enlarge"></a></div>Some bits left over from upgrade.</div></div></div>
+<ul><li> 1 x Printed 'X' rail carriage.</li>
+<li> 1 x Printed Extruder assembly.</li>
+<li> 1 x Printed Motor gear.</li>
+<li> A handful of plastic cable ties.</li>
+<li> Motor screws.</li>
+<li> Extruder mount nuts and screws.</li>
+<li> Empty cup of tea.</li></ul>
+<p><br/>
+</p><p><br/>
+</p>
+<h1><span class="mw-headline" id="Disassembly">Disassembly</span></h1>
+<p>We are going to remove the old carriage and HotEnd. If you already have an E3D-v6 and/or compatible motor installed, of course don't go and disconnect them. 
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Cut_Cable_Ties.jpeg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/a/a7/Cut_Cable_Ties.jpeg/300px-Cut_Cable_Ties.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:Cut_Cable_Ties.jpeg" title="Enlarge"></a></div>Cut the cable ties.</div></div></div>
+<ul><li> Cut the cable ties holding the LM8UU linear bearings in the X carriage.</li>
+<li> Cut the cable ties holding the two ends of the belts in place.</li></ul>
+<p><br/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Carriage_Removed.jpeg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/4/44/Carriage_Removed.jpeg/300px-Carriage_Removed.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:Carriage_Removed.jpeg" title="Enlarge"></a></div>Carriage Removed.</div></div></div>
+<ul><li> Remove extruder and carriage assembly. </li>
+<li> Keep the old assembly away from bed to work without risk of bed damage.</li></ul>
+<p><br/>
+</p>
+<ul><li> Remove motor screws (x3) using 2mm hex wrench.</li>
+<li> Remove gear from motor using appropriate sized hex wernch.</li>
+<li> (Optional) To remove an E3D hotend from a Wade Extruder:
+<ul><li> Unscrew and fully retract the two screws that keep the extruder attached to the X Carriage.</li>
+<li> Pull with a twisting motion the hot end from the extruder taking care to only grab via the heatsink.</li>
+<li> If you intend on replacing the current hot end with a new one then remove the hot end cables from the wiring loom, back to the electronics board and disconnect.</li></ul></li></ul>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Extruder_before_dismantling.jpeg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/0/07/Extruder_before_dismantling.jpeg/300px-Extruder_before_dismantling.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:Extruder_before_dismantling.jpeg" title="Enlarge"></a></div>Extruder before dismantling (Wades).</div></div></div>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Extruder_after_dismantling.jpeg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/1/18/Extruder_after_dismantling.jpeg/300px-Extruder_after_dismantling.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:Extruder_after_dismantling.jpeg" title="Enlarge"></a></div>Extruder after dismantling (Was a Wades).</div></div></div>
+<p><br/>
+</p>
+<h1><span class="mw-headline" id="Assembly">Assembly</span></h1>
+<h2><span class="mw-headline" id="E3D-v6_Assembly">E3D-v6 Assembly</span></h2>
+<p>If you do not already have an assembled E3D-v6 - follow the <a class="external text" href="../E3D-v6_Assembly/index.html" rel="nofollow">E3D-v6 Assembly</a> instructions.
+</p>
+<h2><span class="mw-headline" id="E3D_Titan_Assembly">E3D Titan Assembly</span></h2>
+<p>To assemble the extruder we are going to follow the standard assembly instructions. Before following moving onto the instructions, please note the following:
+</p>
+<ul><li> Instead of using the bracket shown in the documentation, use the printed bracket specifically for the i3. </li>
+<li> The spacing of the i3 bracket is the nominal 2mm required for Titan, so you can use the standard, shorter fixings.</li></ul>
+<p><a class="external text" href="http://wiki.e3d-online.com/wiki/Titan-Assembly" rel="nofollow">E3D Titan Assembly</a>
+</p><p>Now that you are done with the extruder assembly, you should have a single assembly with the new X Carriage clamped between the extruder and the motor face.
+</p>
+<div><ul>
+<li> <div class="thumb tleft"><div class="thumbinner"><a class="image" href="../File_Assembly_Onto_Carriage1.jpeg/index.html"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/7/7c/Assembly_Onto_Carriage1.jpeg/300px-Assembly_Onto_Carriage1.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="../File_Assembly_Onto_Carriage1.jpeg/index.html" title="Enlarge"></a></div>X-Carriage parts.</div></div></div> </li>
+<li> <div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Assembly_Onto_Carriage2.jpeg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/f/f2/Assembly_Onto_Carriage2.jpeg/300px-Assembly_Onto_Carriage2.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:Assembly_Onto_Carriage2.jpeg" title="Enlarge"></a></div>X-Carriage Assembled.</div></div></div> </li>
+<li> <div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Assembly_Onto_Carriage3.jpeg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/6/6d/Assembly_Onto_Carriage3.jpeg/300px-Assembly_Onto_Carriage3.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:Assembly_Onto_Carriage3.jpeg" title="Enlarge"></a></div>X-Carriage Assembled.</div></div></div> </li>
+</ul></div>
+<h2><span class="mw-headline" id="Assembling_X-Carriage_onto_Printer">Assembling X-Carriage onto Printer</span></h2>
+<div class="thumb tright"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Carriage_Onto_Rails1.jpeg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/1/1d/Carriage_Onto_Rails1.jpeg/300px-Carriage_Onto_Rails1.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:Carriage_Onto_Rails1.jpeg" title="Enlarge"></a></div>Rear of X-Carriage assembled onto rail, with belt teardrop fixations.</div></div></div>
+<ul><li> The whole X-Carriage can now be offered up to the parallel rails. 
+<ul><li> Locate the LM8UU bearings into the bearing slots on the rear of the carriage.</li></ul></li>
+<li> Thread the 2.5mm cable ties though the small slot, they should re-appear on the opposite side of the bearings.
+<ul><li> Secure the cable ties tight to hold the X-Carriage in place. </li></ul></li>
+<li> Release the X-Belt tension pulley then loop the belts around the teardrop anchors and back on themselves so that the belt teeth lock against each other.
+<ul><li> Slide the belt loops all the way into their respective slots on the back of the X-Carriage. </li>
+<li> Try to get this as tight as you can, then use the X-Belt tension pulley to achieve final tension required. You may want to refer to the documentation that came with your machine for this step. </li></ul></li></ul>
+<div class="thumb tright"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Carriage_Onto_Rails2.jpeg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/9/99/Carriage_Onto_Rails2.jpeg/300px-Carriage_Onto_Rails2.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:Carriage_Onto_Rails2.jpeg" title="Enlarge"></a></div>Front of X-Carriage assembled onto rail.</div></div></div>
+<p><br/>
+</p>
+<h1><span class="mw-headline" id="Electronics">Electronics</span></h1>
+<p>If you already had an E3D HotEnd fitted and are choosing to use this same one with the new extruder then you will already have this wired in back to your electronics board. All that remains is that you suitably tidy up the cables around the newly fitted X-Carriage.<br/>
+</p><p>If you are fitting a new E3D HotEnd then follow the relevant instructions in the <a class="external text" href="../E3D-v6_Assembly/index.html" rel="nofollow">E3D-v6 Assembly Documentation</a>.
+</p><p>The thermistor will plug directly into the headers where you removed your previous sensor from. Please note that unless you were using a Semitec Thermistor previously, you may need to update your firmware to use the correct thermistor tables. 
+</p><p><br/>
+<b>Not using a thermistor?</b>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:PT100_loom.jpeg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/4/46/PT100_loom.jpeg/300px-PT100_loom.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:PT100_loom.jpeg" title="Enlarge"></a></div>The PT100 amplifier board and thermocouple sensor lead.</div></div></div>
+<p>E3D also offer PT100 and Thermocouple sensors - unless you have one of the more advanced electronics board that has inputs for those sensors, you will need an amplifier to use these. 
+</p><p>For our printer, we used an E3D-v6 with a PT100 sensor to allow the HotEnd to reach 400°C. This required the additional PT100 Amplifier board to convert the sensors signal into an analogue output which can be read by the RAMPS.
+</p><p>Please note that the PT100 board does not plug into the same place as the thermistor. Instead it plugs into 3 pins, a +5V, a negative and a signal pin. The signal pin will have to be assigned in the firmware to read from the PT100 board. The most common electronics used on the Prusa i3 is the <a class="external text" href="http://reprap.org/wiki/RAMPS_1.4" rel="nofollow">RAMPS 1.4 board</a> and E3D have already produced good documentation on how to connect the PT100 board to RAMPS 1.4 <a class="external text" href="../E3D_PT100_Amplifier_Documentation/index.html" rel="nofollow">here</a>.
+<br/>
+</p>
+<h1><span class="mw-headline" id="Firmware">Firmware</span></h1>
+<p>There are only two simple changes that may need to be made to the firmware. Once you have made these changes, upload the new version and you are ready to go. 
+</p>
+<h2><span class="mw-headline" id="For_the_HotEnd">For the HotEnd</span></h2>
+<p>Again, refer to the <a class="external text" href="../E3D-v6_Assembly/index.html" rel="nofollow">E3D-v6 Assembly Documentation</a> for more information on firmware modifications required.
+</p><p>If you choose a PT100 or thermocouple, your HotEnd will be able to reach higher temperatures than with the standard thermistor. Accordingly, your new maximum temperature is 400°C, limited by the Aluminium heater block.  
+</p>
+<pre>#define HEATER_0_MAXTEMP 400
+</pre>
+<h2><span class="mw-headline" id="For_the_Extruder.">For the Extruder.</span></h2>
+<p>The only thing you will need to update is your steps per mm. For a standard 200 step motor with 16x micro-stepping you will need:
+</p>
+<pre>#define DEFAULT_AXIS_STEPS_PER_UNIT   {___,___,___,456} ;
+</pre>
+<p>For a more in-depth explanation, see the Titan documentation.
+</p>
+<h1><span class="mw-headline" id="Optional_Part_Cooling_Fan_Upgrade">Optional Part Cooling Fan Upgrade</span></h1>
+<p>If you would like to add a part cooling fan to the X-Carriage then this is a simple retrofit add-on. The fan holder is attached after the X-Carriage is already fitted to the printer.
+</p>
+<ul><li>Insert the radial fan onto the printed holder.</li>
+<li>Attach the two 40mm long screws through the fan and the holder and into to the two holes in the X-Carriage.</li></ul>
+<div><ul>
+<li> <div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Fan_in_Holder.jpeg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/e/e3/Fan_in_Holder.jpeg/300px-Fan_in_Holder.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:Fan_in_Holder.jpeg" title="Enlarge"></a></div>Insert the fan into the holder.</div></div></div> </li>
+<li> <div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Fan_Holder_Carriage.jpeg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/e/e1/Fan_Holder_Carriage.jpeg/300px-Fan_Holder_Carriage.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:Fan_Holder_Carriage.jpeg" title="Enlarge"></a></div>Screw the fan and holder onto the rear of the X-Carriage.</div></div></div> </li>
+<li> <div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:X-Carriage_Assy.jpeg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/b/be/X-Carriage_Assy.jpeg/300px-X-Carriage_Assy.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:X-Carriage_Assy.jpeg" title="Enlarge"></a></div>A slightly bird like part cooling fan.</div></div></div> </li>
+<li> <div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:X-Carriage_Assy2.jpeg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/e/e2/X-Carriage_Assy2.jpeg/300px-X-Carriage_Assy2.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:X-Carriage_Assy2.jpeg" title="Enlarge"></a></div>A slightly boat like part cooling fan.</div></div></div> </li>
+</ul></div>
+<h2><span class="mw-headline" id="Fan_Electronics">Fan Electronics</span></h2>
+<p>On RAMPS 1.4 you need to tell the Firmware that you are running an Extruder, Cooling Fan and Heated bed combination (EFB). This will then assign Pin 9 to control the fan speed.<br/>
+<br/>
+With older Marlin firmware with a numerical designation, you will need to edit this line to be 33 (Extruder, Fan, Bed):
+</p>
+<pre>#define MOTHERBOARD 33
+</pre>
+<p>For the latest Marlin firmware the parameter is :
+</p>
+<pre>#define MOTHERBOARD BOARD_RAMPS_14_EFB
+</pre>
+<p>The part fan now needs to be wired into the +/- of pin 9 on the RAMPS 1.4 board:
+</p>
+<li> <div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Pins9.jpeg"><img alt="" class="thumbimage" height="184" src="https://wiki.e3d-online.com/images/thumb/a/af/Pins9.jpeg/300px-Pins9.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:Pins9.jpeg" title="Enlarge"></a></div>The part fan cabling needs routing back through the loom to +/- of D9.</div></div></div> </li>
+<h1><span class="mw-headline" id="Gallery_of_Finished_Conversion.">Gallery of Finished Conversion.</span></h1>
+<ul class="gallery mw-gallery-traditional">
+<li class="gallerybox"><div>
+<div class="thumb"><div><a class="image" href="https://wiki.e3d-online.com/wiki/File:Gallery1.jpeg"><img alt="Gallery1.jpeg" height="90" src="https://wiki.e3d-online.com/images/thumb/1/12/Gallery1.jpeg/120px-Gallery1.jpeg" width="120"/></a></div></div>
+<div class="gallerytext">
+</div>
+</div></li>
+<li class="gallerybox"><div>
+<div class="thumb"><div><a class="image" href="https://wiki.e3d-online.com/wiki/File:Gallery2.jpeg"><img alt="Gallery2.jpeg" height="90" src="https://wiki.e3d-online.com/images/thumb/5/51/Gallery2.jpeg/120px-Gallery2.jpeg" width="120"/></a></div></div>
+<div class="gallerytext">
+</div>
+</div></li>
+<li class="gallerybox"><div>
+<div class="thumb"><div><a class="image" href="https://wiki.e3d-online.com/wiki/File:Gallery6.jpeg"><img alt="Gallery6.jpeg" height="90" src="https://wiki.e3d-online.com/images/thumb/c/ca/Gallery6.jpeg/120px-Gallery6.jpeg" width="120"/></a></div></div>
+<div class="gallerytext">
+</div>
+</div></li>
+<li class="gallerybox"><div>
+<div class="thumb"><div><a class="image" href="https://wiki.e3d-online.com/wiki/File:Gallery3.jpeg"><img alt="Gallery3.jpeg" height="90" src="https://wiki.e3d-online.com/images/thumb/3/3b/Gallery3.jpeg/120px-Gallery3.jpeg" width="120"/></a></div></div>
+<div class="gallerytext">
+</div>
+</div></li>
+<li class="gallerybox"><div>
+<div class="thumb"><div><a class="image" href="https://wiki.e3d-online.com/wiki/File:Gallery4.jpeg"><img alt="Gallery4.jpeg" height="90" src="https://wiki.e3d-online.com/images/thumb/6/6d/Gallery4.jpeg/120px-Gallery4.jpeg" width="120"/></a></div></div>
+<div class="gallerytext">
+</div>
+</div></li>
+<li class="gallerybox"><div>
+<div class="thumb"><div><a class="image" href="https://wiki.e3d-online.com/wiki/File:Gallery5.jpeg"><img alt="Gallery5.jpeg" height="90" src="https://wiki.e3d-online.com/images/thumb/5/55/Gallery5.jpeg/120px-Gallery5.jpeg" width="120"/></a></div></div>
+<div class="gallerytext">
+</div>
+</div></li>
+<li class="gallerybox"><div>
+<div class="thumb"><div><a class="image" href="../File_Gallery7.jpeg/index.html"><img alt="Gallery7.jpeg" height="90" src="https://wiki.e3d-online.com/images/thumb/6/6b/Gallery7.jpeg/120px-Gallery7.jpeg" width="120"/></a></div></div>
+<div class="gallerytext">
+</div>
+</div></li>
+<li class="gallerybox"><div>
+<div class="thumb"><div><a class="image" href="https://wiki.e3d-online.com/wiki/File:Gallery8.jpeg"><img alt="Gallery8.jpeg" height="90" src="https://wiki.e3d-online.com/images/thumb/2/2c/Gallery8.jpeg/120px-Gallery8.jpeg" width="120"/></a></div></div>
+<div class="gallerytext">
+</div>
+</div></li>
+</ul>
+
+
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="https://wiki.e3d-online.com/index.php?title=Titan_Prusai3&amp;oldid=6938">https://wiki.e3d-online.com/index.php?title=Titan_Prusai3&amp;oldid=6938</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 1 March 2017, at 14:04.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="http://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="https://wiki.e3d-online.com/wiki/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="https://wiki.e3d-online.com/wiki/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="https://wiki.e3d-online.com/wiki/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="http://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="https://wiki.e3d-online.com/resources/assets/licenses/cc-by.png" width="88"/></a> </li>
+<li id="footer-poweredbyico">
+<a href="https://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="https://wiki.e3d-online.com/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a> </li>
+</ul>
+<div></div>
+</div>
+
+
+</body>
+</html>

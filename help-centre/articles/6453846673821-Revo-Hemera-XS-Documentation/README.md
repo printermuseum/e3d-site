@@ -9,7 +9,7 @@
 
 |  |  |  |
 | --- | --- | --- |
-| ▼ Assembly Guides [Assembly Guide](../4984720792349-Revo-Hemera-XS-Assembly-Guide/README.md) | ▼ Specification [Datasheet](https://e3d-online.com/pages/hemera-xs-datasheet)  [Reference CAD](https://e3d-online.zendesk.com/hc/en-us/articles/4434692051357-Revo-Hemera-XS-Reference-CAD)  [HeaterCore Identification](../6536212118173-HeaterCore-Identification/README.md) | ▼ Upgrade Guides [XS Motor Upgrade Guide](../4798448268701-Hemera-XS-motor-swap-guide/README.md)  [V6 to Revo Upgrade Guide](../4984691432477-Classic-Hemera-XS-to-Revo-Hemera-XS-conversion/README.md)  [Request an Upgrade Guide](../4565699124125-Revo-Hemera-XS-Printer-Upgrade-Requests/README.md) |
+| ▼ Assembly Guides [Assembly Guide](../4984720792349-Revo-Hemera-XS-Assembly-Guide/README.md) | ▼ Specification [Datasheet](../../../gone-from-the-shop/pages/hemera-xs-datasheet/README.md)  [Reference CAD](https://e3d-online.zendesk.com/hc/en-us/articles/4434692051357-Revo-Hemera-XS-Reference-CAD)  [HeaterCore Identification](../6536212118173-HeaterCore-Identification/README.md) | ▼ Upgrade Guides [XS Motor Upgrade Guide](../4798448268701-Hemera-XS-motor-swap-guide/README.md)  [V6 to Revo Upgrade Guide](../4984691432477-Classic-Hemera-XS-to-Revo-Hemera-XS-conversion/README.md)  [Request an Upgrade Guide](../4565699124125-Revo-Hemera-XS-Printer-Upgrade-Requests/README.md) |
 
 ---
 

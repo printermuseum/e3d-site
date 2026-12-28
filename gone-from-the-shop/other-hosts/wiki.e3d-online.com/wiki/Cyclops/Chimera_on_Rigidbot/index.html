@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>Cyclops/Chimera on Rigidbot - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Cyclops_Chimera_on_Rigidbot rootpage-Cyclops_Chimera_on_Rigidbot skin-vector action-view"> <div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<div class="mw-indicators">
+</div>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB">Cyclops/Chimera on Rigidbot</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB"><h3><span class="mw-headline" id="Chimera.2FCyclops_Rigidbot_Mount">Chimera/Cyclops Rigidbot Mount</span></h3>
+<p>The following mount can be used to mount the Chimera/Cyclops to the standard Rigidbot extruder platform.
+<a class="external free" href="https://www.thingiverse.com/thing:664341" rel="nofollow">http://www.thingiverse.com/thing:664341</a>
+</p><p><br clear="all"/>
+In order to utilize the Cyclops on the Rigidbot, the Marlin firmware will need to be modified. You will want to configure the firmware as if it is a dual extruder printer, but with a couple small changes. Load the Marlin firmware in Arduino and locate the configuration.h file.
+</p><p>Remove the // on the "//#define	RIGIDBOT_DUAL_EXTRUDER" line to un-comment and enable dual extruders.
+</p><p>Now locate the pins.h file. 
+</p><p>Within the pins.h file, locate the code that resembles the following in the <b>RIGIDBOT</b> section of the file:
+</p>
+<hr/>
+<p>#define HEATER_0_PIN       9   // EXTRUDER 1
+</p><p>#define HEATER_1_PIN       12    // EXTRUDER 2 (FAN On Sprinter)
+</p><p>#define HEATER_2_PIN       -1
+</p><p>#define TEMP_0_PIN         14   // ANALOG NUMBERING
+</p><p>#define TEMP_1_PIN         13   // ANALOG NUMBERING
+</p><p>#define TEMP_2_PIN         -1   // ANALOG NUMBERING
+</p>
+<hr/>
+<p>What you will need to do is modify the #define HEATER_1_PIN and #define TEMP_1_PIN values to equal the same as the respective #define HEATER_0_PIN and #define TEMP_0_PIN values. This simply fools the firmware into thinking the secondary hotend heater and thermistor, which do not exist, are responding as they should. In the case of the above, the changes should look like the following:
+</p>
+<hr/>
+<p>#define HEATER_0_PIN       9   // EXTRUDER 1
+</p><p>#define HEATER_1_PIN       9    // EXTRUDER 2 (FAN On Sprinter)
+</p><p>#define HEATER_2_PIN       -1
+</p><p>#define TEMP_0_PIN         14   // ANALOG NUMBERING
+</p><p>#define TEMP_1_PIN         14   // ANALOG NUMBERING
+</p><p>#define TEMP_2_PIN         -1   // ANALOG NUMBERING
+</p>
+<hr/>
+<p>Apply the changes and upload them to your Rigidbot.
+</p><p>Now when printing, setup your software of choice to use dual extruders. 
+</p><p>When slicing your model, <b>be sure to set both extruder temperatures to the same temp</b>. (You may need to disable any 'wait on stablization' features on one of your hotends to avoid an endless wait) So if you want to print at 200c, set both extruders to 200c. It is also advised to add the "M104 S0 T0" and "M104 S0 T1" commands to your ending g-code to turn off both hotends at the end of a print job.
+</p><p>Otherwise, please follow the standard Cyclops printing suggestions.
+</p><p>-- () 23:06, 5 March 2015 (UTC)
+</p>
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="http://wiki.e3d-online.com/index.php?title=Cyclops/Chimera_on_Rigidbot&amp;oldid=346">http://wiki.e3d-online.com/index.php?title=Cyclops/Chimera_on_Rigidbot&amp;oldid=346</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 6 March 2015, at 01:53.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="https://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="http://wiki.e3d-online.com:80/resources/assets/licenses/cc-by.png" width="88"/></a> </li>
+<li id="footer-poweredbyico">
+<a href="http://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="http://wiki.e3d-online.com:80/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a> </li>
+</ul>
+<div></div>
+</div>
+
+
+
+</body>
+</html>

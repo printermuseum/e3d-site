@@ -71,9 +71,9 @@ Add to Wish List
 
 Add to Compare
 
-[![v6 Extra Nozzle - 1.75mm x 0.25mm](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "v6 Extra Nozzle - 1.75mm x 0.25mm")](http://e3d-online.com/v6-Extra-Nozzle-1.75mmx0.25mm)
+[![v6 Extra Nozzle - 1.75mm x 0.25mm](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "v6 Extra Nozzle - 1.75mm x 0.25mm")](../../../v6-Extra-Nozzle-1.75mmx0.25mm/README.md)
 
-[v6 Extra Nozzle - 1.75mm x 0.25mm](http://e3d-online.com/v6-Extra-Nozzle-1.75mmx0.25mm)
+[v6 Extra Nozzle - 1.75mm x 0.25mm](../../../v6-Extra-Nozzle-1.75mmx0.25mm/README.md)
 
 Bringing together community feedback and our extensive testing, we have redesigned our nozzles from ..
 

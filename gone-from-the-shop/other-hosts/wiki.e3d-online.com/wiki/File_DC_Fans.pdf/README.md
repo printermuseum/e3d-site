@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 * [File](#file)
 * [File history](#filehistory)
 * [File usage](#filelinks)
@@ -17,21 +15,12 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 
 [DC\_Fans.pdf](../../images/b/b0/DC_Fans.pdf "DC Fans.pdf") ‎(file size: 93 KB, MIME type: application/pdf)
 
-## File history
-
-Click on a date/time to view the file as it appeared at that time.
-
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | Date/Time | Dimensions | User | Comment |
-| current | [11:23, 5 July 2016](../../images/b/b0/DC_Fans.pdf) | (93 KB) | [Alden](http://wiki.e3d-online.com:80/wiki/User:Alden "User:Alden")  ([Talk](http://wiki.e3d-online.com:80/wiki/User_talk:Alden "User talk:Alden") | [contribs](http://wiki.e3d-online.com:80/wiki/Special:Contributions/Alden "Special:Contributions/Alden")) |  |
-
 * You cannot overwrite this file.
 
 ## File usage
 
 The following page links to this file:
 
-* [DC Fans](http://wiki.e3d-online.com:80/wiki/DC_Fans "DC Fans")
+* [DC Fans](../DC_Fans/index.html "DC Fans")
 
 Retrieved from ‘<http://wiki.e3d-online.com/index.php?title=File:DC_Fans.pdf&oldid=6475>’

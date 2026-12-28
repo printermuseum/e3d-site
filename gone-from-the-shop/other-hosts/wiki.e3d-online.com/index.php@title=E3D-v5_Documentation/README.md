@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ## Contents
 
 * [1 E3D-v5 Spares Store](#E3D-v5_Spares_Store)
@@ -22,7 +20,7 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 
 ## E3D-v5 Spares Store
 
-Spares for your E3D-v5 are available through the [E3D-v5 Category](http://e3d-online.com/E3D-v5) on our website.
+Spares for your E3D-v5 are available through the [E3D-v5 Category](../../../E3D-v5/README.md) on our website.
 
 ## Generic Assembly Instructions
 
@@ -51,11 +49,11 @@ Also available is a video assembly guide by Tom Sanladerer. [3D printing guides 
 
 ## Engineering Drawings
 
-[![](http://wiki.e3d-online.com/images/thumb/7/7d/DRAWING-V5-SINK.jpg/410px-DRAWING-V5-SINK.jpg)](http://wiki.e3d-online.com/wiki/File:DRAWING-V5-SINK.jpg)
+[![](http://wiki.e3d-online.com/images/thumb/7/7d/DRAWING-V5-SINK.jpg/410px-DRAWING-V5-SINK.jpg)](../wiki/File_DRAWING-V5-SINK.jpg/README.md)
 
 E3D-v5 Heat Sink Drawing
 
-[![](http://wiki.e3d-online.com/images/thumb/4/43/DRAWING-V5-BREAK.jpg/410px-DRAWING-V5-BREAK.jpg)](http://wiki.e3d-online.com/wiki/File:DRAWING-V5-BREAK.jpg)
+[![](http://wiki.e3d-online.com/images/thumb/4/43/DRAWING-V5-BREAK.jpg/410px-DRAWING-V5-BREAK.jpg)](../wiki/File_DRAWING-V5-BREAK.jpg/README.md)
 
 E3D-v5 Heat Break Drawing
 
@@ -63,7 +61,7 @@ E3D-v5 Heat Break Drawing
 
 E3D-v5 Rev 3 Heater Block Drawing
 
-[![](http://wiki.e3d-online.com/images/thumb/3/38/DRAWING-V5-BLOCK_rev5.jpg/410px-DRAWING-V5-BLOCK_rev5.jpg)](http://wiki.e3d-online.com/wiki/File:DRAWING-V5-BLOCK_rev5.jpg)
+[![](http://wiki.e3d-online.com/images/thumb/3/38/DRAWING-V5-BLOCK_rev5.jpg/410px-DRAWING-V5-BLOCK_rev5.jpg)](../wiki/File_DRAWING-V5-BLOCK_rev5.jpg/README.md)
 
 E3D-v5 Rev 5 Heater Block Drawing
 

@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 <http://www.thingiverse.com/thing:688682>
 
 Retrieved from ‘<http://wiki.e3d-online.com/index.php?title=E3D-v6_on_Solidoodle_Press&oldid=348>’

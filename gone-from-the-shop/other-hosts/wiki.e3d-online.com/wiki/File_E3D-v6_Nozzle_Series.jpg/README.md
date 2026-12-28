@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 * [File](#file)
 * [File history](#filehistory)
 * [File usage](#filelinks)
@@ -20,23 +18,14 @@ Size of this preview: [800 × 337 pixels](http://wiki.e3d-online.com/images/thum
 
 [Original file](http://wiki.e3d-online.com/images/c/ce/E3D-v6_Nozzle_Series.jpg "E3D-v6 Nozzle Series.jpg") ‎(1,000 × 421 pixels, file size: 170 KB, MIME type: image/jpeg)
 
-## File history
-
-Click on a date/time to view the file as it appeared at that time.
-
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  | Date/Time | Thumbnail | Dimensions | User | Comment |
-| current | [19:12, 13 January 2015](http://wiki.e3d-online.com/images/c/ce/E3D-v6_Nozzle_Series.jpg) | [![Thumbnail for version as of 19:12, 13 January 2015](http://wiki.e3d-online.com/images/thumb/c/ce/E3D-v6_Nozzle_Series.jpg/120px-E3D-v6_Nozzle_Series.jpg)](http://wiki.e3d-online.com/images/c/ce/E3D-v6_Nozzle_Series.jpg) | 1,000 × 421 (170 KB) | [Joshuarowley42](http://wiki.e3d-online.com/index.php?title=User:Joshuarowley42&action=edit&redlink=1 "User:Joshuarowley42 (page does not exist)")  ([Talk](http://wiki.e3d-online.com/index.php?title=User_talk:Joshuarowley42&action=edit&redlink=1 "User talk:Joshuarowley42 (page does not exist)") | [contribs](http://wiki.e3d-online.com/wiki/Special:Contributions/Joshuarowley42 "Special:Contributions/Joshuarowley42")) |  |
-
 * You cannot overwrite this file.
 
 ## File usage
 
 The following 2 pages link to this file:
 
-* [E3D-Lite6 Documentation](http://wiki.e3d-online.com/wiki/E3D-Lite6_Documentation "E3D-Lite6 Documentation")
-* [E3D-v6 Documentation](http://wiki.e3d-online.com/wiki/E3D-v6_Documentation "E3D-v6 Documentation")
+* [E3D-Lite6 Documentation](../E3D-Lite6_Documentation/index.html "E3D-Lite6 Documentation")
+* [E3D-v6 Documentation](../E3D-v6_Documentation/index.html "E3D-v6 Documentation")
 
 ## Metadata
 

@@ -121,13 +121,13 @@ Avoid additional charges and lead time by ordering from [your local E3D Reseller
 
 ## Documentation
 
-[Revo Sprite Upgrade Guide](https://e3d-online.com/pages/revo-sprite-upgrade-guide)
+[Revo Sprite Upgrade Guide](../../gone-from-the-shop/pages/revo-sprite-upgrade-guide/README.md)
 
-[Revo HeaterCore Datasheet](https://e3d-online.com/pages/heatercore-range-datasheet "E3D Revo HeaterCore Datasheet")
+[Revo HeaterCore Datasheet](../../gone-from-the-shop/pages/heatercore-range-datasheet/index.html "E3D Revo HeaterCore Datasheet")
 
 [Revo Nozzle Datasheet](../../pages/revo-nozzle-datasheet/index.html "E3D Revo Nozzle Datasheet")
 
-[Revo CR Datasheet](https://e3d-online.com/pages/help-centre-cr-sprite "E3D Revo CR Datasheet")
+[Revo CR Datasheet](../../gone-from-the-shop/pages/help-centre-cr-sprite/index.html "E3D Revo CR Datasheet")
 
 ## What's In The Box
 

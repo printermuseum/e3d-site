@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>Cyclops/Chimera on Prusa i3 - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Cyclops_Chimera_on_Prusa_i3 rootpage-Cyclops_Chimera_on_Prusa_i3 skin-vector action-view"> <div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<div class="mw-indicators">
+</div>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB">Cyclops/Chimera on Prusa i3</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB"><div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Initial_Considerations"><span class="tocnumber">1</span> <span class="toctext">Initial Considerations</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Tools_Needed"><span class="tocnumber">2</span> <span class="toctext">Tools Needed</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Things_to_Print"><span class="tocnumber">3</span> <span class="toctext">Things to Print</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Things_to_Buy"><span class="tocnumber">4</span> <span class="toctext">Things to Buy</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Assembly_steps"><span class="tocnumber">5</span> <span class="toctext">Assembly steps</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Firmware_.26_Software_Information"><span class="tocnumber">6</span> <span class="toctext">Firmware &amp; Software Information</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Basic_printing_guidelines"><span class="tocnumber">7</span> <span class="toctext">Basic printing guidelines</span></a></li>
+<li class="toclevel-1 tocsection-8"><a href="#Alternative_Mounting_Options"><span class="tocnumber">8</span> <span class="toctext">Alternative Mounting Options</span></a></li>
+</ul>
+</div>
+<h1><span class="mw-headline" id="Initial_Considerations">Initial Considerations</span></h1>
+<ul><li> For the most part I will assume in this guide that you have a stock RAMPS 1.4 set for the electronics and a typical X-Carriage installed. As there are many variations on the Prusa i3 your system may be a little different.</li></ul>
+<ul><li> You need to decide between a top or rear mount solution, 
+<ul><li> Top mount solutions typically allow you to mount the hotend on an existing i3 carriage, but you will loose a little build height if you want access to the rear grub screws.</li>
+<li> Rear mount solutions typically require a custom carriage and so make it harder to quick change between different hotends.</li></ul></li></ul>
+<ul><li> This guide follows my choice to install a rear mount carriage. alternative mounts can be found at the end of the document, most of these will fit on a standard i3 carriage.</li></ul>
+<p><b>Currently I have only used this mount with E3D volcano but the spacing looks fine for the other heater blocks</b>
+</p>
+<h1><span class="mw-headline" id="Tools_Needed">Tools Needed</span></h1>
+<ul><li> All the tools in the Cyclops/Chimera assembly steps</li>
+<li> Appropriate allen keys/screw drivers/spanners for your current X-Carriage and controller board</li></ul>
+<h1><span class="mw-headline" id="Things_to_Print">Things to Print</span></h1>
+<ul><li> replacement x-carriage and spacer/mount block <a class="external text" href="https://www.thingiverse.com/thing:833722" rel="nofollow">Thingiverse</a>.
+<ul><li> I've printed both in PLA and so far have had no issues with heat in use.</li></ul></li></ul>
+<h1><span class="mw-headline" id="Things_to_Buy">Things to Buy</span></h1>
+<ul><li> (for Chimera) <a class="external text" href="../../../../../Electrical/Electronics-Boards/index.html" rel="nofollow">Additional stepper driver</a> and additional extruder (if needed)</li>
+<li> 3xM3 16-18mm machine screws e.g. <a class="external text" href="http://www.ebay.co.uk/itm/A2-Stainless-Steel-Button-Head-Screw-Allen-Socket-Bolts-M3-M4-M5-M6-M8-/160792810792?pt=LH_DefaultDomain_3&amp;var=&amp;hash=item256fff9528" rel="nofollow">ebay</a></li>
+<li> 6 small zip ties e.g. pound/dollar/euro store</li>
+<li> (optional) if using RAMPS and Chimera and you want a controllable fan you will need the <a class="external text" href="http://www.reprapdiscount.com/electronics/25-reprap-ramps-14-fan-extender.html" rel="nofollow">RRD fan controller </a></li>
+<li> (optional) 2xM3 5-6mm screws e.g. <a class="external text" href="http://www.ebay.co.uk/itm/A2-Stainless-Steel-Button-Head-Screw-Allen-Socket-Bolts-M3-M4-M5-M6-M8-/160792810792?pt=LH_DefaultDomain_3&amp;var=&amp;hash=item256fff9528" rel="nofollow">ebay</a> and 2xM3 9mm washers e.g. <a class="external text" href="http://www.ebay.co.uk/itm/M3-M4-M5-M6-M8-M10-M12-A2-STAINLESS-STEEL-PENNY-REPAIR-WASHERS-MUDGUARD-WASHER-/221296544259?pt=LH_DefaultDomain_3&amp;var=&amp;hash=item33864d4a03" rel="nofollow">ebay</a></li></ul>
+<p>Note my screws seem to be imperial lengths, but I think anything in the range indicated should work fine.
+</p>
+<h1><span class="mw-headline" id="Assembly_steps">Assembly steps</span></h1>
+<ul><li> <b>TURN ALL POWER OFF AND DISCONNECT FROM THE MAINS AND USB</b>.</li>
+<li> Remove your current X-Carriage and hotend from the printer, by 
+<ul><li> unscrewing the terminal blocks on RAMPS (top left hand corner) for the extruder (normally labeled heater 0)</li>
+<li> pulling out the connector to temp 0 for the thermistor</li>
+<li> remove and cable bundling and routing used</li>
+<li> cutting the zip ties on the X-Carriage</li></ul></li>
+<li> (for Chimera - if needed) fit additional stepper driver</li>
+<li> If you have more than 1 LM8UU (linear bearing) installed on each X rail slide the spares on the side opposite from your end stop (normally the Right hand side)</li>
+<li> Place the zip ties in the printed carriage as shown in the picture to the left</li>
+<li> Clean up the printed parts removing any strings and ensuring all holes are clear and a M3 screw can be inserted without force.</li></ul>
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:Cyclops_carriage_assembly_i3.jpeg"><img alt="" class="thumbimage" height="225" src="http://wiki.e3d-online.com:80/images/thumb/2/22/Cyclops_carriage_assembly_i3.jpeg/300px-Cyclops_carriage_assembly_i3.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:Cyclops_carriage_assembly_i3.jpeg" title="Enlarge"></a></div>Parts needed to assemble the X-Axis carriage</div></div></div>
+<ul><li> Take your X-Carriage, spacer, heatsink and M3 16-18mm screws and assemble
+<ul><li> the bars on the spacer should be vertical and face the heatsink</li>
+<li> the parts will only fit one way and allow all the screws to be inserted</li></ul></li></ul>
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:Cyclops_carriage_i3_assembled.jpg"><img alt="" class="thumbimage" height="225" src="http://wiki.e3d-online.com:80/images/thumb/4/4b/Cyclops_carriage_i3_assembled.jpg/300px-Cyclops_carriage_i3_assembled.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:Cyclops_carriage_i3_assembled.jpg" title="Enlarge"></a></div>The assembled carriage, ready to assemble the hotend</div></div></div>
+<ul><li> Now <a class="external text" href="../../Cyclops_%26_Chimera_Documentation/index.html#Assembly_Instructions" rel="nofollow">follow the main guide to assemble your Cyclops/Chimera</a>
+<ul><li> You can insert the grub screws from the front or back of the carriage, I recommend the back if you are using Chimera or swapping to allow for adjustments without removing the fan.</li>
+<li> For hot tightening the parts, I drilled a plank of wood with a 7mm drill bit and fitted the heartbreaks into it (be sure to remove all sawdust first!). This makes it easier to hold them steady when hot.</li></ul></li></ul>
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:Cyclops_carriage_i3_mounted_f.jpg"><img alt="" class="thumbimage" height="225" src="http://wiki.e3d-online.com:80/images/thumb/4/41/Cyclops_carriage_i3_mounted_f.jpg/300px-Cyclops_carriage_i3_mounted_f.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:Cyclops_carriage_i3_mounted_f.jpg" title="Enlarge"></a></div>The assembled carriage, mounted on the front of the printer</div></div></div>
+<ul><li> Once it is assembled...</li>
+<li> Place the carriage on your X-Axis tightening the zip ties to hold it to the LM8UU linear guides.
+<ul><li> note the position of the buckle on the lower zip ties, I recommend you position it such that it is not below your carriage as there is only minimal clearance in this this design.</li>
+<li> trim off excess length on the zip ties when they are tight</li></ul></li></ul>
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:Cyclops_carriage_i3_mounted_r.jpg"><img alt="" class="thumbimage" height="225" src="http://wiki.e3d-online.com:80/images/thumb/7/75/Cyclops_carriage_i3_mounted_r.jpg/300px-Cyclops_carriage_i3_mounted_r.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:Cyclops_carriage_i3_mounted_r.jpg" title="Enlarge"></a></div>The assembled carriage, showing how the belt is attached at the rear</div></div></div>
+<ul><li> Fit the X-Belt to the X-Carriage
+<ul><li> In most cases your existing belt should fit, I don't recommend trimming the length in case you want to re-install your old setup.</li>
+<li> Take the lefthand end of the belt and make a small loop with out 4cm of length so the teeth are interlocked. place the loop around the circular post, and place the belt sandwich in the gap above the belt with a hole in it. Pull the belt tight against the post.</li>
+<li> If your X-Axis does not include a belt tightener: Take the righthand end of the belt and make a loop. Insert as for the lefthand side. If the belt is loose, remove and make the belt tighter by increasing the length used to make the loop. Repeat this process until you can not longer wrap the loop around the post and insert the belt into the gap. Reduce the length of the loop by one tooth and reassemble.</li>
+<li> If it does, follow the above steps with the tightener set to the minimal extent, once assembled tighten your belt. You may find you do not need to get the belt quite as tight on the inserting process as if you did not have a tightener. </li>
+<li> (optional) use the 2xM3 5-6mm screws and washers in the holes provided to lock the belt in place. In most cases you probably will not need to do this.</li></ul></li></ul>
+<p><br clear="all"/>
+</p>
+<ul><li> If using Chimera connect the heater cables on the lefthand heater block to the top left (heater 0) screw terminal on RAMPS, the righthand heater to the 3rd from the top (heater 2) and inserting the thermistor cables into temp 0 and temp 1 respectively.</li>
+<li> If using Cyclops connect the heater cables k to the top left (heater 0) screw terminal on RAMPS and the thermistor cable to temp 0.</li>
+<li> Connect the hotend fan to a permanently on 12v supply (e.g. your PSU <i>NOT RAMPS</i>).</li>
+<li> (optional) <a class="external text" href="http://www.geeetech.com/wiki/index.php/Reprap_Ramps1.4_RRD_Fan_Extender" rel="nofollow">Setup the RRD fan extender</a>.</li>
+<li> Reinstall any cable management system that you have.</li>
+<li> Align your X and Y endstops so that the righthand extruder for Chimera is at 0,0 and the centre extruder for Cyclops is at 0,0</li>
+<li> Align your Z endstop so that the nozzle is at an appropriate height off the bed.</li>
+<li> (for Chimera - if needed) fit extruder</li>
+<li> connect bowden tubes.</li></ul>
+<p><b>Note that this carriage and mount holds the hotend substantially closer to the XY Axis than some others so before proceeding to setup the firmware I recommend you check the location of your Y and X endstops as well as the Z endstop.</b>
+</p>
+<h1><span class="mw-headline" id="Firmware_.26_Software_Information">Firmware &amp; Software Information</span></h1>
+<p>I followed the advice from e3d and switched to <a class="external text" href="http://www.repetier.com/firmware/v092/" rel="nofollow">Repetier 0.92</a> from Marlin, a few points to watch out for:
+</p>
+<ul><li> Every time you make an update to configuration.h remember to toggle between EEPROM set 1 and 2, and restart the arduino software each time.</li>
+<li> I had to:
+<ul><li> invert direction on all my motors, and set humming to be in the negative direction</li>
+<li> change the homing order to XY and then Z</li>
+<li> change the end stops to switch on "GND normally closed" </li>
+<li> set max temperature to 290</li>
+<li> (If using Chimera) set the offset of extruder 0 (left hand side) to -18 (or do this in your slicer)</li></ul></li></ul>
+<h1><span class="mw-headline" id="Basic_printing_guidelines">Basic printing guidelines</span></h1>
+<p>I've nothing more to add beyond the generic information.
+</p>
+<h1><span class="mw-headline" id="Alternative_Mounting_Options">Alternative Mounting Options</span></h1>
+<p>I've collected the various mount options below. 
+</p>
+<table>
+<tr>
+<td>Mount style
+</td>
+<td>Link
+</td>
+<td>Author
+</td>
+<td>Work in progress
+</td>
+<td>Fan Mount
+</td>
+<td>Grub screw access
+</td>
+<td>X-Carridge
+</td></tr>
+<tr>
+<td>Rear
+</td>
+<td><a class="external text" href="https://www.thingiverse.com/thing:833722" rel="nofollow">Thingiverse</a>
+</td>
+<td>smogit
+</td>
+<td>N
+</td>
+<td>N
+</td>
+<td>Both
+</td>
+<td>Replacement
+</td></tr>
+<tr>
+<td>Rear
+</td>
+<td><a class="external text" href="https://www.thingiverse.com/thing:601819" rel="nofollow">Thingiverse</a>
+</td>
+<td>Buba
+</td>
+<td>Y
+</td>
+<td>Integrated
+</td>
+<td>Front
+</td>
+<td>Replacement
+</td></tr>
+<tr>
+<td>Top
+</td>
+<td><a class="external text" href="https://www.thingiverse.com/thing:661185/#instructions" rel="nofollow">Thingiverse</a>
+</td>
+<td>Invent0r
+</td>
+<td>Y
+</td>
+<td>None
+</td>
+<td>Both
+</td>
+<td>Four screws
+</td></tr>
+<tr>
+<td>Top
+</td>
+<td><a class="external text" href="https://www.thingiverse.com/thing:776066" rel="nofollow">Thingiverse</a>
+</td>
+<td>MarkBenson
+</td>
+<td>N
+</td>
+<td>None
+</td>
+<td>Unclear
+</td>
+<td>Two screws
+</td></tr>
+<tr>
+<td>Top
+</td>
+<td><a class="external text" href="https://www.thingiverse.com/thing:756067" rel="nofollow">Thingiverse</a>
+</td>
+<td>Lenzjo
+</td>
+<td>Y
+</td>
+<td>None
+</td>
+<td>Both
+</td>
+<td>Two screws / but a carriage is also supplied as an option
+</td></tr>
+<tr>
+<td>Top
+</td>
+<td><a class="external text" href="https://www.thingiverse.com/thing:704772" rel="nofollow">Thingiverse</a>
+</td>
+<td>JCPhlux
+</td>
+<td>Y
+</td>
+<td>None
+</td>
+<td>Both
+</td>
+<td>Two screws, includes a inductive/capacitive sensor mount
+</td></tr>
+<tr>
+<td>Top
+</td>
+<td><a class="external text" href="https://www.thingiverse.com/thing:603881" rel="nofollow">Thingiverse</a>
+</td>
+<td>Repraph
+</td>
+<td>Y
+</td>
+<td>Available
+</td>
+<td>Front
+</td>
+<td>Two screws
+</td></tr>
+</table>
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="http://wiki.e3d-online.com/index.php?title=Cyclops/Chimera_on_Prusa_i3&amp;oldid=1974">http://wiki.e3d-online.com/index.php?title=Cyclops/Chimera_on_Prusa_i3&amp;oldid=1974</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 18 May 2015, at 13:38.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="https://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="http://wiki.e3d-online.com:80/resources/assets/licenses/cc-by.png" width="88"/></a> </li>
+<li id="footer-poweredbyico">
+<a href="http://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="http://wiki.e3d-online.com:80/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a> </li>
+</ul>
+<div></div>
+</div>
+
+
+
+</body>
+</html>

@@ -99,7 +99,7 @@ Explore our [Toolboard](../../collections/toolboards/README.md) and [filament mo
 
 ### Perfectly Paired With Voron
 
-E3D have designed several mounts for easy integration with Voron printers, check them out [here](https://e3d-online.com/pages/help-centre-roto-vitamins?_gl=1*1davvf7*_gcl_au*MTQyMTU5NDQwNS4xNzI2NTY3MjI1*_ga*NzcwMDQ3MzMyLjE3MTg3MjUxNTU.*_ga_YR3H1GQMGV*MTcyNzQ1MDU2NC4yNy4xLjE3Mjc0NTA5MzguMzUuMC4w "Roto Vitamins Datasheet").
+E3D have designed several mounts for easy integration with Voron printers, check them out [here](../../gone-from-the-shop/pages/help-centre-roto-vitamins/index.html "Roto Vitamins Datasheet").
 
 ### Buying Outside the UK?
 

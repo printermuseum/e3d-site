@@ -115,4 +115,4 @@ It is recommended that DiamondBack Nozzle users follow the operating specificati
 
 ## Documentation
 
-[Volcano DiamondBack Datasheet](https://e3d-online.com/pages/diamondback-support-volcano?_pos=5&_sid=6518c9f4c&_ss=r)
+[Volcano DiamondBack Datasheet](../../gone-from-the-shop/pages/diamondback-support-volcano/README.md)

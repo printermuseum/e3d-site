@@ -133,4 +133,4 @@ It is recommended that DiamondBack Nozzle users follow the operating specificati
 
 ## Documentation
 
-[V6 DiamondBack Datasheet](https://e3d-online.com/pages/diamondback-support-v6?_pos=6&_sid=6518c9f4c&_ss=r)
+[V6 DiamondBack Datasheet](../../gone-from-the-shop/pages/diamondback-support-v6/README.md)

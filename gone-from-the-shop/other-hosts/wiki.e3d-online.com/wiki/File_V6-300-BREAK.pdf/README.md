@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 * [File](#file)
 * [File history](#filehistory)
 * [File usage](#filelinks)
@@ -16,15 +14,6 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 [![](http://wiki.e3d-online.com:80/resources/assets/file-type-icons/fileicon-pdf.png)](../../images/f/f3/V6-300-BREAK.pdf)
 
 [V6-300-BREAK.pdf](../../images/f/f3/V6-300-BREAK.pdf "V6-300-BREAK.pdf") ‎(file size: 93 KB, MIME type: application/pdf)
-
-## File history
-
-Click on a date/time to view the file as it appeared at that time.
-
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | Date/Time | Dimensions | User | Comment |
-| current | [14:51, 24 June 2016](../../images/f/f3/V6-300-BREAK.pdf) | (93 KB) | [Joshuarowley42](http://wiki.e3d-online.com:80/index.php?title=User:Joshuarowley42&action=edit&redlink=1 "User:Joshuarowley42 (page does not exist)")  ([Talk](http://wiki.e3d-online.com:80/index.php?title=User_talk:Joshuarowley42&action=edit&redlink=1 "User talk:Joshuarowley42 (page does not exist)") | [contribs](http://wiki.e3d-online.com:80/wiki/Special:Contributions/Joshuarowley42 "Special:Contributions/Joshuarowley42")) |  |
 
 * You cannot overwrite this file.
 

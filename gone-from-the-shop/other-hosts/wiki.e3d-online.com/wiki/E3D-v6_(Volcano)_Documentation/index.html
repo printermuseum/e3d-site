@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>E3D-v6 (Volcano) Documentation - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-E3D-v6_Volcano_Documentation rootpage-E3D-v6_Volcano_Documentation skin-vector action-view"> <div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<div class="mw-indicators">
+</div>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB">E3D-v6 (Volcano) Documentation</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB"><div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Assembly_Guidelines"><span class="tocnumber">1</span> <span class="toctext">Assembly Guidelines</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Generic_Assembly_Guidelines"><span class="tocnumber">1.1</span> <span class="toctext">Generic Assembly Guidelines</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-3"><a href="#Printing_Guidelines"><span class="tocnumber">2</span> <span class="toctext">Printing Guidelines</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Nozzle_Identification"><span class="tocnumber">3</span> <span class="toctext">Nozzle Identification</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Engineering_Drawings"><span class="tocnumber">4</span> <span class="toctext">Engineering Drawings</span></a>
+<ul>
+<li class="toclevel-2 tocsection-6"><a href="#Volcano_Assembly"><span class="tocnumber">4.1</span> <span class="toctext">Volcano Assembly</span></a></li>
+<li class="toclevel-2 tocsection-7"><a href="#Volcano_Block"><span class="tocnumber">4.2</span> <span class="toctext">Volcano Block</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#Volcano_Nozzle"><span class="tocnumber">4.3</span> <span class="toctext">Volcano Nozzle</span></a></li>
+</ul>
+</li>
+</ul>
+</div>
+<h2><span class="mw-headline" id="Assembly_Guidelines">Assembly Guidelines</span></h2>
+<h3><span class="mw-headline" id="Generic_Assembly_Guidelines">Generic Assembly Guidelines</span></h3>
+<div class="center"><div class="thumb tnone"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:E3D-v6_(Volcano)_-_VolcanoHotside.jpg"><img alt="" class="thumbimage" height="209" src="https://wiki.e3d-online.com/images/thumb/0/0e/E3D-v6_%28Volcano%29_-_VolcanoHotside.jpg/300px-E3D-v6_%28Volcano%29_-_VolcanoHotside.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:E3D-v6_(Volcano)_-_VolcanoHotside.jpg" title="Enlarge"></a></div>It should look like this when screwed together, with the slight cut-out at the top.</div></div></div></div>
+<p>See <a href="../E3D-v6_Assembly/index.html#HotSide" title="E3D-v6 Assembly">E3D-v6_Assembly#HotSide</a> for the assembly instructions. Volcano uses the same thermistor, Heater Cartridge, fixings methods and procedures as E3D-v6 hotends. As such assembly of Volcano is essentially identical to that of the standard E3D-v6 block, the only notable difference is that there are two heater clamping screws, and the heater wires should exit through the top of the block. Please follow the instructions to the letter!
+</p><p>Note that (in my experience) the heater cartridge length varies a little so if you have spares you may want to experiment to see which fits the best.
+</p>
+<h2><span class="mw-headline" id="Printing_Guidelines">Printing Guidelines</span></h2>
+<p><b>Do not forget that Volcano is 8.5mm longer than v6</b> This means that you will need to adjust your Z limit switch, or your software Z offset numbers to accommodate this. Not doing so is likely to result in a fairly unpleasant Z-crash of the nozzle into the bed.
+</p><p>Volcano is designed to melt filament at a much higher rate than the standard E3D-v6 setup. This allows the use of larger diameter nozzles and higher layer heights.
+</p><p>Broadly speaking, printing with Volcano is pretty easy. You just need to ensure that you've setup your slicer to use the correct nozzle diameter, and set a larger layer height.
+</p><p>We would recommend starting out with the default 0.80mm nozzle, with 0.60mm layer heights. This makes for objects that are extremely strong, print quickly, and still look great. We have found that Slic3r <a class="external free" href="http://slic3r.org/" rel="nofollow">http://slic3r.org/</a> seems to cope better with the creation of these large extrusion widths than other slicers.
+</p>
+<h2><span class="mw-headline" id="Nozzle_Identification">Nozzle Identification</span></h2>
+<table class="wikitable">
+<tr>
+<th> # of Marks
+</th>
+<th> Nozzle Size
+</th></tr>
+<tr>
+<td> 4
+</td>
+<td> 0.40mm
+</td></tr>
+<tr>
+<td> 0
+</td>
+<td> 0.60mm
+</td></tr>
+<tr>
+<td> 1
+</td>
+<td> 0.80mm
+</td></tr>
+<tr>
+<td> 2
+</td>
+<td> 1.00mm
+</td></tr>
+<tr>
+<td> 3
+</td>
+<td> 1.20mm
+</td></tr></table>
+<h2><span class="mw-headline" id="Engineering_Drawings">Engineering Drawings</span></h2>
+<h3><span class="mw-headline" id="Volcano_Assembly">Volcano Assembly</span></h3>
+<p><a href="../File_Volcano_Assembly.pdf/index.html" title="File:Volcano Assembly.pdf">File:Volcano Assembly.pdf</a>
+</p>
+<h3><span class="mw-headline" id="Volcano_Block">Volcano Block</span></h3>
+<p><a href="../File_Volcano_Block.pdf/index.html" title="File:Volcano Block.pdf">File:Volcano Block.pdf</a>
+</p>
+<h3><span class="mw-headline" id="Volcano_Nozzle">Volcano Nozzle</span></h3>
+<p><a href="../File_Volcano_Nozzle.pdf/index.html" title="File:Volcano Nozzle.pdf">File:Volcano Nozzle.pdf</a>
+</p>
+
+
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="https://wiki.e3d-online.com/index.php?title=E3D-v6_(Volcano)_Documentation&amp;oldid=6484">https://wiki.e3d-online.com/index.php?title=E3D-v6_(Volcano)_Documentation&amp;oldid=6484</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 5 July 2016, at 12:12.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="http://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="https://wiki.e3d-online.com/wiki/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="https://wiki.e3d-online.com/wiki/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="https://wiki.e3d-online.com/wiki/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="http://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="https://wiki.e3d-online.com/resources/assets/licenses/cc-by.png" width="88"/></a> </li>
+<li id="footer-poweredbyico">
+<a href="https://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="https://wiki.e3d-online.com/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a> </li>
+</ul>
+<div></div>
+</div>
+
+
+</body>
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>BigBox OctoPrint Upgrade - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-BigBox_OctoPrint_Upgrade rootpage-BigBox_OctoPrint_Upgrade skin-vector action-view">
+<div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<div class="mw-indicators">
+</div>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB">BigBox OctoPrint Upgrade</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB">
+<div class="warning">This Wiki is not looked after anymore :( Please navigate to <br/><a href="../../e3d-online.dozuki.com/index.html">e3d-online.dozuki.com</a> <br/>for up to date and improved documentation</div>
+<div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Prepping_the_SD_Card"><span class="tocnumber">1</span> <span class="toctext">Prepping the SD Card</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Terminal_Configuration"><span class="tocnumber">2</span> <span class="toctext">Terminal Configuration</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Login_Options_.26_Update"><span class="tocnumber">3</span> <span class="toctext">Login Options &amp; Update</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Settings"><span class="tocnumber">4</span> <span class="toctext">Settings</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Plugins"><span class="tocnumber">5</span> <span class="toctext">Plugins</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Printing"><span class="tocnumber">6</span> <span class="toctext">Printing</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Where_Next.3F"><span class="tocnumber">7</span> <span class="toctext">Where Next?</span></a></li>
+</ul>
+</div>
+<h2><span class="mw-headline" id="Prepping_the_SD_Card">Prepping the SD Card</span></h2>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Oictoprint_website.jpg"><img alt="" class="thumbimage" height="283" src="https://wiki.e3d-online.com/images/thumb/4/48/Oictoprint_website.jpg/300px-Oictoprint_website.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Oictoprint_website.jpg" title="Enlarge"></a></div>OctoPrint Website.</div></div></div>
+<p>Visit <b><a class="external text" href="http://octoprint.org/" rel="nofollow">octoprint.org</a></b>
+</p><p>Click the <b>Download</b> link.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Oictoprint_download.jpg"><img alt="" class="thumbimage" height="252" src="https://wiki.e3d-online.com/images/thumb/2/23/Oictoprint_download.jpg/300px-Oictoprint_download.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Oictoprint_download.jpg" title="Enlarge"></a></div>Download.</div></div></div>
+<p>OctoPrint is packaged into a downloadable .img distribution which has been designed specifically for the Raspberry Pi. This packaged is known as <b>OctoPi</b>.
+</p><p>You will need to download the latest version of the distribution and write it to your SD Card.
+</p><p>To begin click <b>Download OctoPi.</b>
+</p><p>(Marlin is mentioned later on... this is the firmware written to the memory (EPROM) on the Rumba) 
+</p><p><a class="external free" href="http://reprap.org/wiki/Marlin" rel="nofollow">http://reprap.org/wiki/Marlin</a>
+</p><p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Octoprint_write.jpg"><img alt="" class="thumbimage" height="252" src="https://wiki.e3d-online.com/images/thumb/8/89/Octoprint_write.jpg/300px-Octoprint_write.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Octoprint_write.jpg" title="Enlarge"></a></div>Write to SD.</div></div></div>
+<p>You'll need to unpack the .img file into a folder, we recommend <b><a class="external text" href="http://www.7-zip.org/" rel="nofollow">7zip</a></b> to unpack the archive. Be warned it expands to over 3gb.
+</p><p>Once you have extracted the file following the instructions on the Raspberry Pi website for writting .img files to SD Cards | <b><a class="external text" href="https://www.raspberrypi.org/documentation/installation/installing-images/README.md" rel="nofollow">installing images</a></b>.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Octoprint_writing.jpg"><img alt="" class="thumbimage" height="153" src="https://wiki.e3d-online.com/images/thumb/1/1b/Octoprint_writing.jpg/300px-Octoprint_writing.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Octoprint_writing.jpg" title="Enlarge"></a></div>Writting.</div></div></div>
+<p>Writing the image to the SD Card.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Putty_download.jpg"><img alt="" class="thumbimage" height="219" src="https://wiki.e3d-online.com/images/thumb/e/ee/Putty_download.jpg/300px-Putty_download.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Putty_download.jpg" title="Enlarge"></a></div>PuTTY.</div></div></div>
+<p>While you wait for the card to finish you can download an <a class="external text" href="https://en.wikipedia.org/wiki/Secure_Shell" rel="nofollow">SSH</a> terminal program.
+</p><p>We use <b>PuTTY</b> | <a class="external text" href="http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html" rel="nofollow">Download</a>.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Insert_sd.jpg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/2/2e/Insert_sd.jpg/300px-Insert_sd.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Insert_sd.jpg" title="Enlarge"></a></div>Insert.</div></div></div>
+<p>Insert the card into the slot with the contacts facing up.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Push_sd.jpg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/b/bd/Push_sd.jpg/300px-Push_sd.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Push_sd.jpg" title="Enlarge"></a></div>Push.</div></div></div>
+<p>Look through the slot to see where the card fits, and so you don't insert it above or below the contacts.
+</p><p>Push the SD Card into the slot.
+</p><p>The slot is spring loaded so you should feel the card click into place.
+</p><p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Insert_network.jpg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/b/b7/Insert_network.jpg/300px-Insert_network.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Insert_network.jpg" title="Enlarge"></a></div>Network.</div></div></div>
+<p>Make sure you have a network cable plugged in at the back, also check the other end of the cable is plugged into a router or similar.
+</p><p>Turn on the power.
+<br clear="all"/>
+</p>
+<h2><span class="mw-headline" id="Terminal_Configuration">Terminal Configuration</span></h2>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Putty_open.jpg"><img alt="" class="thumbimage" height="290" src="https://wiki.e3d-online.com/images/thumb/9/94/Putty_open.jpg/300px-Putty_open.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Putty_open.jpg" title="Enlarge"></a></div>PuTTY.</div></div></div>
+<p>Load up PuTTY.
+</p><p>You'll need to discover the IP of your BigBox. The easiest way is to check via your router.
+</p><p>Enter the IP into the <i>Host Name</i> box and click <b>Open</b>.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Putty_alert.jpg"><img alt="" class="thumbimage" height="268" src="https://wiki.e3d-online.com/images/thumb/b/b5/Putty_alert.jpg/300px-Putty_alert.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Putty_alert.jpg" title="Enlarge"></a></div>Alert!</div></div></div>
+<p>Read the alert and click <b>Yes</b> when you are ready continue.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Putty_login.jpg"><img alt="" class="thumbimage" height="190" src="https://wiki.e3d-online.com/images/thumb/a/a3/Putty_login.jpg/300px-Putty_login.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Putty_login.jpg" title="Enlarge"></a></div>Login.</div></div></div>
+<p>Login to your BigBox.
+</p>
+<dl><dd>Username | <b>pi</b></dd>
+<dd>Password | <b>raspberry</b></dd></dl>
+<p><b>Note</b>: Nothing will appear on the screen when you type in the password. This is normal for <a class="external text" href="http://www.linuxfoundation.org/" rel="nofollow">Linux</a> based systems.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Putty_config.jpg"><img alt="" class="thumbimage" height="190" src="https://wiki.e3d-online.com/images/thumb/e/e9/Putty_config.jpg/300px-Putty_config.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Putty_config.jpg" title="Enlarge"></a></div>raspi-config.</div></div></div>
+<p>At the command prompt type <b>sudo raspi-config</b>.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Putty_raspi_config.jpg"><img alt="" class="thumbimage" height="190" src="https://wiki.e3d-online.com/images/thumb/c/c5/Putty_raspi_config.jpg/300px-Putty_raspi_config.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Putty_raspi_config.jpg" title="Enlarge"></a></div>Configuration.</div></div></div>
+<p>You will now be presented with the <i>Raspberry Pi Software Configuration Tool</i>.
+</p><p>Make sure <b>Expand Filesystem</b> is highlighted, then hit enter.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Putty_expand.jpg"><img alt="" class="thumbimage" height="190" src="https://wiki.e3d-online.com/images/thumb/8/88/Putty_expand.jpg/300px-Putty_expand.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Putty_expand.jpg" title="Enlarge"></a></div>Expanded.</div></div></div>
+<p>The SD will be expanded.
+</p><p>Hit Enter to return.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Putty_advanced.jpg"><img alt="" class="thumbimage" height="190" src="https://wiki.e3d-online.com/images/thumb/1/15/Putty_advanced.jpg/300px-Putty_advanced.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Putty_advanced.jpg" title="Enlarge"></a></div>Options.</div></div></div>
+<p>This is all you need to do.
+</p><p>However if you would like to make other changes, such as altering the hostname, which can be done via the <b>Advanced Options</b> menu selection, please feel free to do so. 
+</p><p>After you have made the changes highlight <b>Finish</b> and press enter.
+</p><p>The next screen will ask you if you would like to reboot, <span>Do not reboot</span>.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Putty_reboot.jpg"><img alt="" class="thumbimage" height="190" src="https://wiki.e3d-online.com/images/thumb/5/50/Putty_reboot.jpg/300px-Putty_reboot.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Putty_reboot.jpg" title="Enlarge"></a></div>Do Not Reboot.</div></div></div>
+<p><span>Do not press enter to reboot.</span>
+<br clear="all"/>
+</p>
+<h2><span class="mw-headline" id="Login_Options_.26_Update">Login Options &amp; Update</span></h2>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Browser.jpg"><img alt="" class="thumbimage" height="308" src="https://wiki.e3d-online.com/images/thumb/7/7c/Browser.jpg/300px-Browser.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Browser.jpg" title="Enlarge"></a></div>PuTTY.</div></div></div>
+<p>Point your favourite browser towards your BigBox Printer by entering the IP into the address bar.
+</p><p>Upon a successful connection you will be invited to <b>Configure Access Control</b>.
+</p><p>The choice is entirely yours as to whether you use the login function.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Reboot.jpg"><img alt="" class="thumbimage" height="308" src="https://wiki.e3d-online.com/images/thumb/a/ac/Reboot.jpg/300px-Reboot.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Reboot.jpg" title="Enlarge"></a></div>PuTTY.</div></div></div>
+<p>Swap back to PuTTY and hit enter to reboot.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Bigbox_reboot.jpg"><img alt="" class="thumbimage" height="308" src="https://wiki.e3d-online.com/images/thumb/f/f2/Bigbox_reboot.jpg/300px-Bigbox_reboot.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Bigbox_reboot.jpg" title="Enlarge"></a></div>reboot.</div></div></div>
+<p>The server will go offline.
+</p><p>You can close PuTTY as it is no longer required. 
+</p><p>(If you want to setup the camera you will have to login again after completing the steps below)
+</p><p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Bigbox_update.jpg"><img alt="" class="thumbimage" height="237" src="https://wiki.e3d-online.com/images/thumb/3/30/Bigbox_update.jpg/300px-Bigbox_update.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Bigbox_update.jpg" title="Enlarge"></a></div>Update.</div></div></div>
+<p>After a few minutes OctoPrint will come back to life. If not, push the refresh button or <b>F5</b>.
+</p><p>If you are presented with an <i>Update Available</i> pop-up, click <b>Update Now</b>.
+</p><p>You may only get the update AFTER you login (if you setup access control) 
+</p><p><b>Note</b>: The system will restart during the update process. If this does not happen a window will pop up asking you to manually restart. This can be done via the <b>System</b> drop-down menu.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Bigbox_reload.jpg"><img alt="" class="thumbimage" height="308" src="https://wiki.e3d-online.com/images/thumb/8/80/Bigbox_reload.jpg/300px-Bigbox_reload.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Bigbox_reload.jpg" title="Enlarge"></a></div>Reload.</div></div></div>
+<p>After the update has completed you will be prompted to <i>Please Reload</i>, click <b>Reload Now</b> to do so.
+</p><p>You may get a system restart FAILED if so wait and you will shortly get the Reload Now button
+</p><p><br clear="all"/>
+</p>
+<h2><span class="mw-headline" id="Settings">Settings</span></h2>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Logged_in.jpg"><img alt="" class="thumbimage" height="291" src="https://wiki.e3d-online.com/images/thumb/3/3a/Logged_in.jpg/300px-Logged_in.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Logged_in.jpg" title="Enlarge"></a></div>Logged In.</div></div></div>
+<p>If you have made an account login to your BigBox.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Serial_connection.jpg"><img alt="" class="thumbimage" height="291" src="https://wiki.e3d-online.com/images/thumb/a/a7/Serial_connection.jpg/300px-Serial_connection.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Serial_connection.jpg" title="Enlarge"></a></div>Logged In.</div></div></div>
+<p>Click <b>Settings</b>.
+</p><p>In <i>Serial Connection</i> using the drop-down menu change,
+</p>
+<dl><dd>Serial Port <b>/dev/ttyACM0</b></dd>
+<dd>Baudrate <b>230400</b></dd>
+<dd>Tick | <b>Auto-connect to printer on server start</b></dd></dl>
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Printer_profile.jpg"><img alt="" class="thumbimage" height="291" src="https://wiki.e3d-online.com/images/thumb/1/18/Printer_profile.jpg/300px-Printer_profile.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Printer_profile.jpg" title="Enlarge"></a></div>Printer Profiles.</div></div></div>
+<p>Click <i>Printer Profile</i> and click the <b>edit profile</b> icon for the default profile.
+</p><p>Change the following fields;
+</p>
+<dl><dd>Name: <b>BigBox</b></dd>
+<dd>Model: <b>Pro</b> <i>Dual for Dual</i></dd>
+<dd>Colour: <b>Your Choice</b></dd>
+<dd>Volume
+<dl><dd>X: <b>300</b> <i>260 for Dual</i></dd>
+<dd>Z: <b>280</b> </dd></dl></dd>
+<dd>Tick: <b>Heated Bed</b></dd>
+<dd>Axis
+<dl><dd>X: <b>3000</b></dd>
+<dd>Y: <b>3000</b></dd></dl></dd>
+<dd>Number of Extruders: <b>1</b> <i>2 for Dual</i></dd></dl>
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Printer_profile.jpg"><img alt="" class="thumbimage" height="291" src="https://wiki.e3d-online.com/images/thumb/1/18/Printer_profile.jpg/300px-Printer_profile.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Printer_profile.jpg" title="Enlarge"></a></div>Printer Temperatures.</div></div></div>
+<p>Click <i>Temperatures</i>.
+</p><p>You can add filaments and change settings as you wish.
+</p><p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Printer_scripts.jpg"><img alt="" class="thumbimage" height="291" src="https://wiki.e3d-online.com/images/thumb/7/75/Printer_scripts.jpg/300px-Printer_scripts.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Printer_scripts.jpg" title="Enlarge"></a></div>Printer GCODE Scripts.</div></div></div>
+<p>Click <i>GCODE Scripts</i>.
+</p><p>Leave <i>Before print job starts</i> and <i>After print job completes</i> blank as this is done in the slicer profiles, available from the <a href="../BigBox_Software/index.html" title="BigBox Software">BigBox Software</a> section.
+</p><p>To <i>After print job is cancelled</i> add;
+</p><p>(note that these commands below in bold go right at the start)
+</p>
+<dl><dd><b>;dock</b></dd>
+<dd><b>T0</b></dd>
+<dd><b>G1 X70 Y200 F3000</b></dd>
+<dd><b>G1 X70 Y240 F3000</b></dd></dl>
+<p>To <i>After print job is paused</i> add
+</p>
+<dl><dd><b>M117 Printing Paused.</b></dd></dl>
+<p>To <i>Before print job is resumed</i> add
+</p>
+<dl><dd><b>M117 Printing Resumed.</b></dd></dl>
+<p>To <i>After connection to printer is established</i> add
+</p>
+<dl><dd><b>M117 OctoPrint Connected.</b></dd></dl>
+<p><br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Printer_appearance.jpg"><img alt="" class="thumbimage" height="291" src="https://wiki.e3d-online.com/images/thumb/1/1b/Printer_appearance.jpg/300px-Printer_appearance.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Printer_appearance.jpg" title="Enlarge"></a></div>Printer Appearance.</div></div></div>
+<p>Click <i>Appearance</i>.
+</p>
+<dl><dd>Title: <b>BigBox Pro</b> or <b>BigBox Dual</b></dd>
+<dd>Colour: <b>As you wish</b></dd></dl>
+<p>Click the big blue <b>Save</b> button.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Printer_connect.jpg"><img alt="" class="thumbimage" height="291" src="https://wiki.e3d-online.com/images/thumb/1/1f/Printer_connect.jpg/300px-Printer_connect.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Printer_connect.jpg" title="Enlarge"></a></div>Connect.</div></div></div>
+<p>Into the Connect window and from the dropdown menu set the Serial Port to <b>/dev/ttyACM0</b>, set the Baudrate to <b>23400</b> and tick <b>Save connection settings</b>. Then click the <b>Connect</b> button.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Printer_online.jpg"><img alt="" class="thumbimage" height="291" src="https://wiki.e3d-online.com/images/thumb/2/2f/Printer_online.jpg/300px-Printer_online.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Printer_online.jpg" title="Enlarge"></a></div>Online.</div></div></div>
+<p>It will take a few seconds to connect. Once it does you'll get temperature information and the contents of the SD Card will display on the screen.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Printer_control.jpg"><img alt="" class="thumbimage" height="291" src="https://wiki.e3d-online.com/images/thumb/b/bd/Printer_control.jpg/300px-Printer_control.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Printer_control.jpg" title="Enlarge"></a></div>Control.</div></div></div>
+<p>Click the <b>Control</b> tab and you'll be able to see the video stream.
+<br clear="all"/>
+</p>
+<h2><span class="mw-headline" id="Plugins">Plugins</span></h2>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Plugins.jpg"><img alt="" class="thumbimage" height="295" src="https://wiki.e3d-online.com/images/thumb/4/4f/Plugins.jpg/300px-Plugins.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Plugins.jpg" title="Enlarge"></a></div>Plugins.</div></div></div>
+<p>Click <b>Settings</b>, <b>Plugin Manager</b> then the big grey <b>Get More</b> button.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Plugins_by_date.jpg"><img alt="" class="thumbimage" height="295" src="https://wiki.e3d-online.com/images/thumb/d/d0/Plugins_by_date.jpg/300px-Plugins_by_date.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Plugins_by_date.jpg" title="Enlarge"></a></div>Plugins By Date.</div></div></div>
+<p>A new browser window will open listing the latest plugins. Scroll to the bottom and click <b>More...</b>
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Plugins_eeprom.jpg"><img alt="" class="thumbimage" height="295" src="https://wiki.e3d-online.com/images/thumb/d/dd/Plugins_eeprom.jpg/300px-Plugins_eeprom.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Plugins_eeprom.jpg" title="Enlarge"></a></div>EEPROM.</div></div></div>
+<p>Click the link for the <b>EEPROM Marlin Editor</b>
+</p><p>Highlight the text in the Installation window.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Plugins_paste.jpg"><img alt="" class="thumbimage" height="287" src="https://wiki.e3d-online.com/images/thumb/5/50/Plugins_paste.jpg/300px-Plugins_paste.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Plugins_paste.jpg" title="Enlarge"></a></div>Paste.</div></div></div>
+<p>Paste the link into the <b>... from URL</b> box and click the big blue <b>Install</b> button.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Plugins_installing.jpg"><img alt="" class="thumbimage" height="288" src="https://wiki.e3d-online.com/images/thumb/9/9d/Plugins_installing.jpg/300px-Plugins_installing.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Plugins_installing.jpg" title="Enlarge"></a></div>Installed.</div></div></div>
+<p>Click <b>Close</b> after the intallation has completed.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Plugins_done.jpg"><img alt="" class="thumbimage" height="198" src="https://wiki.e3d-online.com/images/thumb/f/f2/Plugins_done.jpg/300px-Plugins_done.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Plugins_done.jpg" title="Enlarge"></a></div>Finished installing.</div></div></div>
+<p>There are quite a few available plugins.
+</p><p>We like to install a few in addition to the EEPROM Editor;
+</p>
+<dl><dd><b><a class="external text" href="http://plugins.octoprint.org/plugins/autoselect/" rel="nofollow">Autoselect</a></b></dd>
+<dd><b><a class="external text" href="http://plugins.octoprint.org/plugins/displayz/" rel="nofollow">DisplayZ</a></b></dd>
+<dd><b><a class="external text" href="http://plugins.octoprint.org/plugins/stats/" rel="nofollow">Printer Statistics</a></b> <i>This plugin is configured in OctoPrint's Settings</i></dd></dl>
+<p><br clear="all"/>
+</p>
+<h2><span class="mw-headline" id="Printing">Printing</span></h2>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Printing_timelapse.jpg"><img alt="" class="thumbimage" height="310" src="https://wiki.e3d-online.com/images/thumb/c/c4/Printing_timelapse.jpg/300px-Printing_timelapse.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Printing_timelapse.jpg" title="Enlarge"></a></div>Timelapse.</div></div></div>
+<p>You can skip this step if you'd like to leave out recording the print.
+</p><p>Open the <b>Timelapse</b> tab on OctoPrint.
+</p><p>Set the <i>Timelapse Mode</i> to <b>On Z Change</b>. <i>FPS</i> to <b>60</b> and the <i>Timelapse post roll</i> to <b>1</b>.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Printing_terminal.jpg"><img alt="" class="thumbimage" height="310" src="https://wiki.e3d-online.com/images/thumb/1/14/Printing_terminal.jpg/300px-Printing_terminal.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Printing_terminal.jpg" title="Enlarge"></a></div>Terminal.</div></div></div>
+<p>Open the <b>Terminal</b> tab on OctoPrint.
+</p><p>Into the command box type <b>G28<i> to home the printer and then type </i></b><i>G29'</i> to level the bed.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Printing_temperature.jpg"><img alt="" class="thumbimage" height="310" src="https://wiki.e3d-online.com/images/thumb/5/51/Printing_temperature.jpg/300px-Printing_temperature.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Printing_temperature.jpg" title="Enlarge"></a></div>Temperature.</div></div></div>
+<p>Open the <b>Temperature</b> tab on OctoPrint.
+</p><p>Set the nozzle temperature to <b>210°C</b> and the bed temperature to <b>50°C</b>.
+<br clear="all"/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Printing_print.jpg"><img alt="" class="thumbimage" height="310" src="https://wiki.e3d-online.com/images/thumb/5/5f/Printing_print.jpg/300px-Printing_print.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Printing_print.jpg" title="Enlarge"></a></div>Print.</div></div></div>
+<p>Load the <b>3dbenc~1.gco</b> file into OctoPrint by clicking on the folder icon in the files list. Then click the big blue <b>Print</b> button.
+</p><p>Swap to the <b>Control</b> tab to see the printer do it's magic.
+<br clear="all"/>
+</p>
+<h2><span class="mw-headline" id="Where_Next.3F">Where Next?</span></h2>
+<dl><dd>Back to <a href="../Your_First_Print/index.html" title="Your First Print">Your First Print</a></dd>
+<dd>Continue to the [[]]</dd>
+<dd>Home to the <a href="../BigBox_Build_Manual/index.html" title="BigBox Build Manual">BigBox Build Manual Main Index</a></dd></dl>
+
+
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="https://wiki.e3d-online.com/index.php?title=BigBox_OctoPrint_Upgrade&amp;oldid=5783">https://wiki.e3d-online.com/index.php?title=BigBox_OctoPrint_Upgrade&amp;oldid=5783</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 19 April 2016, at 10:04.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="http://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="https://wiki.e3d-online.com/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="https://wiki.e3d-online.com/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="https://wiki.e3d-online.com/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="http://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="https://wiki.e3d-online.com/resources/assets/licenses/cc-by.png" width="88"/></a> </li>
+<li id="footer-poweredbyico">
+<a href="https://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="https://wiki.e3d-online.com/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a> </li>
+</ul>
+<div></div>
+</div>
+
+
+</body>
+</html>

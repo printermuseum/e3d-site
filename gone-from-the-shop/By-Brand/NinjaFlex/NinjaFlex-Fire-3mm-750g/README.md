@@ -1,0 +1,154 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20150423224316/http://e3d-online.com/By-Brand/NinjaFlex/NinjaFlex-Fire-3mm-750g from 2015-04-23. Text and pictures belong to E3D-Online Ltd.
+
+# NinjaFlex - Fire - 3mm - 750g
+
+# NinjaFlex - Fire - 3mm - 750g
+
+[![NinjaFlex - Fire - 3mm - 750g](http://e3d-online.com/image/cache/data/filament/ninjaflex/fire-500x500.jpg "NinjaFlex - Fire - 3mm - 750g")](http://e3d-online.com/image/cache/data/filament/ninjaflex/fire-1000x1000.jpg "NinjaFlex - Fire - 3mm - 750g")
+
+Click Image for Gallery
+
+[![NinjaFlex - Fire - 3mm - 750g](http://e3d-online.com/image/cache/data/filament/ninjaflex/fire-250x250.jpg "NinjaFlex - Fire - 3mm - 750g")](http://e3d-online.com/image/cache/data/filament/ninjaflex/fire-1000x1000.jpg "NinjaFlex - Fire - 3mm - 750g")
+[![NinjaFlex - Fire - 3mm - 750g](http://e3d-online.com/image/cache/data/filament/ninjaflex/NinjaFlex_colors_c-250x250.jpg "NinjaFlex - Fire - 3mm - 750g")](http://e3d-online.com/image/cache/data/filament/ninjaflex/NinjaFlex_colors_c-1000x1000.jpg "NinjaFlex - Fire - 3mm - 750g")
+[![NinjaFlex - Fire - 3mm - 750g](http://e3d-online.com/image/cache/data/filament/ninjaflex/Example Prints-250x250.jpg "NinjaFlex - Fire - 3mm - 750g")](http://e3d-online.com/image/cache/data/filament/ninjaflex/Example Prints-1000x1000.jpg "NinjaFlex - Fire - 3mm - 750g")
+
+[![NinjaFlex - Fire - 3mm - 750g](http://e3d-online.com/image/cache/data/filament/ninjaflex/fire-500x500.jpg "NinjaFlex - Fire - 3mm - 750g")](http://e3d-online.com/image/cache/data/filament/ninjaflex/fire-1000x1000.jpg "NinjaFlex - Fire - 3mm - 750g")
+[![NinjaFlex - Fire - 3mm - 750g](http://e3d-online.com/image/cache/data/filament/ninjaflex/NinjaFlex_colors_c-250x250.jpg "NinjaFlex - Fire - 3mm - 750g")](http://e3d-online.com/image/cache/data/filament/ninjaflex/NinjaFlex_colors_c-1000x1000.jpg "NinjaFlex - Fire - 3mm - 750g")
+[![NinjaFlex - Fire - 3mm - 750g](http://e3d-online.com/image/cache/data/filament/ninjaflex/Example Prints-250x250.jpg "NinjaFlex - Fire - 3mm - 750g")](http://e3d-online.com/image/cache/data/filament/ninjaflex/Example Prints-1000x1000.jpg "NinjaFlex - Fire - 3mm - 750g")
+
+Brand: [NinjaFlex](../../../../index.php/README.md)
+Product Code: All
+Availability: In Stock
+
+£36.50
+
+(Excludes VAT for UK/EU customers)
+
+Add to Wish List
+Add to Compare
+
+[Description](#tab-description)
+[Reviews (0)](#tab-review)
+[Related Products (3)](#tab-related)
+
+Ninjaflex is an exciting addition to the gamut of printable materials available to printer users. This is a really rubbery flexible material that is great for printing things like seals, gaskets, rubbery phone cases, wheels and tracks for vehicles, drive belts and much more.
+
+What sets ninjaflex apart from the other flexible filaments on the market is its special low tack coating on the outer surface of the spooled filament. This coating significantly eases printing by reducing the tendency for the filament to drag on the walls of the hotend or extruder. Ninjaflex has an almost powdery feeling surface before printing that seems to act like a dry lubricant of sorts, however there is no powder that sheds from the filament itself. Once the material is printed it becomes a shiny rubber like material, and regains the surface tack that you would expect, making it great for things like tyres and grippers. We would liken it to something like sillicone rubber from which phone jelly cases are made from.
+
+Despite being one of the more easily printed materials of its type there are still some considerations to take into account when using this filament, it needs to be printed slowly in order to prevent buckling in the extruder, and your extruder needs to confine the filament from the hob all the way to the melt zone, with no free space in which the filament may buckle. Ninjaflex is not at all fussy about print surface, and will stick to most normal surfaces like glass, blue tape, and aluminium. Kapton should be avoided as it sticks very aggressively!
+
+Take a look at the [NinjaFlex FAQ sheet](http://www.fennerdrives.com/FetchFile.ashx?id=45b5c712-1812-42b4-b674-37d718ba7721) for more printing tips:
+
+**Your Name:**
+
+**Your Review:**Note: HTML is not translated!
+
+**Rating:** Bad 
+ 
+ 
+ 
+ 
+ Good
+
+**Enter the code in the box below:**
+
+![](http://e3d-online.com/By-Brand/NinjaFlex/index.php?route=product/product/captcha)
+
+Continue
+
+Related Products
+
+[![NinjaFlex - Flamingo - 3mm - 750g](http://e3d-online.com/image/cache/data/filament/ninjaflex/Flaminco-250x250.jpg "NinjaFlex - Flamingo - 3mm - 750g")](../../../NinjaFlex-Flamingo-3mm-750g/README.md)
+
+[NinjaFlex - Flamingo - 3mm - 750g](../../../NinjaFlex-Flamingo-3mm-750g/README.md)
+
+£36.50
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![NinjaFlex - Sapphire - 3mm - 750g](http://e3d-online.com/image/cache/data/filament/ninjaflex/sapphire-250x250.jpg "NinjaFlex - Sapphire - 3mm - 750g")](http://e3d-online.com/NinjaFlex-Sapphire-3mm-750g)
+
+[NinjaFlex - Sapphire - 3mm - 750g](http://e3d-online.com/NinjaFlex-Sapphire-3mm-750g)
+
+£36.50
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![NinjaFlex - Sun - 3mm - 750g](http://e3d-online.com/image/cache/data/filament/ninjaflex/sun-250x250.jpg "NinjaFlex - Sun - 3mm - 750g")](http://e3d-online.com/NinjaFlex-Sun-3mm-750g)
+
+[NinjaFlex - Sun - 3mm - 750g](http://e3d-online.com/NinjaFlex-Sun-3mm-750g)
+
+£36.50
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+Also Brought
+
+[![NinjaFlex - Fire - 3mm - 750g](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "NinjaFlex - Fire - 3mm - 750g")](../../../NinjaFlex-Fire-3mm-750g/README.md)
+
+[NinjaFlex - Fire - 3mm - 750g](../../../NinjaFlex-Fire-3mm-750g/README.md)
+
+Ninjaflex is an exciting addition to the gamut of printable materials available to printer users. Th..
+
+£36.50
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![608ZZ Bearings - 8 x 22 x 7](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "608ZZ Bearings - 8 x 22 x 7")](../../../608ZZ/README.md)
+
+[608ZZ Bearings - 8 x 22 x 7](../../../608ZZ/README.md)
+
+608ZZ Bearings - The most common bearing used for bits like extruders, idlers, etc. A n..
+
+£0.30
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![623ZZ Bearings - 3 x 10 x 4](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "623ZZ Bearings - 3 x 10 x 4")](../../../623ZZ/README.md)
+
+[623ZZ Bearings - 3 x 10 x 4](../../../623ZZ/README.md)
+
+623ZZ BearingsA nice quality bearing with metal covers to keep dirt out of the rolling elements...
+
+£0.40
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![624ZZ Bearings - 4 x 13 x 5](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "624ZZ Bearings - 4 x 13 x 5")](../../../624ZZ/README.md)
+
+[624ZZ Bearings - 4 x 13 x 5](../../../624ZZ/README.md)
+
+624ZZ Bearings A nice quality bearing with metal covers to keep dirt out of the rolling ele..
+
+£0.30
+
+---
+
+Add to Wish List
+
+Add to Compare

@@ -105,23 +105,9 @@ Add to Wish List
 
 Add to Compare
 
-[![E3D Scaffold - 1.75mm - 500g](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "E3D Scaffold - 1.75mm - 500g")](http://e3d-online.com/E3D-175-SCAFFOLD-GREY)
+[![E3D Scaffold - 1.75mm - 500g](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "E3D Scaffold - 1.75mm - 500g")](../../../../E3D-175-SCAFFOLD-GREY/README.md)
 
-[E3D Scaffold - 1.75mm - 500g](http://e3d-online.com/E3D-175-SCAFFOLD-GREY)
-
-Scaffold is our new Water Soluble support material.   1.75mm filament for 3D Printers...
-
-£33.00
-
----
-
-Add to Wish List
-
-Add to Compare
-
-[![E3D Scaffold - 2.85mm - 500g](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "E3D Scaffold - 2.85mm - 500g")](http://e3d-online.com/E3D-300-SCAFFOLD-GREY)
-
-[E3D Scaffold - 2.85mm - 500g](http://e3d-online.com/E3D-300-SCAFFOLD-GREY)
+[E3D Scaffold - 1.75mm - 500g](../../../../E3D-175-SCAFFOLD-GREY/README.md)
 
 Scaffold is our new Water Soluble support material.   1.75mm filament for 3D Printers...
 
@@ -133,9 +119,23 @@ Add to Wish List
 
 Add to Compare
 
-[![E3D Everyday - PLA - Silver - 3mm - 750g](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "E3D Everyday - PLA - Silver - 3mm - 750g")](http://e3d-online.com/E3D-Everyday-PLA-300-Silver)
+[![E3D Scaffold - 2.85mm - 500g](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "E3D Scaffold - 2.85mm - 500g")](../../../../E3D-300-SCAFFOLD-GREY/README.md)
 
-[E3D Everyday - PLA - Silver - 3mm - 750g](http://e3d-online.com/E3D-Everyday-PLA-300-Silver)
+[E3D Scaffold - 2.85mm - 500g](../../../../E3D-300-SCAFFOLD-GREY/README.md)
+
+Scaffold is our new Water Soluble support material.   1.75mm filament for 3D Printers...
+
+£33.00
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![E3D Everyday - PLA - Silver - 3mm - 750g](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "E3D Everyday - PLA - Silver - 3mm - 750g")](../../../../E3D-Everyday-PLA-300-Silver/README.md)
+
+[E3D Everyday - PLA - Silver - 3mm - 750g](../../../../E3D-Everyday-PLA-300-Silver/README.md)
 
 This is an awesome quality filament - produces exceptionally beautiful prints, on an easy-..
 
@@ -147,9 +147,9 @@ Add to Wish List
 
 Add to Compare
 
-[![E3D Premium - Acrylic PMMA - Blue - 1.75mm - 1kg](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "E3D Premium - Acrylic PMMA - Blue - 1.75mm - 1kg")](http://e3d-online.com/F-E3D-175-PMMA-BLUE)
+[![E3D Premium - Acrylic PMMA - Blue - 1.75mm - 1kg](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "E3D Premium - Acrylic PMMA - Blue - 1.75mm - 1kg")](../../../../F-E3D-175-PMMA-BLUE/README.md)
 
-[E3D Premium - Acrylic PMMA - Blue - 1.75mm - 1kg](http://e3d-online.com/F-E3D-175-PMMA-BLUE)
+[E3D Premium - Acrylic PMMA - Blue - 1.75mm - 1kg](../../../../F-E3D-175-PMMA-BLUE/README.md)
 
 Acrylic or PMMA is a highly transparent material that is also very rigid.Widely used by hobbyist..
 

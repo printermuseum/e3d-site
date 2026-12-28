@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>E3D-v6 on Airwolf HDx / HD2x - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-E3D-v6_on_Airwolf_HDx_HD2x rootpage-E3D-v6_on_Airwolf_HDx_HD2x skin-vector action-view"> <div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<div class="mw-indicators">
+</div>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB">E3D-v6 on Airwolf HDx / HD2x</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB"><p>If you have an Airwolf HDx or HD2x, you might consider upgrading the hotend; here are some reasons why:
+</p>
+<pre>- Upgrade your HDx to dual-extruder without spending $600, or if you need a replacement hotend, it's much less expensive.
+- Decrease warm-up time
+- Use two different materials at once with two different temperature settings
+- Print higher temperature materials (PC, Nylon) without disabling your heatsink fan
+- Print faster and make stronger parts with E3D's Volcano hotend
+- Great support from a vast community of E3D users
+- Upgrade to one of the best all-metal hotends available on the market
+</pre>
+<p>Please note that making any changes to your Airwolf printer can void the warranty. Furthermore, by performing the steps in this tutorial, you assume all responsibility for making sure wiring is correct, nothing gets broken, and for following the tutorial correctly. Soliforum, E3D, nor the author of this tutorial is responsible if something goes wrong. If you run into issues, don't hesitate to ask someone. That said, let's start the fun!
+</p><p><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:Airwolfhd2x_1.jpg"><img alt="Airwolfhd2x 1.jpg" height="281" src="http://wiki.e3d-online.com:80/images/thumb/7/76/Airwolfhd2x_1.jpg/500px-Airwolfhd2x_1.jpg" width="500"/></a>
+</p><p><b>Tools you will need:</b>
+</p>
+<pre>- 5mm hex wrench (included with the printer)
+- 3mm hex wrench (included with the printer)
+- Wire cutters and strippers
+- A small flat-heat screwdriver
+- Solder iron
+- Needle nose pliers or tweezers
+- A multimeter might come in handy
+- A working 3D printer or online printing service (you will need to print the hotend mount)
+</pre>
+<p><br/>
+<b>Shopping list</b>
+</p>
+<pre>- Small zip ties (4mm wide or less)
+- E3D v6 + Volcano
+  Options: 3mm; Eruption - Full Hotend (Bowden); 12 Volt
+- 8 Amp SMD fuse
+- Some sort of tubing for wire management. Expandable tubing works great and is very aesthetically appealing.
+- (QTY 2) M3x20 Socket Head Cap Screw
+- (QTY 2) M3x45 Socket Head Cap Screw
+- (QTY 4) M3 hex nut
+- Short lengths of wire (12" or so each)
+  These can be small gauge wires for extending the wires on the fan and thermocouple, but you should use at least 16AWG for the heaters.
+- Heat shrink tubing, 5mm or so diameter
+- (QTY 2) K-Type Thermocouple (Optional, but unlocks temperatures from 300C to 450C)
+- (QTY 2) Thermocouple board (Optional, but unlocks temperatures from 300C to 450C)
+- (QTY 2) 12V 40W Heater Cartridge (Optional, but unlocks temperatures from 300C to 450C)
+</pre>
+<p><br/>
+<b>Installing the new hotend</b>
+</p>
+<pre>1. Download and print the STL files necessary for your hotend mount (<a class="external text" href="https://www.thingiverse.com/thing:956219" rel="nofollow">Here</a>). 
+   It is best if you can print it in PC, but ABS will work. There are four files. Print at 75% or greater infill.
+2. While it's printing, prepare your wires
+   a. Add 12" of additional wire to the heaters and the fans
+        The proper way to splice wire
+        *Cover with heat shrink.
+   b. Label wires. You can use a label maker or a marker, but labeling the wires will save a lot of headache in the future. 
+    Labels such as "Extruder 1 heater" "Extruder 1 fan" "Extruder 1 thermocouple" will help best.
+   b. Put wires through your wire-management hose/tubing. Tubing will need to be about 32-34" long.
+   c. Terminate heater wires
+        Use the two MOLEX pluggable terminal blocks with screw connectors from the original hotend.
+   d. Terminate thermocouple wires
+        Follow E3D's instructions for installing and wiring the thermistor/thermocouple. Specifically, using the Analog header on the board:
+        <a class="image" href="http://wiki.e3d-online.com:80/wiki/File:RAMBoPins.png"><img alt="RAMBoPins.png" height="355" src="http://wiki.e3d-online.com:80/images/e/ee/RAMBoPins.png" width="722"/></a>
+        Use pin 1 for +5v power to the thermocouple boards.
+        Use pin 2 for GND (Ground) to the thermocouple boards.
+        Use pin 4 for the first hotend's thermocouple board's signal.
+        Use pin 6 (the one to the right of pin 4) for the second hotend's thermocouple board's signal.
+        The E3D kit comes with extra wires for the fans. We aren't going to use them for the fans; instead, strip the red wire and connect it to the thermocouple board. 
+        You can cut the black wire off as it won't be used.
+        Connect the board to power as per the drawing below
+   <a class="image" href="http://wiki.e3d-online.com:80/wiki/File:Thermocouple_board_wiring.JPG"><img alt="Thermocouple board wiring.JPG" height="166" src="http://wiki.e3d-online.com:80/images/8/87/Thermocouple_board_wiring.JPG" width="439"/></a>
+   e. Strip fan wires
+        These wires will be connected directly to the 12V power supply so there is no need for termination.
+
+3. Assemble the E3D v6 + Volcano hotend. For this step, please follow E3D's included instructions for assembling the E3D hotend.
+4. At this time, you should have two assembled E3D hotends, the three printed mount parts, and the printed enstop spacer. 
+   Go ahead and place the E3D hotend into the mount. 
+   Attach the fans to the front of the heatsink, if you haven't already done so.
+5. Place the front part onto the mount to secure the hotends and insert M3x45 screws. 
+   Place a hex nut in the back of the mount and tighten the screws into the nut. 
+   Check that the heat sinks are secure. If not, add aluminum tape or something similar to make them tighter. 
+   You don't want them to wiggle at all.
+6. Feed wires up through the slot in the back of the mount and place the final piece on top. 
+   The wires will feed through the slot on the final piece.
+7. If you have no already done so, feed the PTFE tubing into the E3D heatsink per E3D's instructions. 
+   Make sure you push it all the way in. Attach the plastic threaded bowden couplings to the other end of the PTFE tubing. 
+   Place your new hotend aside for the next step.
+8. POWER OFF AND UNPLUG THE PRINTER. 
+   Remove the back panel from the Airwolf printer and unplug the wires coming from the old hotend. 
+   Remove the PTFE tubing from the extruder motor mounts. Remove the hotend from the rods and place it aside.
+9. Replace the onboard 5A fuse (F3) with the 8A fuse that you purchased. 
+   The new heaters draw more current the the old one since there is two of them, and especially if you purchased the 40W heaters.
+
+<a class="image" href="http://wiki.e3d-online.com:80/wiki/File:Rambo_fuses.jpg"><img alt="Rambo fuses.jpg" height="600" src="http://wiki.e3d-online.com:80/images/thumb/c/c1/Rambo_fuses.jpg/720px-Rambo_fuses.jpg" width="720"/></a>
+
+10. Attach the E3D hotend to the rods and zip-tie it onto the bearings. Make sure the zip-ties are nice and tight.
+11. Push the threaded PTFE bowden couplings into the extruder mount at the back of the printer. It might be a little snug.
+12. Use zip-ties to fix the wires to the left PFTE tube, just like the original. Feed the wires through the hole beside the extruder motor.
+
+It should look something like this:
+<a class="image" href="http://wiki.e3d-online.com:80/wiki/File:Airwolf_complete_hotend.jpg"><img alt="Airwolf complete hotend.jpg" height="405" src="http://wiki.e3d-online.com:80/images/thumb/f/f2/Airwolf_complete_hotend.jpg/720px-Airwolf_complete_hotend.jpg" width="720"/></a>
+
+13. Plug the heaters into the board.
+14. Plug the thermocouples into the board.
+15. Attach the fans to any 12v supply. One of Airwolf's firmware options turns off the fan at 260C, and we don't want that.
+
+<a class="image" href="http://wiki.e3d-online.com:80/wiki/File:Rambo_connectors.jpg"><img alt="Rambo connectors.jpg" height="600" src="http://wiki.e3d-online.com:80/images/0/05/Rambo_connectors.jpg" width="720"/></a>
+
+16. Install endstop spacer. This is a 10mm spacer and it is important to keep the fans from hitting the belt when homing on the Y axis. 
+    It goes on the left side of the printer above the filament roll. 
+<a class="image" href="http://wiki.e3d-online.com:80/wiki/File:Enstop_spacer.jpg"><img alt="Enstop spacer.jpg" height="405" src="http://wiki.e3d-online.com:80/images/thumb/1/18/Enstop_spacer.jpg/720px-Enstop_spacer.jpg" width="720"/></a>
+</pre>
+<p><br/>
+</p><p><b>Modifying the firmware (Almost done!)</b>
+-You will need the Arduino software to modify firmware. Download it <a class="external text" href="https://www.arduino.cc/en/Main/Software" rel="nofollow">here</a>
+-If you have the flash drive that came with the printer, the firmware files are located on it. If not, you can find a zip file with the firmware attached to this post. Browse to the correct firmware for your printer and open the file called "Marlin"
+-Click the pins.h tab and change the following lines:
+</p>
+<pre>TEMP_0_PIN to 3 
+TEMP_1_PIN to 4
+</pre>
+<p>This tells the printer to use the pins you previously wired to. Note that the Arduino pin naming scheme is different from the pin naming scheme on the header - so pins 3 and 4 in firmware are pins 4 and 6 of the header.
+</p><p>-Click the configuration.h tab and change the following lines:
+Lines 145-146
+</p>
+<pre>#define TEMP_SENSOR_0 -1 
+#define TEMP_SENSOR_1 -1
+</pre>
+<p>This tells the printer that you are using a thermocouple with the AD595 board.
+</p><p>Line 513
+</p>
+<pre>#define EXTRUDER_OFFSET_X {0.0, 30}
+</pre>
+<p>The nozzles are 10mm farther apart than the old ones, so we need to fix the offset here.
+</p><p><br/>
+<b>Performing PID Autotune</b>
+Follow <a class="external text" href="http://reprap.org/wiki/PID_Tuning" rel="nofollow">these instructions</a> for PID autotuning.
+</p><p><br/>
+<b>Calibrate extruders and flow rate</b>
+Instructions to calibrate your extruder located <a class="external text" href="https://solidoodletips.wordpress.com/2012/08/09/extruder-calibration/" rel="nofollow">here</a>.
+Instructions to calibrate flow rate located <a class="external text" href="https://solidoodletips.wordpress.com/2012/08/16/setting-the-flow-rate/" rel="nofollow">here</a>.
+</p><p><br/>
+<b>Slicer configuration</b>
+The last thing to change is your slicer settings. This will change according to what nozzle you are using, but <a class="external text" href="http://www.soliforum.com/post/85489/#p85489" rel="nofollow">here are some recommendations for a .6mm nozzle</a>.
+</p><p><br/>
+Finally, here are a few of my prints. Keep in mind, I am using a 0.6mm nozzle with fairly large layer heights as our goal is SPEED, not quality. You can get much, much better quality out of these hotends!
+Pictured is the following materials:
+<i>Nylon</i> (Octopus tentacles)
+<i>ABS</i> (Orange)
+<i>HIPS</i> (White E3D gears)
+<i>PC</i> (black)
+<a class="image" href="http://wiki.e3d-online.com:80/wiki/File:E3dairwolfprints.jpg"><img alt="E3dairwolfprints.jpg" height="405" src="http://wiki.e3d-online.com:80/images/thumb/b/b4/E3dairwolfprints.jpg/720px-E3dairwolfprints.jpg" width="720"/></a>
+</p>
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="http://wiki.e3d-online.com/index.php?title=E3D-v6_on_Airwolf_HDx_/_HD2x&amp;oldid=6643">http://wiki.e3d-online.com/index.php?title=E3D-v6_on_Airwolf_HDx_/_HD2x&amp;oldid=6643</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 25 August 2016, at 18:20.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="https://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="http://wiki.e3d-online.com:80/resources/assets/licenses/cc-by.png" width="88"/></a> </li>
+<li id="footer-poweredbyico">
+<a href="http://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="http://wiki.e3d-online.com:80/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a> </li>
+</ul>
+<div></div>
+</div>
+
+
+
+</body>
+</html>

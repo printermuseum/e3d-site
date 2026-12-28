@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 [E3D Hotend mount for Ultimaker by am001](http://www.thingiverse.com/thing:94678)
 
 The Ulitmaker Original heater block is conveniently compatible with E3D nozzles and heatbreaks. This means that you can simply re-used your ultimaker heater block, complete with the UM heater, and UM temperature sensor. This means you have next to no re-wiring to do, and the firmware is already setup with the correct temperature sensor configuration.

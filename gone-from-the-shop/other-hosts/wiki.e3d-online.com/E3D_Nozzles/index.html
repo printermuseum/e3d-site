@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>E3D Nozzles - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-E3D_Nozzles rootpage-E3D_Nozzles skin-vector action-view">
+<div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<div class="mw-indicators">
+</div>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB">E3D Nozzles</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB">
+<div class="warning">This Wiki is not looked after anymore :( Please navigate to <br/><a href="../../e3d-online.dozuki.com/index.html">e3d-online.dozuki.com</a> <br/>for up to date and improved documentation</div>
+<p>This page is about E3D-V6, Volcano and Cyclops ecosystem nozzles.
+E3D V6 Nozzles are compatible with the V6, V5 and V4 blocks (hence can be used on the Chimera and Kraken), Volcano nozzles are only compatible with the Volcano block and Cyclops nozzles are only available on the Cyclops block.
+</p>
+<div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Changing_Nozzles"><span class="tocnumber">1</span> <span class="toctext">Changing Nozzles</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Materials"><span class="tocnumber">2</span> <span class="toctext">Materials</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#Brass"><span class="tocnumber">2.1</span> <span class="toctext">Brass</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Hardened_Steel"><span class="tocnumber">2.2</span> <span class="toctext">Hardened Steel</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Stainless_Steel"><span class="tocnumber">2.3</span> <span class="toctext">Stainless Steel</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Plated_Copper"><span class="tocnumber">2.4</span> <span class="toctext">Plated Copper</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-7"><a href="#Sizes"><span class="tocnumber">3</span> <span class="toctext">Sizes</span></a>
+<ul>
+<li class="toclevel-2 tocsection-8"><a href="#Applications"><span class="tocnumber">3.1</span> <span class="toctext">Applications</span></a>
+<ul>
+<li class="toclevel-3 tocsection-9"><a href="#Fine_Details"><span class="tocnumber">3.1.1</span> <span class="toctext">Fine Details</span></a></li>
+<li class="toclevel-3 tocsection-10"><a href="#General_Use"><span class="tocnumber">3.1.2</span> <span class="toctext">General Use</span></a></li>
+<li class="toclevel-3 tocsection-11"><a href="#High_Strength_and_High_Printing_Speed"><span class="tocnumber">3.1.3</span> <span class="toctext">High Strength and High Printing Speed</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-12"><a href="#Engineering_Drawings"><span class="tocnumber">4</span> <span class="toctext">Engineering Drawings</span></a></li>
+<li class="toclevel-1 tocsection-13"><a href="#Recommended_Settings"><span class="tocnumber">5</span> <span class="toctext">Recommended Settings</span></a></li>
+<li class="toclevel-1 tocsection-14"><a href="#Printers_compatible_with_the_E3D_ecosystem"><span class="tocnumber">6</span> <span class="toctext">Printers compatible with the E3D ecosystem</span></a></li>
+</ul>
+</div>
+<h1><span class="mw-headline" id="Changing_Nozzles">Changing Nozzles</span></h1>
+<p>When swapping out E3D Nozzles from other E3D components, we recommend resorting to the hot tightening technique. 
+Follow this procedure - being careful not to burn yourself. 
+</p>
+<ul><li> Unscrew the heat-break from the HeatSink half a turn to be sure you are not tightening against the heat-break in later stages. </li>
+<li> Heat up your HotEnd to 285°C. Do not overshoot as you risk damaging your thermistor. </li>
+<li> Remove the existing nozzle from the heater block.</li>
+<li> Insert the new nozzle.</li>
+<li> Gripping the heater block tighten the nozzle. Do not apply any torque through the heat-break, they are fragile. </li>
+<li> Turn off the heat and allow the HotSide to cool.</li>
+<li> Re-tighten the heat-break into the HeatSink.</li></ul>
+<p>The reason for this is that the aluminium heater blocks used by E3D have a higher coefficient of thermal expansion than the brass and steel used in the nozzles and heatbreaks. This results in a small gap being created between the nozzle and the break inside the block when the hotend is at temperature, but this only happens if the nozzle has been tightened while cold.
+</p>
+<h1><span class="mw-headline" id="Materials">Materials</span></h1>
+<h2><span class="mw-headline" id="Brass">Brass</span></h2>
+<p>General purpose, low cost, great for printing materials that don't have anything abrasive in them. Brass has a great balance of properties; thermally conductive, machines precisely and easily even with very small nozzles (see <a href="../V6_0.15mm_High_Precision_Nozzles/index.html" title="V6 0.15mm High Precision Nozzles">V6 0.15mm High Precision Nozzles</a>), doesn't corrode or pit so retains a smooth surface finish for cleanly laying down extruded filament. 
+</p><p>Vulnerable to abrasive erosion by more exotic filaments like carbon-fibre filled materials, metal powder filled materials and glow in the dark. Can be damaged by nasty head crashes with things like bulldog clips and glass. Using a wire brush on a brass nozzle will cause wear over time.
+</p>
+<h2><span class="mw-headline" id="Hardened_Steel">Hardened Steel</span></h2>
+<p>Designed to resist the abrasion of materials filled with abrasive particles which act like liquid sandpaper on your nozzle. Carbon-fibre is a particularly abrasive and well known example for which these nozzles are ideal. Materials filled with metal powders can also be abrasive, as can glow in the dark pigments. Hardened steel nozzles are nearly impervious to wear and should last as long as your printer. Hardened steel nozzles are also very resilient to being damaged by things like crashing into glass, bulldog clips or getting mangled when you're too lazy to find the correct size 7mm spanner and use pliers instead, we know you do it. You can use a wire brush to clean a hardened nozzle without damaging it.
+</p><p>Hardened steel is somewhat less thermally conductive than brass, however in our testing this does not seem to have a noticeable impact on actual performance and print speed. Probably because the limiting factor is the conductivity of the filament, not the nozzle. If you are experiencing under-extrusion when switching over from brass or copper, we recommend that you increase your print temperature slightly until the results are deemed acceptable. Hardened nozzles are brittle, it is extremely hard to break one but if you do manage, they tend to crack rather than deform. Hardened steel nozzles are so hard that they can score and damage even glass print surfaces if dragged across the surface with force.
+</p>
+<h2><span class="mw-headline" id="Stainless_Steel">Stainless Steel</span></h2>
+<p>These are for specific applications by popular request of certain customers, usually where there is a food or medical need and the other two alloys are not acceptable for regulatory reasons. We don't certify or make promises that these nozzles are suitable for these applications, as this is down to each users individual machine and process. Stainless is somewhat more abrasion and abuse resistant than brass, but not better than hardened. Stainless steel can be useful for some very odd chemically corrosive materials.
+</p>
+<h2><span class="mw-headline" id="Plated_Copper">Plated Copper</span></h2>
+<p>These are the latest addition to the E3D ecosystem and provide an increased thermal conductivity. The nickel coating here has low surface energy which reduces plastic adhesion, and has potential to increase flow rate. Copper alloy also performs better at higher temperatures than other nozzles. Great for sticky materials like TPUs and PET-Gs as well as extreme temperature polymers like Ultem.
+</p>
+<h1><span class="mw-headline" id="Sizes">Sizes</span></h1>
+<table class="wikitable">
+<tr>
+<th rowspan="2"> HotEnd
+</th>
+<th rowspan="2"> Material
+</th>
+<th colspan="10"> Nozzle size
+</th></tr>
+<tr>
+<td> 0.15
+</td>
+<td> 0.25
+</td>
+<td> 0.30
+</td>
+<td> 0.35
+</td>
+<td> 0.40
+</td>
+<td> 0.50
+</td>
+<td> 0.60
+</td>
+<td> 0.80
+</td>
+<td> 1.00
+</td>
+<td> 1.20
+</td></tr>
+<tr>
+<td rowspan="4"> V6
+</td>
+<td> Brass
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td>
+</td>
+<td>
+</td></tr>
+<tr>
+<td> Copper
+</td>
+<td>
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td>
+</td>
+<td>
+</td></tr>
+<tr>
+<td> Hardened Steel
+</td>
+<td>
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td>
+</td>
+<td>
+</td></tr>
+<tr>
+<td> Stainless Steel
+</td>
+<td>
+</td>
+<td> ✔
+</td>
+<td>
+</td>
+<td>
+</td>
+<td> ✔
+</td>
+<td>
+</td>
+<td>
+</td>
+<td> ✔
+</td>
+<td>
+</td>
+<td>
+</td></tr>
+<tr>
+<td rowspan="2"> Volcano
+</td>
+<td> Brass
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td> ✔
+</td>
+<td>
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td></tr>
+<tr>
+<td> Hardened Steel
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td> ✔
+</td>
+<td>
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td></tr>
+<tr>
+<td> Cyclops
+</td>
+<td> Brass
+</td>
+<td>
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td> ✔
+</td>
+<td>
+</td>
+<td>
+</td></tr></table>
+<p><br/>
+</p>
+<h2><span class="mw-headline" id="Applications">Applications</span></h2>
+<h3><span class="mw-headline" id="Fine_Details">Fine Details</span></h3>
+<p>If you are looking for the ultimate nozzle in terms of precision, the <a href="../V6_0.15mm_High_Precision_Nozzles/index.html" title="V6 0.15mm High Precision Nozzles">V6 0.15mm High Precision Nozzles</a> is sure to deliver. It is not as easy to use as our our other standard nozzles so we do not recommend them to first time users.
+If you are looking to try your hand at highly detailed prints but still want an easy to use nozzle, then 0.25mm and to some extent 0.3mm nozzles will allow you to get a feel of the particular requirements of high detail printing.
+</p>
+<h3><span class="mw-headline" id="General_Use">General Use</span></h3>
+<p>Our V6 hotends usually come with a 0.4 nozzle as standard, and the range from 0.3 to 0.6 has become the industry standard over the years. This is a good general purpose nozzle, which will give you a good compromise between resolution and print speed. We find that the V6 works best with a 0.4mm nozzle and 0.25mm layer heights, while the Volcano achieves very good results with a 0.6mm nozzle and 0.4mm layer heights.
+</p>
+<h3><span class="mw-headline" id="High_Strength_and_High_Printing_Speed">High Strength and High Printing Speed</span></h3>
+<p>The wider the nozzle, the wider the track, and the wider the track, the stronger the print. Parts printed with large nozzles (0.8mm and above) tend to have incredible strength compared to regular prints. Having a wide nozzle also allows you to print much thicker layers, reducing the total print time drastically (more info on our <a class="external text" href="../../../../index.php/index.html" rel="nofollow">Volcano Blog Post</a>). If speed is your n°1 priority, we recommend using the Volcano with 1.75mm filament, as the filament has a lower thermal mass (due to a lower cross sectional area) and therefore heats up quicker when in the melt zone. The question here is: will your extruder keep up? Volcano comes with a 0.8mm nozzle as standard, but goes all the way up to 1.2mm for very large and noticeable layers. At this size, the layers have a certain aesthetic appeal to them, we think.
+</p>
+<h1><span class="mw-headline" id="Engineering_Drawings">Engineering Drawings</span></h1>
+<p><a class="external text" href="../../files.e3d-online.com/v6/Drawings/V6-NOZZLE-175.pdf" rel="nofollow">1.75mm Nozzles</a>
+</p><p><a class="external text" href="../../files.e3d-online.com/v6/Drawings/V6-NOZZLE-300.pdf" rel="nofollow">3mm Nozzles</a>
+</p>
+<h1><span class="mw-headline" id="Recommended_Settings">Recommended Settings</span></h1>
+<h1><span class="mw-headline" id="Printers_compatible_with_the_E3D_ecosystem">Printers compatible with the E3D ecosystem</span></h1>
+
+
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="https://wiki.e3d-online.com/index.php?title=E3D_Nozzles&amp;oldid=7220">https://wiki.e3d-online.com/index.php?title=E3D_Nozzles&amp;oldid=7220</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 17 November 2017, at 13:29.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="http://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="https://wiki.e3d-online.com/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="https://wiki.e3d-online.com/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="https://wiki.e3d-online.com/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="http://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="https://wiki.e3d-online.com/resources/assets/licenses/cc-by.png" width="88"/></a> </li>
+<li id="footer-poweredbyico">
+<a href="https://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="https://wiki.e3d-online.com/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a> </li>
+</ul>
+<div></div>
+</div>
+
+
+</body>
+</html>

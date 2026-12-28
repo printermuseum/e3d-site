@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+
+
+
+<html dir="ltr" lang="en" xmlns:fb="http://ogp.me/ns/fb#">
+<head>
+<title>Temperature Sensor Documentation - E3D-Online</title>
+
+<meta content="This explains the differences between E3D's different temperature sensors" name="description"/>
+
+
+
+<link href="https://e3d-online.dozuki.com/Wiki/Temperature_Sensor_Documentation" id="canonical-link" rel="canonical"/>
+
+
+<meta content="website" property="og:type"/>
+<meta content="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/UXcTvMEoTKLvKagg.medium" property="og:image"/>
+<meta content="This explains the differences between E3D's different temperature sensors" property="og:description"/>
+<meta content="https://e3d-online.dozuki.com/Wiki/Temperature_Sensor_Documentation" property="og:url"/>
+<meta content="Temperature Sensor Documentation" property="og:title"/>
+
+
+
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="page-background-gradient fullWidth full-page-background responsive user-wiki">
+<a class="skip-to-content hide-until-css-loaded" href="#content">Skip to main content</a>
+<div id="notifications">
+<div class="close"><i class="fa fa-times"></i></div>
+</div>
+<div id="background">
+<div class="react-component">
+</div>
+<div class="react-component">
+</div>
+<header id="mainHeader">
+<div class="header-container">
+<a href="../../index.html">
+<div class="noPush" id="headerLogo">E3D-Online</div>
+</a>
+<div class="search-container hidden-mobile-tablet">
+
+
+
+
+</div>
+<nav class="site-nav">
+<ul> <li><a class="guide" href="https://e3d-online.dozuki.com/Guide" id="headerGuide">Guides</a></li>
+<li><a class="contribute" href="https://e3d-online.dozuki.com/Contribute" id="headerContribute">Contribute</a></li>
+</ul>
+</nav>
+<section class="action-buttons">
+
+<div class="login" id="loggedOutNav">
+<a href="https://e3d-online.dozuki.com/Login" id="navLogin">Log In</a>
+</div>
+<div class="iso-language-dropdown-container hidden-mobile-tablet">
+<a class="iso-language-dropdown-button" href="#" id="js-iso-language-dropdown-button">
+<span class="language-iso-code">
+            EN         </span>
+<span id="language-dropdown-caret">
+<i class="fa fa-angle-down"></i> </span>
+</a>
+<div class="invisible" id="js-iso-lang-dropdown"></div>
+</div>
+<a href="#menu" id="menu-button"><i class="fa fa-bars"></i></a>
+<a class="search-button search-toggle" href="#search" id="searchDropdownToggle"><i class="fa fa-search"></i></a>
+</section>
+</div>
+<div class="mobile-nav">
+<div class="search-container">
+
+
+
+
+</div>
+<h4>Site Navigation</h4>
+<ul> <li><a class="guide" href="https://e3d-online.dozuki.com/Guide" id="headerGuide">Guides</a></li>
+<li><a class="contribute" href="https://e3d-online.dozuki.com/Contribute" id="headerContribute">Contribute</a></li>
+</ul>
+<h4>Your Account</h4> <ul>
+<li><a href="https://e3d-online.dozuki.com/Login/register">Join</a></li> <li><a href="https://e3d-online.dozuki.com/Login">Log In</a></li> </ul>
+<h4>Choose Language</h4>
+
+<ul class="headerLanguageSelector">
+<li class="language-option">
+<a class="emptyAnchor mobile-language-anchor" href="#">
+<span class="language-iso-code">
+               DE            </span>
+<span class="language-name">
+               Deutsch            </span>
+</a>
+</li>
+<li class="language-option">
+<a class="emptyAnchor mobile-language-anchor" href="#">
+<span class="language-iso-code selected">
+               EN            </span>
+<span class="language-name">
+               English            </span>
+</a>
+</li>
+<li class="language-option">
+<a class="emptyAnchor mobile-language-anchor" href="#">
+<span class="language-iso-code">
+               ES            </span>
+<span class="language-name">
+               Español            </span>
+</a>
+</li>
+<li class="language-option">
+<a class="emptyAnchor mobile-language-anchor" href="#">
+<span class="language-iso-code">
+               FR            </span>
+<span class="language-name">
+               Français            </span>
+</a>
+</li>
+<li class="language-option">
+<a class="emptyAnchor mobile-language-anchor" href="#">
+<span class="language-iso-code">
+               IT            </span>
+<span class="language-name">
+               Italiano            </span>
+</a>
+</li>
+<li class="language-option">
+<a class="emptyAnchor mobile-language-anchor" href="#">
+<span class="language-iso-code">
+               NL            </span>
+<span class="language-name">
+               Nederlands            </span>
+</a>
+</li>
+<li class="language-option">
+<a class="emptyAnchor mobile-language-anchor" href="#">
+<span class="language-iso-code">
+               PT            </span>
+<span class="language-name">
+               Português            </span>
+</a>
+</li>
+<li class="language-option">
+<a class="emptyAnchor mobile-language-anchor" href="#">
+<span class="language-iso-code">
+               RU            </span>
+<span class="language-name">
+               Pусский            </span>
+</a>
+</li>
+<li class="language-option">
+<a class="emptyAnchor mobile-language-anchor" href="#">
+<span class="language-iso-code">
+               TR            </span>
+<span class="language-name">
+               Türkçe            </span>
+</a>
+</li>
+<li class="language-option">
+<a class="emptyAnchor mobile-language-anchor" href="#">
+<span class="language-iso-code">
+               ZH            </span>
+<span class="language-name">
+               中文            </span>
+</a>
+</li>
+<li class="language-option">
+<a class="emptyAnchor mobile-language-anchor" href="#">
+<span class="language-iso-code">
+               JP            </span>
+<span class="language-name">
+               日本語            </span>
+</a>
+</li>
+<li class="language-option">
+<a class="emptyAnchor mobile-language-anchor" href="#">
+<span class="language-iso-code">
+               KO            </span>
+<span class="language-name">
+               한국어            </span>
+</a>
+</li>
+<li class="language-separator machine-translate language-option">
+<span class="language-item">
+<label for="machine-translate-input">
+
+               Machine translation            </label>
+</span>
+</li>
+</ul>
+
+
+</div>
+<div class="clearer"></div>
+</header>
+<div class="hide-until-css-loaded invisible" id="page">
+<div id="page-sidebar">
+<div class="sticky" id="sidebar-wiki-toc">
+<div class="toc-title"><a href="#main">Temperature Sensor Documentation</a></div>
+<div class="toc"><div class="header">Contents</div>
+<ul><li><a class="muted" href="#Section_What_are_all_these_sensor_types_Which_one_should_I_get">What are all these sensor types? Which one should I get?</a></li><li><a class="muted" href="#Section_Thermistor">Thermistor</a></li><li><a class="muted" href="#Section_PT100">PT100</a></li><li><a class="muted" href="#Section_Thermocouple">Thermocouple</a></li><li><a class="muted" href="#Section_How_to_differentiate_between_Thermistor_cartridges_and_PT100_cartridges">How to differentiate between Thermistor cartridges and PT100 cartridges?</a></li></ul></div> </div> </div>
+<div id="main">
+<div id="mainBody" itemscope="" itemtype="http://schema.org/WebPage">
+
+<div class="fullWidth clearfix" id="bodyTop">
+<div class="page-navigation-container js-page-navigation row">
+<div class="column full-width js-content-dropdown-container content-dropdown-default">
+<ul class="row page-navigation-bar">
+<li class="page-navigation-link back-link column">
+<a class="" href="../../c/Temperature_sensors/index.html">
+<i class="svg-icon"><svg fill="currentColor" height="16" viewbox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M14 7H4.42l3.29-3.29a1.003 1.003 0 0 0-1.42-1.42l-5 5a1.014 1.014 0 0 0 0 1.42l5 5a1.003 1.003 0 0 0 1.42-1.42L4.42 9h9.59c.55 0 1-.45 1-1S14.55 7 14 7z" fill-rule="evenodd"></path></svg></i><span class="visible-mobile-tablet-inline">Back</span><span class="hidden-mobile-tablet">Temperature Sensors</span>
+</a>
+</li>
+<li class="page-navigation-link">
+<a class="" href="https://e3d-online.dozuki.com/Wiki/Edit/Temperature_Sensor_Documentation" id="edit-nav-link" rel="nofollow">
+<span class="hidden-mobile">Edit</span><i alt="Edit" class="svg-icon" title="Edit"><svg fill="currentColor" height="16" viewbox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M1.924 11.19a.999.999 0 0 1 .221-.335L10 3l1.13 1.13-7.161 7.163a.5.5 0 1 0 .707.707l7.162-7.162L13 6l-7.855 7.855a1 1 0 0 1-.336.221l-4.376 1.75a.2.2 0 0 1-.26-.26l1.75-4.375zM14 5l-3-3L12.293.707a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414L14 5z" fill-rule="evenodd"></path></svg></i> </a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="statuses">
+</div>
+<div id="banner"><div class="statuses">
+</div>
+<div id="banner-wrap">
+<div id="banner-wrap-bg-container">
+<img id="banner-wrap-bg" itemprop="image" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/UXcTvMEoTKLvKagg.large"/>
+</div>
+<div class="banner-content">
+<div class="banner-bucket">
+<div class="banner-small-photo">
+<img alt="Temperature Sensor Documentation" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/UXcTvMEoTKLvKagg.standard"/>
+</div>
+</div>
+<div class="banner-bucket banner-summary">
+<div class="banner-text">
+<h1 class="banner-title" itemprop="headline">
+                                 Temperature Sensor Documentation                           </h1>
+<p class="banner-blurb">
+<span class="topicHeaderText originalText" itemprop="description">
+                                       This explains the differences between E3D's different temperature sensors                                 </span>
+</p>
+<div class="wiki-author">
+                  Author:                  <span>
+
+<a class="others" href="https://e3d-online.dozuki.com/Wiki/History/Temperature_Sensor_Documentation" rel="nofollow">(and 2 other contributors)</a>
+</span>
+</div>
+<div itemprop="author" itemscope="" itemtype="http://schema.org/Person">
+
+
+
+</div>
+</div>
+<div class="action-buttons">
+</div>
+</div>
+<div class="clearer"></div>
+</div>
+</div></div>
+<div id="topContent">
+<div class="hidden-desktop" id="mobile-wiki-toc">
+<div class="react-component">
+</div>
+</div>
+</div>
+<div id="contentFloat">
+<div id="content">
+<div class="container articleContainer wiki">
+
+<div id="Wiki_Details">
+<div class="wikiRenderedText renderedText originalText" id="wikiRenderedText" itemprop="text">
+<p>All current HotEnds (except Cyclops) are compatible with the cartridge-style temperature sensors we sell on our store. All kits come with the standard thermistor cartridge. The 3mm diameter x 10mm length cartridge is fitted with a Molex Microfit 3.0 latched connector. There is an accompanying 1000mm cable with matching Molex connector supplied with each hotend.</p>
+<div class="clearer"></div><div class="headerContainer"><a aria-hidden="true" class="selfLink" href="#Section_What_are_all_these_sensor_types_Which_one_should_I_get" title="Link to this section"><i class="svg-icon"><svg fill="currentColor" height="16" viewbox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M13.1 2.899a3.976 3.976 0 0 0-5.622 0l-.94.94A.85.85 0 0 0 7.742 5.04l.94-.939a2.276 2.276 0 1 1 3.218 3.219l-.94.94a.85.85 0 1 0 1.203 1.201l.939-.94a3.976 3.976 0 0 0 0-5.622zM2.9 13.101a3.976 3.976 0 0 0 5.622 0l.94-.94a.85.85 0 0 0-1.203-1.201l-.94.939A2.276 2.276 0 1 1 4.102 8.68l.94-.94A.85.85 0 0 0 3.839 6.54l-.94.94a3.976 3.976 0 0 0 0 5.622z" fill-rule="evenodd"></path><path clip-rule="evenodd" d="M10.119 5.881a.875.875 0 0 1 0 1.238l-3 3A.875.875 0 0 1 5.88 8.88l3-3a.875.875 0 0 1 1.238 0z" fill-rule="evenodd"></path></svg></i></a><h2 class="header" id="Section_What_are_all_these_sensor_types_Which_one_should_I_get">What are all these sensor types? Which one should I get?</h2></div>
+<div class="clearer"></div><div class="headerContainer"><a aria-hidden="true" class="selfLink" href="#Section_Thermistor" title="Link to this section"><i class="svg-icon"><svg fill="currentColor" height="16" viewbox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M13.1 2.899a3.976 3.976 0 0 0-5.622 0l-.94.94A.85.85 0 0 0 7.742 5.04l.94-.939a2.276 2.276 0 1 1 3.218 3.219l-.94.94a.85.85 0 1 0 1.203 1.201l.939-.94a3.976 3.976 0 0 0 0-5.622zM2.9 13.101a3.976 3.976 0 0 0 5.622 0l.94-.94a.85.85 0 0 0-1.203-1.201l-.94.939A2.276 2.276 0 1 1 4.102 8.68l.94-.94A.85.85 0 0 0 3.839 6.54l-.94.94a3.976 3.976 0 0 0 0 5.622z" fill-rule="evenodd"></path><path clip-rule="evenodd" d="M10.119 5.881a.875.875 0 0 1 0 1.238l-3 3A.875.875 0 0 1 5.88 8.88l3-3a.875.875 0 0 1 1.238 0z" fill-rule="evenodd"></path></svg></i></a><h2 class="header" id="Section_Thermistor">Thermistor</h2></div>
+<div class="imageBox imageBox_left"><img alt="Block Image" class="hasMenu hasLarge" height="211" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/PMikZKEccheqsWP2.standard" width="282"/></div>
+<p>If in doubt opt for the thermistor sensor type. These are supported by almost every 3D printer electronics and firmware and are easy to use. Our thermistor cartridges are based around the Semitec 104GT2 thermistor which is capable of sensing up to 300C - plenty hot for almost every printing material on the market.</p>
+<p>Thermistors can be directly connected to most electronics to the thermistor input. Our hotends are supplied with a cable that connects to the thermistor-cartridge’s Molex connector. Thermistors do not have a polarity so it doesn’t matter which way around you connect the wires to your electronics.</p>
+<p>Details on how to configure your firmware to use this thermistor can be found within the <a href="https://e3d-online.dozuki.com/Topic/V6_Firmware_Guides">V6 Firmware Guides</a>.</p>
+<div class="clearer"></div><div class="headerContainer"><a aria-hidden="true" class="selfLink" href="#Section_PT100" title="Link to this section"><i class="svg-icon"><svg fill="currentColor" height="16" viewbox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M13.1 2.899a3.976 3.976 0 0 0-5.622 0l-.94.94A.85.85 0 0 0 7.742 5.04l.94-.939a2.276 2.276 0 1 1 3.218 3.219l-.94.94a.85.85 0 1 0 1.203 1.201l.939-.94a3.976 3.976 0 0 0 0-5.622zM2.9 13.101a3.976 3.976 0 0 0 5.622 0l.94-.94a.85.85 0 0 0-1.203-1.201l-.94.939A2.276 2.276 0 1 1 4.102 8.68l.94-.94A.85.85 0 0 0 3.839 6.54l-.94.94a3.976 3.976 0 0 0 0 5.622z" fill-rule="evenodd"></path><path clip-rule="evenodd" d="M10.119 5.881a.875.875 0 0 1 0 1.238l-3 3A.875.875 0 0 1 5.88 8.88l3-3a.875.875 0 0 1 1.238 0z" fill-rule="evenodd"></path></svg></i></a><h2 class="header" id="Section_PT100">PT100</h2></div>
+<div class="imageBox imageBox_left"><img alt="Block Image" class="hasMenu hasLarge" height="211" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/SMrt4IqHU2oeJtUB.standard" width="282"/></div>
+<p>If you have a desire for high-performance temperature sensing you may wish to use the <a href="http://e3d-online.com/PT100" rel="nofollow noopener noreferrer">http://e3d-online.com/PT100</a> cartridge. PT100 sensors are more accurate than thermistors and capable of sensing much higher temperatures - higher than the melting point of the aluminium block provided as standard. Higher temperature heater blocks are available on request.</p>
+<p>PT100 sensors are not supported by most electronics by default and require a separate <a href="http://e3d-online.com/PT100-Amplifier-Board" rel="nofollow noopener noreferrer" title="http://e3d-online.com/PT100-Amplifier-Board">http://e3d-online.com/PT100-Amplifier-Bo...</a> to convert the signal from the PT100 sensor into an electrical signal your controller board can understand. Please refer to the <a href="../E3D_PT100_Amplifier_Documentation/index.html">E3D PT100 Amplifier Documentation</a>.</p>
+<p>Boards that do support PT100 sensors without an amplifier board include:</p>
+<ul><li>Ultimaker 2 electronics</li><li>Duet Wifi and Duet Ethernet, with PT100 daughter board <a href="https://duet3d.com/wiki/Connecting_PT100_temperature_sensors" rel="nofollow noopener noreferrer" title="https://duet3d.com/wiki/Connecting_PT100_temperature_sensors">https://duet3d.com/wiki/Connecting_PT100...</a></li><li>Duet 0.6 and 0.8.5, with third-party digital PT100 interface board <a href="https://duet3d.com/wiki/Connecting_PT100_temperature_sensors" rel="nofollow noopener noreferrer" title="https://duet3d.com/wiki/Connecting_PT100_temperature_sensors">https://duet3d.com/wiki/Connecting_PT100...</a></li></ul>
+<div class="clearer"></div><div class="headerContainer"><a aria-hidden="true" class="selfLink" href="#Section_Thermocouple" title="Link to this section"><i class="svg-icon"><svg fill="currentColor" height="16" viewbox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M13.1 2.899a3.976 3.976 0 0 0-5.622 0l-.94.94A.85.85 0 0 0 7.742 5.04l.94-.939a2.276 2.276 0 1 1 3.218 3.219l-.94.94a.85.85 0 1 0 1.203 1.201l.939-.94a3.976 3.976 0 0 0 0-5.622zM2.9 13.101a3.976 3.976 0 0 0 5.622 0l.94-.94a.85.85 0 0 0-1.203-1.201l-.94.939A2.276 2.276 0 1 1 4.102 8.68l.94-.94A.85.85 0 0 0 3.839 6.54l-.94.94a3.976 3.976 0 0 0 0 5.622z" fill-rule="evenodd"></path><path clip-rule="evenodd" d="M10.119 5.881a.875.875 0 0 1 0 1.238l-3 3A.875.875 0 0 1 5.88 8.88l3-3a.875.875 0 0 1 1.238 0z" fill-rule="evenodd"></path></svg></i></a><h2 class="header" id="Section_Thermocouple">Thermocouple</h2></div>
+<div class="imageBox imageBox_left"><img alt="Block Image" class="hasMenu hasLarge" height="225" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/UXcTvMEoTKLvKagg.standard" width="226"/></div>
+<p>Thermocouples are for specific applications, electronics or setups that need a thermocouple. In general if you are looking for a higher performance sensor the PT100 is a better option. <a href="http://e3d-online.com/Type-K-thermocouple-cartridge" rel="nofollow noopener noreferrer" title="http://e3d-online.com/Type-K-thermocouple-cartridge">http://e3d-online.com/Type-K-thermocoupl...</a> are capable of reaching very high temperatures, more than hot enough to process any plastic.</p>
+<p>Thermocouples are not supported by most electronics by default and require a separate <a href="../../../../External-Thermocouple-Board-v1.0/index.html" rel="nofollow noopener noreferrer" title="http://e3d-online.com/External-Thermocouple-Board-v1.0">http://e3d-online.com/External-Thermocou...</a> to convert the signal from the thermocouple into an electrical signal your controller board can understand. Please refer to the Thermocouple Documentation: <a href="http://reprap.org/wiki/ExtThermoCouple_1.0" rel="nofollow noopener noreferrer" title="http://reprap.org/wiki/ExtThermoCouple_1.0">http://reprap.org/wiki/ExtThermoCouple_1...</a></p>
+<p>Duet series electronics does not support analog thermocouple amplifiers, but supports digital thermocouple interface boards instead. See <a href="https://duet3d.com/wiki/Connecting_thermocouples" rel="nofollow noopener noreferrer" title="https://duet3d.com/wiki/Connecting_thermocouples">https://duet3d.com/wiki/Connecting_therm...</a>.</p>
+<div class="clearer"></div><div class="headerContainer"><a aria-hidden="true" class="selfLink" href="#Section_How_to_differentiate_between_Thermistor_cartridges_and_PT100_cartridges" title="Link to this section"><i class="svg-icon"><svg fill="currentColor" height="16" viewbox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M13.1 2.899a3.976 3.976 0 0 0-5.622 0l-.94.94A.85.85 0 0 0 7.742 5.04l.94-.939a2.276 2.276 0 1 1 3.218 3.219l-.94.94a.85.85 0 1 0 1.203 1.201l.939-.94a3.976 3.976 0 0 0 0-5.622zM2.9 13.101a3.976 3.976 0 0 0 5.622 0l.94-.94a.85.85 0 0 0-1.203-1.201l-.94.939A2.276 2.276 0 1 1 4.102 8.68l.94-.94A.85.85 0 0 0 3.839 6.54l-.94.94a3.976 3.976 0 0 0 0 5.622z" fill-rule="evenodd"></path><path clip-rule="evenodd" d="M10.119 5.881a.875.875 0 0 1 0 1.238l-3 3A.875.875 0 0 1 5.88 8.88l3-3a.875.875 0 0 1 1.238 0z" fill-rule="evenodd"></path></svg></i></a><h2 class="header" id="Section_How_to_differentiate_between_Thermistor_cartridges_and_PT100_cartridges">How to differentiate between Thermistor cartridges and PT100 cartridges?</h2></div>
+<div class="imageBox imageBox_left"><img alt="Block Image" class="hasMenu hasLarge" height="161" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/VdUY3X1LAGHaaYPf.standard" width="282"/></div>
+<p>The two sensors are extremely visually similar, however the PT100 sensor has longer lead wires between the cartridge and the connector.</p>
+<p>In future batches PT100 sensor cartridges will be manufactured using red insulation on the lead wires, with thermistors continuing to be made with blue insulation.</p>
+<div class="imageBox imageBox_left"><img alt="Block Image" class="hasMenu hasLarge" height="225" src="https://d17kynu4zpq5hy.cloudfront.net/igi/e3d-online/LBPaAZq1Ut6qYRCe.standard" width="225"/></div>
+<p>Thermocouples are easily identified by their white with black stripe glass fibre braided lead wire and do not have a molex connector, but are instead supplied with a 1m long continuous lead, and fork terminals.</p> </div>
+</div>
+<div class="clearer"></div>
+</div>
+<div itemprop="author" itemscope="" itemtype="http://schema.org/Person">
+
+
+
+</div>
+
+</div>
+ </div>
+<div class="clearer"></div>
+</div> 
+<div class="clearer"></div>
+</div> 
+</div> 
+<div class="clearer"></div>
+</div> 
+<div class="hide-until-css-loaded" id="pageStats">
+<div class="stats-module-title"><i class="fa fa-bar-chart-o"></i> <strong>View Statistics:</strong></div>
+<div class="stats-numbers-container">
+<p><span class="statTitle">Past 24 Hours:</span> <span class="statValue">0</span></p>
+<p><span class="statTitle">Past 7 Days:</span> <span class="statValue">16</span></p>
+<p><span class="statTitle">Past 30 Days:</span> <span class="statValue">51</span></p>
+<p><span class="statTitle">All Time:</span> <span class="statValue">4,641</span></p>
+</div>
+</div>
+<div class="clearer"></div>
+<footer id="footerBasic">
+<ul class="horizontal">
+<li><a href="https://e3d-online.dozuki.com/Info">About</a></li>
+<li><a href="https://e3d-online.dozuki.com/Help">Help</a></li>
+<li><a href="https://e3d-online.dozuki.com/Contribute">Contribute</a></li>
+<li><a href="https://e3d-online.dozuki.com/api">API</a></li>
+<li><a href="https://e3d-online.dozuki.com/Info/Licensing">Licensing</a></li>
+</ul>
+<ul class="horizontal muted">
+<li>
+         Powered by <a href="http://www.dozuki.com">Dozuki</a> -
+         2020 <a href="../../index.html" title="E3D-Online">E3D-Online</a>
+</li>
+</ul>
+</footer>
+<img alt="" class="hidden" src="https://ping.dozuki.com/pixel.gif?key=e3d-online%2Fwiki%2F126%2Fen"/>
+
+</body>
+</html>

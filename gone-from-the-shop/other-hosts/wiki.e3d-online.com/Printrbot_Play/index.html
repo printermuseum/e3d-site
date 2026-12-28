@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>Printrbot Play - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Printrbot_Play rootpage-Printrbot_Play skin-vector action-view">
+<div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<div class="mw-indicators">
+</div>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB">Printrbot Play</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB">
+<div class="warning">This Wiki is not looked after anymore :( Please navigate to <br/><a href="../../e3d-online.dozuki.com/index.html">e3d-online.dozuki.com</a> <br/>for up to date and improved documentation</div>
+<p>A guide to upgrading your Printrbot Play to use the E3D Titan Extruder and a V6 HotEnd.
+</p><p>This guide was originally written by Tim Elmore.
+</p>
+<div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Compatibility"><span class="tocnumber">2</span> <span class="toctext">Compatibility</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#You_Will_Need_.28Links_.26_Downloads.29"><span class="tocnumber">3</span> <span class="toctext">You Will Need (Links &amp; Downloads)</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Required_Tools"><span class="tocnumber">4</span> <span class="toctext">Required Tools</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Disassembly"><span class="tocnumber">5</span> <span class="toctext">Disassembly</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Assembly"><span class="tocnumber">6</span> <span class="toctext">Assembly</span></a>
+<ul>
+<li class="toclevel-2 tocsection-7"><a href="#E3D-v6_Assembly"><span class="tocnumber">6.1</span> <span class="toctext">E3D-v6 Assembly</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#E3D_Titan_Assembly"><span class="tocnumber">6.2</span> <span class="toctext">E3D Titan Assembly</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-9"><a href="#Electronics"><span class="tocnumber">7</span> <span class="toctext">Electronics</span></a></li>
+<li class="toclevel-1 tocsection-10"><a href="#Firmware"><span class="tocnumber">8</span> <span class="toctext">Firmware</span></a>
+<ul>
+<li class="toclevel-2 tocsection-11"><a href="#For_the_HotEnd"><span class="tocnumber">8.1</span> <span class="toctext">For the HotEnd</span></a></li>
+<li class="toclevel-2 tocsection-12"><a href="#For_the_Extruder."><span class="tocnumber">8.2</span> <span class="toctext">For the Extruder.</span></a></li>
+</ul>
+</li>
+</ul>
+</div>
+<h1><span class="mw-headline" id="Introduction">Introduction</span></h1>
+<p>There are several models of Printrbot printers. Although this guide is written for the Printrbot Play printer, The other Printrbot printers should be upgradable in a similar fashion. There may be steps that are not required or included in this guide, please familiarize yourself with the assembly and your printer before choosing to continue. 
+The E3D Extruder and v6 HotEnd combo is small compact 3:1 reduction drive system which can be fitted to your Printrbot Play with a minimum of effort and skill level. 
+</p>
+<h1><span class="mw-headline" id="Compatibility">Compatibility</span></h1>
+<p>This guide is for a Printrbot Play, but other Printrbots should be similar.
+</p>
+<h1><span class="mw-headline" id="You_Will_Need_.28Links_.26_Downloads.29">You Will Need (Links &amp; Downloads)</span></h1>
+<ul><li> E3D Titan Extruder</li>
+<li> v6 or Lite6 hotend (v6 used in this guide)</li>
+<li> 3x M3x35mm screws (included with Titan)</li>
+<li> 1x M3x12 screws (included with Titan)</li>
+<li> Printed mount (<a class="external text" href="http://www.thingiverse.com/thing:822790/#files" rel="nofollow">Available on Thingiverse</a>, should be printed in ABS at 100% infill)</li>
+<li> Printed spacers (<a class="external text" href="http://www.thingiverse.com/thing:2091322" rel="nofollow">Available on Thingiverse</a>, can be any material, 100% infill)</li>
+<li> Some cable ties (optional, but recommended for routing the wiring)</li>
+<li> Connectors are optional, but recommended to allow for easy swapping of hotends and interfacing with original Printrbot wiring. The other option is to cut off the connectors on the Printrbot wiring and splice to the existing wiring.
+<ul><li> For the heater:
+<ul><li> 1x <a class="external free" href="http://www.digikey.com/product-detail/en/0436400201/WM1855-ND/268984" rel="nofollow">http://www.digikey.com/product-detail/en/0436400201/WM1855-ND/268984</a></li>
+<li> 3x <a class="external free" href="http://www.digikey.com/product-detail/en/0430310001/WM1841CT-ND/467812" rel="nofollow">http://www.digikey.com/product-detail/en/0430310001/WM1841CT-ND/467812</a></li></ul></li>
+<li> For the fan:
+<ul><li> 1x <a class="external free" href="http://www.digikey.com/product-search/en?keywords=WM1846-ND" rel="nofollow">http://www.digikey.com/product-search/en?keywords=WM1846-ND</a></li>
+<li> 3x <a class="external free" href="http://www.digikey.com/product-detail/en/0430300001/WM1837CT-ND/467810" rel="nofollow">http://www.digikey.com/product-detail/en/0430300001/WM1837CT-ND/467810</a></li></ul></li></ul></li></ul>
+<p>If purchasing connectors, do double check that your existing connectors match the link above, in case Printrbot has changed connectors.
+</p>
+<h1><span class="mw-headline" id="Required_Tools">Required Tools</span></h1>
+<ul><li> 1.5mm and 2.0mm Allen (hex) keys (included with Titan)</li>
+<li> Wire cutters or knife for cutting zip ties</li>
+<li> A crimping tool such as the HT-225D, if you are using the Molex Micro-Fit connectors</li></ul>
+<h1><span class="mw-headline" id="Disassembly">Disassembly</span></h1>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:PB1.png"><img alt="" class="thumbimage" height="296" src="https://wiki.e3d-online.com/images/thumb/0/04/PB1.png/300px-PB1.png" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:PB1.png" title="Enlarge"></a></div>Figure 1. Mounting bolts to be removed.</div></div></div>
+<ul><li> You need to remove the current extruder, which is done by removing the four screws that hold it to the stepper motor, through the mounting bracket. They are shown in Figure 1, circled in red.</li></ul>
+<p><br/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:PB2.png"><img alt="" class="thumbimage" height="385" src="https://wiki.e3d-online.com/images/thumb/9/9e/PB2.png/300px-PB2.png" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:PB2.png" title="Enlarge"></a></div>Figure 2. Removing the hobbed pulley.</div></div></div>
+<ul><li> At this point things should look like Figure 2. </li>
+<li> Next, remove the grub screw (set screw) that holds the hobbed hub to the stepper motor shaft. This is likely threadlocked by Printrbot at the factory and is easily stripped/rounded out, so use caution and use good quality tools that fit the hex well. If your Allen/hex key does not fit the shaft snugly, do not proceed until you have the proper tools. Using the incorrect size hex key will result in rounding out the grub screw which will make things considerably more difficult.</li></ul>
+<p><br/>
+</p>
+<h1><span class="mw-headline" id="Assembly">Assembly</span></h1>
+<h2><span class="mw-headline" id="E3D-v6_Assembly">E3D-v6 Assembly</span></h2>
+<p>If you do not already have an assembled E3D-v6 - follow the <a class="external text" href="../wiki/E3D-v6_Assembly/index.html" rel="nofollow">E3D-v6 Assembly</a> instructions.
+</p>
+<h2><span class="mw-headline" id="E3D_Titan_Assembly">E3D Titan Assembly</span></h2>
+<p>If you have an E3D V6 HotEnd that is a kit then please follow the official assembly instructions (<a class="external free" href="../wiki/E3D-v6_Assembly/index.html" rel="nofollow">http://wiki.e3d-online.com/wiki/E3D-v6_Assembly</a>). 
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:PB3.png"><img alt="" class="thumbimage" height="328" src="https://wiki.e3d-online.com/images/thumb/e/e3/PB3.png/300px-PB3.png" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:PB3.png" title="Enlarge"></a></div>Figure 3. Installing the E3D Extruder Body</div></div></div>
+<ul><li> To begin the installation, use the M3x8mm screw (green circle) that E3D provides to mount the extruder body to the stepper motor. This is also a good time to mount the metal gear to the stepper shaft.</li>
+<li> Next, install the secondary shaft, with the black plastic gear towards the stepper motor, ensure that the 2 gears are flush with one another or else the idler arm won't fit correctly. Then install the idler arm and spring tensioner, which can be seen in Figure 6.</li></ul>
+<p><br/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:PB4.png"><img alt="" class="thumbimage" height="356" src="https://wiki.e3d-online.com/images/thumb/a/af/PB4.png/300px-PB4.png" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:PB4.png" title="Enlarge"></a></div>Figure 4. Installing the secondary shaft with plastic gear and hobb-goblin, as well as the idler arm with spring tensioner.</div></div></div>
+<ul><li> Next, install the v6 hotend and the filament guide. The rounded edge of the filament guide faces towards the stepper motor. You should have left a piece of PTFE sticking out of the top of the heatsink to go into the black filament guide when you assembled the E3Dv6. You should not be using the small black collet on top of the heatsink. You will need to use the printed parts the extend the hotend as the Ubis is longer than the E3Dv6.</li></ul>
+<p><br/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:PB5.png"><img alt="" class="thumbimage" height="468" src="https://wiki.e3d-online.com/images/thumb/d/de/PB5.png/300px-PB5.png" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:PB5.png" title="Enlarge"></a></div>Figure 5: Installing hotend into extruder.</div></div></div>
+<ul><li> Figure 5 shows the hotend installed into the extruder body. The fan is not yet clipped on, to make the photo more clear.</li>
+<li> Next, install the lid using the other three screws. It may be a bit difficult to line the screws up, generally you will need to guide the screws towards the outside of the motor using the hex key to get them to grab the threads in the stepper motor. Figure 6 shows the lid installed.</li></ul>
+<p><br/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:PB6.png"><img alt="" class="thumbimage" height="527" src="https://wiki.e3d-online.com/images/thumb/e/e2/PB6.png/300px-PB6.png" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:PB6.png" title="Enlarge"></a></div>Figure 6. Lid installed.</div></div></div>
+<ul><li> Next, install the fan/fan duct and run the wiring back to the controller board. Running the wiring will depend on your setup in terms of other things like print cooling fans, etc. In this case heater and thermistor cables were run under the X-carriage, using a ziptie to secure them. It is important that the heater and thermistor cables near the heater block are not allowed to flex as the print head moves around – they should be zip tied or otherwise attached to the X-carriage.</li></ul>
+<p><br/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:PB7.png"><img alt="" class="thumbimage" height="480" src="https://wiki.e3d-online.com/images/thumb/0/0a/PB7.png/300px-PB7.png" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:PB7.png" title="Enlarge"></a></div>Figure 7. Completed installation.</div></div></div>
+<ul><li> Adjust Z-probe or else the printer will plow the print head nozzle into the print bed. </li></ul>
+<p><br/>
+</p><p><br/>
+</p>
+<h1><span class="mw-headline" id="Electronics">Electronics</span></h1>
+<p>If you already had an E3D HotEnd fitted and are choosing to use this same one with the new extruder then you will already have this wired in back to your electronics board. All that remains is that you suitably tidy up the cables around the newly fitted Titan.<br/>
+</p><p>If you are fitting a new E3D HotEnd then follow the relevant instructions in the <a class="external text" href="../wiki/E3D-v6_Assembly/index.html" rel="nofollow">E3D-v6 Assembly Documentation</a>.
+</p><p>Using the stock E3D thermistor - 
+Three cables come from your hotend:
+Heater: It is best to install a connector that fits your printer’s heater connection. This should be the following parts.
+</p><p>Connector:
+</p>
+<ul><li> <a class="external free" href="http://www.digikey.com/product-detail/en/0436400201/WM1855-ND/268984" rel="nofollow">http://www.digikey.com/product-detail/en/0436400201/WM1855-ND/268984</a></li></ul>
+<p>Pins: (you need 2, but a couple extra wouldn’t hurt)
+</p>
+<ul><li> <a class="external free" href="http://www.digikey.com/product-detail/en/0430310001/WM1841CT-ND/467812" rel="nofollow">http://www.digikey.com/product-detail/en/0430310001/WM1841CT-ND/467812</a></li></ul>
+<p>You’ll also need a crimping tool such as the HT-225D:
+</p>
+<ul><li> <a class="external free" href="http://www.amazon.com/gp/product/B007JLN93S" rel="nofollow">http://www.amazon.com/gp/product/B007JLN93S</a></li></ul>
+<p>If you don’t want to crimp on a new connector, you can cut the existing connector off and splice together the wires but this makes it more difficult to swap hotends later on. After splicing, you should solder the joint. 
+</p><p>Thermistor cables: Fortunately this should share the same type of connector as the previous hotend, so you should be able to plug it in directly.
+</p><p>Fan for E3D hotend: This needs to be connected to a source of constant on 12 volts. 
+</p><p>It is recommended to add a connector to the E3D fan wires much like was done for the heater, except the part is slightly different:
+</p><p><a class="external free" href="http://www.digikey.com/product-search/en?keywords=WM1846-ND" rel="nofollow">http://www.digikey.com/product-search/en?keywords=WM1846-ND</a>
+</p><p>as are the pins:
+</p><p><a class="external free" href="http://www.digikey.com/product-detail/en/0430300001/WM1837CT-ND/467810" rel="nofollow">http://www.digikey.com/product-detail/en/0430300001/WM1837CT-ND/467810</a>
+</p><p>If you don’t want to crimp on a new connector, you can cut the existing connector off and splice together the wires but this makes it more difficult to swap hotends later on. After splicing, you should solder the joint. 
+</p><p><br/>
+</p>
+<h1><span class="mw-headline" id="Firmware">Firmware</span></h1>
+<p>There are only two simple changes that may need to be made to the firmware. Once you have made these changes, upload the new version and you are ready to go. 
+</p>
+<h2><span class="mw-headline" id="For_the_HotEnd">For the HotEnd</span></h2>
+<p>Again, refer to the <a class="external text" href="../wiki/E3D-v6_Assembly/index.html" rel="nofollow">E3D-v6 Assembly Documentation</a> for more information on firmware modifications required.
+</p><p>Marlin firmware update/modification for the E3D v6 hotend using Windows 7
+</p>
+<ol><li> Download the source code for your printer’s firmware. It is likely located here:</li></ol>
+<p><a class="external free" href="https://github.com/Printrbot/Marlin/releases" rel="nofollow">https://github.com/Printrbot/Marlin/releases</a>
+</p><p>If unsure, contact Printrbot and ask for a copy of their firmware for your specific printer. They are required to provide this under the General Public License which Marlin is released under.
+</p>
+<ol><li> Install the Arduino IDE <a class="external free" href="http://www.arduino.cc/en/Main/Software" rel="nofollow">http://www.arduino.cc/en/Main/Software</a></li>
+<li> Install Teensyduino: <a class="external free" href="https://www.pjrc.com/teensy/td_127/teensyduino.exe" rel="nofollow">https://www.pjrc.com/teensy/td_127/teensyduino.exe</a></li>
+<li> Start the Arduino IDE. </li>
+<li> Open the source code you previously downloaded in step 1, open marlin.ino</li>
+<li> Navigate to configuration.h</li>
+<li> Find the "TEMP_SENSOR" line and update it to "#define TEMP_SENSOR_0 5"</li>
+<li> Find the "HEATER_0_MAXTEMP" line and update it to "#define HEATER_0_MAXTEMP 290"</li>
+<li> Click the Verify/Compile button</li>
+<li> Go to Sketch, Export compiled binary</li>
+<li> The binary should be in the same foldware as your firmware, as a file called “Marlin.ino.TEENSY2PP.hex” or similar. At this point proceed to the Printrbot site for instructions on how to flash the firmware, except you should skip Step 4 of the Printrbot instructions and instead use the aforementioned hex file just created. Here are the Printrbot instrucions:</li></ol>
+<p><a class="external free" href="https://printrbot.dozuki.com/Guide/How+to+Reflash+Firmware/78" rel="nofollow">https://printrbot.dozuki.com/Guide/How+to+Reflash+Firmware/78</a>
+</p>
+<h2><span class="mw-headline" id="For_the_Extruder.">For the Extruder.</span></h2>
+<p>Updating EEPROM for new extruder steps/mm
+The gear reduction is 3:1 and the effective diameter of the hobbed shaft is the same as an MK8 which is 6.7mm, so a new motor step value needs to be worked out for the firmware. The equation for calculating the steps per unit value is: 
+Steps per Unit (Extruder) = Motor Steps per Revolution * Extruder Gear Ratio / (Effective Diameter * pi)
+</p><p>Which becomes:
+3200 * 3 / (6.7 * 3.142) = 456
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:PB8.png"><img alt="PB8.png" class="thumbimage" height="226" src="https://wiki.e3d-online.com/images/thumb/d/df/PB8.png/300px-PB8.png" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:PB8.png" title="Enlarge"></a></div></div></div></div>
+<ul><li> So we need to update the steps/mm accordingly. In Repetier-Host, that is accessed here:</li></ul>
+<p><br/>
+</p>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:PB9.png"><img alt="PB9.png" class="thumbimage" height="207" src="https://wiki.e3d-online.com/images/thumb/b/b4/PB9.png/300px-PB9.png" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:PB9.png" title="Enlarge"></a></div></div></div></div>
+<ul><li> and set here:</li></ul>
+<p><br/>
+</p><p>For more details, refer to the <a href="../Titan_Assembly/index.html" title="Titan Assembly">Titan Assembly</a> documentation.
+</p>
+
+
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="https://wiki.e3d-online.com/index.php?title=Printrbot_Play&amp;oldid=6910">https://wiki.e3d-online.com/index.php?title=Printrbot_Play&amp;oldid=6910</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 7 February 2017, at 14:16.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="http://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="https://wiki.e3d-online.com/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="https://wiki.e3d-online.com/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="https://wiki.e3d-online.com/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="http://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="https://wiki.e3d-online.com/resources/assets/licenses/cc-by.png" width="88"/></a> </li>
+<li id="footer-poweredbyico">
+<a href="https://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="https://wiki.e3d-online.com/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a> </li>
+</ul>
+<div></div>
+</div>
+
+
+</body>
+</html>

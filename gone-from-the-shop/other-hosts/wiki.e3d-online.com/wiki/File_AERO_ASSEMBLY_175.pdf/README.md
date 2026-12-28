@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-head), [search](#p-search)
-
 * [File](#file)
 * [File history](#filehistory)
 * [File usage](#filelinks)
@@ -17,20 +15,12 @@ Jump to: [navigation](#mw-head), [search](#p-search)
 
 [AERO\_ASSEMBLY\_175.pdf](https://wiki.e3d-online.com/images/8/85/AERO_ASSEMBLY_175.pdf "AERO ASSEMBLY 175.pdf") ‎(file size: 121 KB, MIME type: application/pdf)
 
-## File history
-
-Click on a date/time to view the file as it appeared at that time.
-
-|  | Date/Time | Dimensions | User | Comment |
-| --- | --- | --- | --- | --- |
-| current | [16:44, 22 March 2017](https://wiki.e3d-online.com/images/8/85/AERO_ASSEMBLY_175.pdf) | (121 KB) | [Eng-RY](https://wiki.e3d-online.com/wiki/User:Eng-RY "User:Eng-RY") ([talk](https://wiki.e3d-online.com/wiki/User_talk:Eng-RY "User talk:Eng-RY") | [contribs](https://wiki.e3d-online.com/wiki/Special:Contributions/Eng-RY "Special:Contributions/Eng-RY")) |  |
-
 * You cannot overwrite this file.
 
 ## File usage
 
 The following page links to this file:
 
-* [Titan Aero](https://wiki.e3d-online.com/wiki/Titan_Aero "Titan Aero")
+* [Titan Aero](../Titan_Aero/index.html "Titan Aero")
 
 Retrieved from ‘<https://wiki.e3d-online.com/index.php?title=File:AERO_ASSEMBLY_175.pdf&oldid=6999>’

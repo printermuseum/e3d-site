@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ## Engineering Drawings
 
 * [E3D-v4 Assembly](http://files.e3d-online.com/Drawings/E3D_v4_Assembly.png)

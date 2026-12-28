@@ -149,17 +149,17 @@ Models: ['Fennec Fox'](https://www.thingiverse.com/thing:20748) by Physics\_Dud
 
 ## Related Products
 
-[![spoolWorks Scaffold Filament - 1.75mm - 500g](http://e3d-online.com/image/cache/data/spoolWorks/product gallery/Scaffold-filament-spoolworks-web-250x250.jpg)](http://e3d-online.com/E3D-175-SCAFFOLD-GREY)
+[![spoolWorks Scaffold Filament - 1.75mm - 500g](http://e3d-online.com/image/cache/data/spoolWorks/product gallery/Scaffold-filament-spoolworks-web-250x250.jpg)](../E3D-175-SCAFFOLD-GREY/README.md)
 
-[spoolWorks Scaffold Filament - 1.75mm - 500g](http://e3d-online.com/E3D-175-SCAFFOLD-GREY)
+[spoolWorks Scaffold Filament - 1.75mm - 500g](../E3D-175-SCAFFOLD-GREY/README.md)
 
 £45.00
 
 Add to Cart
 
-[![spoolWorks Scaffold Filament - 2.85mm - 500g](http://e3d-online.com/image/cache/data/spoolWorks/product gallery/Scaffold-filament-spoolworks-web-250x250.jpg)](http://e3d-online.com/E3D-300-SCAFFOLD-GREY)
+[![spoolWorks Scaffold Filament - 2.85mm - 500g](http://e3d-online.com/image/cache/data/spoolWorks/product gallery/Scaffold-filament-spoolworks-web-250x250.jpg)](../E3D-300-SCAFFOLD-GREY/README.md)
 
-[spoolWorks Scaffold Filament - 2.85mm - 500g](http://e3d-online.com/E3D-300-SCAFFOLD-GREY)
+[spoolWorks Scaffold Filament - 2.85mm - 500g](../E3D-300-SCAFFOLD-GREY/README.md)
 
 £45.00
 

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>E3D-Lite6 on German Reprap NEO - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-E3D-Lite6_on_German_Reprap_NEO rootpage-E3D-Lite6_on_German_Reprap_NEO skin-vector action-view">
+<div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<div class="mw-indicators">
+</div>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB">E3D-Lite6 on German Reprap NEO</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB">
+<div class="warning">This Wiki is not looked after anymore :( Please navigate to <br/><a href="../../e3d-online.dozuki.com/index.html">e3d-online.dozuki.com</a> <br/>for up to date and improved documentation</div>
+<p>The German Reprap Neo is plug and play 500-600€ price range printer with is very easy to use and the perfect chose for beginners <a class="external text" href="https://www.germanreprap.com/en/produkte/3d-drucker/neo/" rel="nofollow">(Manufacturer web page)</a>.
+</p><p>By adding an e3D Lite6 hot-end you will improve print quality and you will also fix the problem with spare part availability: in fact it’s not possible to replace damaged original nozzle or hot-end tube without buying the full set (75€ for the nozzle with heating cartridge + 25€ for the PEEK cold end and PTFE tubing).
+</p><p>The e3D Lite6 installation will also allow you to print wood filament which is not possible with the original nozzle due to clogging problems.
+</p><p>The e3D hot end that should be ordered for the German Reprap Neo is the 12V rated.
+</p><p><br/>
+</p>
+<div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#What_you_need"><span class="tocnumber">1</span> <span class="toctext">What you need</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Assembly_Steps_for_German_RepRap_Neo_upgrade"><span class="tocnumber">2</span> <span class="toctext">Assembly Steps for German RepRap Neo upgrade</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#Things_to_Buy"><span class="tocnumber">2.1</span> <span class="toctext">Things to Buy</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Wiring"><span class="tocnumber">2.2</span> <span class="toctext">Wiring</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Hot-end_installation"><span class="tocnumber">2.3</span> <span class="toctext">Hot-end installation</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Z_limit_switch_adjustment"><span class="tocnumber">2.4</span> <span class="toctext">Z limit switch adjustment</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-7"><a href="#Software_changes"><span class="tocnumber">3</span> <span class="toctext">Software changes</span></a></li>
+</ul>
+</div>
+<h2><span class="mw-headline" id="What_you_need">What you need</span></h2>
+<dl><dt> Tools</dt></dl>
+<ul><li> Cross Head Screwdriver.</li>
+<li> Socket head wrench size 2</li>
+<li> Small pliers.</li></ul>
+<dl><dt> Hardware</dt></dl>
+<ul><li> 3 screws M3 x 25mm or 30mm.</li>
+<li> 3 washers M3 with and external diameter of 8mm.</li>
+<li> 3 nuts M3.</li></ul>
+<h2><span class="mw-headline" id="Assembly_Steps_for_German_RepRap_Neo_upgrade">Assembly Steps for German RepRap Neo upgrade</span></h2>
+<p>First of all, assembly of the E3D-Lite6 HotEnd should be performed using the guideline <a href="../E3D-Lite6_Assembly/index.html" title="E3D-Lite6 Assembly">E3D-Lite6 Assembly</a>.
+</p>
+<h3><span class="mw-headline" id="Things_to_Buy">Things to Buy</span></h3>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Reprap-Neo-e3d-material.JPG"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/b/bb/Reprap-Neo-e3d-material.JPG/300px-Reprap-Neo-e3d-material.JPG" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Reprap-Neo-e3d-material.JPG" title="Enlarge"></a></div>M3 screws, washers and nuts.</div></div></div>
+<p>You will be able to find the following simple small hardware in any good hardware store:
+</p>
+<ul><li> 3 screws M3 x 25mm or 30mm.</li>
+<li> 3 washers M3 with and external diameter of 8mm.</li>
+<li> 3 nuts M3.</li></ul>
+<p>I was able to buy this items for less than 1€ in German hardware store <a class="external text" href="http://www.bauhaus.info/" rel="nofollow">Bauhaus</a> with no problem.
+<br clear="all"/>
+</p>
+<h3><span class="mw-headline" id="Wiring">Wiring</span></h3>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Reprap-Neo-e3d-wire-overview.jpg"><img alt="" class="thumbimage" height="254" src="https://wiki.e3d-online.com/images/thumb/7/7f/Reprap-Neo-e3d-wire-overview.jpg/300px-Reprap-Neo-e3d-wire-overview.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Reprap-Neo-e3d-wire-overview.jpg" title="Enlarge"></a></div>Fan wiring installation.</div></div></div>
+<p>Installation of the wires for the Fan should be performed by following this guide from the manufacturer: <a class="external text" href="http://wiki.germanreprap.com/en/neo/neo_3d-drucker_upgrade_led-lichtleiste" rel="nofollow">Led installation guide</a>.
+</p><p>Instead of the led you are installing a fan but plug on the bottom of the printer is the same so as the wiring path.
+<br clear="all"/>
+</p>
+<h3><span class="mw-headline" id="Hot-end_installation">Hot-end installation</span></h3>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Reprap-Neo-e3d-v6-nozzel.JPG"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/4/4f/Reprap-Neo-e3d-v6-nozzel.JPG/300px-Reprap-Neo-e3d-v6-nozzel.JPG" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Reprap-Neo-e3d-v6-nozzel.JPG" title="Enlarge"></a></div>e3D lite6 on German Reprap NEO.</div></div></div>
+<p>Remove the original hot-end but unscrewing the top junction (the place where the PLA wire is entering the hot-end).
+</p><p>Remove 3 of the original screw as shown on the picture and replace them by the purchased ones with are longer.
+</p><p>Place the assembled e3D lite6 hot-end where the original hot end was installed, the support bottom hole is matching perfectly the diameter of the top ring from the e3D lite 6 cooling head.
+</p><p>Once in position use the washers that fit between the top ring and the one just below if the cooling head and tight everything in place with the nuts.
+</p><p>Install the fan clamp.
+<br clear="all"/>
+</p>
+<h3><span class="mw-headline" id="Z_limit_switch_adjustment">Z limit switch adjustment</span></h3>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Reprap-Neo-e3d-Z-limit-switch.JPG"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/8/83/Reprap-Neo-e3d-Z-limit-switch.JPG/300px-Reprap-Neo-e3d-Z-limit-switch.JPG" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Reprap-Neo-e3d-Z-limit-switch.JPG" title="Enlarge"></a></div>Z axis limit switch move.</div></div></div>
+<p>Unfortunately the e3D lite6 hot-end is longer than the original German Reprap one, so the Z axis limit switch should be slightly move downward.
+</p><p>Just unscrew the top screw with is fixing the Z axis limit switch, then turn on the left the switch (the bottom screw remain at the same place).
+</p><p>In order to fix the switch so it’s not moving, place back the removed screw in the empty hole, then the witch will be block.
+<br clear="all"/>
+</p>
+<h2><span class="mw-headline" id="Software_changes">Software changes</span></h2>
+<p>Due to the move of the Z axis limit switch the printing height is smaller than the original height.
+</p><p>In your printing software (Repetiter Host, Simply 3D or another…) set the printing height at 138mm instead of 150mm.
+</p>
+
+
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="https://wiki.e3d-online.com/index.php?title=E3D-Lite6_on_German_Reprap_NEO&amp;oldid=2161">https://wiki.e3d-online.com/index.php?title=E3D-Lite6_on_German_Reprap_NEO&amp;oldid=2161</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 3 December 2015, at 10:49.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="http://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="https://wiki.e3d-online.com/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="https://wiki.e3d-online.com/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="https://wiki.e3d-online.com/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="http://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="https://wiki.e3d-online.com/resources/assets/licenses/cc-by.png" width="88"/></a> </li>
+<li id="footer-poweredbyico">
+<a href="https://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="https://wiki.e3d-online.com/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a> </li>
+</ul>
+<div></div>
+</div>
+
+
+</body>
+</html>

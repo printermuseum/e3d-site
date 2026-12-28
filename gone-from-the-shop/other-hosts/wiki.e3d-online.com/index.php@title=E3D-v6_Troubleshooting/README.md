@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 The most common causes of trouble with extrusion on E3D hotends are as follows
 
 ## Contents
@@ -130,6 +128,6 @@ Wherever possible when using E3Dv6 1.75mm hotends, or E3Dv6 3mm Bowden hotends y
 
 ## Still having trouble?
 
-If you are still having trouble, we are here to help. Please fill out our [questionnaire](http://goo.gl/kdNZoC) and let us know once you have done that via our [Contact Us](https://e3d-online.com/ContactUs) page.
+If you are still having trouble, we are here to help. Please fill out our [questionnaire](http://goo.gl/kdNZoC) and let us know once you have done that via our [Contact Us](../../../ContactUs/README.md) page.
 
 Retrieved from ‘<http://wiki.e3d-online.com/index.php?title=E3D-v6_Troubleshooting&oldid=294>’

@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ## Contents
 
 * [1 Assembly Guidelines](#Assembly_Guidelines)
@@ -29,7 +27,7 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 
 ### Generic Assembly Guidelines
 
-See [E3D-v6 Assembly](http://wiki.e3d-online.com/wiki/E3D-v6_Assembly "E3D-v6 Assembly") for the assembly instructions. Please follow them to the letter!
+See [E3D-v6 Assembly](../wiki/E3D-v6_Assembly/index.html "E3D-v6 Assembly") for the assembly instructions. Please follow them to the letter!
 
 ## What's in the box
 
@@ -59,16 +57,16 @@ Bowden Versions also Include
 
 ### Printer Specific Guides
 
-There is £25 store credit available for any guide produced which conforms to E3D's [Acceptable Guide Standard](http://wiki.e3d-online.com/wiki/Acceptable_Guide_Standard "Acceptable Guide Standard").
+There is £25 store credit available for any guide produced which conforms to E3D's [Acceptable Guide Standard](../wiki/Acceptable_Guide_Standard/index.html "Acceptable Guide Standard").
 
-* [E3D-v6 on Makibox](http://wiki.e3d-online.com/wiki/E3D-v6_on_Makibox "E3D-v6 on Makibox")
+* [E3D-v6 on Makibox](../wiki/E3D-v6_on_Makibox/index.html "E3D-v6 on Makibox")
 * [E3D-v6 on Mendel 90](http://wiki.e3d-online.com/index.php?title=E3D-v6_on_Mendel_90&action=edit&redlink=1 "E3D-v6 on Mendel 90 (page does not exist)")
-* [E3D-v6 on Prusa i3](http://wiki.e3d-online.com/wiki/E3D-v6_on_Prusa_i3 "E3D-v6 on Prusa i3")
+* [E3D-v6 on Prusa i3](../wiki/E3D-v6_on_Prusa_i3/index.html "E3D-v6 on Prusa i3")
 * [E3D-v6 on Rostock Max](http://wiki.e3d-online.com/index.php?title=E3D-v6_on_Rostock_Max&action=edit&redlink=1 "E3D-v6 on Rostock Max (page does not exist)")
-* [E3D-v6 on Solidoodle](http://wiki.e3d-online.com/wiki/E3D-v6_on_Solidoodle "E3D-v6 on Solidoodle")
+* [E3D-v6 on Solidoodle](../wiki/E3D-v6_on_Solidoodle/index.html "E3D-v6 on Solidoodle")
 * [E3D-v6 on Ultimaker 1](../wiki/E3D-v6_on_Ultimaker_1/index.html "E3D-v6 on Ultimaker 1")
-* [E3D-v6 on Ultimaker 2](http://wiki.e3d-online.com/wiki/E3D-v6_on_Ultimaker_2 "E3D-v6 on Ultimaker 2")
-* [E3D-v6 on Velleman k8200](http://wiki.e3d-online.com/wiki/E3D-v6_on_Velleman_k8200 "E3D-v6 on Velleman k8200")
+* [E3D-v6 on Ultimaker 2](../wiki/E3D-v6_on_Ultimaker_2/index.html "E3D-v6 on Ultimaker 2")
+* [E3D-v6 on Velleman k8200](../wiki/E3D-v6_on_Velleman_k8200/index.html "E3D-v6 on Velleman k8200")
 * [E3D-v6 on Solidoodle Press](../wiki/E3D-v6_on_Solidoodle_Press/index.html "E3D-v6 on Solidoodle Press")
 * [E3D-v6 on Solidoodle 2](../wiki/E3D-v6_on_Solidoodle_2/index.html "E3D-v6 on Solidoodle 2")
 * ....
@@ -113,19 +111,19 @@ Our fan duct has been carefully designed to direct flow over the fins of the v6 
 
 #### 1.75mm Universal
 
-[![](http://wiki.e3d-online.com/images/thumb/0/0a/DRAWING-V6-175-SINK.png/410px-DRAWING-V6-175-SINK.png)](http://wiki.e3d-online.com/wiki/File:DRAWING-V6-175-SINK.png)
+[![](http://wiki.e3d-online.com/images/thumb/0/0a/DRAWING-V6-175-SINK.png/410px-DRAWING-V6-175-SINK.png)](../wiki/File_DRAWING-V6-175-SINK.png/README.md)
 
 E3D-v6 1.75mm Heatsink Drawing
 
-[![](http://wiki.e3d-online.com/images/thumb/3/39/DRAWING-V6-175-BREAK.png/410px-DRAWING-V6-175-BREAK.png)](http://wiki.e3d-online.com/wiki/File:DRAWING-V6-175-BREAK.png)
+[![](http://wiki.e3d-online.com/images/thumb/3/39/DRAWING-V6-175-BREAK.png/410px-DRAWING-V6-175-BREAK.png)](../wiki/File_DRAWING-V6-175-BREAK.png/README.md)
 
 E3D-v6 1.75mm HeatBreak Drawing
 
-[![](http://wiki.e3d-online.com/images/thumb/7/7b/DRAWING-V6-BLOCK.png/410px-DRAWING-V6-BLOCK.png)](http://wiki.e3d-online.com/wiki/File:DRAWING-V6-BLOCK.png)
+[![](http://wiki.e3d-online.com/images/thumb/7/7b/DRAWING-V6-BLOCK.png/410px-DRAWING-V6-BLOCK.png)](../wiki/File_DRAWING-V6-BLOCK.png/README.md)
 
 E3D-v6 Heater Block Drawing
 
-[![](http://wiki.e3d-online.com/images/thumb/b/b2/DRAWING-V6-175-NOZZLE.png/410px-DRAWING-V6-175-NOZZLE.png)](http://wiki.e3d-online.com/wiki/File:DRAWING-V6-175-NOZZLE.png)
+[![](http://wiki.e3d-online.com/images/thumb/b/b2/DRAWING-V6-175-NOZZLE.png/410px-DRAWING-V6-175-NOZZLE.png)](../wiki/File_DRAWING-V6-175-NOZZLE.png/README.md)
 
 E3D-v6 1.75mm Nozzles Drawing
 
@@ -135,33 +133,33 @@ E3D-v6 1.75mm Nozzles Drawing
 
 E3D-v6 3mm Heatsink Drawing
 
-[![](http://wiki.e3d-online.com/images/thumb/c/c5/DRAWING-V6-300-BREAK.png/410px-DRAWING-V6-300-BREAK.png)](http://wiki.e3d-online.com/wiki/File:DRAWING-V6-300-BREAK.png)
+[![](http://wiki.e3d-online.com/images/thumb/c/c5/DRAWING-V6-300-BREAK.png/410px-DRAWING-V6-300-BREAK.png)](../wiki/File_DRAWING-V6-300-BREAK.png/README.md)
 
 E3D-v6 3mm HeatBreak Drawing
 
-[![](http://wiki.e3d-online.com/images/thumb/7/7b/DRAWING-V6-BLOCK.png/410px-DRAWING-V6-BLOCK.png)](http://wiki.e3d-online.com/wiki/File:DRAWING-V6-BLOCK.png)
+[![](http://wiki.e3d-online.com/images/thumb/7/7b/DRAWING-V6-BLOCK.png/410px-DRAWING-V6-BLOCK.png)](../wiki/File_DRAWING-V6-BLOCK.png/README.md)
 
 E3D-v6 Heater Block Drawing
 
-[![](http://wiki.e3d-online.com/images/thumb/3/3b/DRAWING-V6-300-NOZZLE.png/410px-DRAWING-V6-300-NOZZLE.png)](http://wiki.e3d-online.com/wiki/File:DRAWING-V6-300-NOZZLE.png)
+[![](http://wiki.e3d-online.com/images/thumb/3/3b/DRAWING-V6-300-NOZZLE.png/410px-DRAWING-V6-300-NOZZLE.png)](../wiki/File_DRAWING-V6-300-NOZZLE.png/README.md)
 
 E3D-v6 3mm Nozzles Drawing
 
 #### 3mm Bowden
 
-[![](http://wiki.e3d-online.com/images/thumb/0/02/DRAWING-V6-300-SINK-B.png/410px-DRAWING-V6-300-SINK-B.png)](http://wiki.e3d-online.com/wiki/File:DRAWING-V6-300-SINK-B.png)
+[![](http://wiki.e3d-online.com/images/thumb/0/02/DRAWING-V6-300-SINK-B.png/410px-DRAWING-V6-300-SINK-B.png)](../wiki/File_DRAWING-V6-300-SINK-B.png/README.md)
 
 E3D-v6 3mm Heatsink Drawing
 
-[![](http://wiki.e3d-online.com/images/thumb/c/c5/DRAWING-V6-300-BREAK.png/410px-DRAWING-V6-300-BREAK.png)](http://wiki.e3d-online.com/wiki/File:DRAWING-V6-300-BREAK.png)
+[![](http://wiki.e3d-online.com/images/thumb/c/c5/DRAWING-V6-300-BREAK.png/410px-DRAWING-V6-300-BREAK.png)](../wiki/File_DRAWING-V6-300-BREAK.png/README.md)
 
 E3D-v6 3mm HeatBreak Drawing
 
-[![](http://wiki.e3d-online.com/images/thumb/7/7b/DRAWING-V6-BLOCK.png/410px-DRAWING-V6-BLOCK.png)](http://wiki.e3d-online.com/wiki/File:DRAWING-V6-BLOCK.png)
+[![](http://wiki.e3d-online.com/images/thumb/7/7b/DRAWING-V6-BLOCK.png/410px-DRAWING-V6-BLOCK.png)](../wiki/File_DRAWING-V6-BLOCK.png/README.md)
 
 E3D-v6 Heater Block Drawing
 
-[![](http://wiki.e3d-online.com/images/thumb/3/3b/DRAWING-V6-300-NOZZLE.png/410px-DRAWING-V6-300-NOZZLE.png)](http://wiki.e3d-online.com/wiki/File:DRAWING-V6-300-NOZZLE.png)
+[![](http://wiki.e3d-online.com/images/thumb/3/3b/DRAWING-V6-300-NOZZLE.png/410px-DRAWING-V6-300-NOZZLE.png)](../wiki/File_DRAWING-V6-300-NOZZLE.png/README.md)
 
 E3D-v6 3mm Nozzles Drawing
 

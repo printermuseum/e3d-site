@@ -1,0 +1,77 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20140918193451/http://e3d-online.com:80/Bowden-Couplings from 2014-09-18. Text and pictures belong to E3D-Online Ltd.
+
+# Threaded Bowden Coupling (3mm Filament)
+
+# Threaded Bowden Coupling (3mm Filament)
+
+[![Threaded Bowden Coupling (3mm Filament)](http://e3d-online.com/image/cache/data/couplings-228x228.jpg "Threaded Bowden Coupling (3mm Filament)")](http://e3d-online.com/image/cache/data/couplings-500x500.jpg "Threaded Bowden Coupling (3mm Filament)")
+
+[![Threaded Bowden Coupling (3mm Filament)](http://e3d-online.com/image/cache/data/v5_PushFit-74x74.jpg "Threaded Bowden Coupling (3mm Filament)")](http://e3d-online.com/image/cache/data/v5_PushFit-500x500.jpg "Threaded Bowden Coupling (3mm Filament)")
+
+Brand: [E3D Engineering](../../index.php/README.md)
+Availability: In Stock
+
+Price: £1.50 (Excludes VAT for UK/EU customers)
+
+[Description](#tab-description)
+[Reviews (0)](#tab-review)
+[Related Products (4)](#tab-related)
+
+These high-quality pneumatic push-fit couplings have a 1/8"  thread and screw directly to the bowden heat sink or any printed parts you may have that need to be converted to take PTFE tubing.
+
+They are drilled out so that the PTFE tubing will run all the way through the fitting and into the part that you are screwing it into.
+
+**For 1/4" OD Tubing:**
+Nominal Thread Size: 1/8" BSPT
+Thread Length: 8mm
+
+**Your Name:**
+
+**Your Review:**
+Note: HTML is not translated!
+
+**Rating:** Bad 
+ 
+ 
+ 
+ 
+ Good
+
+**Enter the code in the box below:**
+
+![](../../index.php/README.md)
+
+Continue
+
+[![Embedded Bowden Couplings - For Metal (1.75mm Filament)](http://e3d-online.com/image/cache/data/Kraken/E3D_Kraken09thumb-80x80.jpg)](../Embeded-Bowden-Coupling-175/README.md)
+
+[Embedded Bowden Couplings - For Metal (1.75mm Filament)](../Embeded-Bowden-Coupling-175/README.md)
+
+£1.50
+
+Add to Cart
+
+[![Embedded Bowden Couplings - For Plastic (1.75mm Filament)](http://e3d-online.com/image/cache/data/EmbededPlastic-80x80.jpg)](../Embeded-Bowden-Couplings-Plastic/README.md)
+
+[Embedded Bowden Couplings - For Plastic (1.75mm Filament)](../Embeded-Bowden-Couplings-Plastic/README.md)
+
+£1.50
+
+Add to Cart
+
+[![v5 Heatsink - Bowden Filament Feed (3mm)](http://e3d-online.com/image/cache/data/v5/bowden sink-80x80.jpg)](../E3D-All-Metal-Heat-Sink-Bowden-3mm/README.md)
+
+[v5 Heatsink - Bowden Filament Feed (3mm)](../E3D-All-Metal-Heat-Sink-Bowden-3mm/README.md)
+
+£13.00 £10.40
+
+Add to Cart
+
+[![Embedded Bowden Couplings - For Metal (3.00mm Filament)](http://e3d-online.com/image/cache/data/Kraken/E3D_Kraken09thumb-80x80.jpg)](../Embeded-Bowden-Coupling-300/README.md)
+
+[Embedded Bowden Couplings - For Metal (3.00mm Filament)](../Embeded-Bowden-Coupling-300/README.md)
+
+£1.50
+
+Add to Cart

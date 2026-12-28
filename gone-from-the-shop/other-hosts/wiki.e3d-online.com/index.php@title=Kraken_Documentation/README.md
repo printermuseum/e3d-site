@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 ## Contents
 
 * [1 Assembly Guidelines](#Assembly_Guidelines)
@@ -21,15 +19,15 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 
 ### Generic Assembly Guidelines
 
-See [Kraken Assembly](http://wiki.e3d-online.com/wiki/Kraken_Assembly "Kraken Assembly") for the assembly instructions. Please follow them to the letter!
+See [Kraken Assembly](../wiki/Kraken_Assembly/index.html "Kraken Assembly") for the assembly instructions. Please follow them to the letter!
 
 ### Printer Specific Guides
 
-There is £25 store credit available for any guide produced which conforms to E3D's [Acceptable Guide Standard](http://wiki.e3d-online.com/wiki/Acceptable_Guide_Standard "Acceptable Guide Standard").
+There is £25 store credit available for any guide produced which conforms to E3D's [Acceptable Guide Standard](../wiki/Acceptable_Guide_Standard/index.html "Acceptable Guide Standard").
 
 * [Kraken on Makibox](http://wiki.e3d-online.com/index.php?title=Kraken_on_Makibox&action=edit&redlink=1 "Kraken on Makibox (page does not exist)")
 * [Kraken on Mendel 90](http://wiki.e3d-online.com/index.php?title=Kraken_on_Mendel_90&action=edit&redlink=1 "Kraken on Mendel 90 (page does not exist)")
-* [Kraken on Rostock Max](http://wiki.e3d-online.com/wiki/Kraken_on_Rostock_Max "Kraken on Rostock Max")
+* [Kraken on Rostock Max](../wiki/Kraken_on_Rostock_Max/index.html "Kraken on Rostock Max")
 * [Kraken on Solidoodle](http://wiki.e3d-online.com/index.php?title=Kraken_on_Solidoodle&action=edit&redlink=1 "Kraken on Solidoodle (page does not exist)")
 * [Kraken on Ultimaker 1](http://wiki.e3d-online.com/index.php?title=Kraken_on_Ultimaker_1&action=edit&redlink=1 "Kraken on Ultimaker 1 (page does not exist)")
 * [Kraken on Ultimaker 2](http://wiki.e3d-online.com/index.php?title=Kraken_on_Ultimaker_2&action=edit&redlink=1 "Kraken on Ultimaker 2 (page does not exist)")

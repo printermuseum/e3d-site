@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>E3d-v6 on TAZ 4 - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-E3d-v6_on_TAZ_4 skin-vector action-view vector-animateLayout">
+<div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB"><span dir="auto">E3d-v6 on TAZ 4</span></h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB"><div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Equipment_needed"><span class="tocnumber">1</span> <span class="toctext">Equipment needed</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Assembly_steps"><span class="tocnumber">2</span> <span class="toctext">Assembly steps</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#Removing_Budaschnozzle"><span class="tocnumber">2.1</span> <span class="toctext">Removing Budaschnozzle</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Assembling_E3D-v6"><span class="tocnumber">2.2</span> <span class="toctext">Assembling E3D-v6</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Connections"><span class="tocnumber">2.3</span> <span class="toctext">Connections</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Mount"><span class="tocnumber">2.4</span> <span class="toctext">Mount</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-7"><a href="#Flashing_firmware"><span class="tocnumber">3</span> <span class="toctext">Flashing firmware</span></a></li>
+<li class="toclevel-1 tocsection-8"><a href="#PID_Autotuning"><span class="tocnumber">4</span> <span class="toctext">PID Autotuning</span></a></li>
+<li class="toclevel-1 tocsection-9"><a href="#Setting_extruder_steps"><span class="tocnumber">5</span> <span class="toctext">Setting extruder steps</span></a></li>
+<li class="toclevel-1 tocsection-10"><a href="#Re-calibrate_Z-axis"><span class="tocnumber">6</span> <span class="toctext">Re-calibrate Z-axis</span></a></li>
+<li class="toclevel-1 tocsection-11"><a href="#New_air_duct"><span class="tocnumber">7</span> <span class="toctext">New air duct</span></a></li>
+</ul>
+</div>
+<h2><span class="mw-headline" id="Equipment_needed">Equipment needed</span></h2>
+<ul><li> 2.5mm &amp; 3mm Allen keys (provided with TAZ)</li>
+<li> Soldering</li>
+<li> 1x 4-pin headers (for thermistor &amp; heat catridge)</li>
+<li> 1x 2-pin headers (for fan)</li>
+<li> 3D printed mount </li>
+<li> 2x M3 screws 20mm (mount)</li>
+<li> 2x M3 nuts (mount)</li>
+<li> 3D printed fan duct (optional)</li></ul>
+<h2><span class="mw-headline" id="Assembly_steps">Assembly steps</span></h2>
+<h3><span class="mw-headline" id="Removing_Budaschnozzle">Removing Budaschnozzle</span></h3>
+<p>First unscrew the top allen on the TAZ extruder mount and disconnect the motor, fan and nozzle in order to remove the extruder from TAZ.
+Unscrew the 2 allen at the bottom side, left and right side of Budaschnozzle, to remove the nozzle.
+</p>
+<h3><span class="mw-headline" id="Assembling_E3D-v6">Assembling E3D-v6</span></h3>
+<p>Follow the assembly steps as described detailed <a href="../E3D-v6_Assembly/index.html" title="E3D-v6 Assembly">here</a>
+</p>
+<h3><span class="mw-headline" id="Connections">Connections</span></h3>
+Solder the 2 blue cables of the heat cartridge and the the black-red of the thermistor to a 4-pin header. <div class="thumb tright"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:E3d-nozzle-connections.jpg"><img alt="E3d-nozzle-connections.jpg" class="thumbimage" height="78" src="http://wiki.e3d-online.com:80/images/thumb/d/d6/E3d-nozzle-connections.jpg/100px-E3d-nozzle-connections.jpg" width="100"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:E3d-nozzle-connections.jpg" title="Enlarge"></a></div></div></div></div>
+<p>Check the Budaschnozzle connections and connect the E3D-v6 accordingly (the 2 pins for the heat cartridge and the 2 for the thermistor)
+</p>
+Solder the fan cables to a 2-pin header. Then pass a long cable in the extruder harness. You can either connect it through the pins or pass the same cable out of the harness and into the controller box connecting it straight on the extruder fan 1 positions. <div class="thumb tright"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:TAZ4-Fan1-board.jpg"><img alt="TAZ4-Fan1-board.jpg" class="thumbimage" height="150" src="http://wiki.e3d-online.com:80/images/thumb/7/7e/TAZ4-Fan1-board.jpg/200px-TAZ4-Fan1-board.jpg" width="200"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:TAZ4-Fan1-board.jpg" title="Enlarge"></a></div></div></div></div>
+<p><br/>
+</p>
+<h3><span class="mw-headline" id="Mount">Mount</span></h3>
+Print <a class="external text" href="http://www.thingiverse.com/thing:905350" rel="nofollow">this</a> mount. <div class="thumb tright"><div class="thumbinner"><a class="image" href="http://wiki.e3d-online.com:80/wiki/File:E3dmountfortaz.jpg"><img alt="" class="thumbimage" height="206" src="http://wiki.e3d-online.com:80/images/thumb/e/ee/E3dmountfortaz.jpg/200px-E3dmountfortaz.jpg" width="200"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="http://wiki.e3d-online.com:80/wiki/File:E3dmountfortaz.jpg" title="Enlarge"></a></div>Mount for E3D-v6 on TAZ 4</div></div></div> It fits perfectly but if for any reason you need to make adjustments it is easy with the provided scad file to modify it.
+<ul><li> You place the E3D-v6 in it and screw it tight. Not much force is needed.</li>
+<li> Put the mount in between the other two printed pieces of the extruder and screw it in place.</li>
+<li> Connect the 4-pin header to where the Budaschnozzle was connected and the fan to the new cable that you put through the harness.</li></ul>
+<h2><span class="mw-headline" id="Flashing_firmware">Flashing firmware</span></h2>
+<p>BEFORE flashing the TAZ remember to note the steps configuration. 
+Follow the first set of instructions from <a class="external text" href="https://www.lulzbot.com/support/firmware-flashing-through-cura" rel="nofollow">here</a>.
+</p><p>then download the Marlin source code from <a class="external text" href="https://www.lulzbot.com/support/downloads" rel="nofollow">here</a>.
+</p><p>Find and open configuration.h file and find the following defines and update the values as below:
+</p>
+<ul><li> #define TEMP_SENSOR_0 5</li>
+<li> #define BANG_MAX 150</li>
+<li> #define PID_MAX 155</li></ul>
+<p><br/>
+in the Configuration_adv.h file set:
+</p>
+<ul><li> #define EX_FAN_0 FAN1_PIN</li>
+<li> #define EXTRUDER_FAN_SETUP 4</li>
+<li> #define EXTRUDER_0_AUTO_FAN_PIN   EX_FAN_1</li>
+<li> #define EXTRUDER_AUTO_FAN_TEMPERATURE 40 //desired temperature to turn on extruder fan</li>
+<li> #define EXTRUDER_AUTO_FAN_SPEED   255  // == full speed</li></ul>
+<p><br/>
+in the planner.cpp at line 506
+</p><p>below <i>#if defined(EXTRUDER_FAN_SETUP) &amp;&amp; EXTRUDER_FAN_SETUP &gt; -1</i> replace the one line with the below 
+comment out
+</p>
+<ul><li>//analogWrite(EX_FAN_0,tail_fan_speed);</li></ul>
+<p>and add
+</p>
+<ul><li>analogWrite(FAN_PIN,tail_fan_speed);</li></ul>
+<p><br/>
+Now connect your PC use the Arduino IDE and flash TAZ.
+</p>
+<h2><span class="mw-headline" id="PID_Autotuning">PID Autotuning</span></h2>
+<p>Connect to the printer using pronterface and send the command
+</p>
+<ul><li> M303 E0 S200 C8</li></ul>
+<p><br/>
+At the end it will give you some values like the ones below:
+</p>
+<ul><li> Code: Select all</li>
+<li> Recv:  Clasic PID</li>
+<li> Recv:  Kp: 48.25</li>
+<li> Recv:  Ki: 4.66</li>
+<li> Recv:  Kd: 124.91</li></ul>
+<p><br/>
+and set them using the following command:
+</p>
+<ul><li> M301 P48.25 I4.66 D124.91</li></ul>
+<h2><span class="mw-headline" id="Setting_extruder_steps">Setting extruder steps</span></h2>
+<p>Using your Graphical LCD controller update your Esteps by navigating to: Control (or Configuration) &gt; Motion &gt; Esteps/mm. Adjust the value there by using the control knob.
+</p><p><br/>
+Save the value by navigating back through the menu and select Store Memory.
+</p>
+<h2><span class="mw-headline" id="Re-calibrate_Z-axis">Re-calibrate Z-axis</span></h2>
+<p>Home the Z-axis and adjust the Z-axis knob to re calibrate the printer since the E3D-v6 will be a bit lower that the Budaschnozzle.
+</p>
+<h2><span class="mw-headline" id="New_air_duct">New air duct</span></h2>
+<p>If you want to have air flow on your extruded filament you should replace the one provided with TAZ since the air flow goes higher as was the Budaschnozzle.
+You can use <a class="external text" href="https://www.thingiverse.com/thing:1008801" rel="nofollow">this</a> and adjust it. Place it while you have set the Z-axis on home in order to make sure that the fan is not too low, should not be touching the bed.
+</p>
+
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="http://wiki.e3d-online.com/index.php?title=E3d-v6_on_TAZ_4&amp;oldid=2115">http://wiki.e3d-online.com/index.php?title=E3d-v6_on_TAZ_4&amp;oldid=2115</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 11 October 2015, at 21:11.</li>
+<li id="footer-info-viewcount">This page has been accessed 1,461 times.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="http://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="http://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="http://wiki.e3d-online.com:80/resources/assets/licenses/cc-by.png" width="88"/></a>
+</li>
+<li id="footer-poweredbyico">
+<a href="http://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="http://wiki.e3d-online.com:80/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a>
+</li>
+</ul>
+<div></div>
+</div>
+
+
+
+
+</body>
+</html>

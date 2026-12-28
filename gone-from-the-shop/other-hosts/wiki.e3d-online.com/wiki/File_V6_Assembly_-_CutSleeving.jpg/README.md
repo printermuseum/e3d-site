@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 * [File](#file)
 * [File history](#filehistory)
 * [File usage](#filelinks)
@@ -20,24 +18,15 @@ No higher resolution available.
 
 [V6\_Assembly\_-\_CutSleeving.jpg](http://wiki.e3d-online.com/images/9/9f/V6_Assembly_-_CutSleeving.jpg "V6 Assembly - CutSleeving.jpg") ‎(600 × 450 pixels, file size: 207 KB, MIME type: image/jpeg)
 
-## File history
-
-Click on a date/time to view the file as it appeared at that time.
-
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  | Date/Time | Thumbnail | Dimensions | User | Comment |
-| current | [18:49, 13 January 2015](http://wiki.e3d-online.com/images/9/9f/V6_Assembly_-_CutSleeving.jpg) | [![Thumbnail for version as of 18:49, 13 January 2015](http://wiki.e3d-online.com/images/thumb/9/9f/V6_Assembly_-_CutSleeving.jpg/120px-V6_Assembly_-_CutSleeving.jpg)](http://wiki.e3d-online.com/images/9/9f/V6_Assembly_-_CutSleeving.jpg) | 600 × 450 (207 KB) | [Joshuarowley42](http://wiki.e3d-online.com/index.php?title=User:Joshuarowley42&action=edit&redlink=1 "User:Joshuarowley42 (page does not exist)")  ([Talk](http://wiki.e3d-online.com/index.php?title=User_talk:Joshuarowley42&action=edit&redlink=1 "User talk:Joshuarowley42 (page does not exist)") | [contribs](http://wiki.e3d-online.com/wiki/Special:Contributions/Joshuarowley42 "Special:Contributions/Joshuarowley42")) |  |
-
 * You cannot overwrite this file.
 
 ## File usage
 
 The following 3 pages link to this file:
 
-* [Cyclops & Chimera Documentation](http://wiki.e3d-online.com/wiki/Cyclops_%26_Chimera_Documentation "Cyclops & Chimera Documentation")
-* [E3D-Lite6 Assembly](http://wiki.e3d-online.com/wiki/E3D-Lite6_Assembly "E3D-Lite6 Assembly")
-* [E3D-v6 Assembly](http://wiki.e3d-online.com/wiki/E3D-v6_Assembly "E3D-v6 Assembly")
+* [Cyclops & Chimera Documentation](../Cyclops_%26_Chimera_Documentation/index.html "Cyclops & Chimera Documentation")
+* [E3D-Lite6 Assembly](../E3D-Lite6_Assembly/index.html "E3D-Lite6 Assembly")
+* [E3D-v6 Assembly](../E3D-v6_Assembly/index.html "E3D-v6 Assembly")
 
 ## Metadata
 

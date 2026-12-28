@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>Scaffold - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Scaffold rootpage-Scaffold skin-vector action-view"> <div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<div class="mw-indicators">
+</div>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB">Scaffold</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB"><div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Guidelines"><span class="tocnumber">1</span> <span class="toctext">Guidelines</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Printing_with_Scaffold"><span class="tocnumber">2</span> <span class="toctext">Printing with Scaffold</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Removing_Scaffold"><span class="tocnumber">3</span> <span class="toctext">Removing Scaffold</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Use_Notes"><span class="tocnumber">4</span> <span class="toctext">Use Notes</span></a></li>
+</ul>
+</div>
+<h3><span class="mw-headline" id="Guidelines">Guidelines</span></h3>
+<p>The following are guidelines based on our experience with Scaffold. However depending on your slicer, the model you are printing, and your machine you should take the following as advice and feel free to tweak to suit your particular setup and use case.
+</p>
+<h3><span class="mw-headline" id="Printing_with_Scaffold">Printing with Scaffold</span></h3>
+<dl><dd><ul><li>Print Temperature <b>|</b> <i>215°C</i></li>
+<li>Bed Temperature <b>|</b> <i>From 20°C to 55C ideally, but will cope with bed temperatures as high as 110°C</i></li>
+<li>Print Speed <b>|</b> <i>~50mm/s</i></li>
+<li>Support Infill <b>|</b> <i>~15%</i></li>
+<li>Support Angle <b>|</b> <i>45° &amp; -45° (create a crosshatch pattern)</i></li>
+<li>Dense Solid Layers <b>|</b> <i>3</i></li>
+<li>Dense Solid Infill <b>|</b> <i>90%</i></li>
+<li>Upper &amp; Lower Separation Layers <b>|</b> <i>0</i></li>
+<li>X/Y Separation Distance <b>|</b> <i>1.0mm to 0.50mm depending on the material and how well calibrated your nozzle offset is</i></li>
+<li>Support Angle <b>|</b> <i>46° and up</i></li>
+<li>Support Pillar Resolution <b>|</b> <i>1mm</i></li>
+<li>Raft <b>|</b> <i>Yes</i></li></ul></dd></dl>
+<table class="wikitable">
+<caption>Material Pairings
+</caption>
+<tr>
+<td><b>Material</b>
+</td>
+<td><b>Soluble</b>
+</td>
+<td><b>Breakaway</b>
+</td>
+<td><b>Notes</b>
+</td></tr>
+<tr>
+<td>Edge
+</td>
+<td>Yes
+</td>
+<td>Yes
+</td>
+<td>Optimised Pairing
+</td></tr>
+<tr>
+<td>PLA
+</td>
+<td>Yes
+</td>
+<td>Yes
+</td>
+<td>Very usable, good for large parts
+</td></tr>
+<tr>
+<td>Nylon
+</td>
+<td>Yes
+</td>
+<td>No
+</td>
+<td>Extremely strong adhesion prevents breakaway but resists warp
+</td></tr>
+<tr>
+<td>TPU Flexibles
+</td>
+<td>Yes
+</td>
+<td>Yes
+</td>
+<td>Flexibility provides very satisfying peel-away
+</td></tr>
+<tr>
+<td>PET/Copolyesters
+</td>
+<td>Yes
+</td>
+<td>Yes
+</td>
+<td>Usable, but with reduced adhesion
+</td></tr>
+<tr>
+<td>ABS
+</td>
+<td>No
+</td>
+<td>No
+</td>
+<td>Does not adhere
+</td></tr></table>
+<h3><span class="mw-headline" id="Removing_Scaffold">Removing Scaffold</span></h3>
+<dl><dd><ul><li>Remove the print from the Bed</li>
+<li>Break away as much as is possible</li>
+<li>Leave submerged in water to soak for ~60 minutes</li>
+<li>Flush out the part and clean off as much as you can</li>
+<li>Soak for a further 2 hours or overnight</li>
+<li>Clean off the remaining Scaffold with scourer pads or scrubbing brushes (for easily accessible areas) bottle brushes (for small openings)</li>
+<li>Dry the part - take note that there may be some water incursion into the model from soaking that can leak out over time</li></ul></dd></dl>
+<h3><span class="mw-headline" id="Use_Notes">Use Notes</span></h3>
+<dl><dd>Printing optimally with soluble and breakaway support requires specific strategies to get the best results. Perhaps the most important of these is having solid interface layers of support material, where the final top layers of support are printed solid, not sparse. These interface layers are now available in many of the popular slicing packages out there, Slic3r, MatterControl, and Simplify3D. Simplify3D has the additional advantage of being able to manually place and remove supports which can be extremely useful. The latest Cura release for the Ultimaker 3 has very good support material generation strategies too (N.B We’ve tested Scaffold with Edge on an Ultimaker 3, which works fantastically).</dd></dl>
+<dl><dd>The correct strategy for soluble support is quite different to same-material breakaway support. The best way of thinking about this is that you are basically creating a “mould” into which you are printing the build material. The surface finish and shape of that “mould” is what will define the shape and surface of the supported build material. The better you can get that supporting structure to form the shape you want of the underside of the model, the better results you get.</dd></dl>
+<dl><dd>Different materials behave quite differently with Scaffold, and selecting an appropriate build material to go alongside is essential. We obviously recommend spoolWorks Edge as a go-to material for 3D printing with Scaffold as it’s been carefully matched to adhere in the goldilocks zone of effective sticking, while still breaking away easily and cleanly. PLA, other PETs, and co-polyesters - like Colorfabb XT - work decently as well but are not quite as perfectly tuned as Edge, with adhesion being lower, but are still effective enough for use in most cases.</dd></dl>
+<dl><dd>Nylon of almost all varieties sticks like hell to Scaffold. Really really sticks. You aren’t going to be breaking it away easily and cleanly like you would with Edge. This does have its upsides though - it really holds the warp-prone nylon in place, and makes rafts a very effective bed surface for printing nylon. Even though you can’t break it away you can of course still remove it with water.</dd></dl>
+<dl><dd>We’ve made some headway in making Scaffold more resistant to moisture but it’s a water soluble support material, so you can’t have your cake and eat it too! To mitigate this we provide Scaffold in a nice resealable bag with desiccant as you would expect. To make things even easier, we’ve <a class="external text" href="http://www.thingiverse.com/thing:1810823" rel="nofollow">designed an in-bag spool holder that can be printed</a> and only needs some minimal hardware that you probably already have on hand.</dd></dl>
+
+
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="https://wiki.e3d-online.com/index.php?title=Scaffold&amp;oldid=6797">https://wiki.e3d-online.com/index.php?title=Scaffold&amp;oldid=6797</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 8 November 2016, at 17:11.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="http://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="https://wiki.e3d-online.com/wiki/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="https://wiki.e3d-online.com/wiki/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="https://wiki.e3d-online.com/wiki/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="http://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="https://wiki.e3d-online.com/resources/assets/licenses/cc-by.png" width="88"/></a> </li>
+<li id="footer-poweredbyico">
+<a href="https://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="https://wiki.e3d-online.com/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a> </li>
+</ul>
+<div></div>
+</div>
+
+
+</body>
+</html>

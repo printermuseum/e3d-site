@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>E3D-v6 on Ultimaker 2 - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-E3D-v6_on_Ultimaker_2 rootpage-E3D-v6_on_Ultimaker_2 skin-vector action-view">
+<div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<div class="mw-indicators">
+</div>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB">E3D-v6 on Ultimaker 2</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB">
+<div class="warning">This Wiki is not looked after anymore :( Please navigate to <br/><a href="../../e3d-online.dozuki.com/index.html">e3d-online.dozuki.com</a> <br/>for up to date and improved documentation</div>
+<div class="thumb tright"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Ultimaker_Upgraded.jpeg"><img alt="" class="thumbimage" height="169" src="https://wiki.e3d-online.com/images/thumb/8/84/Ultimaker_Upgraded.jpeg/300px-Ultimaker_Upgraded.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Ultimaker_Upgraded.jpeg" title="Enlarge"></a></div>Ultimaker 2 with E3D Upgrade Kit.</div></div></div>
+<p>The Ultimaker 2 Extrusion Upgrade Kit is no longer available from E3D-Online, but this guide will continue to be available for our existing users.
+</p><p>This page provides a full guide to installing the <a class="external text" href="http://e3d-online.com/Ultimaker-Extrusion-Upgrade-Kit" rel="nofollow">E3D Ultimaker 2 Upgrade Kit</a>, including the <a class="external text" href="../../../../index.html" rel="nofollow">E3D</a> <a class="external text" href="http://e3d-online.com/Titan-Extruder" rel="nofollow">Titan Extruder</a> and <a class="external text" href="../../../E3D-v6/index.html" rel="nofollow">V6 HotEnd</a> into your <a class="external text" href="https://ultimaker.com/en/products/ultimaker-2-plus" rel="nofollow">Ultimaker 2 Series</a> 3D printer.
+</p><p>This upgrade kit is compatible with:
+</p>
+<ul><li>Ultimaker 2/ Ultimaker 2 Extended</li>
+<li>Ulimaker 2+/ Ultimaker 2 Extended+</li></ul>
+<p>This article is a companion to this <a class="external text" href="https://youtu.be/aLLci32tHA4" rel="nofollow"><b>Video Guide</b> by Thomas Sanladerer</a> showing the E3D Ultimaker Upgrade process. It is recommended to follow this page and his guide in tandem. Read the <a href="#Preparation">Preparation</a> section before beginning the installation process.
+</p><p>The printed components used for this upgrade can be found on <a class="external text" href="http://www.thingiverse.com/thing:1934309" rel="nofollow"><b>Thingiverse</b></a>.
+</p><p><b>Ensure your printer is switched off, disconnected from the power supply and cooled down before handling</b>.
+</p><p>This guide is based on work originally written by Steve Wood of Gyrobot, many thanks for his contribution.
+</p>
+<div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Requirements"><span class="tocnumber">1</span> <span class="toctext">Requirements</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Upgrade_Kit_Contents"><span class="tocnumber">1.1</span> <span class="toctext">Upgrade Kit Contents</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Tools_Required"><span class="tocnumber">1.2</span> <span class="toctext">Tools Required</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-4"><a href="#Preparation"><span class="tocnumber">2</span> <span class="toctext">Preparation</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Installation"><span class="tocnumber">3</span> <span class="toctext">Installation</span></a>
+<ul>
+<li class="toclevel-2 tocsection-6"><a href="#Printhead"><span class="tocnumber">3.1</span> <span class="toctext">Printhead</span></a>
+<ul>
+<li class="toclevel-3 tocsection-7"><a href="#Ultimaker_Printhead_Dissassembly"><span class="tocnumber">3.1.1</span> <span class="toctext">Ultimaker Printhead Dissassembly</span></a></li>
+<li class="toclevel-3 tocsection-8"><a href="#E3D_Printhead_Assembly"><span class="tocnumber">3.1.2</span> <span class="toctext">E3D Printhead Assembly</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-9"><a href="#Extruder"><span class="tocnumber">3.2</span> <span class="toctext">Extruder</span></a>
+<ul>
+<li class="toclevel-3 tocsection-10"><a href="#Ultimaker_Extruder_Dissembly"><span class="tocnumber">3.2.1</span> <span class="toctext">Ultimaker Extruder Dissembly</span></a></li>
+<li class="toclevel-3 tocsection-11"><a href="#E3D_Titan_Installation"><span class="tocnumber">3.2.2</span> <span class="toctext">E3D Titan Installation</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-12"><a href="#Electronics"><span class="tocnumber">3.3</span> <span class="toctext">Electronics</span></a>
+<ul>
+<li class="toclevel-3 tocsection-13"><a href="#Accessing_the_Control_Board"><span class="tocnumber">3.3.1</span> <span class="toctext">Accessing the Control Board</span></a></li>
+<li class="toclevel-3 tocsection-14"><a href="#Wiring"><span class="tocnumber">3.3.2</span> <span class="toctext">Wiring</span></a></li>
+<li class="toclevel-3 tocsection-15"><a href="#Finishing_Up"><span class="tocnumber">3.3.3</span> <span class="toctext">Finishing Up</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-16"><a href="#Firmware.2C_Nozzles_and_Printing_Settings"><span class="tocnumber">4</span> <span class="toctext">Firmware, Nozzles and Printing Settings</span></a>
+<ul>
+<li class="toclevel-2 tocsection-17"><a href="#Firmware_Changes"><span class="tocnumber">4.1</span> <span class="toctext">Firmware Changes</span></a></li>
+<li class="toclevel-2 tocsection-18"><a href="#Changing_nozzles"><span class="tocnumber">4.2</span> <span class="toctext">Changing nozzles</span></a></li>
+<li class="toclevel-2 tocsection-19"><a href="#E3D_Edge_Filament"><span class="tocnumber">4.3</span> <span class="toctext">E3D Edge Filament</span></a></li>
+<li class="toclevel-2 tocsection-20"><a href="#Recommended_Cura_Settings"><span class="tocnumber">4.4</span> <span class="toctext">Recommended Cura Settings</span></a></li>
+<li class="toclevel-2 tocsection-21"><a href="#Recommended_Material_Settings"><span class="tocnumber">4.5</span> <span class="toctext">Recommended Material Settings</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-22"><a href="#Reverting_back_to_stock_configuration"><span class="tocnumber">5</span> <span class="toctext">Reverting back to stock configuration</span></a></li>
+<li class="toclevel-1 tocsection-23"><a href="#FAQ"><span class="tocnumber">6</span> <span class="toctext">FAQ</span></a></li>
+<li class="toclevel-1 tocsection-24"><a href="#Comparison_Table"><span class="tocnumber">7</span> <span class="toctext">Comparison Table</span></a></li>
+</ul>
+</div>
+<h1><span class="mw-headline" id="Requirements">Requirements</span></h1>
+<h3><span class="mw-headline" id="Upgrade_Kit_Contents">Upgrade Kit Contents</span></h3>
+<div class="floatright"><a class="image" href="https://wiki.e3d-online.com/File:Kit_Contents.jpeg" title="Kit Contents"><img alt="Kit Contents" height="281" src="https://wiki.e3d-online.com/images/thumb/7/72/Kit_Contents.jpeg/500px-Kit_Contents.jpeg" width="500"/></a></div>
+<ul><li><a class="external text" href="http://e3d-online.com/Titan-Extruder" rel="nofollow">E3D Titan Extruder</a> Kit
+<ul><li>3mm Groove Mount Bowden Adaptor</li>
+<li>PTFE Bowden Tubing</li>
+<li>NEMA 17 Stepper Motor with Cable</li></ul></li>
+<li><a class="external text" href="../../../E3D-v6/index.html" rel="nofollow">E3D V6 HotEnd</a> 3mm Bowden - 24V, 30W, PT100
+<ul><li>Wiring Loom and Braided Sleeve</li>
+<li>V6 Nozzle Fun Pack</li>
+<li>V6 Silicone Sock</li></ul></li>
+<li><a class="external text" href="http://www.thingiverse.com/thing:1934309" rel="nofollow">Printed Parts</a>
+<ul><li>Four Layer Adaptor Body</li>
+<li>2x Fan Duct</li>
+<li>Bowden Depressor Tool</li></ul></li>
+<li>Fixings
+<ul><li>12 x M3 Nut</li>
+<li>16 x M3 Washer</li></ul></li>
+<li><a class="external text" href="http://e3d-online.com/Edge" rel="nofollow">E3D Edge</a> Sample Filament</li>
+<li>Allen Keys</li></ul>
+<h3><span class="mw-headline" id="Tools_Required">Tools Required</span></h3>
+<ul><li>Pliers or 7mm Hex Wrench</li>
+<li>Small Phillips-Head Screwdriver</li>
+<li>Allen Keys (Included)</li></ul>
+<h1><span class="mw-headline" id="Preparation">Preparation</span></h1>
+<ol><li>Begin by removing the filament from the printer in the normal manner used for <a class="external text" href="https://ultimaker.com/en/resources/16955-changing-filament" rel="nofollow">Changing Filament</a> but do not insert a new spool, simply continue through the process pressing OK at each stage.</li>
+<li>Wait for the HotEnd to cool back down, you can check this by going to <b>MAINTENANCE &gt; ADVANCED &gt; Heatup nozzle</b>. If the second temperature (eg. 27C/<b>0C</b>) is not already at 0C, rotate the dial to set this, wait for the first temperature to reach room temperature (eg. <b>27C/</b>0C).</li>
+<li>Factory reset your printer by scrolling to <b>MAINTENANCE &gt; ADVANCED &gt; Factory Reset</b> and press <b>YES</b>. When the setup wizard loads, do not run through it, instead switch the printer off. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Reset.jpeg"><img alt="UT Reset.jpeg" height="161" src="https://wiki.e3d-online.com/images/0/0e/UT_Reset.jpeg" width="800"/></a></div></div></li>
+<li>Disconnect the power supply.</li></ol>
+<h1><span class="mw-headline" id="Installation">Installation</span></h1>
+<h2><span class="mw-headline" id="Printhead">Printhead</span></h2>
+<h3><span class="mw-headline" id="Ultimaker_Printhead_Dissassembly">Ultimaker Printhead Dissassembly</span></h3>
+<ol><li>Lower the bed by pressing down on it gently until it reaches the bottom.</li>
+<li>Unscrew both of the part cooling fans from the Ultimaker head. Save the screws as we will use them later. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Fan_Unscrew.jpeg"><img alt="Fan Unscrew.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/5/5e/Fan_Unscrew.jpeg/500px-Fan_Unscrew.jpeg" width="500"/></a></div></div></li>
+<li>Remove the Bowden clip from the Bowden collet. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Bowden_Clip_Removal.jpeg"><img alt="Bowden Clip Removal.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/f/f8/Bowden_Clip_Removal.jpeg/500px-Bowden_Clip_Removal.jpeg" width="500"/></a></div></div></li>
+<li>Press down on the Bowden collet with your fingernails or the Bowden removal tool, then pull upwards on the tube, it should slide out. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Bowden_Removal.jpeg"><img alt="Bowden Removal.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/a/ac/Bowden_Removal.jpeg/500px-Bowden_Removal.jpeg" width="500"/></a></div></div></li>
+<li>Unscrew the four long thumbscrews holding the Ultimaker printhead together, keep these as we will use them later. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Screw_Removal.jpeg"><img alt="Screw Removal.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/b/b3/Screw_Removal.jpeg/500px-Screw_Removal.jpeg" width="500"/></a></div></div></li>
+<li>Carefully remove the rail from its bracket on the left side by pulling up on it using the bracket for leverage. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Rail_Removal_Dual.jpeg"><img alt="Rail Removal Dual.jpeg" height="225" src="https://wiki.e3d-online.com/images/2/2f/Rail_Removal_Dual.jpeg" width="800"/></a></div></div></li>
+<li>The lower and upper sections of the Ultimaker printhead should now be free from the assembly. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Upper-Lower_Section_Free.jpeg"><img alt="Upper-Lower Section Free.jpeg" height="219" src="https://wiki.e3d-online.com/images/a/a1/Upper-Lower_Section_Free.jpeg" width="800"/></a></div></div></li>
+<li>Gently lift the rail and slide out the middle section from its bearings. The head assembly should now be free from the rails. If wires remain tangled, one side of the other rail may need to be unclipped from its bracket in a similar manner to free them. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Middle_Section_Free.jpeg"><img alt="Middle Section Free.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/b/b6/Middle_Section_Free.jpeg/500px-Middle_Section_Free.jpeg" width="500"/></a></div></div></li>
+<li>Detach all of the connectors from the Ultimaker head, keep the two 30x30mm part cooling fans as we will use them in the next section. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Cable_Disconnection.jpeg"><img alt="Cable Disconnection.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/f/f3/Cable_Disconnection.jpeg/500px-Cable_Disconnection.jpeg" width="500"/></a></div></div></li></ol>
+<h3><span class="mw-headline" id="E3D_Printhead_Assembly">E3D Printhead Assembly</span></h3>
+<ol><li>Take the two 30x30mm part cooling fans we saved from the Original Ultimaker Printhead. Screw these into the two printed fan ducts with the label on the inside and the wiring exiting from the tallest side of the duct as shown. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Fan_Screw.jpeg"><img alt="Fan Screw.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/0/06/Fan_Screw.jpeg/500px-Fan_Screw.jpeg" width="500"/></a></div></div></li>
+<li>Carefully turn the printer onto its right side.</li>
+<li>Slot the first section of the new printhead into the lower bearing as shown. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Layer_1.jpeg"><img alt="Layer 1.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/5/51/Layer_1.jpeg/500px-Layer_1.jpeg" width="500"/></a></div></div></li>
+<li>Pass the cables for the two part-cooling fans and the heatsink fan though the wiring hole in the first section of the printhead. Hold these in place for the next few steps. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Fan_Cables.jpeg"><img alt="Fan Cables.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/d/d6/Fan_Cables.jpeg/500px-Fan_Cables.jpeg" width="500"/></a></div></div></li>
+<li>Pass the wires though the second section (light grey) of the printhead as shown then slot it over the bearing. Pass the wires thought the third (dark grey) section as shown. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Layer_2-3.jpeg"><img alt="Layer 2-3.jpeg" height="225" src="https://wiki.e3d-online.com/images/thumb/c/cf/Layer_2-3.jpeg/800px-Layer_2-3.jpeg" width="800"/></a></div></div></li>
+<li>Gently lift the upper rail and slot the third section into the upper bearing as shown. Slot the rail back into its bracket when complete. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Layer_3.jpeg"><img alt="Layer 3.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/4/49/Layer_3.jpeg/500px-Layer_3.jpeg" width="500"/></a></div></div></li>
+<li>Pass the wires though the top (black) section and slot it over the upper bearing. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Layer_4.jpeg"><img alt="Layer 4.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/3/31/Layer_4.jpeg/500px-Layer_4.jpeg" width="500"/></a></div></div></li>
+<li>Slot the four long thumb screws from the original Ultimaker printhead through the four holes in the new printhead with washers between the screws and printed parts as shown. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Screw_Dual.jpeg"><img alt="UT Screw Dual.jpeg" height="277" src="https://wiki.e3d-online.com/images/d/dc/UT_Screw_Dual.jpeg" width="800"/></a></div></div></li>
+<li>Connect the wiring loom to the cables from the printhead. Each connector should only go in one way. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Connectors.jpeg"><img alt="UT Connectors.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/d/df/UT_Connectors.jpeg/500px-UT_Connectors.jpeg" width="500"/></a></div></div></li>
+<li>Add a washer then nut to the other side of the bolts and tighten with pliers or a hex wrench. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Nuts_1.jpeg"><img alt="UT Nuts 1.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/b/b8/UT_Nuts_1.jpeg/500px-UT_Nuts_1.jpeg" width="500"/></a></div></div></li>
+<li>Add another nut to each bolt then slot the heatsink fan onto the back of the heatsink with the <b>cutout side of the fan bracket facing towards the top.</b> The bottom flat surface of the fan bracket should align with the bottom of the heatsink. The wires should be routed around the sides of the bracket as shown below (viewed from the top right), running through the fan bracket cutout channel when installed. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_heatsink_fan_detailed.jpeg"><img alt="UT heatsink fan detailed.jpeg" height="351" src="https://wiki.e3d-online.com/images/7/74/UT_heatsink_fan_detailed.jpeg" width="800"/></a></div></div></li>
+<li>Add a washer to each bolt then slot the part cooling fan assemblies onto the bolts as shown, onto the left and right sides. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Nuts_2_Part_Fan.jpeg"><img alt="UT Nuts 2 Part Fan.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/5/57/UT_Nuts_2_Part_Fan.jpeg/500px-UT_Nuts_2_Part_Fan.jpeg" width="500"/></a></div></div></li>
+<li>Add a final washer and nut to secure the part cooling fan assemblies and tighten. Ensure they do not go below the level of the nozzle to avoid fouling during printing. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Nuts_3.jpeg"><img alt="UT Nuts 3.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/2/25/UT_Nuts_3.jpeg/500px-UT_Nuts_3.jpeg" width="500"/></a></div></div></li>
+<li>Insert the new Bowden tube into its collet as shown. When properly seated it should not be able to be pulled out. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Bowden_Dual.jpeg"><img alt="UT Bowden Dual.jpeg" height="244" src="https://wiki.e3d-online.com/images/9/90/UT_Bowden_Dual.jpeg" width="800"/></a></div></div></li>
+<li>Slide the braided sleeve down over the connectors and into the top of the printhead. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Braided_Sleeve.jpeg"><img alt="UT Braided Sleeve.jpeg" height="409" src="https://wiki.e3d-online.com/images/thumb/3/3a/UT_Braided_Sleeve.jpeg/350px-UT_Braided_Sleeve.jpeg" width="350"/></a></div></div></li>
+<li>Remove the Bowden clips from the original Ultimaker wiring loom and attach them to the braided sleeve and Bowden tube of the new loom as shown. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Bowden_Clips_Dual.jpeg"><img alt="UT Bowden Clips Dual.jpeg" height="199" src="https://wiki.e3d-online.com/images/4/4b/UT_Bowden_Clips_Dual.jpeg" width="800"/></a></div></div></li></ol>
+<h2><span class="mw-headline" id="Extruder">Extruder</span></h2>
+<h3><span class="mw-headline" id="Ultimaker_Extruder_Dissembly">Ultimaker Extruder Dissembly</span></h3>
+<ol><li>Remove the two screws shown below from the back of the Ultimaker. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Motor_Cover_Screws.jpeg"><img alt="Motor Cover Screws.jpeg" height="281" src="https://wiki.e3d-online.com/images/thumb/b/ba/Motor_Cover_Screws.jpeg/500px-Motor_Cover_Screws.jpeg" width="500"/></a></div></div></li>
+<li>It should now be possible to remove the motor cover. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Motor_Cover_Removal.jpeg"><img alt="Motor Cover Removal.jpeg" height="225" src="https://wiki.e3d-online.com/images/thumb/e/e1/Motor_Cover_Removal.jpeg/800px-Motor_Cover_Removal.jpeg" width="800"/></a></div></div></li>
+<li>Remove the Bowden clip form the original Ultimaker extruder using your fingernail or a screwdriver. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Extruder_Bowden_Clip.jpeg"><img alt="UT Extruder Bowden Clip.jpeg" height="284" src="https://wiki.e3d-online.com/images/thumb/b/b4/UT_Extruder_Bowden_Clip.jpeg/500px-UT_Extruder_Bowden_Clip.jpeg" width="500"/></a></div></div></li>
+<li>Hold the motor in place from the front and remove the four screws in the extruder shown below. The motor and extuder should now become free. Rest the motor at the bottom of the Ultimaker for now.<div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Extruder_Removal.jpeg"><img alt="UT Extruder Removal.jpeg" height="227" src="https://wiki.e3d-online.com/images/6/6f/UT_Extruder_Removal.jpeg" width="800"/></a></div></div></li></ol>
+<h3><span class="mw-headline" id="E3D_Titan_Installation">E3D Titan Installation</span></h3>
+<p>For more information on the E3D Titan installation process, please visit the <a class="external text" href="../wiki/Titan_Assembly/index.html" rel="nofollow">E3D Titan Wiki Page</a>.
+</p>
+<ol><li>Pass the M3x12mm screw through the hole in the curved groove of the Titan. Hold the supplied stepper motor in place where the original one was mouted with the connector side facing downwards towards the bottom of the printer. Secure the Titan and motor by passing the screw though the Ultimaker body as shown and tightening it into the motor. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Titan_Mount_1.jpeg"><img alt="UT Titan Mount 1.jpeg" height="225" src="https://wiki.e3d-online.com/images/a/ab/UT_Titan_Mount_1.jpeg" width="800"/></a></div></div></li>
+<li>Mount the gear (with the longer shaft facing outwards), Bowden adaptor (with the grey collet on the top side) and filament guide into the Titan body as shown. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Titan_Step_1.jpeg"><img alt="UT Titan Step 1.jpeg" height="157" src="https://wiki.e3d-online.com/images/2/21/UT_Titan_Step_1.jpeg" width="800"/></a></div></div></li>
+<li>Screw the idler nut onto the idler screw, then slide the spring onto the screw. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Idler_Screw.jpeg"><img alt="UT Idler Screw.jpeg" height="284" src="https://wiki.e3d-online.com/images/thumb/1/16/UT_Idler_Screw.jpeg/500px-UT_Idler_Screw.jpeg" width="500"/></a></div></div></li>
+<li>Slide the idler lever onto the motor shaft then seat the idler screw and spring as shown. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Titan_Idler_Lever.jpeg"><img alt="UT Titan Idler Lever.jpeg" height="227" src="https://wiki.e3d-online.com/images/a/a0/UT_Titan_Idler_Lever.jpeg" width="800"/></a></div></div></li>
+<li>Slot the Titan lid onto the body assembly, this may require the body to be rotated to line up the motor shaft with its hole. The black gears shaft may also need to be pushed slightly to slot in. Screw the shorter M3x25mm screw into the top left corner hole in the Titan. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Titan_Short_Screw.jpeg"><img alt="UT Titan Short Screw.jpeg" height="284" src="https://wiki.e3d-online.com/images/thumb/3/33/UT_Titan_Short_Screw.jpeg/500px-UT_Titan_Short_Screw.jpeg" width="500"/></a></div></div></li>
+<li>Screw the longer M3x35mm screws into the other three holes. Make sure not to over-tighten the screw passing through the gear as this could damage the bearings during use. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Titan_Longer_Screws.jpeg"><img alt="UT Titan Longer Screws.jpeg" height="284" src="https://wiki.e3d-online.com/images/thumb/2/25/UT_Titan_Longer_Screws.jpeg/500px-UT_Titan_Longer_Screws.jpeg" width="500"/></a></div></div></li>
+<li>Slide the Bowden tube into the Bowden adaptor, when secure it should not be able to be pulled out. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Bowden_Tube_2.jpeg"><img alt="UT Bowden Tube 2.jpeg" height="284" src="https://wiki.e3d-online.com/images/thumb/b/b5/UT_Bowden_Tube_2.jpeg/500px-UT_Bowden_Tube_2.jpeg" width="500"/></a></div></div></li></ol>
+<h2><span class="mw-headline" id="Electronics">Electronics</span></h2>
+<h3><span class="mw-headline" id="Accessing_the_Control_Board">Accessing the Control Board</span></h3>
+<ol><li>Push the bed up to the top of the Ultimaker by pressing on it gently from below.</li>
+<li>Carefully turn the Ultimaker onto its left side remembering that the old motor is still free to slide.</li>
+<li>Remove the two screws pictured below being careful not to lose their corresponding nuts. This should allow the electronics cover to be removed. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:Electronics_Cover_Removal.jpeg"><img alt="Electronics Cover Removal.jpeg" height="227" src="https://wiki.e3d-online.com/images/e/e0/Electronics_Cover_Removal.jpeg" width="800"/></a></div></div></li>
+<li>Remove the four screws shown below holding on the control board. Be careful not to lose the standoffs between the screws and the board. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Control_Board_Screws.jpeg"><img alt="UT Control Board Screws.jpeg" height="225" src="https://wiki.e3d-online.com/images/4/44/UT_Control_Board_Screws.jpeg" width="800"/></a></div></div></li></ol>
+<h3><span class="mw-headline" id="Wiring">Wiring</span></h3>
+<ol><li>Once the electronics board is free from the frame we can begin removing the wiring of the original head. We wish to remove the wires from the pins labelled : <i>TMP1, E1, Fan PWM, 5V</i>. Using a flathead screwdriver, press down on the orange tabs for the two wires labelled HTR1 and pull the corresponding wires out. These connectors are shown below. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_wiring_Removal.jpeg"><img alt="UT wiring Removal.jpeg" height="670" src="https://wiki.e3d-online.com/images/8/87/UT_wiring_Removal.jpeg" width="800"/></a></div></div></li>
+<li>Remove the old wiring loom by feeding the loose wires through the hole in the base of the printer. These can then be pulled out through the hole below the extruder.</li>
+<li>Insert the new wiring loom though, through the hole beneath the extruder then through the hole in the base of the printer. Tuck the the loom behind the Titan underneath the idler lever. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_wiring_insertion.jpeg"><img alt="UT wiring insertion.jpeg" height="172" src="https://wiki.e3d-online.com/images/b/b9/UT_wiring_insertion.jpeg" width="800"/></a></div></div></li>
+<li>Plug in the extruder motor cable and run its wire through the hole in the base of the printer. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_stepper_wire.jpeg"><img alt="UT stepper wire.jpeg" height="284" src="https://wiki.e3d-online.com/images/thumb/3/3e/UT_stepper_wire.jpeg/500px-UT_stepper_wire.jpeg" width="500"/></a></div></div></li>
+<li>Insert the extruder motor cable into E1, this should only go in one way. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_E1.jpeg"><img alt="UT E1.jpeg" height="284" src="https://wiki.e3d-online.com/images/thumb/c/c3/UT_E1.jpeg/500px-UT_E1.jpeg" width="500"/></a></div></div></li>
+<li>Insert the wire labelled 'Hotend Temp' into the 'TEMP1' socket. This can go either way around. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_PT100.jpeg"><img alt="UT PT100.jpeg" height="284" src="https://wiki.e3d-online.com/images/thumb/d/d7/UT_PT100.jpeg/500px-UT_PT100.jpeg" width="500"/></a></div></div></li>
+<li>Insert the wires labelled 'Heater' into the two sockets with the label 'HEATER1', when secure these should not be able to be pulled out. The wires can go either way around. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_heater.jpeg"><img alt="UT heater.jpeg" height="284" src="https://wiki.e3d-online.com/images/thumb/0/0b/UT_heater.jpeg/500px-UT_heater.jpeg" width="500"/></a></div></div></li>
+<li>Inset the wire labelled 'Part Cooling Fan' into the 'FAN PWM' socket, this should only go in one way around. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_part_fan.jpeg"><img alt="UT part fan.jpeg" height="284" src="https://wiki.e3d-online.com/images/thumb/a/a7/UT_part_fan.jpeg/500px-UT_part_fan.jpeg" width="500"/></a></div></div></li>
+<li>Insert the wire labelled 'Heatsink Fan' into the '24V' pins shown below by the heater cables. This should go with the black negative wire on the outside of the board. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_heatsink_fan.jpeg"><img alt="UT heatsink fan.jpeg" height="284" src="https://wiki.e3d-online.com/images/thumb/5/56/UT_heatsink_fan.jpeg/500px-UT_heatsink_fan.jpeg" width="500"/></a></div></div></li></ol>
+<h3><span class="mw-headline" id="Finishing_Up">Finishing Up</span></h3>
+<ol><li>Run the four electronics board screws through their holes and place the four standoffs onto them on the other side. Place the electronics board above them being careful not to trap any wires and screw the in the four screws to secure the board. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Board_Replace.jpeg"><img alt="UT Board Replace.jpeg" height="154" src="https://wiki.e3d-online.com/images/d/d8/UT_Board_Replace.jpeg" width="800"/></a></div></div></li>
+<li>Run the two electronics cover screws though their holes. Position the electronics cover into place by aligning its tabs into the sides of the printer, be careful not to trap any loose wires, the wires shown below should run through the small cutout in the cover. Place the bolts onto the screws and tighten to secure the cover. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Cover_Replace.jpeg"><img alt="UT Cover Replace.jpeg" height="225" src="https://wiki.e3d-online.com/images/3/34/UT_Cover_Replace.jpeg" width="800"/></a></div></div></li>
+<li>Replace the motor cover again being sure not to trap any wires and screw its two screws in from the back of the printer to secure it. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_Motor_Cover_Replace.jpeg"><img alt="UT Motor Cover Replace.jpeg" height="226" src="https://wiki.e3d-online.com/images/6/65/UT_Motor_Cover_Replace.jpeg" width="800"/></a></div></div></li></ol>
+<p>This completes the physical part of the installation.
+</p>
+<h1><span class="mw-headline" id="Firmware.2C_Nozzles_and_Printing_Settings">Firmware, Nozzles and Printing Settings</span></h1>
+<p><b>You must update the Ultimaker firmware for the upgrade to function correctly.</b> To update the firmware, <b>Cura Version 15</b> or earlier is required. This can be downloaded <a class="external text" href="https://ultimaker.com/en/products/cura-software/list" rel="nofollow">here</a>. You can also use the Arduino IDE if you feel more confident in using this method.
+</p>
+<ol><li>Begin by downloading the appropriate E3D Ultimaker 2 Series Upgrade Kit Firmware for your printer.
+<ol><li>Download the <a class="external text" href="https://github.com/e3donline/E3DUltimaker" rel="nofollow">E3D Ultimaker 2/2+ Firmware</a> by clicking on the green <b>Clone or download</b> button, and then <b>Download as Zip</b>.</li>
+<li>Once downloaded, extract the files named <b>Ultimaker2_E3DV6.hex</b> and <b>E3DV6 EEPROM default.gcode</b>.</li></ol></li>
+<li>Switch on your Ultimaker and plug it into your computer, if you have not already done so, factory reset the printer by following the factory reset steps in the <a href="#Preparation">Preparation</a> section. do not run through the startup wizard just yet.</li>
+<li>Load up <b>Cura 15 or earlier</b> as you normally would for printing on the Ultimaker. Make sure you have the correct printer selected by going to the <b>Machine</b> menu and selecting your printer. If it is not present, got to <b>Machine</b> &gt; <b>Add new machine...</b> and run through the steps selecting your printer from the list. </li>
+<li>Navigate to the <b>Machine</b> menu, then click <b>Install custom firmware...</b>. Click OK to dismiss any warnings which pop up. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_firmware_1.png"><img alt="UT firmware 1.png" height="400" src="https://wiki.e3d-online.com/images/6/67/UT_firmware_1.png" width="800"/></a></div></div></li>
+<li>Navigate to  and open the firmware hex file downloaded from the above link. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:UT_firmware_2.png"><img alt="UT firmware 2.png" height="432" src="https://wiki.e3d-online.com/images/b/bc/UT_firmware_2.png" width="800"/></a></div></div></li>
+<li>When the firmware update is complete the printer should restart. Run through the startup wizard steps on the printer to calibrate your printer to the new head.</li>
+<li><b>DO NOT FORGET THIS STEP!</b>Copy the .gcode file onto an SD card and run it as you would any other print. The default values for the EEPROM settings will be modified to comply with the E3DV6.</li></ol>
+<h2><span class="mw-headline" id="Firmware_Changes">Firmware Changes</span></h2>
+<p><b>If you want to further customise your firmware the following is a run-down of the exact changes made to the firmware to produce the hex file used above. If you have followed the above steps using the .hex file you do can ignore this section.</b>
+The edits required to the Ultimaker 2 firmware after updating to the E3D HotEnd and Extruder combo are outlined here. If you have downloaded the modified firmware directly, you do not require to do this step. These are taken directly from the original guide by Steve Wood, which can be found <a class="external text" href="../wiki/E3D-v6_on_Ultimaker_2/index.html" rel="nofollow">here</a>.<br/>
+These updates are built upon a download from the <a class="external text" href="https://github.com/Ultimaker/Ultimaker2Marlin" rel="nofollow">official firmware</a> taken on 29th January 2016.<br/>
+There are 3 options for uploading the necessary firmware changes into your Ultimaker 2:
+</p>
+<ol><li>You can upload custom firmware via the Cura slicing software, if this is your preferred option then you can <a class="external text" href="https://github.com/e3donline/E3DUltimaker/blob/master/Marlin_E3D_Ultimaker_2.hex" rel="nofollow">download a previously compiled custom firmware</a> for this.<br/></li>
+<li>Here are the modified <a class="external text" href="https://github.com/e3donline/E3DUltimaker" rel="nofollow">Marlin source files.</a> for compiling yourself using the Arduino software. This is the preferred option as it enables you to upload the latest version of the firmware relevant to your machine. </li>
+<li>If you are running your own modified firmware and want to know what lines to change in the "configuration.h" file then here are the edits:</li></ol>
+<pre>// increase the maximum temperature for the E3D V6 HotEnd
+#define HEATER_0_MAXTEMP 400
+</pre>
+<pre>// PID values for Ultimaker2 with E3D HotEnd
+#define  DEFAULT_Kp 36.59
+#define  DEFAULT_Ki 3.65
+#define  DEFAULT_Kd 91.72
+</pre>
+<pre>// travel extents have reduced slightly for E3D HotEnd
+#define X_MAX_POS 215 // For E3D HotEnd
+#define Y_MAX_POS 210 // For E3D HotEnd
+</pre>
+<pre>#define INVERT_E0_DIR true   // for direct drive extruder v9 set to true, for geared extruder set to false
+</pre>
+<pre>// default steps per unit for Ultimaker2 and E3D Extruder
+#define DEFAULT_AXIS_STEPS_PER_UNIT   {80.0,80.0,200,837}  //837 to be changed to 418.5 for if a 200 steps/mm motor is used
+#define DEFAULT_MAX_FEEDRATE          {300, 300, 40, 20}    // (mm/sec)
+#define DEFAULT_MAX_ACCELERATION      {9000,9000,100,3000}    // X, Y, Z, E maximum start speed for accelerated moves. E default values are good for skeinforge 40+, for older versions raise them a lot.
+</pre>
+<p><br/>
+</p><p>The Bowden retraction settings should be changed if the filament change function is to work properly after the upgrade. These settings are found in the "UltiLCD2_menu_material.h" file. Here are the variables that need to be changed and their new value:
+</p>
+<pre>#define FILAMENT_REVERSAL_LENGTH      (FILAMANT_BOWDEN_LENGTH + 150)
+</pre>
+<pre>#define FILAMENT_REVERSAL_SPEED       75
+</pre>
+<pre>#define FILAMENT_INSERT_FAST_SPEED    75   // Speed during the forward length
+</pre>
+<p><b>A Warning : </b>The later Ultimaker 2 firmware (after v14.09) has a temperature safety feature built in, which has been notoriously sensitive. It seems like it is overly sensitive and an E3D HotEnd doesn't conform to its expected heat up and cool down cycles. The result is a common "ERROR - STOPPED Heater error" on the display panel and a failed print. The part cooling fans can often trigger this error as the air blown to cool the print can also end up cooling the heater block due to certain print geometry. Although the silicone sock provided in the kit should reduce this, it is still a recurring issue.<br/>
+</p>
+<div><ul>
+<li> <div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:Stop-Heater-Error.jpeg"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/8/83/Stop-Heater-Error.jpeg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:Stop-Heater-Error.jpeg" title="Enlarge"></a></div>The fabled "ERROR - STOPPED Heater error".</div></div></div> </li>
+</ul></div>
+<p>If you repeatedly encounter this issue, check the position of your part cooling fan ducts. They should be as low as possible without touching the bed when the nozzle does. Also, adding a siliconw sock can greatly reduce this error. Otherwise, the following lines in the "configuration.h" file control the parameters of this "safety feature". 
+</p>
+<pre>#define MAX_HEATING_TEMPERATURE_INCREASE 0.1 //[E3D] original value 10
+#define MAX_HEATING_CHECK_MILLIS (90000) //[E3D] original value(30 * 1000)
+</pre>
+<p>If you want to disable this feature like it was back in v14.09 then you can comment out the following lines in the "temperature.cpp" file at your own risk:
+</p>
+<pre>// Commented out for UM2 because too sensitive for E3D HotEnd           
+//            disable_heater();
+//            Stop(STOP_REASON_HEATER_ERROR);
+</pre>
+<p>This concludes the upgrade process, you should now have a fully working E3D HotEnd on your Ultimaker 2 series printer!
+</p>
+<h2><span class="mw-headline" id="Changing_nozzles">Changing nozzles</span></h2>
+<p>Your Ultimaker upgrade kit also includes a range of nozzles. These can all be swapped with the 0.4mm nozzle which we provide already installed on with the kit. However, this nozzle has been <b>hot tightened</b>, as should every nozzle used on your upgraded Ultimaker. This is to ensure perfect contact between the nozzle and the heatbreak. To swap nozzle, follow these <a class="external text" href="../wiki/E3D-v6_Documentation/index.html#Swapping" rel="nofollow">simple steps</a>:
+</p>
+<ol><li>Remove the blue silicone sock from your <b>cold</b> hotend</li>
+<li>Heatup your nozzle to around 270-280°C</li>
+<li>Hold the block in place with a spanner of the correct size and, using the 7mm spanner provided in the nozzle tin, gently unscrew the nozzle. <b>TAKE GREAT CARE AS YOUR NOZZLE IS VERY HOT! DO NOT TOUCH WITH YOUR BARE HANDS!</b></li>
+<li>Once you have untightened the nozzle, let the hotend cool down</li>
+<li>When the nozzle is cold, finish unscrewing the nozzle, and replace it with the nozzle of your choice and tighten lightly</li>
+<li>Heatup your nozzle to around 270-285°C again</li>
+<li>Hold the block in place with a spanner of the correct size and, using the 7mm spanner provided in the nozzle tin, gently tighten the nozzle.</li>
+<li>let the nozzle cool down and replace the sock</li></ol>
+<p><b>Remember to change your slicer settings accordingly</b>
+</p>
+<h2><span class="mw-headline" id="E3D_Edge_Filament">E3D Edge Filament</span></h2>
+<p>The upgrade kit is supplied with a sample of E3D's Edge filament. In order to print with this material on the Ultimaker, a profile must be set up. This can be done in two ways:
+</p><p>Download the <a class="new" href="https://wiki.e3d-online.com/index.php?title=Special:Upload&amp;wpDestFile=MATERIAL.TXT" title="File:MATERIAL.TXT">E3D Edge Ultimaker Profile</a> and place this onto an SD card. Insert this into your Ultimaker then navigate to <b>MATERIAL &gt; SETTINGS &gt; Import form SD</b> on the interface. EDGE should now be present in the list.
+</p><p>If you would prefer, you can create a custom material profile directly on the printer instead by following the instructions in the next section.
+</p>
+<h2><span class="mw-headline" id="Recommended_Cura_Settings">Recommended Cura Settings</span></h2>
+<p>This upgrade kit now allows you to print with a much wider range of materials. However, different extrusion systems require different settings, so the standard Ultimaker settings might not prove satisfactory and we really recommend the creation of new slicing configurations. In Cura 2.1.3, these can be found in the "Advanced" section. Here are our recommended settings for the most common materials used (0.4mm diameter standard nozzle):
+</p><p><b>Quality</b>
+</p>
+<ul><li>Layer Height: 0.25mm</li>
+<li>Initial Layer Height: 0.3mm</li>
+<li>Line Width: 0.48</li></ul>
+<p><b>Shell</b>
+</p>
+<ul><li>Wall thickness: 1.2</li>
+<li>Top/Bottom Thickness: 0.75</li>
+<li>Horizontal Expansion: 0</li></ul>
+<p><b>Infill</b>
+</p>
+<ul><li>Infill Density: 25%</li>
+<li>Infil Pattern: Grid</li>
+<li>Disable Infill Before Walls</li></ul>
+<p><b>Material</b>
+</p>
+<ul><li>Enable Retraction</li>
+<li>Retraction Minimum Travel: 1.5mm</li></ul>
+<p><b>Speed</b>
+</p>
+<ul><li>Print Speed: 50mm/s</li>
+<li>Infill Speed: 40mm/s</li>
+<li>Wall Speed: 25mm/s</li>
+<li>Outer Wall Speed: 15mm/s</li>
+<li>Inner Wall speed: 20mm/s</li>
+<li>Travel Speed: 120mm/s</li>
+<li>Initial Layer Speed: 15mm/s</li>
+<li>Number of Slower Layers: 2</li></ul>
+<p><b>Travel</b>
+</p>
+<ul><li>Disable Combing</li></ul>
+<p><b>Cooling</b>
+</p>
+<ul><li>Enable Cooling Fans</li></ul>
+<h2><span class="mw-headline" id="Recommended_Material_Settings">Recommended Material Settings</span></h2>
+<p>On your Ultimaker, go to <b>MATERIAL &gt; SETTINGS &gt; Customize</b> and input the following settings depending on the material you are planning on using.
+Then select <b>Store as preset &gt; New preset</b>. Note this will be called something like 'CUSTOM1' rather than 'EDGE'.
+</p><p><b>E3D's Edge</b>
+</p>
+<ul><li>Temperature: 230-240°C</li>
+<li>Heated buildplate: 80°C</li>
+<li>Diameter: 2.85mm</li>
+<li>Fan: 100%</li>
+<li>Flow %: 100%</li>
+<li>Retraction Distance: 2.00mm for 3mm filament, 25mm/s</li></ul>
+<p>Standard materials also have slightly different optimal values with your E3D V6 hotend and Titan Extruder:
+</p><p><b>PLA</b>
+</p>
+<ul><li>Temperature: 210-220°C</li>
+<li>Heated buildplate: 60°C</li>
+<li>Diameter: 2.85mm</li>
+<li>Fan: 100%</li>
+<li>Flow %: 100%</li>
+<li>Retraction Distance: 2.00mm for 3mm filament, 25mm/s</li></ul>
+<p><b>ABS</b>
+</p>
+<ul><li>Temperature: 240-250°C</li>
+<li>Heated buildplate: 100-110°C</li>
+<li>Diameter: 2.85mm</li>
+<li>Fan: 100%</li>
+<li>Flow %: 100%</li>
+<li>Retraction Distance: 2.00mm for 3mm filament, 25mm/s</li></ul>
+<h1><span class="mw-headline" id="Reverting_back_to_stock_configuration">Reverting back to stock configuration</span></h1>
+<p>If for any reason you are unsatisfied with the result of this upgrade, or wish to return your Ultimaker to its default configuration, simply follow the steps in this wiki in reverse order (once you have turned off your machine), install the appropriate default ultimaker firmware for your machine version and perform a factory reset upon powering it up again. This kit will not in any way stop you from reversing the process. Make sure that, if you intend to carry out this reverse modification, you keep all the components which you have removed from your Ultimaker, and store them in a safe place.
+</p>
+<h1><span class="mw-headline" id="FAQ">FAQ</span></h1>
+<table class="wikitable">
+<tr>
+<td><b>What can I print with my E3D upgrade?</b>
+</td>
+<td>Any 3D printing filaments you can find! Up to hotend temperatures of 400°C
+</td></tr>
+<tr>
+<td><b>What does E3D mean for my Ultimaker?</b>
+</td>
+<td>E3D's modular extrusion system has every sized nozzle you could ever want, in a variety of materials, so you can print super-abrasive filaments such as carbon fibre or Glow PLA, by simply swapping your nozzle for a hardened steel version. You'll also start off with an awesome selection of 6 brass nozzles to get you started on printing with big, fat layers, or very fine detail.
+</td></tr>
+<tr>
+<td><b>What's the little YELLOW printed part?</b>
+</td>
+<td>It's for pushing down the connector that holds your filament guide tubing at each end (Bowden tube release tool).
+</td></tr>
+<tr>
+<td><b>All the wires look the same?</b>
+</td>
+<td>They should all arrive labelled at the lower end of the cables. If any labels have come loose, just watch the video guide or read the wiki to see where everything goes.
+</td></tr>
+<tr>
+<td><b>My hotend doesn't hit the endstop on the X and/or Y axis? </b>
+</td>
+<td>Check the wiki, you have probably mounted the carriage backwards or on the wrong side. No modifications are required to your endstops when assembled correctly.
+</td></tr>
+<tr>
+<td><b>I am experiencing some under-extrusion.</b>
+</td>
+<td>Check that you have uploaded the correct version of the firmware to your Ultimaker and that you have run the SD configuration file. Check that your filament flow is at or near 100%. Also, check your idler tension, we recommend making it tighter than looser as the Titan can easily cope with the extra grip, and is less likely to skip on retraction.
+</td></tr>
+<tr>
+<td><b>I am experiencing some over-extrusion.</b>
+</td>
+<td>Check that your filament flow is at or near 100%. Check your idler tension. We recommend making it tighter rather than looser as the Titan can easily cope with the extra grip, and is less likely to skip on retraction. Also, as above, check that the right filament diameter has been used, especially when using Simplify3D, where the default filament diameter is 1.75mm.
+</td></tr>
+<tr>
+<td><b>My first layer is not sticking to the bed.</b>
+</td>
+<td>Run the calibration procedure on the Ultimaker, and coat your bed with a light layer of UHU stick if you are using anything other than PLA. Also, run the bed hot to the material specifications.
+</td></tr>
+<tr>
+<td><b>How do I change my filament diameter in Cura 2.X?</b>
+</td>
+<td>You cannot, Ultimaker have "greyed it out". You can still see it in the settings, but unfortunately, in this latest version, you cannot change it. We recommend using and old version of Cura (15.X), which allows you to change the filament diameter in the advanced settings, or to use another slicer. We particularly recommend Simplify3D, which already has an Ultimaker 2/2+/2Extended/2+Extended profile. If you still want to use Cura 2.X, you still can, make sure, as mentioned above, to select the right filament diameter as you insert your filament, by creating a custom profile.
+</td></tr>
+<tr>
+<td><b>Does the filament change function still function on my upgraded Ultimaker 2/2+/2Extended/2+Extended ?</b>
+</td>
+<td>Yes it does.
+</td></tr>
+<tr>
+<td><b>Does my upgraded Ultimaker work with flexibles?</b>
+</td>
+<td>Yes it does. However the less soft flexibles are much easier to get running. We still recommend running the printing speed at 50% or lower of what you normally would.
+</td></tr></table>
+<h1><span class="mw-headline" id="Comparison_Table">Comparison Table</span></h1>
+<table class="wikitable">
+<tr>
+<td><b>PRINTER AND PRINTING PROPERTIES</b>
+</td>
+<td><b>UM2</b>
+</td>
+<td><b>UM2+</b>
+</td>
+<td><b>E3D EDITION</b>
+</td></tr>
+<tr>
+<td><b>Printhead</b>
+</td>
+<td>Fixed 0.4mm nozzle
+</td>
+<td>Swappable nozzle
+</td>
+<td>E3D v6 ecosystem
+</td></tr>
+<tr>
+<td><b>Build volume</b>
+</td>
+<td>223 x 223 x 205mm
+</td>
+<td>223 x 223 x 205mm
+</td>
+<td>218 x 215 x ~205mm (~305mm for Extended)
+</td></tr>
+<tr>
+<td><b>Filament Diameter</b>
+</td>
+<td>2.85mm
+</td>
+<td>2.85mm
+</td>
+<td>2.85mm
+</td></tr>
+<tr>
+<td><b>Printhead travel speed</b>
+</td>
+<td>30 to 300mm/s
+</td>
+<td>30 to 300mm/s
+</td>
+<td>30 to 300mm/s
+</td></tr>
+<tr>
+<td><b>X, Y, Z Resolution</b>
+</td>
+<td>12.5, 12.5, 5 micron
+</td>
+<td>12.5, 12.5, 5 micron
+</td>
+<td>12.5, 12.5, 5 micron
+</td></tr>
+<tr>
+<td><b>Material Capability</b>
+</td>
+<td>PLA, ABS, CPE, CPE+, PC, Nylon, TPU95A* 0.25, 0.4, 0.6, 0.8mm
+</td>
+<td>PLA, ABS, CPE, CPE+, PC, Nylon, TPU95A* 0.25, 0.4, 0.6, 0.8mm
+</td>
+<td>Pretty much any filament apart from the softest flexibles
+</td></tr>
+<tr>
+<td><b>Nozzle Diameters</b>
+</td>
+<td>0.25
+</td>
+<td>0.25
+</td>
+<td>0.25
+</td></tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0.3
+</td></tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0.35
+</td></tr>
+<tr>
+<td>
+</td>
+<td>0.4
+</td>
+<td>0.4
+</td>
+<td>0.4
+</td></tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0.5
+</td></tr>
+<tr>
+<td>
+</td>
+<td>0.6
+</td>
+<td>0.6
+</td>
+<td>0.6
+</td></tr>
+<tr>
+<td>
+</td>
+<td>0.8
+</td>
+<td>0.8
+</td>
+<td>0.8
+</td></tr>
+<tr>
+<td><b>Nozzle Materials</b>
+</td>
+<td>Brass
+</td>
+<td>Brass
+</td>
+<td>Brass, Hardened Steel, Stainless Steel
+</td></tr>
+<tr>
+<td><b>Nozzle temperature</b>
+</td>
+<td>180°C to 260°C
+</td>
+<td>180°C to 260°C
+</td>
+<td>Up to 380°C
+</td></tr>
+<tr>
+<td><b>Nozzle heatup time</b>
+</td>
+<td>~1 minute
+</td>
+<td>~1 minute
+</td>
+<td>~1 minute
+</td></tr>
+<tr>
+<td><b>Extruder</b>
+</td>
+<td>UM+ Standard Extruder
+</td>
+<td>UM+ Standard Extruder
+</td>
+<td>E3D Titan Extruder
+</td></tr></table>
+
+
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="https://wiki.e3d-online.com/index.php?title=E3D-v6_on_Ultimaker_2&amp;oldid=7226">https://wiki.e3d-online.com/index.php?title=E3D-v6_on_Ultimaker_2&amp;oldid=7226</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 17 November 2017, at 13:29.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="http://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="https://wiki.e3d-online.com/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="https://wiki.e3d-online.com/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="https://wiki.e3d-online.com/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="http://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="https://wiki.e3d-online.com/resources/assets/licenses/cc-by.png" width="88"/></a> </li>
+<li id="footer-poweredbyico">
+<a href="https://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="https://wiki.e3d-online.com/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a> </li>
+</ul>
+<div></div>
+</div>
+
+
+</body>
+</html>

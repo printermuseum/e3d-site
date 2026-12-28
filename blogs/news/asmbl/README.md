@@ -79,7 +79,7 @@ When development of the ToolChanger & Motion System began in 2017 the knowledge 
 
 # The ASMBL™ Subtractive Tool
 
-The [ASMBL Subtractive Tool](https://www.thingiverse.com/thing:4206827) has been designed with a view to making ASMBL as accessible as possible. The tool uses the [Blank Tool Plate & Dock Kit](https://e3d-online.com/products/blank-tool-plate-dock-kit), a BLDC motor, ESC and an ER8 collet. All parts are easily available and can be controlled directly by the Duet2. A complete part listing, including STLs, is available on Thingiverse (<https://www.thingiverse.com/thing:4206827>).
+The [ASMBL Subtractive Tool](https://www.thingiverse.com/thing:4206827) has been designed with a view to making ASMBL as accessible as possible. The tool uses the [Blank Tool Plate & Dock Kit](../../../gone-from-the-shop/products/blank-tool-plate-dock-kit/README.md), a BLDC motor, ESC and an ER8 collet. All parts are easily available and can be controlled directly by the Duet2. A complete part listing, including STLs, is available on Thingiverse (<https://www.thingiverse.com/thing:4206827>).
 
 ![](../../../pictures/image9_large.jpg)
 

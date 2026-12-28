@@ -122,9 +122,9 @@ Continue
 
 Related Products
 
-[![spoolWorks Edge Filament - 'Oxford' Blue](http://e3d-online.com/image/cache/data/spoolWorks/sw-OxfordBlue22-Edge-web-250x250.png "spoolWorks Edge Filament - 'Oxford' Blue")](http://e3d-online.com/Spoolworks-Oxford-Blue22-3D-Printer-Filament)
+[![spoolWorks Edge Filament - 'Oxford' Blue](http://e3d-online.com/image/cache/data/spoolWorks/sw-OxfordBlue22-Edge-web-250x250.png "spoolWorks Edge Filament - 'Oxford' Blue")](../Spoolworks-Oxford-Blue22-3D-Printer-Filament/README.md)
 
-[spoolWorks Edge Filament - 'Oxford' Blue](http://e3d-online.com/Spoolworks-Oxford-Blue22-3D-Printer-Filament)
+[spoolWorks Edge Filament - 'Oxford' Blue](../Spoolworks-Oxford-Blue22-3D-Printer-Filament/README.md)
 
 £27.50
 

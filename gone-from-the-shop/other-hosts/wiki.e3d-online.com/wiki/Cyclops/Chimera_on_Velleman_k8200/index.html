@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>Cyclops/Chimera on Velleman k8200 - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Cyclops_Chimera_on_Velleman_k8200 rootpage-Cyclops_Chimera_on_Velleman_k8200 skin-vector action-view"> <div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<div class="mw-indicators">
+</div>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB">Cyclops/Chimera on Velleman k8200</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB"><div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Initial_Considerations"><span class="tocnumber">1</span> <span class="toctext">Initial Considerations</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Tools_Needed"><span class="tocnumber">2</span> <span class="toctext">Tools Needed</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Things_to_Print"><span class="tocnumber">3</span> <span class="toctext">Things to Print</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Things_to_Buy"><span class="tocnumber">4</span> <span class="toctext">Things to Buy</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Assembly_steps_for_Chimera_.2F_Cyclops_mount"><span class="tocnumber">5</span> <span class="toctext">Assembly steps for Chimera / Cyclops mount</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Assembly_steps_for_BulldogXL_mount"><span class="tocnumber">6</span> <span class="toctext">Assembly steps for BulldogXL mount</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Firmware_.26_Software_Information"><span class="tocnumber">7</span> <span class="toctext">Firmware &amp; Software Information</span></a></li>
+</ul>
+</div>
+<h1><span class="mw-headline" id="Initial_Considerations">Initial Considerations</span></h1>
+<p>I will assume in this guide that you have a PCB supporting 5 axes (X, Y, Z, E0, E1)
+</p>
+<ul><li> This guide  describes the complete mounting situation including
+<ul><li> Cyclops / Chimera mount with integrated fan mount</li>
+<li> Bulldog XL extruder mounts (right &amp;left)</li></ul></li>
+<li> The Cyclops / Chimera mount can be used in combination with any other extruder designs </li>
+<li> This design gives you the advantage of a (almost) direct drive extruder situation because of the short tube connections.</li></ul>
+<p>For mounting a BulldogXL please look at <a class="external autonumber" href="https://www.youtube.com/watch?v=qg05LnyRInQ" rel="nofollow">[1]</a>
+</p><p>The black gear box covers have to be replaced by the BulldogXL mounts.
+</p><p>The BulldogXL mounts each have 3 mounting holes and it is up to you to fix them with one or two screws each, depending on how many screws/square nuts you have.
+</p><p>For connecting the PTFE tubes you need E3D bowden adaptors.
+</p>
+<h1><span class="mw-headline" id="Tools_Needed">Tools Needed</span></h1>
+<ul><li> All the tools in the Cyclops/Chimera assembly steps</li>
+<li> Allen key #4 (for M5 bolts)</li>
+<li> cutter (to cut the PTFE tubes tot he appropriate length)</li></ul>
+<h1><span class="mw-headline" id="Things_to_Print">Things to Print</span></h1>
+<ul><li> Cyclops / Chimera mount  <a class="external text" href="https://www.thingiverse.com/thing:968441" rel="nofollow">Thingiverse thing:968441</a>.</li>
+<li> Optiononally both (left and right) Bulldog XL mounts  <a class="external text" href="https://www.thingiverse.com/thing:968441" rel="nofollow">Thingiverse thing:968441</a>  or any other design</li>
+<li> I've printed all parts in ABS with support, which you can remove without any problem.</li></ul>
+<h1><span class="mw-headline" id="Things_to_Buy">Things to Buy</span></h1>
+<p><b>for Chimera / Cyclops mount:</b>
+</p>
+<ul><li>E3D Chimera / Cyclops <a class="external autonumber" href="http://e3d-online.com/Multi-Extrusion" rel="nofollow">[2]</a> (PTFE Tube material included)</li>
+<li>2 Bolts M5 x 16</li>
+<li>2 Washers</li>
+<li>2 Square Nuts M5</li>
+<li>3 Hex Distance Bolts M3 x 15 (one end male, one end female)</li>
+<li>3 Bolts M3 x 16</li>
+<li>Fixing screws for the fan</li></ul>
+<p><b>for Bulldog XL mounts:</b>
+</p>
+<ul><li>2 BulldogXL extruders</li>
+<li>2 Bowden Adaptors from E3D <a class="external autonumber" href="http://e3d-online.com/Mechanical/Bowden/Bowden-Adaptor-1.75mm-Filament" rel="nofollow">[3]</a></li>
+<li>2 (4) Bolts M5 x 16</li>
+<li>2 (4) Square Nuts M5</li></ul>
+<h1><span class="mw-headline" id="Assembly_steps_for_Chimera_.2F_Cyclops_mount">Assembly steps for Chimera / Cyclops mount</span></h1>
+<ul><li> <b>TURN ALL POWER OFF AND DISCONNECT FROM THE MAINS AND USB</b>.</li>
+<li>	Remove and disconnect your current extruder and hotend from the printer</li>
+<li>	Place the apropriate number of square nuts to the carrier profile includeing the nuts to be used for the extruder mounts</li>
+<li>	Assemble the Chimera / Cylops hotend with the heatsink as described in the corresponding documentation</li>
+<li>	Screw the hex distance bolts into the heat end (finger tight will be sufficient)</li>
+<li>	Insert the 3 M3x16 bolts in the holes of the Chimera / Cyclops mount</li>
+<li>	Fix the heatsink to the Chimera / Cyclops mount</li>
+<li>	Mount the unit to the carrier bar using 2 M5x16 bolts, 2 washers and 2 in a previous step inserted square nuts.</li>
+<li>	Mount the fan to the reverse side</li></ul>
+<p><b>It is recommended to use plugs for the electrical connection of the heater cartridges and the temperature sensors.</b>
+</p><p><b>If you have ordered the  Legends Pack including Chimera  and Cyclops  pluggable  connections will make it easy to switch and it will save you a lot of time.</b>
+</p><p><b>In my configuration I designed a switching box for this purpose.</b>
+</p>
+<h1><span class="mw-headline" id="Assembly_steps_for_BulldogXL_mount">Assembly steps for BulldogXL mount</span></h1>
+<ul><li>	Disassemble the BulldogXL as shown here: <a class="external free" href="https://www.youtube.com/watch?v=qg05LnyRInQ" rel="nofollow">https://www.youtube.com/watch?v=qg05LnyRInQ</a></li>
+<li>	Replace the black gearbox cover with one of the BulldogXL mounts.</li>
+<li>	Reassemble the extruder</li>
+<li>	For the second extruder you will have turn it 180 degrees around its motor axis</li>
+<li>	Fix the mounts with 1 or 2 M5x16 bolts tot he carrier bar using the square nuts inserted in a previous step.</li>
+<li>	Insert a piece of 4 mm PTFE tube into the heasink as far as possible (for both sides)</li>
+<li>	Mark the tubes at the point where they reach the bottom of the extruder</li>
+<li>	Cut the tubes at the marked point</li>
+<li>	Insert the ends to the E3D Bowden adaptors</li>
+<li>	Place the adaptors tot he extruders</li>
+<li>	Fix them with the groove mounts (one of them has to be turned by 180 degrees around the filament axis).</li>
+<li>	Make the electrical connecions (plugs are recommended as above)</li></ul>
+<h1><span class="mw-headline" id="Firmware_.26_Software_Information">Firmware &amp; Software Information</span></h1>
+<p>I followed the advice from E3D and switched to <a class="external text" href="http://www.repetier.com/firmware/v092/" rel="nofollow">Repetier V0.92</a>, a few points to watch out for are:
+</p>
+<ul><li>	Every time you make an update to configuration.h remember to toggle between EEPROM set 1 and 2, and restart the arduino software each time.</li>
+<li>	I had to:
+<ul><li> invert direction on one oft he extruder motors</li>
+<li> (If using Chimera) set the offset of extruder 0 (left hand side) to -18 (or do this in your slicer)</li>
+<li> set max temperature to 290 degrees</li></ul></li></ul>
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="http://wiki.e3d-online.com/index.php?title=Cyclops/Chimera_on_Velleman_k8200&amp;oldid=2065">http://wiki.e3d-online.com/index.php?title=Cyclops/Chimera_on_Velleman_k8200&amp;oldid=2065</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 21 August 2015, at 10:00.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="https://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="http://wiki.e3d-online.com:80/resources/assets/licenses/cc-by.png" width="88"/></a> </li>
+<li id="footer-poweredbyico">
+<a href="http://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="http://wiki.e3d-online.com:80/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a> </li>
+</ul>
+<div></div>
+</div>
+
+
+
+</body>
+</html>

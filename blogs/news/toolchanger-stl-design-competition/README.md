@@ -52,7 +52,7 @@ Entries must be broken down into multi-material stls. This may sound daunting, b
 
 Maker’s Muse - [Multi Color 3D Prints using Fusion 360 - Patch Workspace Tutorial](https://www.youtube.com/watch?v=Nivuwg1SMDo)
 
-Entries should be uploaded to the platform of your choice (although we really like thingiverse, Youmagine and github) under a permissive open source license and submitted to [Samtumilty@e3d-online.com](mailto:Samtumilty@e3d-online.com) with the subject ‘ToolChanger Model Competition’ and attached printing instructions. Instructions may include any tips, nozzle sizes, slicer settings, but **must include** which materials and or colours are used where.
+Entries should be uploaded to the platform of your choice (although we really like thingiverse, Youmagine and github) under a permissive open source license and submitted to [[address removed]](mailto:[address removed]) with the subject ‘ToolChanger Model Competition’ and attached printing instructions. Instructions may include any tips, nozzle sizes, slicer settings, but **must include** which materials and or colours are used where.
 
 # Tips for the modelling process
 

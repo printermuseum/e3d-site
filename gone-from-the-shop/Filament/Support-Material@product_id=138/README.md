@@ -7,7 +7,7 @@
 
 [![HIPS - White - 1.75mm - 1kg](http://e3d-online.com/image/cache/data/Formfutura/175mm-hips-228x228.jpg "HIPS - White - 1.75mm - 1kg")](http://e3d-online.com/image/cache/data/Formfutura/175mm-hips-500x500.jpg "HIPS - White - 1.75mm - 1kg")
 
-Brand: [E3D Filament](http://e3d-online.com/E3D-Filament)
+Brand: [E3D Filament](../../E3D-Filament/README.md)
 Availability: In Stock
 
 Price: £30.00 (Excludes VAT for UK/EU customers)

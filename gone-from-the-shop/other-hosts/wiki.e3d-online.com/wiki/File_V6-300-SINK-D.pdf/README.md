@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-head), [search](#p-search)
-
 * [File](#file)
 * [File history](#filehistory)
 * [File usage](#filelinks)
@@ -16,15 +14,6 @@ Jump to: [navigation](#mw-head), [search](#p-search)
 [![](https://wiki.e3d-online.com/resources/assets/file-type-icons/fileicon-pdf.png)](../../images/9/9b/V6-300-SINK-D.pdf)
 
 [V6-300-SINK-D.pdf](../../images/9/9b/V6-300-SINK-D.pdf "V6-300-SINK-D.pdf") ‎(file size: 133 KB, MIME type: application/pdf)
-
-## File history
-
-Click on a date/time to view the file as it appeared at that time.
-
-|  | Date/Time | Dimensions | User | Comment |
-| --- | --- | --- | --- | --- |
-| current | [02:45, 27 January 2017](../../images/9/9b/V6-300-SINK-D.pdf) | (133 KB) | [Joshuarowley42](https://wiki.e3d-online.com/index.php?title=User:Joshuarowley42&action=edit&redlink=1 "User:Joshuarowley42 (page does not exist)") ([talk](https://wiki.e3d-online.com/index.php?title=User_talk:Joshuarowley42&action=edit&redlink=1 "User talk:Joshuarowley42 (page does not exist)") | [contribs](https://wiki.e3d-online.com/wiki/Special:Contributions/Joshuarowley42 "Special:Contributions/Joshuarowley42")) |  |
-|  | [13:51, 24 June 2016](https://wiki.e3d-online.com/images/archive/9/9b/20170127024550%21V6-300-SINK-D.pdf) | (97 KB) | [Joshuarowley42](https://wiki.e3d-online.com/index.php?title=User:Joshuarowley42&action=edit&redlink=1 "User:Joshuarowley42 (page does not exist)") ([talk](https://wiki.e3d-online.com/index.php?title=User_talk:Joshuarowley42&action=edit&redlink=1 "User talk:Joshuarowley42 (page does not exist)") | [contribs](https://wiki.e3d-online.com/wiki/Special:Contributions/Joshuarowley42 "Special:Contributions/Joshuarowley42")) |  |
 
 * You cannot overwrite this file.
 

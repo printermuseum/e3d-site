@@ -1,0 +1,44 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20140711215502/http://e3d-online.com/PVA-Nautural-3mm-500g from 2014-07-11. Text and pictures belong to E3D-Online Ltd.
+
+# PVA - Nautural Colour - 3mm - 500g
+
+# PVA - Nautural Colour - 3mm - 500g
+
+[![PVA - Nautural Colour - 3mm - 500g](http://e3d-online.com/image/cache/data/P2P/pva-filament-228x228.jpg "PVA - Nautural Colour - 3mm - 500g")](http://e3d-online.com/image/cache/data/P2P/pva-filament-500x500.jpg "PVA - Nautural Colour - 3mm - 500g")
+
+Brand: [E3D Filament](../E3D-Filament/README.md)
+Availability: In Stock
+
+Price: £30.00 (Excludes VAT for UK/EU customers)
+
+[Description](#tab-description)
+[Reviews (0)](#tab-review)
+
+PVA (Water Soluble), 3mm filament for 3D Printers.
+
+This filament has the unique property of being water soluble, which opens up the possibilty for water soluble support material structures when printed using multi-extrusion.
+
+| **Property** | **Value** |
+| --- | --- |
+| Diameter | 2.85mm ± 0.05 |
+| Minimum Weight | 500g |
+| Processing Temp. | 190 - 220ºC |
+
+**Your Name:**
+
+**Your Review:**
+Note: HTML is not translated!
+
+**Rating:** Bad 
+ 
+ 
+ 
+ 
+ Good
+
+**Enter the code in the box below:**
+
+![](../../index.php/README.md)
+
+Continue

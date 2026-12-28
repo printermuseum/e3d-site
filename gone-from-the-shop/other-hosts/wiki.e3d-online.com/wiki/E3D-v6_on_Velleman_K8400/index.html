@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>E3D-v6 on Velleman K8400 - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-E3D-v6_on_Velleman_K8400 skin-vector action-view vector-animateLayout">
+<div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB"><span dir="auto">E3D-v6 on Velleman K8400</span></h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB"><p>Installation guide for the E3D v6 hotend on the Velleman K8400 VERTEX 3D printer
+</p>
+<div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Why_upgrading.3F"><span class="tocnumber">1</span> <span class="toctext">Why upgrading?</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Materials_we_need"><span class="tocnumber">2</span> <span class="toctext">Materials we need</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#1_Tools"><span class="tocnumber">2.1</span> <span class="toctext">1 Tools</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#2_Materials"><span class="tocnumber">2.2</span> <span class="toctext">2 Materials</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Installation"><span class="tocnumber">2.3</span> <span class="toctext">Installation</span></a></li>
+</ul>
+</li>
+</ul>
+</div>
+<h2><span class="mw-headline" id="Why_upgrading.3F">Why upgrading?</span></h2>
+<ul><li> The E3D v6 hotend improves the print quality of the Velleman K8400.</li>
+<li> The original hotend has a design flaw which cause overheating due a bad placement of the thermistor.</li>
+<li> Less jamming and maintenance.</li>
+<li> Heat up your nozzle much faster.</li></ul>
+<h2><span class="mw-headline" id="Materials_we_need">Materials we need</span></h2>
+<h3><span class="mw-headline" id="1_Tools">1 Tools</span></h3>
+<ul><li> 2,5mm hex wrench</li>
+<li> 2,0mm hex wrench</li>
+<li> 3,0mm hex wrench</li>
+<li> Solder iron</li>
+<li> Multimeter</li>
+<li> Wire cutters and strippers</li>
+<li> 3D printer</li></ul>
+<h3><span class="mw-headline" id="2_Materials">2 Materials</span></h3>
+<ul><li> E3D v6 metal only 1.75mm bowden<a class="external autonumber" href="../../../../E3D-v6/Metal-Only/v6-1.75mm-Universal-Metal-Only/index.html" rel="nofollow">[1]</a>, you can find it in the E3D-online.com store under 'v6 HotEnd Metal Parts Only - 1.75mm Universal'. </li>
+<li> The original heater cartridge from Velleman (15V 33W) since E3D-online only provides 12V and 24V heater cartridges.</li>
+<li> An 100K thermistor<a class="external autonumber" href="http://e3d-online.com/Spares/100k-Ohm-NTC-Thermistor-Semitec" rel="nofollow">[2]</a>, you can buy these separately from E3D-online.com under 'Spares and Extras'.</li>
+<li> 30mm fan 12V <a class="external autonumber" href="http://e3d-online.com/Spares/30x30x10mm-12v-DC-Fan" rel="nofollow">[3]</a> and the fan holder for the E3D v6 hotend <a class="external autonumber" href="http://e3d-online.com/Spares/v6-Injection-Moulded-Fan-Duct" rel="nofollow">[4]</a>. These are also under 'Spares and Extras'.</li></ul>
+<p>You can also buy a complete kit<a class="external autonumber" href="../../../../E3D-v6/Full-Kit/v6-1.75mm-Universal-Bowden/index.html" rel="nofollow">[5]</a> since we use everything from the kit except the heater cartridge.
+</p>
+<ul><li> M3x30 bolt (3 pcs)</li>
+<li> M3x60 bolt (4 pcs)</li>
+<li> M3x15 bolt (3 pcs)</li>
+<li> M3 ring (3 pcs)</li>
+<li> M3 nut (7 pcs)</li>
+<li> M2.5 nut (2 pcs)</li>
+<li> M2.5 bolt (2 pcs)</li>
+<li> STL's from Thingiverse (see installation)</li>
+<li> 12V separate power supply (I used a <a class="__cf_email__" href="http://wiki.e3d-online.com:80/cdn-cgi/l/email-protection">[email protected]</a> power supply to power also my heated bed)</li></ul>
+<h3><span class="mw-headline" id="Installation">Installation</span></h3>
+<p>1. Download the following STL's from Thingiverse.com:
+</p>
+<ul><li> E3Dv6 mount for Velleman K8400 <a class="external autonumber" href="https://www.thingiverse.com/thing:750821" rel="nofollow">[6]</a></li>
+<li> Endstop extender <a class="external autonumber" href="https://www.thingiverse.com/thing:1341972" rel="nofollow">[7]</a></li></ul>
+<p>2. Print the parts for the E3D mount in ABS (or another type of temperature resistant plastic). This is absolutely necessary since ABS is more temperature resistant then PLA. Use enough infill because it has to be strong!
+</p><p>3. When your prints are done, remove the Velleman hotend from your K8400 printer. Keep the parts somewhere safe because you never know if you need some of them later in the future.
+</p><p>4. Disassemble the hotend mount in order to install the printed parts.
+</p><p>5. Install the new parts. You need the 4 M3x60 bolts and 4 M3 nuts as a replacement for the original M3 bolts. You can reuse the M3 nuts that were provided by Velleman if you wish.
+</p><p>6. Put the hotend mount back in his place and align the belts. A good align guide can be found here<a class="external autonumber" href="http://www.k8xxx-3dprinters.crimed.be/w/index.php?title=XY-Carriage_Alignment" rel="nofollow">[8]</a>. Take your time for this step!
+</p><p>7. Test your K8400 to make sure the X- and Y-axis can move freely.
+</p><p>8. Assemble the E3D v6 hotend as instructed on the E3D documentation wiki<a class="external autonumber" href="../E3D-v6_Assembly/index.html" rel="nofollow">[9]</a>. 
+</p><p><b>We use the original Velleman heater cartridge since the motherboard can't handle the current from the E3Dv6 12V heater cartridges.</b>
+</p><p>9. Install the E3D v6 hotend by fasten it with 3 M3 nuts, 3 M3x30 bolts and 3 M3 rings.
+</p><p>10. Connect the heater cardtidge, thermistor and 25mm fan to the electronic board.
+</p><p>11. Connect the 30mm 12V from the E3D to a separate 12V power supply. I also use this power supply to power my heated bed.
+</p><p>12. Heat up your E3D v6 to fast the nozzle even more as instructed in the E3D assemble guide (step 8).
+</p><p>13. The 30 mm fan will collide against the Y-axis belt when you try to home your K8400 VERTEX printer. In order to avoid that you should install the endstop extender that you printed before.
+</p><p>14.The Velleman firmware has some serious configurations flaws when using a E3D v6 hotend. I made some modifications to the original firmware in order to use the E3D v6 hotend on the K8400 VERTEX printer. This version supports only one extruder head.
+</p><p>You can install it by downloading it from here:
+Download the modified firmware here<a class="external autonumber" href="https://www.thingiverse.com/thing:1341972" rel="nofollow">[10]</a>
+</p><p><br/>
+<b>And follow these instructions (provided by Velleman) under 'CHANGING/UPLOADING THE FIRMWARE':</b>
+</p><p><br/>
+Instructions<a class="external autonumber" href="http://manuals.velleman.eu/article.php?id=31" rel="nofollow">[11]</a>
+</p><p>15. The original Velleman hotend has a 0,35 mm nozzle, however the standard E3D nozzle is 0,40 mm so we have to change that in Repetier-Host. 
+Go to 'Printer Settings' → 'Extruder' tab → 'Diameter' → write '0.40' → close the dialog.
+</p><p>16. Since we have changed the firmware we can tweak also our slicer settings. You can download here my Cura slicer settings for the E3D v6 hotend:
+Download the new Cura settings here<a class="external autonumber" href="https://www.thingiverse.com/thing:1341972" rel="nofollow">[12]</a>
+</p><p><br/>
+Happy printing with your brand new E3D v6 hotend!
+</p>
+
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="http://wiki.e3d-online.com/index.php?title=E3D-v6_on_Velleman_K8400&amp;oldid=6150">http://wiki.e3d-online.com/index.php?title=E3D-v6_on_Velleman_K8400&amp;oldid=6150</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 26 May 2016, at 10:42.</li>
+<li id="footer-info-viewcount">This page has been accessed 2,295 times.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="http://wiki.e3d-online.com:80/wiki/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="https://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="http://wiki.e3d-online.com:80/resources/assets/licenses/cc-by.png" width="88"/></a>
+</li>
+<li id="footer-poweredbyico">
+<a href="http://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="http://wiki.e3d-online.com:80/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a>
+</li>
+</ul>
+<div></div>
+</div>
+
+
+
+
+</body>
+</html>

@@ -201,4 +201,4 @@ If your heater cartridge is reading out of specification contact support@e3d-onl
 ![Extension wire connection diagram](../../pictures/connect_extension_wires_thicker.svg)
 
 * Connect the extension wires to both the thermistor and fan, this provides additional length making it easier to connect to your mainboard, whilst providing a quick release for maintenance or replacements.
-* For Hot tightening guidance, please refer to the [V6 Nozzle datasheets](https://e3d-online.com/pages/v6-nozzle-datasheet), as the guidance varies depending on the nozzle choice.
+* For Hot tightening guidance, please refer to the [V6 Nozzle datasheets](../../gone-from-the-shop/pages/v6-nozzle-datasheet/README.md), as the guidance varies depending on the nozzle choice.

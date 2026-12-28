@@ -47,7 +47,7 @@ We’re selling a limited number of tickets, so don’t miss your chance to be p
 
 ![](../../../pictures/Untitled_design_20.png)We'd like to kindly thank our event sponsors for their generous donations to the auction, Zaxe, Voron, Prusa, Creality, Protopasta, Polymaker, Vector Finesse to name a few and to one very special person who'll soon be revealed for agreeing to be our live Auctioneer! For those of you unable to make the event, we've got you covered, the auction will also be available online so you don't miss out on the fun.
 
-If you’re reading this and would like to sponsor or donate raffle/auction prizes to the Sanjay Mortimer Foundation, then please reach out to us on smf@e3d-online.com.
+If you’re reading this and would like to sponsor or donate raffle/auction prizes to the Sanjay Mortimer Foundation, then please reach out to us on [address removed].
 
 ## A little more detail about the SMF
 

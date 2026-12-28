@@ -106,7 +106,7 @@ E3D's unique multi-channel internal design divides the filament path into four s
 
 That means you can expect more reliable and consistent extrusion at the same speeds *or* bump up the volumetric flow rate limit in the slicer to utilise the motion systems' capabilities fully.
 
-Check out the full volumetric flow rate comparisons [here.](https://e3d-online.com/pages/high-flow-brass-unicorn-nozzle-datasheet "E3D Creality Unicorn Datasheet")
+Check out the full volumetric flow rate comparisons [here.](../../gone-from-the-shop/pages/high-flow-brass-unicorn-nozzle-datasheet/index.html "E3D Creality Unicorn Datasheet")
 
 ### Improved Layer Adhesion
 

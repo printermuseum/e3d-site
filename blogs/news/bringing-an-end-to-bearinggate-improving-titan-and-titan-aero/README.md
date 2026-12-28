@@ -33,7 +33,7 @@ All Titan and Aero products from now on will ship with **new Tritan** lids (th
 
 ![](../../../pictures/new-old-lids-tritan-titan-600x297_large.png)![](https://e3d-online.com/wp/wp-content/uploads/2018/02/new-old-lids-tritan-titan-600x297.png)
 
-Please ensure you continue to closely [follow the assembly guidelines](https://e3d-online.dozuki.com/) which are always kept up to date with any small changes.
+Please ensure you continue to closely [follow the assembly guidelines](../../../gone-from-the-shop/other-hosts/e3d-online.dozuki.com/README.md) which are always kept up to date with any small changes.
 
 ### Replacements
 

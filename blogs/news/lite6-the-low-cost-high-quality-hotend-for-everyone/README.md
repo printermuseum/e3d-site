@@ -106,6 +106,6 @@ We are also offering significant discounts for bulk purchasers and those wishing
 
 ## Documentation
 
-You can find documentation for the E3D-Lite6 on our [wiki](http://wiki.e3d-online.com/wiki/E3D-Lite6_Documentation).
+You can find documentation for the E3D-Lite6 on our [wiki](../../../gone-from-the-shop/other-hosts/wiki.e3d-online.com/wiki/E3D-Lite6_Documentation/README.md).
 
 [Back to blog](../README.md)

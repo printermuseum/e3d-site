@@ -34,7 +34,7 @@ Details on how to configure your firmware to use this thermistor can be found wi
 
 If you have a desire for high-performance temperature sensing you may wish to use the <http://e3d-online.com/PT100> cartridge. PT100 sensors are more accurate than thermistors and capable of sensing much higher temperatures - higher than the melting point of the aluminium block provided as standard. Higher temperature heater blocks are available on request.
 
-PT100 sensors are not supported by most electronics by default and require a separate [http://e3d-online.com/PT100-Amplifier-Bo...](http://e3d-online.com/PT100-Amplifier-Board "http://e3d-online.com/PT100-Amplifier-Board") to convert the signal from the PT100 sensor into an electrical signal your controller board can understand. Please refer to the [E3D PT100 Amplifier Documentation](https://e3d-online.dozuki.com/Wiki/E3D_PT100_Amplifier_Documentation).
+PT100 sensors are not supported by most electronics by default and require a separate [http://e3d-online.com/PT100-Amplifier-Bo...](http://e3d-online.com/PT100-Amplifier-Board "http://e3d-online.com/PT100-Amplifier-Board") to convert the signal from the PT100 sensor into an electrical signal your controller board can understand. Please refer to the [E3D PT100 Amplifier Documentation](../../../gone-from-the-shop/other-hosts/e3d-online.dozuki.com/Wiki/E3D_PT100_Amplifier_Documentation/README.md).
 
 Boards that do support PT100 sensors without an amplifier board include:
 
@@ -78,7 +78,7 @@ Datasheet: <https://www.heraeus.com/media/media/hne/datasheets/m_sensors/en_10/m
 
 Thermocouples are for specific applications, electronics or setups that need a thermocouple. In general if you are looking for a higher performance sensor the PT100 is a better option. [http://e3d-online.com/Type-K-thermocoupl...](http://e3d-online.com/Type-K-thermocouple-cartridge "http://e3d-online.com/Type-K-thermocouple-cartridge") are capable of reaching very high temperatures, more than hot enough to process any plastic.
 
-Thermocouples are not supported by most electronics by default and require a separate [http://e3d-online.com/External-Thermocou...](http://e3d-online.com/External-Thermocouple-Board-v1.0 "http://e3d-online.com/External-Thermocouple-Board-v1.0") to convert the signal from the thermocouple into an electrical signal your controller board can understand. Please refer to the Thermocouple Documentation: [http://reprap.org/wiki/ExtThermoCouple\_1...](http://reprap.org/wiki/ExtThermoCouple_1.0 "http://reprap.org/wiki/ExtThermoCouple_1.0")
+Thermocouples are not supported by most electronics by default and require a separate [http://e3d-online.com/External-Thermocou...](../../../gone-from-the-shop/External-Thermocouple-Board-v1.0/index.html "http://e3d-online.com/External-Thermocouple-Board-v1.0") to convert the signal from the thermocouple into an electrical signal your controller board can understand. Please refer to the Thermocouple Documentation: [http://reprap.org/wiki/ExtThermoCouple\_1...](http://reprap.org/wiki/ExtThermoCouple_1.0 "http://reprap.org/wiki/ExtThermoCouple_1.0")
 
 The Duet series of electronics do not support analog thermocouple amplifiers, but supports digital thermocouple interface boards instead. See [https://duet3d.com/wiki/Connecting\_therm...](https://duet3d.com/wiki/Connecting_thermocouples "https://duet3d.com/wiki/Connecting_thermocouples").
 

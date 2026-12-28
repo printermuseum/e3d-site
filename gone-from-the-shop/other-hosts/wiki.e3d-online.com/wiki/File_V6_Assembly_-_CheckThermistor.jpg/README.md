@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 * [File](#file)
 * [File history](#filehistory)
 * [File usage](#filelinks)
@@ -20,23 +18,14 @@ No higher resolution available.
 
 [V6\_Assembly\_-\_CheckThermistor.jpg](http://wiki.e3d-online.com/images/1/14/V6_Assembly_-_CheckThermistor.jpg "V6 Assembly - CheckThermistor.jpg") ‎(600 × 399 pixels, file size: 254 KB, MIME type: image/jpeg)
 
-## File history
-
-Click on a date/time to view the file as it appeared at that time.
-
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  | Date/Time | Thumbnail | Dimensions | User | Comment |
-| current | [18:50, 13 January 2015](http://wiki.e3d-online.com/images/1/14/V6_Assembly_-_CheckThermistor.jpg) | [![Thumbnail for version as of 18:50, 13 January 2015](http://wiki.e3d-online.com/images/thumb/1/14/V6_Assembly_-_CheckThermistor.jpg/120px-V6_Assembly_-_CheckThermistor.jpg)](http://wiki.e3d-online.com/images/1/14/V6_Assembly_-_CheckThermistor.jpg) | 600 × 399 (254 KB) | [Joshuarowley42](http://wiki.e3d-online.com/index.php?title=User:Joshuarowley42&action=edit&redlink=1 "User:Joshuarowley42 (page does not exist)")  ([Talk](http://wiki.e3d-online.com/index.php?title=User_talk:Joshuarowley42&action=edit&redlink=1 "User talk:Joshuarowley42 (page does not exist)") | [contribs](http://wiki.e3d-online.com/wiki/Special:Contributions/Joshuarowley42 "Special:Contributions/Joshuarowley42")) |  |
-
 * You cannot overwrite this file.
 
 ## File usage
 
 The following 2 pages link to this file:
 
-* [E3D-Lite6 Assembly](http://wiki.e3d-online.com/wiki/E3D-Lite6_Assembly "E3D-Lite6 Assembly")
-* [E3D-v6 Assembly](http://wiki.e3d-online.com/wiki/E3D-v6_Assembly "E3D-v6 Assembly")
+* [E3D-Lite6 Assembly](../E3D-Lite6_Assembly/index.html "E3D-Lite6 Assembly")
+* [E3D-v6 Assembly](../E3D-v6_Assembly/index.html "E3D-v6 Assembly")
 
 ## Metadata
 

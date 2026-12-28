@@ -1,0 +1,52 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20140712185503/http://e3d-online.com/E3D-GrooveMount-Plate from 2014-07-12. Text and pictures belong to E3D-Online Ltd.
+
+# v6 Groove Mounting Plate
+
+# v6 Groove Mounting Plate
+
+[![v6 Groove Mounting Plate](http://e3d-online.com/image/cache/data/m plates-228x228.jpg "v6 Groove Mounting Plate")](http://e3d-online.com/image/cache/data/m plates-500x500.jpg "v6 Groove Mounting Plate")
+
+Availability: In Stock
+
+Price: £3.50 (Excludes VAT for UK/EU customers)
+
+[Description](#tab-description)
+[Reviews (0)](#tab-review)
+[Related Products (2)](#tab-related)
+
+This is a neat little laser cut mounting plate that is useful for printers that have 50mm spaced holes below the extruder. Fits tightly around the E3D-v6 hotend groovemount and allows you to clamp the hotend up to your extruder with 2x screws.
+
+**Your Name:**
+
+**Your Review:**
+Note: HTML is not translated!
+
+**Rating:** Bad 
+ 
+ 
+ 
+ 
+ Good
+
+**Enter the code in the box below:**
+
+![](../../index.php/README.md)
+
+Continue
+
+[![20 Tooth GT2 pulley + 2x m3 Grub Screws](http://e3d-online.com/image/cache/data/new images/pulleys-80x80.jpg)](http://e3d-online.com/GT2-Pulleys)
+
+[20 Tooth GT2 pulley + 2x m3 Grub Screws](http://e3d-online.com/GT2-Pulleys)
+
+£3.50
+
+Add to Cart
+
+[![16 Tooth GT2 pulley + 2x m3 Grub Screws](http://e3d-online.com/image/cache/data/gt2pulleys-80x80.jpg)](../../index.php/README.md)
+
+[16 Tooth GT2 pulley + 2x m3 Grub Screws](../../index.php/README.md)
+
+£3.50
+
+Add to Cart

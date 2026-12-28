@@ -1,0 +1,35 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20140709200117/http://e3d-online.com/Extra-Nozzle-0.25 from 2014-07-09. Text and pictures belong to E3D-Online Ltd.
+
+# v5 Extra Nozzle - 1.75mm x 0.25mm
+
+# v5 Extra Nozzle - 1.75mm x 0.25mm
+
+[![v5 Extra Nozzle - 1.75mm x 0.25mm](http://e3d-online.com/image/cache/data/v5/nozzle 1.75-228x228.jpg "v5 Extra Nozzle - 1.75mm x 0.25mm")](http://e3d-online.com/image/cache/data/v5/nozzle 1.75-500x500.jpg "v5 Extra Nozzle - 1.75mm x 0.25mm")
+
+Availability: In Stock
+
+Price: £7.50 £6.00
+
+[Description](#tab-description)
+[Reviews (0)](#tab-review)
+
+These nozzles are designed to be interchanged with the default nozzle on your v4 and v5 hotends.
+
+**Your Name:**
+
+**Your Review:**
+Note: HTML is not translated!
+
+**Rating:** Bad 
+ 
+ 
+ 
+ 
+ Good
+
+**Enter the code in the box below:**
+
+![](../../index.php/README.md)
+
+Continue

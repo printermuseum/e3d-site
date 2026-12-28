@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>LulzBot TAZ5 - Titan &amp; V6 - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-LulzBot_TAZ5_-_Titan_V6 rootpage-LulzBot_TAZ5_-_Titan_V6 skin-vector action-view"> <div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<div class="mw-indicators">
+</div>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB">LulzBot TAZ5 - Titan &amp; V6</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB"><div class="thumb tright"><div class="thumbinner"><a class="image" href="../File_LulzBot_Upgraded.jpg/index.html"><img alt="" class="thumbimage" height="300" src="https://wiki.e3d-online.com/images/thumb/a/a8/LulzBot_Upgraded.jpg/300px-LulzBot_Upgraded.jpg" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="../File_LulzBot_Upgraded.jpg/index.html" title="Enlarge"></a></div>LulzBot TAZ 5 with E3D Upgrade Kit.</div></div></div>
+<p>This page provides a full guide to installing the a <a class="external text" href="../../../../E3D-v6/Full-Kit/index.html" rel="nofollow">E3D LulzBot V6 hotend</a> and <a class="external text" href="../../../../../index.html" rel="nofollow">E3D</a> <a class="external text" href="http://e3d-online.com/Titan-Extruder" rel="nofollow">Titan Extruder</a> onto your <a class="external text" href="https://www.lulzbot.com/store/printers/lulzbot-taz-5" rel="nofollow">LulzBot TAZ 5</a> 3D printer. <b>Ensure the printer is switched off, unplugged and cooled down before beginning</b>, we also recommend that you unplug the power supply from printer as an additional precaution.
+</p><p>The STL files are available on <a class="external text" href="http://www.thingiverse.com/thing:2147519" rel="nofollow">Thingiverse</a>.
+</p><p>The final assembly has been designed to be drop in replacement for the original TAZ 5 head. However, there are a few changes required. <b>Make sure to follow the instructions in the <a href="#Filament_Cooling_Fan_Voltage">Filament Cooling Fan Voltage</a> section before switching on your upgraded printer.</b> There are also a few <a href="#Parameter_Changes">Parameter Changes</a> which need to be made for the upgrade to function correctly.
+</p><p>If you would like to convert your existing LulzBot Upgrade Kit to use the Volcano heater block and nozzle, please go to the <a href="#Volcano_Conversion">Volcano Conversion</a> section.
+</p><p>Full assembly instructions from the ground up and printed part files can be found on the <a href="https://wiki.e3d-online.com/wiki/LulzBot_TAZ_5_Upgrade_V6-Titan_Assembly_Guide" title="LulzBot TAZ 5 Upgrade V6-Titan Assembly Guide">LulzBot TAZ 5 Upgrade V6-Titan Assembly Guide</a> page.
+</p><p>This kit is based on an upgrade originally developed by Olivia Lam - many thanks for her contributions.
+</p>
+<div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Recommended_Components"><span class="tocnumber">1</span> <span class="toctext">Recommended Components</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Filament_Cooling_Fan_Voltage"><span class="tocnumber">2</span> <span class="toctext">Filament Cooling Fan Voltage</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Installation"><span class="tocnumber">3</span> <span class="toctext">Installation</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Parameter_Changes"><span class="tocnumber">4</span> <span class="toctext">Parameter Changes</span></a>
+<ul>
+<li class="toclevel-2 tocsection-5"><a href="#Extruder_Steps.2Fmm"><span class="tocnumber">4.1</span> <span class="toctext">Extruder Steps/mm</span></a>
+<ul>
+<li class="toclevel-3 tocsection-6"><a href="#Calibration_of_Extruder_Steps.2Fmm"><span class="tocnumber">4.1.1</span> <span class="toctext">Calibration of Extruder Steps/mm</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-7"><a href="#Nozzle_Diameter"><span class="tocnumber">4.2</span> <span class="toctext">Nozzle Diameter</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#Filament_Cooling_Fan_Speed"><span class="tocnumber">4.3</span> <span class="toctext">Filament Cooling Fan Speed</span></a></li>
+<li class="toclevel-2 tocsection-9"><a href="#Z-Axis_Re-Calibration"><span class="tocnumber">4.4</span> <span class="toctext">Z-Axis Re-Calibration</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-10"><a href="#Volcano_Conversion"><span class="tocnumber">5</span> <span class="toctext">Volcano Conversion</span></a></li>
+</ul>
+</div>
+<h1><span class="mw-headline" id="Recommended_Components">Recommended Components</span></h1>
+<div class="floatright"><a class="image" href="../File_Complete_Assembly.jpg/index.html" title="Complete Assembly."><img alt="Complete Assembly." height="333" src="https://wiki.e3d-online.com/images/thumb/f/f9/Complete_Assembly.jpg/250px-Complete_Assembly.jpg" width="250"/></a></div>
+<ul><li>Fully assembled head with <a class="external text" href="http://e3d-online.com/Titan-Extruder" rel="nofollow">Titan Extruder</a>, <a class="external text" href="../../../../E3D-v6/Full-Kit/v6-Direct-full-kit-3mm-Direct/index.html" rel="nofollow">V6 HotEnd</a> and filament cooling fan. See <a href="https://wiki.e3d-online.com/wiki/LulzBot_TAZ_5_Upgrade_V6-Titan_Assembly_Guide" title="LulzBot TAZ 5 Upgrade V6-Titan Assembly Guide">LulzBot TAZ 5 Upgrade V6-Titan Assembly Guide</a></li>
+<li>Lulzbot Taz 5</li>
+<li><a class="external text" href="http://e3d-online.com/Nozzle-Pack-3mm" rel="nofollow">V6 Nozzle Fun Pack</a></li>
+<li><a class="external text" href="http://e3d-online.com/Volcano-Sensor-Cartridge-Block" rel="nofollow">Volcano Heater Block</a>, <a class="external text" href="../../../../Volcano-Extra-Nozzle-3.00mmx0.80mm/index.html" rel="nofollow">0.8mm Volcano Nozzle</a>, Volcano Part Fan Duct, and Printed Z-Axis Riser (available to print from <a class="external text" href="http://www.thingiverse.com/thing:2147519" rel="nofollow">Thingiverse</a>)</li>
+<li>Allen Keys</li></ul>
+<h1><span class="mw-headline" id="Filament_Cooling_Fan_Voltage">Filament Cooling Fan Voltage</span></h1>
+<p>The V6 HotEnd heatsink fan is much larger than the stock TAZ 5 fan, it also runs on a higher voltage. As such a connector <b>must be moved</b> on the control board otherwise the fan will not spin, potentially causing hard-to-fix filament jams. The steps for doing this are as follows:
+</p>
+<ol><li>Ensure that the printer is switched off and unplugged, take care not to touch or short-circuit any pins as capacitors may still be charged even when off.</li>
+<li>Remove the four bolts shown below from the TAZ 5 electronics enclosure, the enclosure cover should then detach from the main body. Place this carefully on the table ensuring the fan wire is not under tension. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Box_Screws.jpg" title="Box Screws."><img alt="Box Screws." height="747" src="https://wiki.e3d-online.com/images/thumb/3/39/Box_Screws.jpg/600px-Box_Screws.jpg" width="600"/></a></div></div> </li>
+<li>Locate the connector below and remove it. <div class="center"><div class="floatnone"><a class="image" href="../File_Wire_1.jpg/index.html" title="Wire 1."><img alt="Wire 1." height="450" src="https://wiki.e3d-online.com/images/thumb/3/39/Wire_1.jpg/600px-Wire_1.jpg" width="600"/></a></div></div></li>
+<li>Reconnect the connector to the pins shown below in the top left corner of the board ensuring the positive (red) wire is on top. <div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Wire_2.jpg" title="Wire 2."><img alt="Wire 2." height="450" src="https://wiki.e3d-online.com/images/thumb/a/a7/Wire_2.jpg/600px-Wire_2.jpg" width="600"/></a></div></div></li>
+<li>Replace the enclosure cover ensuring the fan is free from any loose wires. Re-secure the four bolts.</li></ol>
+<p><br/>
+</p>
+<h1><span class="mw-headline" id="Installation">Installation</span></h1>
+<p>The first step is to remove the old TAZ 5 head, ensure the nozzle has cooled down before handling. This simply requires the connector to be disconnected then the single hex bolt at the top of the head to be removed. Once this is done the head should slide out of its bracket.
+</p>
+<div class="center"><div class="floatnone"><a class="new" href="https://wiki.e3d-online.com/index.php?title=Special:Upload&amp;wpDestFile=TAZ_Head_Removal" title="File:TAZ Head Removal">TAZ Head Removal</a></div></div>
+<p>Install the new head into the TAZ 5 in a similar manner. This is best done by placing the right-hand corner into the mounting bracket then pressing the other side down to secure the head, this may require some force. Once mounted the securing screw at the top of the head assembly can be replaced.
+</p>
+<div class="center"><div class="floatnone"><a class="new" href="https://wiki.e3d-online.com/index.php?title=Special:Upload&amp;wpDestFile=TAZ_Head_Installation.jpg" title="File:TAZ Head Installation.jpg">TAZ Head Installation</a></div></div>
+<p>Reconnect the connector ensuring that it is in the correct orientation and that all pins slide in correctly.
+</p>
+<div class="center"><div class="floatnone"><a class="new" href="https://wiki.e3d-online.com/index.php?title=Special:Upload&amp;wpDestFile=TAZ_Connector.jpg" title="File:TAZ Connector.jpg">TAZ Connector</a></div></div>
+<p><br/>
+</p>
+<h1><span class="mw-headline" id="Parameter_Changes">Parameter Changes</span></h1>
+<p>Some parameters must be modified to account for the change in hardware.
+</p>
+<h2><span class="mw-headline" id="Extruder_Steps.2Fmm">Extruder Steps/mm</span></h2>
+<p>The extruder has a different gear ratio than the stock TAZ 5 head. The extruder speed must thus be changed in the TAZ 5 control panel.
+</p><p>First press the selector wheel button, then scroll to <b>Configuration</b> then <b>Advanced Settings</b> and finally down to <b>Esteps/mm</b>. Change this value to <b>456.0</b>. Note this can be off by ±0.2mm as the wheel will not always allow for precise selection.
+Once changed, scroll back up to <b>Configuration</b> to return to the previous menu, then scroll and select <b>Store memory</b> to save your settings.
+</p><p>In your slicer (eg. Cura) you must ensure that 'Extruder Steps per mm' is set to zero. This will prevent any override of your Esteps/mm setting. This should be zero by default but it may be worth checking.
+</p>
+<h3><span class="mw-headline" id="Calibration_of_Extruder_Steps.2Fmm">Calibration of Extruder Steps/mm</span></h3>
+<p>It is recommended to confirm your steps/mm by following the <a href="../Titan_Assembly/index.html#Firmware_Calibration" title="Titan Assembly"> Titan Firmware Calibration</a> section on the Titan page. This is especially important if using a different motor than the 1.8°/step motor (200 steps/revolution).
+</p>
+<h2><span class="mw-headline" id="Nozzle_Diameter">Nozzle Diameter</span></h2>
+<p>By default, E3D V6s will ship with a 0.4mm nozzle. If this is different from what you currently use, change this in your slicing settings.
+</p>
+<h2><span class="mw-headline" id="Filament_Cooling_Fan_Speed">Filament Cooling Fan Speed</span></h2>
+<p>The TAZ 5 filament cooling fan stock settings do not always give good results. It is recommended to increase the filament cooling fan speed to 80-100% in your slicer if you notice any sagging of parts or excessive warping during printing.
+</p>
+<h2><span class="mw-headline" id="Z-Axis_Re-Calibration">Z-Axis Re-Calibration</span></h2>
+<p>Whilst the upgrade has been designed to leave the head in approximately the same place as the standard TAZ head - you will need to follow the Z-Calibration steps outlined in the <a class="external text" href="http://download.lulzbot.com/TAZ/5.0_0.5noz/documentation/Quick_Start_Guide/final/quick_start_guide.pdf" rel="nofollow">TAZ Quick Start Guide</a>.
+</p>
+<h1><span class="mw-headline" id="Volcano_Conversion">Volcano Conversion</span></h1>
+<div class="floatright"><a class="new" href="https://wiki.e3d-online.com/index.php?title=Special:Upload&amp;wpDestFile=TAZ_Volcano_Nozzle.jpg" title="File:TAZ Volcano Nozzle.jpg">TAZ Volcano Nozzle.</a></div>
+<p>These instructions outline the procedure for converting the TAZ 5 Upgrade to use the Volcano Heater Block and Nozzle.
+</p>
+<ol><li>Begin by following the <a class="external text" href="../E3D-v6_Documentation/index.html#Swapping" rel="nofollow">E3D V6 nozzle swapping instructions</a> to remove the current V6 nozzle taking care not to touch the nozzle or heater block whilst hot. Once the nozzle has been removed wait for the hot end to cool down to room temperature before handling it.</li>
+<li>When cooled, remove the V6 heater and thermistor cartridge by loosening their screw and grub screw respectively then pulling them out or pushing gently with an Allen key. Unscrew the V6 heater block from the heat break.</li>
+<li>Insert the heater and thermistor cartridges into the Volcano block ensuring the wires exit on the notched side, the block should be aligned such that it matches the figure on the right. Insert and tighten the screws and grub screw to secure the heater and thermistor cartridges, ensuring they do not move when finished. Screw the Volcano block into the heat break by rotating the heatsink, this may require some disassembly of the Titan if it is difficult to rotate.</li>
+<li>Insert the Volcano nozzle and finger tighten. Heat up the block again and follow the rest of the <a class="external text" href="../E3D-v6_Documentation/index.html#Swapping" rel="nofollow">V6 Nozzle swapping guide</a> to hot tighten the assembly. When finished the furthest protruding side of the Volcano heater block should be facing backwards.</li>
+<li>Remove the filament cooling fan and nozzle by unscrewing the four bolts. Replace the V6 Part Cooling Nozzle with the Volcano Part Cooling Nozzle and follow the <a class="new" href="https://wiki.e3d-online.com/index.php?title=LulzBot_TAZ_5_Upgrade_Kit_Assembly_Guide&amp;action=edit&amp;redlink=1" title="LulzBot TAZ 5 Upgrade Kit Assembly Guide (page does not exist)">Filament Cooling Fan</a> installation section in the Upgrade Kit assembly guide to install the new nozzle. <b>EDIT</b></li>
+<li>Clip the Z-Axis Riser onto the Z-Axis levelling screw as shown below.<div class="center"><div class="floatnone"><a class="new" href="https://wiki.e3d-online.com/index.php?title=Special:Upload&amp;wpDestFile=TAZ_Volcano_Z_Riser.jpg" title="File:TAZ Volcano Z Riser.jpg">TAZ Volcano Z Riser.</a></div></div></li>
+<li>Follow the bed levelling instructions in the <a href="#Z-Axis_Re-Calibration">Z-Axis Re-Calibration</a> section to bring the bed to level.</li></ol>
+
+
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="https://wiki.e3d-online.com/index.php?title=LulzBot_TAZ5_-_Titan_%26_V6&amp;oldid=6944">https://wiki.e3d-online.com/index.php?title=LulzBot_TAZ5_-_Titan_%26_V6&amp;oldid=6944</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 2 March 2017, at 14:11.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="http://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="https://wiki.e3d-online.com/wiki/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="https://wiki.e3d-online.com/wiki/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="https://wiki.e3d-online.com/wiki/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="http://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="https://wiki.e3d-online.com/resources/assets/licenses/cc-by.png" width="88"/></a> </li>
+<li id="footer-poweredbyico">
+<a href="https://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="https://wiki.e3d-online.com/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a> </li>
+</ul>
+<div></div>
+</div>
+
+
+</body>
+</html>

@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>E3D PT100 Amplifier Documentation - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-E3D_PT100_Amplifier_Documentation rootpage-E3D_PT100_Amplifier_Documentation skin-vector action-view">
+<div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<div class="mw-indicators">
+</div>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB">E3D PT100 Amplifier Documentation</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB">
+<div class="warning">This Wiki is not looked after anymore :( Please navigate to <br/><a href="../../e3d-online.dozuki.com/index.html">e3d-online.dozuki.com</a> <br/>for up to date and improved documentation</div>
+<p>The PT100 amplifier board reads a PT100 sensor and outputs a voltage from 0-5v on the signal pin. The board has been designed to have the same gain and signal output as the Ultimaker2 electronics. This means that it is compatible with the same temperature table that already exists in marlin firmware.
+</p><p><br/>
+</p>
+<div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Connections"><span class="tocnumber">1</span> <span class="toctext">Connections</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Software"><span class="tocnumber">2</span> <span class="toctext">Software</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Output_Characteristics"><span class="tocnumber">3</span> <span class="toctext">Output Characteristics</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Schematic"><span class="tocnumber">4</span> <span class="toctext">Schematic</span></a></li>
+</ul>
+</div>
+<h1><span class="mw-headline" id="Connections">Connections</span></h1>
+<p>It is important to understand that the PT100 amplifier is not a thermistor, and cannot just be plugged into the normal thermistor inputs of your electronics.
+</p><p>The PT100 board needs the 0v and 5v pins to be connected to a power source, the current requirements are very small, so you can just connect this to any 5v and 0v pins on your controller board. This provides power to the board so it can do it's amplifying thing.
+</p><p>The Signal output pin then needs to be connected to a spare analogue input pin on your electronics board. Look at your specific controller boards circuit diagram, and find a pin that is currently unused that begins with a capital 'A'. These are usually available on expansion or auxiliary headers, labelled AUX or EXP. For example on a RAMPS board you might use the pin 'A3' which is located on header AUX-1.
+</p>
+<div class="center"><div class="floatnone"><a class="image" href="https://wiki.e3d-online.com/File:RAMPSPT100.jpg" title="Suggestions for PT100 connections on a RAMPS board."><img alt="Suggestions for PT100 connections on a RAMPS board." height="572" src="https://wiki.e3d-online.com/images/thumb/4/4b/RAMPSPT100.jpg/800px-RAMPSPT100.jpg" width="800"/></a></div></div>
+<h1><span class="mw-headline" id="Software">Software</span></h1>
+<p>You now need to tell Marlin which pin you have connected your PT100 signal to, and tell it that you are using a PT100 Amplifier.
+</p><p>First, so that Marlin knows which pin to look at, we need to edit the "pins.h" file of the firmware. This can be done in the standard Arduino editor. The pins.h file contains pin definitions for a whole range of boards, it is important that you edit the correct part of the file that deals with your specific controller board. For RAMPS 1.4 we scroll through the file until we find the part of the file that deals with RAMPS boards, this starts at around line 550. 
+</p><p>Then we find the line that specifically deals with the first temperature sensor (0). This is on line 708 for this specific case, and looks like this:
+</p>
+<pre>#define TEMP_0_PIN         13   // ANALOG NUMBERING
+</pre>
+<p>We can see that currently marlin will look at analog pin 13 for the temperature sensor. We have connected our new sensor to analog pin 'A3' on the controller board, so we change the number 13 to 3:
+</p>
+<pre>#define TEMP_0_PIN         3   // ANALOG NUMBERING
+</pre>
+<p>That's it for pins.h, just remember to find and use the right board section. If you're using dual extruders both with PT100s then you'll obviously have to reconfigure the other pins too. 
+</p><p>Now we need to tell marlin what type of sensor we have connected. This is done in the configuration.h file of the firmware. In the thermal settings area of the file where you would normally configure your thermistor type:
+</p>
+<pre>#define TEMP_SENSOR_0 5
+</pre>
+<p>Currently in my case it is set to sensor type 5, which is for the standard E3D Semitec thermistor. We need to change this to the PT100 setting which is sensor type 20:
+</p>
+<pre>#define TEMP_SENSOR_0 20
+</pre>
+<p>That's all for the firmware. You should now be able to compile and upload it, and with everything connected to the board you should now be seeing temperatures reading properly from your new PT100 sensor!
+</p>
+<h1><span class="mw-headline" id="Output_Characteristics">Output Characteristics</span></h1>
+<p>Assuming a stable 5V supply - the output from the board will be as follows. 
+</p>
+<table class="wikitable">
+<tr>
+<td> Temp.
+</td>
+<td> VOut.
+</td></tr>
+<tr>
+<td> 0
+</td>
+<td> 0.00
+</td></tr>
+<tr>
+<td> 1
+</td>
+<td> 1.11
+</td></tr>
+<tr>
+<td> 10
+</td>
+<td> 1.15
+</td></tr>
+<tr>
+<td> 20
+</td>
+<td> 1.20
+</td></tr>
+<tr>
+<td> 30
+</td>
+<td> 1.24
+</td></tr>
+<tr>
+<td> 40
+</td>
+<td> 1.28
+</td></tr>
+<tr>
+<td> 50
+</td>
+<td> 1.32
+</td></tr>
+<tr>
+<td> 60
+</td>
+<td> 1.36
+</td></tr>
+<tr>
+<td> 70
+</td>
+<td> 1.40
+</td></tr>
+<tr>
+<td> 80
+</td>
+<td> 1.44
+</td></tr>
+<tr>
+<td> 90
+</td>
+<td> 1.48
+</td></tr>
+<tr>
+<td> 100
+</td>
+<td> 1.52
+</td></tr>
+<tr>
+<td> 110
+</td>
+<td> 1.56
+</td></tr>
+<tr>
+<td> 120
+</td>
+<td> 1.61
+</td></tr>
+<tr>
+<td> 130
+</td>
+<td> 1.65
+</td></tr>
+<tr>
+<td> 140
+</td>
+<td> 1.68
+</td></tr>
+<tr>
+<td> 150
+</td>
+<td> 1.72
+</td></tr>
+<tr>
+<td> 160
+</td>
+<td> 1.76
+</td></tr>
+<tr>
+<td> 170
+</td>
+<td> 1.80
+</td></tr>
+<tr>
+<td> 180
+</td>
+<td> 1.84
+</td></tr>
+<tr>
+<td> 190
+</td>
+<td> 1.88
+</td></tr>
+<tr>
+<td> 200
+</td>
+<td> 1.92
+</td></tr>
+<tr>
+<td> 210
+</td>
+<td> 1.96
+</td></tr>
+<tr>
+<td> 220
+</td>
+<td> 2.00
+</td></tr>
+<tr>
+<td> 230
+</td>
+<td> 2.04
+</td></tr>
+<tr>
+<td> 240
+</td>
+<td> 2.07
+</td></tr>
+<tr>
+<td> 250
+</td>
+<td> 2.11
+</td></tr>
+<tr>
+<td> 260
+</td>
+<td> 2.15
+</td></tr>
+<tr>
+<td> 270
+</td>
+<td> 2.18
+</td></tr>
+<tr>
+<td> 280
+</td>
+<td> 2.22
+</td></tr>
+<tr>
+<td> 290
+</td>
+<td> 2.26
+</td></tr>
+<tr>
+<td> 300
+</td>
+<td> 2.29
+</td></tr>
+<tr>
+<td> 310
+</td>
+<td> 2.33
+</td></tr>
+<tr>
+<td> 320
+</td>
+<td> 2.37
+</td></tr>
+<tr>
+<td> 330
+</td>
+<td> 2.41
+</td></tr>
+<tr>
+<td> 340
+</td>
+<td> 2.44
+</td></tr>
+<tr>
+<td> 350
+</td>
+<td> 2.48
+</td></tr>
+<tr>
+<td> 360
+</td>
+<td> 2.51
+</td></tr>
+<tr>
+<td> 370
+</td>
+<td> 2.55
+</td></tr>
+<tr>
+<td> 380
+</td>
+<td> 2.58
+</td></tr>
+<tr>
+<td> 390
+</td>
+<td> 2.62
+</td></tr>
+<tr>
+<td> 400
+</td>
+<td> 2.66
+</td></tr>
+<tr>
+<td> 500
+</td>
+<td> 3.00
+</td></tr>
+<tr>
+<td> 600
+</td>
+<td> 3.33
+</td></tr>
+<tr>
+<td> 700
+</td>
+<td> 3.63
+</td></tr>
+<tr>
+<td> 800
+</td>
+<td> 3.93
+</td></tr>
+<tr>
+<td> 900
+</td>
+<td> 4.21
+</td></tr>
+<tr>
+<td> 1000
+</td>
+<td> 4.48
+</td></tr>
+<tr>
+<td> 1100
+</td>
+<td> 4.73
+</td></tr></table>
+<p><br/>
+</p>
+<h1><span class="mw-headline" id="Schematic">Schematic</span></h1>
+<div class="thumb tleft"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/File:PT100_Schematic_(v1).png"><img alt="" class="thumbimage" height="143" src="https://wiki.e3d-online.com/images/thumb/8/83/PT100_Schematic_%28v1%29.png/300px-PT100_Schematic_%28v1%29.png" width="300"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/File:PT100_Schematic_(v1).png" title="Enlarge"></a></div>PT100 Drawing</div></div></div>
+
+
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="https://wiki.e3d-online.com/index.php?title=E3D_PT100_Amplifier_Documentation&amp;oldid=6416">https://wiki.e3d-online.com/index.php?title=E3D_PT100_Amplifier_Documentation&amp;oldid=6416</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 24 June 2016, at 15:14.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="http://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="https://wiki.e3d-online.com/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="https://wiki.e3d-online.com/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="https://wiki.e3d-online.com/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="http://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="https://wiki.e3d-online.com/resources/assets/licenses/cc-by.png" width="88"/></a> </li>
+<li id="footer-poweredbyico">
+<a href="https://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="https://wiki.e3d-online.com/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a> </li>
+</ul>
+<div></div>
+</div>
+
+
+</body>
+</html>

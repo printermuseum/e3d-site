@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 * [File](#file)
 * [File history](#filehistory)
 * [File usage](#filelinks)
@@ -20,22 +18,13 @@ No higher resolution available.
 
 [V6\_Assembly\_-\_FerruleCrushed.jpg](http://wiki.e3d-online.com/images/6/6e/V6_Assembly_-_FerruleCrushed.jpg "V6 Assembly - FerruleCrushed.jpg") ‎(600 × 457 pixels, file size: 198 KB, MIME type: image/jpeg)
 
-## File history
-
-Click on a date/time to view the file as it appeared at that time.
-
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  | Date/Time | Thumbnail | Dimensions | User | Comment |
-| current | [18:51, 13 January 2015](http://wiki.e3d-online.com/images/6/6e/V6_Assembly_-_FerruleCrushed.jpg) | [![Thumbnail for version as of 18:51, 13 January 2015](http://wiki.e3d-online.com/images/thumb/6/6e/V6_Assembly_-_FerruleCrushed.jpg/120px-V6_Assembly_-_FerruleCrushed.jpg)](http://wiki.e3d-online.com/images/6/6e/V6_Assembly_-_FerruleCrushed.jpg) | 600 × 457 (198 KB) | [Joshuarowley42](http://wiki.e3d-online.com/index.php?title=User:Joshuarowley42&action=edit&redlink=1 "User:Joshuarowley42 (page does not exist)")  ([Talk](http://wiki.e3d-online.com/index.php?title=User_talk:Joshuarowley42&action=edit&redlink=1 "User talk:Joshuarowley42 (page does not exist)") | [contribs](http://wiki.e3d-online.com/wiki/Special:Contributions/Joshuarowley42 "Special:Contributions/Joshuarowley42")) |  |
-
 * You cannot overwrite this file.
 
 ## File usage
 
 The following page links to this file:
 
-* [E3D-v6 Assembly](http://wiki.e3d-online.com/wiki/E3D-v6_Assembly "E3D-v6 Assembly")
+* [E3D-v6 Assembly](../E3D-v6_Assembly/index.html "E3D-v6 Assembly")
 
 ## Metadata
 

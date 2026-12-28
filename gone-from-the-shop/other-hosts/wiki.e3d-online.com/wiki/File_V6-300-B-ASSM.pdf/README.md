@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 * [File](#file)
 * [File history](#filehistory)
 * [File usage](#filelinks)
@@ -16,15 +14,6 @@ Jump to: [navigation](#mw-navigation), [search](#p-search)
 [![](http://wiki.e3d-online.com:80/resources/assets/file-type-icons/fileicon-pdf.png)](http://wiki.e3d-online.com:80/images/f/f1/V6-300-B-ASSM.pdf)
 
 [V6-300-B-ASSM.pdf](http://wiki.e3d-online.com:80/images/f/f1/V6-300-B-ASSM.pdf "V6-300-B-ASSM.pdf") ‎(file size: 105 KB, MIME type: application/pdf)
-
-## File history
-
-Click on a date/time to view the file as it appeared at that time.
-
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | Date/Time | Dimensions | User | Comment |
-| current | [10:17, 27 June 2016](http://wiki.e3d-online.com:80/images/f/f1/V6-300-B-ASSM.pdf) | (105 KB) | [Sam](http://wiki.e3d-online.com:80/wiki/User:Sam "User:Sam")  ([Talk](http://wiki.e3d-online.com:80/wiki/User_talk:Sam "User talk:Sam") | [contribs](http://wiki.e3d-online.com:80/wiki/Special:Contributions/Sam "Special:Contributions/Sam")) |  |
 
 * You cannot overwrite this file.
 

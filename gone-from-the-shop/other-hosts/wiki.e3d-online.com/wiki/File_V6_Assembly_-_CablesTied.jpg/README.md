@@ -7,8 +7,6 @@
 
 From E3D-Online
 
-Jump to: [navigation](#mw-navigation), [search](#p-search)
-
 * [File](#file)
 * [File history](#filehistory)
 * [File usage](#filelinks)
@@ -20,22 +18,13 @@ No higher resolution available.
 
 [V6\_Assembly\_-\_CablesTied.jpg](http://wiki.e3d-online.com/images/0/0c/V6_Assembly_-_CablesTied.jpg "V6 Assembly - CablesTied.jpg") ‎(600 × 450 pixels, file size: 172 KB, MIME type: image/jpeg)
 
-## File history
-
-Click on a date/time to view the file as it appeared at that time.
-
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  | Date/Time | Thumbnail | Dimensions | User | Comment |
-| current | [19:13, 13 January 2015](http://wiki.e3d-online.com/images/0/0c/V6_Assembly_-_CablesTied.jpg) | [![Thumbnail for version as of 19:13, 13 January 2015](http://wiki.e3d-online.com/images/thumb/0/0c/V6_Assembly_-_CablesTied.jpg/120px-V6_Assembly_-_CablesTied.jpg)](http://wiki.e3d-online.com/images/0/0c/V6_Assembly_-_CablesTied.jpg) | 600 × 450 (172 KB) | [Joshuarowley42](http://wiki.e3d-online.com/index.php?title=User:Joshuarowley42&action=edit&redlink=1 "User:Joshuarowley42 (page does not exist)")  ([Talk](http://wiki.e3d-online.com/index.php?title=User_talk:Joshuarowley42&action=edit&redlink=1 "User talk:Joshuarowley42 (page does not exist)") | [contribs](http://wiki.e3d-online.com/wiki/Special:Contributions/Joshuarowley42 "Special:Contributions/Joshuarowley42")) |  |
-
 * You cannot overwrite this file.
 
 ## File usage
 
 The following page links to this file:
 
-* [E3D-v6 Assembly](http://wiki.e3d-online.com/wiki/E3D-v6_Assembly "E3D-v6 Assembly")
+* [E3D-v6 Assembly](../E3D-v6_Assembly/index.html "E3D-v6 Assembly")
 
 ## Metadata
 

@@ -1,0 +1,133 @@
+<!-- Archive copy, not the shop's own page. -->
+> Archive copy of https://web.archive.org/web/20150329121359/http://e3d-online.com/By-Material/ABS/E3D-Everyday-ABS-300-Red from 2015-03-29. Text and pictures belong to E3D-Online Ltd.
+
+# E3D Everyday - ABS - Red - 3mm - 750g
+
+# E3D Everyday - ABS - Red - 3mm - 750g
+
+[![E3D Everyday - ABS - Red - 3mm - 750g](http://e3d-online.com/image/cache/data/filament/E3DEveryday/E3D_Everday/RedDetail-500x500.jpg "E3D Everyday - ABS - Red - 3mm - 750g")](http://e3d-online.com/image/cache/data/filament/E3DEveryday/E3D_Everday/RedDetail-1000x1000.jpg "E3D Everyday - ABS - Red - 3mm - 750g")
+
+Click Image for Gallery
+
+[![E3D Everyday - ABS - Red - 3mm - 750g](http://e3d-online.com/image/cache/data/filament/E3DEveryday/E3D_Everday/RedDetail-250x250.jpg "E3D Everyday - ABS - Red - 3mm - 750g")](http://e3d-online.com/image/cache/data/filament/E3DEveryday/E3D_Everday/RedDetail-1000x1000.jpg "E3D Everyday - ABS - Red - 3mm - 750g")
+[![E3D Everyday - ABS - Red - 3mm - 750g](http://e3d-online.com/image/cache/data/filament/E3DEveryday/E3D_Everday/RedSpool-250x250.jpg "E3D Everyday - ABS - Red - 3mm - 750g")](http://e3d-online.com/image/cache/data/filament/E3DEveryday/E3D_Everday/RedSpool-1000x1000.jpg "E3D Everyday - ABS - Red - 3mm - 750g")
+
+[![E3D Everyday - ABS - Red - 3mm - 750g](http://e3d-online.com/image/cache/data/filament/E3DEveryday/E3D_Everday/RedDetail-500x500.jpg "E3D Everyday - ABS - Red - 3mm - 750g")](http://e3d-online.com/image/cache/data/filament/E3DEveryday/E3D_Everday/RedDetail-1000x1000.jpg "E3D Everyday - ABS - Red - 3mm - 750g")
+[![E3D Everyday - ABS - Red - 3mm - 750g](http://e3d-online.com/image/cache/data/filament/E3DEveryday/E3D_Everday/RedSpool-250x250.jpg "E3D Everyday - ABS - Red - 3mm - 750g")](http://e3d-online.com/image/cache/data/filament/E3DEveryday/E3D_Everday/RedSpool-1000x1000.jpg "E3D Everyday - ABS - Red - 3mm - 750g")
+
+Brand: [E3D Filament](../../../../index.php/README.md)
+Product Code: All
+Availability: In Stock
+
+£12.50
+
+(Excludes VAT for UK/EU customers)
+
+Add to Wish List
+Add to Compare
+
+[Description](#tab-description)
+[Reviews (0)](#tab-review)
+
+This is an awesome quality filament - some of the nicest-to-print ABS we've ever used, on an easy-to-manage spool, that is shipped shrink wrapped with a packet of dessicant. Manufactured in the EU at a facility which with we work closely from resin specially formulated for 3D printing, with no mystery additives or possibility of harmful contamination.
+
+Variance in diameter guaranteed to be better than +/-0.05mm for 1.75, and +/-0.10mm for 2.85mm. However in practive we're seeing much better tolerances than this, in the order of +/-0.02mm. This filament is easy to print, produces good quality prints, with extremely low ooze, nice surface finish, great bridges and is generally everything you would expect of good quality filament but at an everyday price.
+
+This ABS prints best at temperatures from 230c to 240C, depending on your speed and layer height. Prints onto Kapton, or "ABS juice" coated glass, or UHU Stic coated glass with a bed temperature of 110C.
+
+**Your Name:**
+
+**Your Review:**Note: HTML is not translated!
+
+**Rating:** Bad 
+ 
+ 
+ 
+ 
+ Good
+
+**Enter the code in the box below:**
+
+![](http://e3d-online.com/By-Material/ABS/index.php?route=product/product/captcha)
+
+Continue
+
+**Tags:**
+[ABS](../../../../index.php/README.md),
+[Filament](../../../../index.php/README.md),
+[RepRap](../../../../index.php/README.md),
+[affordable](../../../../index.php/README.md),
+
+Also Brought
+
+[![v6 HotEnd Full Kit - 3.00mm Bowden (24v)](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "v6 HotEnd Full Kit - 3.00mm Bowden (24v)")](../../../../index.php/README.md)
+
+[v6 HotEnd Full Kit - 3.00mm Bowden (24v)](../../../../index.php/README.md)
+
+E3D-v6: Smaller - Easier - Higher Performance.The E3D-v6 has been redesigned from the groun..
+
+£48.00
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![PCB Heated Bed MK2B 12v and 24v](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "PCB Heated Bed MK2B 12v and 24v")](http://e3d-online.com/PCB-Heated-Bed-MK2B-12v-and-24v)
+
+[PCB Heated Bed MK2B 12v and 24v](http://e3d-online.com/PCB-Heated-Bed-MK2B-12v-and-24v)
+
+These a great quality heated bed with a few extra features that you don't find on the more standard ..
+
+£12.50
+
+![1 reviews](http://e3d-online.com/By-Material/ABS/catalog/view/theme/default/image/stars-3.png)
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![E3D Everyday - ABS - Red - 3mm - 750g](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "E3D Everyday - ABS - Red - 3mm - 750g")](../../../E3D-Everyday-ABS-300-Red/README.md)
+
+[E3D Everyday - ABS - Red - 3mm - 750g](../../../E3D-Everyday-ABS-300-Red/README.md)
+
+This is an awesome quality filament - some of the nicest-to-print ABS we've ever used, on ..
+
+£12.50
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![E3D Everyday - ABS - White - 3mm - 750g](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "E3D Everyday - ABS - White - 3mm - 750g")](../../../E3D-Everyday-ABS-300-White/README.md)
+
+[E3D Everyday - ABS - White - 3mm - 750g](../../../E3D-Everyday-ABS-300-White/README.md)
+
+This is an awesome quality filament - some of the nicest-to-print ABS we've ever used, on ..
+
+£12.50
+
+---
+
+Add to Wish List
+
+Add to Compare
+
+[![E3D Everyday - ABS - Orange - 3mm - 750g](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "E3D Everyday - ABS - Orange - 3mm - 750g")](../../../E3D-Everyday-ABS-300-Orange/README.md)
+
+[E3D Everyday - ABS - Orange - 3mm - 750g](../../../E3D-Everyday-ABS-300-Orange/README.md)
+
+This is an awesome quality filament - some of the nicest-to-print ABS we've ever used, on ..
+
+£12.50
+
+---
+
+Add to Wish List
+
+Add to Compare

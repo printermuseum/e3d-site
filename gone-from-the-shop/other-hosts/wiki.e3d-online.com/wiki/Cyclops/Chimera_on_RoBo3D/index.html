@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>Cyclops/Chimera on RoBo3D - E3D-Online</title>
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-Cyclops_Chimera_on_RoBo3D rootpage-Cyclops_Chimera_on_RoBo3D skin-vector action-view"> <div class="noprint" id="mw-page-base"></div>
+<div class="noprint" id="mw-head-base"></div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<div class="mw-indicators">
+</div>
+<h1 class="firstHeading" id="firstHeading" lang="en-GB">Cyclops/Chimera on RoBo3D</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From E3D-Online</div>
+<div id="contentSub"></div>
+
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en-GB"><p>Download the files for adding the Chimera or Cyclops to the RoBo3D printer here: <a class="external free" href="https://www.thingiverse.com/thing:671881" rel="nofollow">http://www.thingiverse.com/thing:671881</a>
+</p><p><br/>
+2 part fans are not required but it doesn't hurt anything to include
+</p><p><br/>
+</p>
+<h2><span class="mw-headline" id="Assembly">Assembly</span></h2>
+<div class="thumb tright"><div class="thumbinner"><a class="image" href="https://wiki.e3d-online.com/wiki/File:Chimera_1.JPG"><img alt="" class="thumbimage" height="225" src="https://wiki.e3d-online.com/images/thumb/8/83/Chimera_1.JPG/400px-Chimera_1.JPG" width="400"/></a> <div class="thumbcaption"><div class="magnify"><a class="internal" href="https://wiki.e3d-online.com/wiki/File:Chimera_1.JPG" title="Enlarge"></a></div>Render of the RoBo3D Mount</div></div></div>
+<p>1) Assemble the Cyclops or Chimera following the instructions on the main Wiki Page
+</p><p>2) Print 1 of each of the parts from the thingiverse page
+</p><p>3) Remove the LM8UU bearings from the existing carriage and press them in using a bearing press, a bench vice, or a C-clamp
+</p><p>4) Insert the X endstop screw into the available hole
+</p><p>5) Secure the Cyclops/Chimera to the carriage using the supplied mounting screws
+</p><p>6) Run the fan, thermistor wire(s), and heater wire(s) through the open slot in the carriage
+</p><p>7) Carefully insert the fan holder allowing the heater, fan, and thermistor wires to run up the center of the holder. Use 2 M3x13mm screws and 2 M3 nuts to secure the fan shroud to the carriage.
+</p><p>8) Secure the Fan shroud and 40mm Parts fan to the Fan Holder running the fan wires through the slot. 
+</p><p>9) Insert the carriage onto the X axis and reattach the timing belt using Zip ties.
+</p><p><br/>
+</p>
+<h2><span class="mw-headline" id="Firmware:">Firmware:</span></h2>
+<p>Major firmware revisions include: 
+</p><p>Configuration.h
+</p><p>1) Defining the board type as number 34 from 33
+</p><p>2) Defining the number of extruders as 2 from 1
+</p><p>3) Defining Temp_Sensor_0 and 1 to type 5 from 1 and 0
+</p><p><br/>
+Cyclops Specific:
+</p><p>Configuration.h
+</p><p>1) Suggested Kp, Ki, and kd to 20.49, 1.07, 97.71 from 22.2, 1.08, and 114 Note: These values should be calculated for yourself
+</p><p>2) Uncomment Extruder_Offset_X and Y and set to all 0's
+</p><p>Pins.h
+</p><p>3) Define Temp_1_Pin to 13 from 15
+</p><p><br/>
+Chimera Specific:
+</p><p>Configuration.h
+</p><p>1) Suggested Kp, Ki, and Kd to 25.21, 2.47, 64.43 from 22.2, 1.08, and 114 Note: These values should be calculated for yourself
+</p><p>2) Uncomment Extruder_Offset_X and Y and set Y distance to 18.0. Depends on which extruder is defined as 1
+</p>
+<h2><span class="mw-headline" id="Firmware_Downloads:">Firmware Downloads:</span></h2>
+<p>Autolevel with 5/16" Rods: <a class="external free" href="https://www.dropbox.com/s/tvxn2nxo2pz6e20/Robo_Chimera_Cyclops_5_16.rar?dl=0" rel="nofollow">https://www.dropbox.com/s/tvxn2nxo2pz6e20/Robo_Chimera_Cyclops_5_16.rar?dl=0</a>
+</p><p>Autolevel with M8 Rods: <a class="external free" href="https://www.dropbox.com/s/095jq9htxl21479/Robo_Chimera_Cyclops_M8.rar?dl=0" rel="nofollow">https://www.dropbox.com/s/095jq9htxl21479/Robo_Chimera_Cyclops_M8.rar?dl=0</a>
+</p><p>Beta printers: <a class="external free" href="https://www.dropbox.com/s/ypgst1lusxjjlg2/Robo_Chimera_Cyclops_Beta.rar?dl=0" rel="nofollow">https://www.dropbox.com/s/ypgst1lusxjjlg2/Robo_Chimera_Cyclops_Beta.rar?dl=0</a>
+</p>
+
+
+
+</div> <div class="printfooter">
+						Retrieved from ‘<a dir="ltr" href="https://wiki.e3d-online.com/index.php?title=Cyclops/Chimera_on_RoBo3D&amp;oldid=276">https://wiki.e3d-online.com/index.php?title=Cyclops/Chimera_on_RoBo3D&amp;oldid=276</a>’					</div>
+ <div class="visualClear"></div>
+</div>
+</div>
+
+<div id="footer" role="contentinfo">
+<ul id="footer-info">
+<li id="footer-info-lastmod"> This page was last modified on 8 February 2015, at 01:39.</li>
+<li id="footer-info-copyright">Content is available under <a class="external" href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">Creative Commons Attribution</a> unless otherwise noted.</li>
+</ul>
+<ul id="footer-places">
+<li id="footer-places-privacy"><a href="https://wiki.e3d-online.com/wiki/E3D-Online:Privacy_policy" title="E3D-Online:Privacy policy">Privacy policy</a></li>
+<li id="footer-places-about"><a href="https://wiki.e3d-online.com/wiki/E3D-Online:About" title="E3D-Online:About">About E3D-Online</a></li>
+<li id="footer-places-disclaimer"><a href="https://wiki.e3d-online.com/wiki/E3D-Online:General_disclaimer" title="E3D-Online:General disclaimer">Disclaimers</a></li>
+</ul>
+<ul class="noprint" id="footer-icons">
+<li id="footer-copyrightico">
+<a href="https://creativecommons.org/licenses/by/3.0/"><img alt="Creative Commons Attribution" height="31" src="https://wiki.e3d-online.com/resources/assets/licenses/cc-by.png" width="88"/></a> </li>
+<li id="footer-poweredbyico">
+<a href="https://www.mediawiki.org/"><img alt="Powered by MediaWiki" height="31" src="https://wiki.e3d-online.com/resources/assets/poweredby_mediawiki_88x31.png" width="88"/></a> </li>
+</ul>
+<div></div>
+</div>
+
+
+</body>
+</html>

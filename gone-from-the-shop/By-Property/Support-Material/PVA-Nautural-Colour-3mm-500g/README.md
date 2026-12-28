@@ -96,9 +96,9 @@ Add to Wish List
 
 Add to Compare
 
-[![v5 HotEnd Full Kit - 3mm Bowden](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "v5 HotEnd Full Kit - 3mm Bowden")](http://e3d-online.com/E3D-V5-3mm-Bowden-All-Metal-HotEnd)
+[![v5 HotEnd Full Kit - 3mm Bowden](http://e3d-online.com/image/cache/data/journal2/transparent-100x100.png "v5 HotEnd Full Kit - 3mm Bowden")](../../../E3D-V5-3mm-Bowden-All-Metal-HotEnd/README.md)
 
-[v5 HotEnd Full Kit - 3mm Bowden](http://e3d-online.com/E3D-V5-3mm-Bowden-All-Metal-HotEnd)
+[v5 HotEnd Full Kit - 3mm Bowden](../../../E3D-V5-3mm-Bowden-All-Metal-HotEnd/README.md)
 
 Our bowden hotends ship with 800mm of tubing, if you require any additional tubing, please click&nbs..
 
